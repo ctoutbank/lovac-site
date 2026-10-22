@@ -49,6 +49,7 @@
     openCase: ["Abrir estudo de caso", "Open case study"],
     pdf: ["Baixar PDF do case", "Download case PDF"],
     pdfShort: ["PDF", "PDF"],
+    pdfNote: ["Documento público original da ICEYE, em inglês.", "Original public ICEYE document, in English."],
     extRef: ["Material público de referência", "Public reference material"],
     m1: ["extensão observada", "observed extent"],
     m2: ["nível médio", "average level"],
@@ -196,6 +197,68 @@
     },
   ];
 
+  // Narrativa expandida por case (traduzida dos PDFs oficiais da ICEYE).
+  function sec(hpt, hen, ppt, pen) { return { h: [hpt, hen], p: [ppt, pen] }; }
+  function qt(tpt, ten, apt, aen) { return { t: [tpt, ten], a: [apt, aen] }; }
+  var DETAILS = {
+    "washington-2022": { body: [
+      sec("O evento", "The event", "Entre 6 e 9 de janeiro de 2022, uma sequência de tempestades despejou de 75 a 125 mm de chuva, com picos locais de 200 mm, sobre o sudoeste de Washington. Os rios Newaukum, Skookumchuck e Chehalis transbordaram e inundaram planícies e corredores rodoviários.", "Between January 6 and 9, 2022, a sequence of storms dropped 75 to 125 mm of rain, with local peaks of 200 mm, over southwest Washington. The Newaukum, Skookumchuck and Chehalis rivers overflowed, flooding floodplains and road corridors."),
+      sec("A leitura SAR", "The SAR reading", "O radar de abertura sintética atravessa nuvens e opera dia e noite, condições em que a imagem óptica falha. A partir do eco de retorno, o LOVAC mapeia a extensão e a profundidade da lâmina d'água como uma medição, não uma fotografia, dimensionando o alcance real da inundação.", "Synthetic aperture radar cuts through clouds and operates day and night, conditions where optical imagery fails. From the returning echo, LOVAC maps flood extent and water depth as a measurement, not a photograph, sizing the true reach of the flood."),
+      sec("O impacto operacional", "The operational impact", "A inundação fechou 32 km da Interstate 5 e isolou temporariamente Seattle da malha rodoviária nacional. Com a mancha mapeada, equipes de resposta e seguradoras priorizam inspeções, estimam perdas e organizam recursos onde a água de fato chegou.", "Flooding closed 32 km of Interstate 5 and temporarily cut Seattle off from the national road network. With the footprint mapped, response teams and insurers prioritize inspections, estimate losses and organize resources where the water actually reached."),
+    ] },
+    "red-river-2022": { body: [
+      sec("O evento", "The event", "O degelo da primavera somado a rodadas de chuva elevou o Red River of the North, que corre entre os Estados Unidos e o Canadá. O resultado foi um alagamento agrícola extenso e a evacuação de mais de mil pessoas da Peguis First Nation.", "Spring thaw combined with rounds of rain raised the Red River of the North, which runs between the United States and Canada. The result was widespread agricultural flooding and the evacuation of more than a thousand people from Peguis First Nation."),
+      sec("A leitura SAR", "The SAR reading", "A análise mapeou quase 4.000 km² de área inundada e separou, dentro da mancha, as regiões protegidas por diques das comunidades e fazendas mais expostas, uma distinção que muda a priorização da resposta.", "The analysis mapped nearly 4,000 km² of flooded area and separated, within the footprint, the areas protected by levees from the more exposed communities and farms, a distinction that changes response prioritization."),
+      sec("Por que importa para seguros", "Why it matters for insurance", "Uma bacia hidrográfica não respeita fronteiras. Uma leitura única e consistente da extensão e do nível médio da água permite dimensionar exposição e perdas de forma comparável dos dois lados da fronteira.", "A river basin does not respect borders. A single, consistent reading of extent and average water level makes it possible to size exposure and losses comparably on both sides of the border."),
+    ] },
+    "south-florida-2024": { body: [
+      sec("O evento", "The event", "Após chuvas intensas em meados de junho de 2024, a Flórida enfrentou alagamentos de Miami-Dade e Broward a Manatee, Fort Myers, Palm Beach e Glades.", "After heavy rains in mid-June 2024, Florida faced flooding from Miami-Dade and Broward to Manatee, Fort Myers, Palm Beach and Glades."),
+      sec("A leitura SAR", "The SAR reading", "Entre 10 e 20 de junho, seis liberações sucessivas combinaram imagem SAR e análise multifonte. Em vez de um retrato único, o evento foi acompanhado em série, mostrando como a inundação avançou e recuou ao longo de dez dias.", "Between June 10 and 20, six successive releases combined SAR imagery and multi-source analysis. Instead of a single snapshot, the event was followed as a series, showing how the flood advanced and receded over ten days."),
+      sec("Por que importa para seguros", "Why it matters for insurance", "A leitura por edificação dimensiona quantos imóveis foram efetivamente atingidos em cada trecho da península, dando às seguradoras uma base objetiva para regulação e atendimento.", "Per-building reading sizes how many properties were actually affected in each part of the peninsula, giving insurers an objective basis for adjusting and service."),
+    ] },
+    "japan-kyushu-2022": { body: [
+      sec("O evento", "The event", "Entre 17 e 20 de setembro de 2022, o Tufão Nanmadol trouxe chuva intensa ao sul do Japão. Em Kyushu, o evento provocou inundações, deslizamentos e evacuações.", "Between September 17 and 20, 2022, Typhoon Nanmadol brought heavy rain to southern Japan. In Kyushu, the event caused floods, landslides and evacuations."),
+      sec("A leitura SAR", "The SAR reading", "A análise organizou extensão e profundidade por município (Miyazaki, Shintomi, Iwakuni e outras localidades) mesmo com o céu encoberto pelo sistema, quando sensores ópticos ficam cegos.", "The analysis organized extent and depth by municipality (Miyazaki, Shintomi, Iwakuni and other localities) even with the sky covered by the system, when optical sensors go blind."),
+      sec("Por que importa para seguros", "Why it matters for insurance", "Num país de desastres frequentes, uma leitura rápida e padronizada do evento é a base para acionar resposta e acelerar o pagamento de sinistros.", "In a country of frequent disasters, a fast, standardized reading of the event is the basis to trigger response and speed up claim payouts."),
+    ] },
+    "tc-narelle": { body: [
+      sec("O evento", "The event", "Em março de 2026, o Ciclone Tropical Severo Narelle provocou inundações generalizadas em Queensland, no Território do Norte e na Austrália Ocidental, atingindo bacias como a do rio Mitchell, em QLD.", "In March 2026, Severe Tropical Cyclone Narelle triggered widespread flooding across Queensland, the Northern Territory and Western Australia, hitting basins such as the Mitchell River, in QLD."),
+      sec("A leitura SAR", "The SAR reading", "O briefing mapeou a profundidade da água, de poucos centímetros a vários metros, ao longo dos rios afetados, apesar da extensão continental e das condições adversas do ciclone.", "The briefing mapped water depth, from a few centimetres to several metres, along the affected rivers, despite the continental scale and the adverse conditions of the cyclone."),
+      sec("Por que importa", "Why it matters", "Em um território vasto e esparsamente monitorado, a mancha de inundação dá a autoridades e seguradoras uma visão comum para priorizar onde agir primeiro.", "Across a vast, sparsely monitored territory, the flood footprint gives authorities and insurers a shared view to prioritize where to act first."),
+    ] },
+    "transport-nsw": { body: [
+      sec("O cliente e o desafio", "The client and the challenge", "A Transport for NSW é responsável pelos sistemas de transporte de Nova Gales do Sul: rodovias, trens e balsas. No início de 2025, o ex-Ciclone Tropical Alfred trouxe inundação histórica ao norte e centro do estado, submergindo corredores críticos e interrompendo serviços.", "Transport for NSW is responsible for New South Wales' transport systems: roads, rail and ferries. In early 2025, Ex-Tropical Cyclone Alfred brought historic flooding to the north and centre of the state, submerging critical corridors and disrupting services."),
+      sec("A solução", "The solution", "A TfNSW já conhecia os dados do ICEYE desde 2022, num evento em Forbes e Parkes. Durante o Alfred, precisou integrar informação de inundação de várias fontes; o Flood Insights entregou modelagem de extensão quase em tempo real para validar os modelos internos.", "TfNSW had known ICEYE's data since 2022, in a Forbes and Parkes event. During Alfred, it needed to integrate flood information across sources; Flood Insights delivered near real-time extent modelling to validate internal models."),
+      sec("O resultado", "The result", "Com uma leitura confiável do evento, a equipe ganhou consciência situacional e validação pós-evento, priorizando resposta e recuperação no sistema de transporte.", "With a reliable reading of the event, the team gained situational awareness and post-event validation, prioritizing response and recovery across the transport system."),
+    ] },
+    "fema-2024": { body: [
+      sec("O cliente", "The client", "A FEMA coordena o papel do governo federal dos EUA na preparação e resposta a desastres. Desde 2021, o ICEYE, em parceria com a New Light Technologies, fornece à agência dados de inundação baseados em observação por satélite.", "FEMA coordinates the US federal government's role in disaster preparedness and response. Since 2021, ICEYE, in partnership with New Light Technologies, has provided the agency with satellite observation-based flood data."),
+      sec("O desafio", "The challenge", "O Flood Insights alimenta o TEMPO, sistema de priorização da FEMA. A temporada de furacões de 2024 foi excepcionalmente ativa: 18 tempestades nomeadas e 11 furacões, cinco deles em terra. Milton atingiu a Flórida duas semanas após Helene, esticando recursos em todos os níveis.", "Flood Insights feeds TEMPO, FEMA's prioritization system. The 2024 hurricane season was exceptionally active: 18 named storms and 11 hurricanes, five of which made landfall. Milton struck Florida two weeks after Helene, stretching resources at every level."),
+      sec("O impacto", "The impact", "Com dados de extensão e profundidade para quase duas dezenas de eventos, a FEMA pôde priorizar busca e salvamento, acelerar avaliações preliminares de dano e declarações de desastre, e organizar a coleta de imagens aéreas e marcas de nível em campo.", "With extent and depth data for nearly two dozen events, FEMA was able to prioritize search and rescue, speed up preliminary damage assessments and disaster declarations, and organize the collection of aerial imagery and high-water marks in the field."),
+    ] },
+    "tokio-marine": {
+      body: [
+        sec("O cliente e o desafio", "The client and the challenge", "A Tokio Marine & Nichido Fire Insurance (TMNF) é uma das maiores seguradoras do Japão. Após inundações severas em 2017 e 2018, precisava de uma avaliação de dano rápida e de alta resolução para acelerar o pagamento de sinistros, mesmo em terreno complexo e comunidades remotas.", "Tokio Marine & Nichido Fire Insurance (TMNF) is one of Japan's largest insurers. After severe flooding in 2017 and 2018, it needed a fast, high-resolution damage assessment to speed up claim payouts, even in complex terrain and remote communities."),
+        sec("A solução", "The solution", "Soluções de satélite anteriores falhavam à noite ou sob nuvens. O SAR do ICEYE, que penetra nuvens, mudou a operação da TMNF: em vez de enviar peritos a campo, a seguradora passou a avaliar danos remotamente, com dados de observação por edificação quase em tempo real.", "Previous satellite solutions failed at night or under clouds. ICEYE's cloud-penetrating SAR reshaped TMNF's operations: instead of sending adjusters to the field, the insurer began assessing damage remotely, with near real-time building-level observation data."),
+        sec("O resultado", "The result", "A parceria, iniciada em 2020, reduziu custos de inspeção presencial, acelerou o pagamento de sinistros e melhorou a experiência do cliente, evoluindo de uma relação fornecedor-cliente para uma aliança estratégica.", "The partnership, started in 2020, reduced on-site inspection costs, sped up claim payments and improved customer experience, evolving from a vendor-client relationship into a strategic alliance."),
+      ],
+      quote: qt("A capacidade única do ICEYE de fabricar e operar os próprios satélites SAR, somada à análise, ofereceu confiabilidade incomparável e fez da empresa o parceiro ideal para a TMNF.", "ICEYE's unique capability of manufacturing and operating their own SAR satellites alongside providing analysis offered unparalleled reliability, marking the company as an ideal partner for TMNF.", "Shu Ogihara, Deputy Manager, Tokio Marine & Nichido", "Shu Ogihara, Deputy Manager, Tokio Marine & Nichido"),
+    },
+    "arturo-suncorp": {
+      body: [
+        sec("O cliente e o desafio", "The client and the challenge", "A Suncorp é um grupo de seguros, banco e gestão de patrimônio na Austrália e na Nova Zelândia. Antes da parceria com a Arturo e o ICEYE, a resposta a catástrofes era manual e lenta, dependente de equipes em campo e de avisos de sinistro por telefone.", "Suncorp is an insurance, banking and wealth group in Australia and New Zealand. Before the partnership with Arturo and ICEYE, catastrophe response was manual and slow, relying on field teams and phone-in claim lodgments."),
+        sec("A origem", "The beginning", "Tudo começou em 2020, após uma das maiores tempestades de granizo da história australiana. A Suncorp e a Arturo construíram em seis semanas uma plataforma que combina dados internos e externos, mapas de ameaça e a extensão e profundidade de inundação do ICEYE.", "It all began in 2020, after one of the biggest hailstorms in Australian history. Suncorp and Arturo built, in six weeks, a platform combining internal and external data, threat maps and ICEYE's flood extent and depth."),
+        sec("O resultado", "The result", "Com dados observados por propriedade, a Suncorp acelerou o suporte ao cliente em pelo menos uma semana após eventos catastróficos, agindo com base em evidência, não em estimativa.", "With property-level observed data, Suncorp accelerated customer support by at least one week after catastrophic events, acting on evidence rather than estimates."),
+      ],
+      quote: qt("Conseguimos muito mais do que esperávamos. Foi como o Google numa garagem. Na época disseram que era tático; eu disse que era simplesmente incrível.", "We got more than what we bargained for. It was like Google in the garage! At the time, they said it was 'tactical'; I said it was truly amazing.", "Porta-voz da Suncorp", "Suncorp Spokesperson"),
+    },
+    "fema-nlt-2022": { body: [
+      sec("O cliente", "The client", "Assim como na temporada seguinte, o ICEYE e a New Light Technologies forneceram à FEMA dados de impacto de inundação baseados em satélite, aqui para a temporada de furacões de 2022 nos EUA.", "As in the following season, ICEYE and New Light Technologies provided FEMA with satellite-based flood impact data, here for the 2022 US hurricane season."),
+      sec("O desafio", "The challenge", "Durante grandes eventos da temporada de 2022, a FEMA precisava de uma leitura rápida e confiável da extensão e da profundidade da inundação para apoiar resposta e recuperação.", "During major events of the 2022 season, FEMA needed a fast, reliable reading of flood extent and depth to support response and recovery."),
+      sec("O impacto", "The impact", "Integradas aos serviços da NLT, as camadas do ICEYE ajudaram a aumentar a consciência situacional e a direcionar atividades de resposta e recuperação onde o impacto foi maior.", "Integrated with NLT's services, ICEYE's layers helped increase situational awareness and direct response and recovery activities where the impact was greatest."),
+    ] },
+  };
+
   // ---------- estilos ----------
   var CSS =
     "*{box-sizing:border-box}body{margin:0}" +
@@ -301,14 +364,25 @@
       '<div class="wrap" style="position:relative;padding:0">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(c.eyebrow)) + "</div>" +
       '<h1 class="h1" style="max-width:900px">' + esc(p(c.title)) + "</h1></div></section>" +
-      '<section class="wrap" style="padding-bottom:40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px">' +
-      '<p style="font-size:17px;line-height:1.7;color:#c4cde2;margin:0">' + esc(p(c.copy)) + "</p>" +
-      '<div class="card" style="align-self:start"><div style="display:grid;grid-template-columns:1fr;gap:18px">' +
+      '<section class="wrap" style="padding-bottom:40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:start">' +
+      "<div>" +
+      '<p style="font-size:19px;line-height:1.65;color:#dfe6f2;margin:0 0 34px">' + esc(p(c.copy)) + "</p>" +
+      ((DETAILS[c.slug] && DETAILS[c.slug].body) || []).map(function (s) {
+        return '<div style="margin-bottom:30px"><div class="mono" style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7fa6ff;margin-bottom:12px">' + esc(p(s.h)) + "</div>" +
+          '<p style="font-size:16px;line-height:1.75;color:#b9c4dc;margin:0">' + esc(p(s.p)) + "</p></div>";
+      }).join("") +
+      (DETAILS[c.slug] && DETAILS[c.slug].quote ?
+        '<blockquote style="margin:36px 0 0;padding:28px 30px;border-left:2px solid #7fa6ff;background:rgba(127,166,255,.06);border-radius:0 14px 14px 0">' +
+        '<p style="font-size:19px;line-height:1.5;color:#fff;margin:0 0 16px;font-weight:300">“' + esc(p(DETAILS[c.slug].quote.t)) + '”</p>' +
+        '<cite class="mono" style="font-style:normal;font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(DETAILS[c.slug].quote.a)) + "</cite></blockquote>"
+        : "") +
+      "</div>" +
+      '<div class="card" style="position:sticky;top:100px"><div style="display:grid;grid-template-columns:1fr;gap:18px">' +
       (c.stats || []).map(function (s) { return metric(p(s.v), p(s.l)); }).join("") +
       "</div>" +
       (c.pdf ? '<a href="' + c.pdf + '" target="_blank" rel="noreferrer" class="btn-solid" style="margin-top:22px;width:100%;justify-content:center">' + esc(p(tg.pdf)) + " ↓</a>" : "") +
-      '<a href="https://www.iceye.com/solutions/flood-insights" target="_blank" rel="noreferrer" class="mono" style="display:inline-block;margin-top:16px;font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(tg.extRef)) + " ↗</a></div></section>" +
-      '<section class="wrap" style="padding-bottom:120px"><a class="btn-line" href="/cases">← ' + esc(p(tg.allcases)) + '</a> <a class="btn-solid" style="margin-left:10px" href="mailto:hello@lovac.space">' + esc(p(tg.talk)) + " ↗</a></section>"
+      '<p class="mono" style="margin:14px 0 0;font-size:10px;line-height:1.6;letter-spacing:.08em;color:#586483">' + esc(p(tg.pdfNote)) + "</p></div></section>" +
+      '<section class="wrap" style="padding-bottom:120px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn-line" href="/cases">← ' + esc(p(tg.allcases)) + '</a> <a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.talk)) + " ↗</a></section>"
     );
   }
   function metric(v, l) {
