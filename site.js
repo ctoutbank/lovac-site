@@ -43,6 +43,9 @@
     back: ["Voltar à home", "Back to home"],
     talk: ["Conversar com o LOVAC", "Talk to LOVAC"],
     risk: ["Conversar sobre este risco", "Talk about this risk"],
+    phasesTitle: ["AO LONGO DO EVENTO", "ACROSS THE EVENT"],
+    layersTitle: ["CAMADAS DE LEITURA", "READING LAYERS"],
+    appsTitle: ["APLICAÇÕES", "APPLICATIONS"],
     foot: ["Inteligência SAR para decisões que protegem pessoas e patrimônios.", "SAR intelligence for decisions that protect people and assets."],
     copy: ["© 2026 LOVAC. TODOS OS SINAIS RESERVADOS.", "© 2026 LOVAC. ALL SIGNALS RESERVED."],
     allcases: ["Ver todos os cases", "See all cases"],
@@ -62,53 +65,85 @@
       eyebrow: ["01 / INTELIGÊNCIA DE INUNDAÇÃO", "01 / FLOOD INTELLIGENCE"],
       kicker: ["ENCHENTES", "FLOODS"],
       title: ["Entenda a água antes que ela alcance a apólice.", "See the water before it reaches the policy."],
+      accent: ["A água muda o mapa.", "Water changes the map."],
       lede: ["O LOVAC transforma extensão, profundidade e evolução da inundação em uma leitura operacional para preparar recursos, dimensionar perdas e agir com contexto.", "LOVAC turns flood extent, depth and evolution into an operational reading to prepare resources, size losses and act with context."],
       image: IMG.floodHealth,
-      note: ["ÁGUA / EVOLUÇÃO DO EVENTO", "WATER / EVENT EVOLUTION"],
-      points: [
-        [["Extensão observada", "Observed extent"], ["Camadas de inundação mostram as áreas atingidas, não estimativas isoladas.", "Flood layers show affected areas, not isolated estimates."]],
-        [["Profundidade estimada", "Estimated depth"], ["Leitura de lâmina d'água para priorizar apólices e inspeções.", "Water-depth reading to prioritize policies and inspections."]],
-        [["Evolução do evento", "Event evolution"], ["Acompanhamento ao longo do tempo para mobilizar no momento certo.", "Tracking over time to mobilize at the right moment."]],
+      metric: ["24 h", "24 h"], metricLabel: ["janela de leitura operacional", "operational reading window"],
+      observation: ["Mapeie a progressão da água, identifique áreas expostas e acompanhe o evento sem depender de céu aberto.", "Map the water's progression, identify exposed areas and follow the event without depending on clear skies."],
+      phases: [
+        { k: ["Antes", "Before"], p: ["Prepare a operação com sinais de risco, áreas prioritárias e exposição territorial antes da chegada da água.", "Prepare operations with risk signals, priority areas and territorial exposure before the water arrives."] },
+        { k: ["Durante", "During"], p: ["Acompanhe a extensão e a mudança do evento para atualizar triagem, atendimento e posicionamento de equipes.", "Track the event's extent and change to update triage, service and team positioning."] },
+        { k: ["Depois", "After"], p: ["Quantifique impacto por área e ativo para acelerar regulação, comunicação e próximos passos da carteira.", "Quantify impact by area and asset to speed up adjusting, communication and the portfolio's next steps."] },
       ],
+      layers: [
+        { name: ["EXTENSÃO", "EXTENT"], copy: ["Onde a água chegou e como o perímetro evolui.", "Where the water reached and how the perimeter evolves."] },
+        { name: ["PROFUNDIDADE", "DEPTH"], copy: ["Qual o nível estimado em cada zona de interesse.", "The estimated level in each zone of interest."] },
+        { name: ["DURAÇÃO", "DURATION"], copy: ["Por quanto tempo o território permanece sob influência.", "How long the territory stays under influence."] },
+      ],
+      applications: [["Triagem de sinistros", "Claims triage"], ["Dimensionamento de perdas", "Loss sizing"], ["Prevenção e subscrição", "Prevention and underwriting"], ["Resposta a eventos", "Event response"]],
     },
     queimadas: {
       eyebrow: ["02 / INTELIGÊNCIA DE INCÊNDIO", "02 / WILDFIRE INTELLIGENCE"],
       kicker: ["QUEIMADAS", "WILDFIRES"],
       title: ["Veja onde o fogo transforma o risco.", "See where fire reshapes the risk."],
+      accent: ["O dano deixa sinais.", "Damage leaves signals."],
       lede: ["O LOVAC combina observação SAR, detecção de mudança e contexto territorial para localizar áreas afetadas, orientar inspeções e organizar a resposta mesmo sob fumaça.", "LOVAC combines SAR observation, change detection and territorial context to locate affected areas, guide inspections and organize the response even under smoke."],
       image: IMG.wildfireHealth,
-      note: ["FUMAÇA / ÁREA DE INFLUÊNCIA", "SMOKE / AREA OF INFLUENCE"],
-      points: [
-        [["Área queimada", "Burned area"], ["Delimitação das zonas atingidas para priorizar recursos.", "Delimitation of affected zones to prioritize resources."]],
-        [["Leitura por edificação", "Per-building reading"], ["Localiza os pontos mais atingidos mesmo com fumaça densa.", "Locates the most affected points even under dense smoke."]],
-        [["Dispersão da fumaça", "Smoke dispersion"], ["Antecipa zonas de atenção e comunica risco com contexto.", "Anticipates zones of attention and communicates risk with context."]],
+      metric: ["30 m", "30 m"], metricLabel: ["escala de priorização", "prioritization scale"],
+      observation: ["Leia perímetros, mudanças e ativos críticos em uma superfície comum para reduzir incerteza durante a operação.", "Read perimeters, changes and critical assets on a common surface to reduce uncertainty during operations."],
+      phases: [
+        { k: ["Antes", "Before"], p: ["Identifique zonas vulneráveis, ativos expostos e áreas que exigem atenção antes da expansão do fogo.", "Identify vulnerable zones, exposed assets and areas that require attention before the fire spreads."] },
+        { k: ["Durante", "During"], p: ["Atualize o perímetro, localize mudanças e priorize equipes onde a evidência indica maior impacto.", "Update the perimeter, locate changes and prioritize teams where the evidence shows the greatest impact."] },
+        { k: ["Depois", "After"], p: ["Organize a avaliação de danos, compare cenários e acelere a comunicação com áreas internas e segurados.", "Organize damage assessment, compare scenarios and speed up communication with internal teams and policyholders."] },
       ],
+      layers: [
+        { name: ["PERÍMETRO", "PERIMETER"], copy: ["Delimitação do evento para orientar a primeira leitura.", "Delimitation of the event to guide the first reading."] },
+        { name: ["MUDANÇA", "CHANGE"], copy: ["Sinais de alteração territorial observados pelo radar.", "Signals of territorial change observed by radar."] },
+        { name: ["ATIVOS", "ASSETS"], copy: ["Edificações e infraestruturas dentro da zona de atenção.", "Buildings and infrastructure within the zone of attention."] },
+      ],
+      applications: [["Avaliação de danos", "Damage assessment"], ["Regulação remota", "Remote adjusting"], ["Proteção de ativos", "Asset protection"], ["Gestão de crise", "Crisis management"]],
     },
     desmatamento: {
       eyebrow: ["05 / INTELIGÊNCIA DE COBERTURA", "05 / LAND-COVER INTELLIGENCE"],
       kicker: ["DESMATAMENTO", "DEFORESTATION"],
       title: ["Leia a mudança da floresta antes que ela amplifique o risco.", "Read the forest change before it amplifies the risk."],
+      accent: ["O território guarda evidências.", "The territory keeps evidence."],
       lede: ["O LOVAC acompanha alterações de cobertura, pressão sobre áreas críticas e transformação do uso do solo para apoiar prevenção, fiscalização e gestão territorial.", "LOVAC tracks cover change, pressure on critical areas and land-use transformation to support prevention, enforcement and territorial management."],
       image: IMG.deforestation,
-      note: ["COBERTURA / MUDANÇA TERRITORIAL", "COVER / TERRITORIAL CHANGE"],
-      points: [
-        [["Alteração de cobertura", "Cover change"], ["A perda vegetal muda o solo, a água e a exposição do território.", "Vegetation loss changes soil, water and territorial exposure."]],
-        [["Pressão em áreas críticas", "Pressure on critical areas"], ["Identifica onde a mudança avança sobre zonas sensíveis.", "Identifies where change advances over sensitive zones."]],
-        [["Contexto para decisão", "Context for decision"], ["Evidência geoespacial para prevenção e carteira.", "Geospatial evidence for prevention and portfolio."]],
+      metric: ["24 h", "24 h"], metricLabel: ["ciclo de leitura territorial", "territorial reading cycle"],
+      observation: ["Use o radar para observar mudanças mesmo em regiões com nuvens persistentes e acesso de campo limitado.", "Use radar to observe changes even in regions with persistent clouds and limited field access."],
+      phases: [
+        { k: ["Antes", "Before"], p: ["Estabeleça uma linha de base e localize áreas sensíveis antes que a mudança se torne perda consolidada.", "Establish a baseline and locate sensitive areas before change becomes consolidated loss."] },
+        { k: ["Durante", "During"], p: ["Compare sinais, acompanhe frentes de alteração e direcione equipes para os pontos mais relevantes.", "Compare signals, track fronts of change and direct teams to the most relevant points."] },
+        { k: ["Depois", "After"], p: ["Documente evidências, organize histórico e apoie decisões de proteção, recuperação e conformidade.", "Document evidence, organize history and support protection, recovery and compliance decisions."] },
       ],
+      layers: [
+        { name: ["COBERTURA", "COVER"], copy: ["Leitura de alteração na superfície observada.", "Reading of change in the observed surface."] },
+        { name: ["PRESSÃO", "PRESSURE"], copy: ["Áreas onde a mudança indica atenção ampliada.", "Areas where change indicates heightened attention."] },
+        { name: ["HISTÓRICO", "HISTORY"], copy: ["Comparação temporal para contextualizar a decisão.", "Temporal comparison to contextualize the decision."] },
+      ],
+      applications: [["Monitoramento ambiental", "Environmental monitoring"], ["Conformidade territorial", "Territorial compliance"], ["Proteção de ativos", "Asset protection"], ["Gestão de áreas críticas", "Critical-area management"]],
     },
     furacoes: {
       eyebrow: ["03 / INTELIGÊNCIA DE TEMPESTADE", "03 / STORM INTELLIGENCE"],
       kicker: ["FURACÕES", "HURRICANES"],
       title: ["Leia o impacto enquanto a tempestade ainda se move.", "Read the impact while the storm is still moving."],
-      lede: ["O LOVAC reúne contexto de trajetória, sinais de mudança e inteligência de inundação para orientar decisões no corredor completo do evento, mesmo sob nuvens densas.", "LOVAC brings together track context, change signals and flood intelligence to guide decisions across the full event corridor, even under dense clouds."],
+      accent: ["Vento e água, em uma visão.", "Wind and water, in one view."],
+      lede: ["O LOVAC reúne contexto de trajetória, sinais de mudança e inteligência de inundação para orientar decisões no corredor completo do evento.", "LOVAC brings together track context, change signals and flood intelligence to guide decisions across the full event corridor."],
       image: IMG.hero,
-      note: ["TEMPESTADE / CORREDOR DO EVENTO", "STORM / EVENT CORRIDOR"],
-      points: [
-        [["Progressão da tempestade", "Storm progression"], ["Acompanha o avanço para organizar a resposta a tempo.", "Follows the advance to organize the response in time."]],
-        [["Áreas afetadas", "Affected areas"], ["Identifica impacto mesmo com o céu fechado.", "Identifies impact even with a closed sky."]],
-        [["Inundação associada", "Associated flooding"], ["Camadas de água para dimensionar a perda pós-evento.", "Water layers to size the post-event loss."]],
+      metric: ["360°", "360°"], metricLabel: ["visão do corredor afetado", "view of the affected corridor"],
+      observation: ["Conecte o movimento da tempestade à exposição observada e responda antes que a operação perca visibilidade.", "Connect the storm's movement to observed exposure and respond before operations lose visibility."],
+      phases: [
+        { k: ["Antes", "Before"], p: ["Mapeie carteira, infraestrutura e zonas de risco para preparar equipes e estabelecer prioridades de resposta.", "Map portfolio, infrastructure and risk zones to prepare teams and set response priorities."] },
+        { k: ["Durante", "During"], p: ["Acompanhe a evolução do vento, da água e das mudanças territoriais em uma leitura contínua.", "Track the evolution of wind, water and territorial change in a continuous reading."] },
+        { k: ["Depois", "After"], p: ["Dimensione o impacto, priorize inspeções e transforme a primeira evidência em ação rastreável.", "Size the impact, prioritize inspections and turn the first evidence into traceable action."] },
       ],
+      layers: [
+        { name: ["TRAJETÓRIA", "TRACK"], copy: ["Contexto do corredor para orientar a exposição.", "Corridor context to guide exposure."] },
+        { name: ["VENTO", "WIND"], copy: ["Mudanças observadas após a passagem do sistema.", "Changes observed after the system passes."] },
+        { name: ["ÁGUA", "WATER"], copy: ["Inundação e ativos atingidos na mesma leitura.", "Flooding and affected assets in the same reading."] },
+      ],
+      applications: [["Resposta a catástrofes", "Catastrophe response"], ["Carteira exposta", "Exposed portfolio"], ["Coordenação de campo", "Field coordination"], ["Sinistros de grande escala", "Large-scale claims"]],
     },
   };
 
@@ -313,10 +348,20 @@
     );
   }
 
+  function sectLabel(t) {
+    return '<div class="mono" style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7d8aa6;margin-bottom:22px">' + esc(t) + "</div>";
+  }
   function eventPage(ev) {
-    var pts = ev.points.map(function (pt) {
-      return '<div class="card"><div style="font-size:18px;margin-bottom:8px">' + esc(p({ pt: pt[0][0], en: pt[0][1] })) + "</div>" +
-        '<p style="margin:0;font-size:14px;line-height:1.6;color:#9fabc6">' + esc(p({ pt: pt[1][0], en: pt[1][1] })) + "</p></div>";
+    var phases = ev.phases.map(function (ph) {
+      return '<div class="card"><div class="mono" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7fa6ff;margin-bottom:12px">' + esc(p(ph.k)) + "</div>" +
+        '<p style="margin:0;font-size:15px;line-height:1.65;color:#b9c4dc">' + esc(p(ph.p)) + "</p></div>";
+    }).join("");
+    var layers = ev.layers.map(function (ly) {
+      return '<div style="padding:22px;border-radius:18px;border:1px solid rgba(160,190,255,.12);background:rgba(14,20,38,.4)"><div class="mono" style="font-size:11px;letter-spacing:.14em;color:#9fb4dc;margin-bottom:10px">' + esc(p(ly.name)) + "</div>" +
+        '<p style="margin:0;font-size:14px;line-height:1.6;color:#9fabc6">' + esc(p(ly.copy)) + "</p></div>";
+    }).join("");
+    var apps = ev.applications.map(function (a) {
+      return '<span class="mono" style="font-size:11px;letter-spacing:.08em;color:#cfe1ff;border:1px solid rgba(160,190,255,.25);border-radius:999px;padding:9px 16px">' + esc(p(a)) + "</span>";
     }).join("");
     return (
       '<section style="position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:0 40px 90px;overflow:hidden">' +
@@ -325,11 +370,21 @@
       '<div class="wrap" style="position:relative;padding:0">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(ev.eyebrow)) + "</div>" +
       '<h1 class="h1">' + esc(p(ev.title)) + "</h1>" +
+      '<p style="font-size:clamp(20px,3vw,30px);color:#a9c8ff;margin:18px 0 0;font-weight:200;letter-spacing:-.01em">' + esc(p(ev.accent)) + "</p>" +
       '<p class="lede">' + esc(p(ev.lede)) + "</p>" +
       '<div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.risk)) + ' <span>↗</span></a>' +
       '<a class="btn-line" href="/cases">' + esc(p(tg.allcases)) + " <span>+</span></a></div>" +
       "</div></section>" +
-      '<section class="wrap" style="padding-bottom:120px"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + pts + "</div></section>"
+      '<section class="wrap" style="padding-bottom:90px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:center">' +
+      '<p style="font-size:20px;line-height:1.6;color:#dfe6f2;margin:0">' + esc(p(ev.observation)) + "</p>" +
+      '<div class="card"><div style="font-weight:200;font-size:56px;line-height:1;letter-spacing:-.02em">' + esc(p(ev.metric)) + "</div>" +
+      '<div class="mono" style="font-size:11px;letter-spacing:.12em;color:#7d8aa6;margin-top:10px">' + esc(p(ev.metricLabel)) + "</div></div></section>" +
+      '<section class="wrap" style="padding-bottom:90px">' + sectLabel(p(tg.phasesTitle)) +
+      '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">' + phases + "</div></section>" +
+      '<section class="wrap" style="padding-bottom:90px">' + sectLabel(p(tg.layersTitle)) +
+      '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + layers + "</div></section>" +
+      '<section class="wrap" style="padding-bottom:130px">' + sectLabel(p(tg.appsTitle)) +
+      '<div style="display:flex;gap:12px;flex-wrap:wrap">' + apps + "</div></section>"
     );
   }
 
