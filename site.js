@@ -152,7 +152,8 @@
     ".sp-h nav{display:flex;gap:26px;font-size:13px;flex-wrap:wrap;justify-content:center}" +
     ".sp-h nav a{color:#b9c4dc}.sp-h nav a.on{color:#fff}" +
     ".btn-ghost{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.1em;color:#cfe1ff;background:transparent;border:1px solid rgba(160,190,255,.25);border-radius:999px;padding:9px 12px;cursor:pointer}" +
-    ".btn-solid{display:inline-flex;align-items:center;gap:10px;background:#f2f5fb;color:#04050b;border-radius:999px;padding:12px 22px;font-size:13px;font-weight:500}" +
+    ".btn-solid{display:inline-flex;align-items:center;gap:10px;background:#f2f5fb;border-radius:999px;padding:12px 22px;font-size:13px;font-weight:500}" +
+    ".sp a.btn-solid,.sp a.btn-solid:hover{color:#04050b}" +
     ".btn-line{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(160,190,255,.3);border-radius:999px;padding:12px 22px;font-size:13px;color:#e8ecf5}" +
     ".eyebrow{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:#9fb4dc;display:flex;align-items:center;gap:10px;margin-bottom:22px}" +
     ".dot{width:6px;height:6px;border-radius:50%;background:#7fe3a8}" +
@@ -229,7 +230,7 @@
     return (
       '<section class="wrap" style="padding-top:150px;padding-bottom:40px">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(["07 / CASES DE ENCHENTES", "07 / FLOOD CASES"])) + "</div>" +
-      '<h1 class="h1">' + esc(p(["Quando a água sobe.", "When the water rises."])) + '<br><span style="color:#a9c8ff">' + esc(p(["A informação responde.", "The information responds."])) + "</span></h1>" +
+      '<h1 class="h1">' + esc(p(["Quando a água avança,", "When the water advances,"])) + '<br><span style="color:#a9c8ff">' + esc(p(["cada minuto de informação importa.", "every minute of information matters."])) + "</span></h1>" +
       '<p class="lede">' + esc(p(["Quatro briefings públicos mostram como extensão, profundidade, cronologia e contexto territorial transformam imagens em leitura operacional.", "Four public briefings show how extent, depth, timeline and territorial context turn images into operational reading."])) + "</p></section>" +
       '<section class="wrap" style="padding-bottom:120px"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))">' + cards + "</div></section>"
     );
