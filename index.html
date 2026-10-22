@@ -287,5 +287,22 @@ class Component extends DCLogic {
   }
 }
 </script>
-<script src="/contact-form.js" defer></script></body>
+<script src="/contact-form.js" defer></script>
+<script>
+/* Garante o loop do vídeo do hero: o runtime do Claude Design remove os
+   atributos loop/muted, então reforçamos por JS e reaplicamos após re-render. */
+(function () {
+  function fix(v) {
+    if (!v) return;
+    v.loop = true; v.muted = true; v.setAttribute("loop", ""); v.setAttribute("muted", "");
+    v.onended = function () { try { v.currentTime = 0; v.play(); } catch (e) {} };
+    if (v.paused) { v.play().catch(function () {}); }
+  }
+  function scan() { var vs = document.querySelectorAll("video"); for (var i = 0; i < vs.length; i++) fix(vs[i]); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", scan); else scan();
+  try { new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
+  setInterval(scan, 2000);
+})();
+</script>
+</body>
 </html>
