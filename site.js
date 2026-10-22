@@ -365,7 +365,7 @@
     }).join("");
     return (
       '<section style="position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:0 40px 90px;overflow:hidden">' +
-      '<img src="' + ev.image + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5">' +
+      '<img src="' + ev.image + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85">' +
       '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,5,11,.45),rgba(4,5,11,.2) 40%,#04050b 100%)"></div>' +
       '<div class="wrap" style="position:relative;padding:0">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(ev.eyebrow)) + "</div>" +
@@ -415,7 +415,7 @@
   function caseDetail(c) {
     return (
       '<section style="position:relative;min-height:70vh;display:flex;align-items:flex-end;padding:0 40px 70px;overflow:hidden">' +
-      '<img src="' + c.image + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55">' +
+      '<img src="' + c.image + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85">' +
       '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,5,11,.3),rgba(4,5,11,.2) 35%,#04050b 100%)"></div>' +
       '<div class="wrap" style="position:relative;padding:0">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(c.eyebrow)) + "</div>" +
