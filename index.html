@@ -74,6 +74,14 @@
 </div>
 </section>
 
+<section style="max-width:1160px;margin:0 auto;padding:0 40px 150px">
+<div style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:#7d8aa6;margin-bottom:14px">{{ t.platTag }}</div>
+<h2 style="font-weight:200;font-size:clamp(28px,3.5vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 40px;max-width:720px">{{ t.platSub }}</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+<sc-for list="{{ platFeatures }}" as="f" hint-placeholder-count="8"><article style="padding:24px;border-radius:20px;background:linear-gradient(180deg,rgba(20,30,56,.5),rgba(8,12,24,.5));border:1px solid rgba(160,190,255,.12)"><div style="font:400 11px 'JetBrains Mono',monospace;color:#7fa6ff;margin-bottom:30px">{{ f.i }}</div><div style="font-size:17px;font-weight:400;margin-bottom:8px">{{ f.t }}</div><p style="margin:0;font-size:13.5px;line-height:1.6;color:#9fabc6">{{ f.p }}</p></article></sc-for>
+</div>
+</section>
+
 <section id="impacts" style="max-width:1160px;margin:0 auto;padding:0 40px 170px">
 <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:60px">
 <div style="max-width:620px">
@@ -215,6 +223,7 @@ class Component extends DCLogic {
       plLink: ['Ver estrutura técnica', 'See technical structure'],
       plAlt: ['Tela da plataforma LOVAC com mapa regional, previsão de enchente e ativos atingidos', 'LOVAC platform screen with regional map, flood forecast and affected assets'],
       plCap1: ['PLATAFORMA LOVAC / OPERADOR', 'LOVAC PLATFORM / OPERATOR'], plCap2: ['MONITORAMENTO ATIVO', 'ACTIVE MONITORING'],
+      platTag: ['RECURSOS DA PLATAFORMA', 'PLATFORM CAPABILITIES'], platSub: ['Do sinal de satélite à decisão, em uma superfície operacional.', 'From satellite signal to decision, on one operational surface.'],
       tag3: ['03 / TERRITÓRIO EM MUDANÇA', '03 / TERRITORY IN CHANGE'], imNote: ['OBSERVAÇÃO CONTÍNUA / LEITURA TERRITORIAL', 'CONTINUOUS OBSERVATION / TERRITORIAL READING'],
       imA: ['O território muda.', 'The territory changes.'], imB: ['A decisão acompanha.', 'The decision follows.'],
       imP: ['Desmatamento, enchentes e queimadas deixam sinais no território. O LOVAC transforma evidência geoespacial em contexto para prevenção, resposta e proteção de áreas críticas.', 'Deforestation, floods and wildfires leave signals on the territory. LOVAC turns geospatial evidence into context for prevention, response and protection of critical areas.'],
@@ -246,6 +255,16 @@ class Component extends DCLogic {
     const t = {}; Object.keys(T).forEach(k => t[k] = p({ pt: T[k][0], en: T[k][1] }));
     const nav = [['Início', 'Home', '/'], ['Enchentes', 'Floods', '/eventos/enchentes'], ['Queimadas', 'Wildfires', '/eventos/queimadas'], ['Desmatamento', 'Deforestation', '/eventos/desmatamento'], ['Furacões', 'Hurricanes', '/eventos/furacoes'], ['Cases', 'Cases', '/cases']].map(n => ({ label: p({ pt: n[0], en: n[1] }), href: n[2] }));
     const steps = [['01', 'observação', 'observation'], ['02', 'interpretação', 'interpretation'], ['03', 'ação', 'action']].map(s => ({ n: s[0], l: p({ pt: s[1], en: s[2] }) }));
+    const platFeatures = [
+      ['AOI sob medida', 'Tailored AOI', 'Desenhe a área de interesse no mapa ou importe Shapefile, KML ou GeoJSON.', 'Draw the area of interest on the map or import Shapefile, KML or GeoJSON.'],
+      ['Observação por SAR', 'SAR observation', 'Radar que atravessa nuvens e opera de dia e de noite, sem depender de céu aberto.', 'Radar that cuts through clouds and operates day and night, without depending on clear skies.'],
+      ['Mancha e profundidade', 'Footprint and depth', 'Extensão da inundação e lâmina d’água observadas, de 0 a 5 m ou mais.', 'Observed flood extent and water depth, from 0 to 5 m or more.'],
+      ['Análise 3D da inundação', '3D flood analysis', 'Veja o terreno e a água em três dimensões para ler o relevo do evento.', 'See terrain and water in three dimensions to read the event’s relief.'],
+      ['Comparar antes e depois', 'Compare before and after', 'Analise imagens em série e acompanhe a evolução do evento no tempo.', 'Analyze images in series and follow the event’s evolution over time.'],
+      ['Níveis de alerta', 'Alert levels', 'Atenção, Alerta, Inundação e Emergência destacados por área e por ativo.', 'Attention, Alert, Flood and Emergency highlighted by area and asset.'],
+      ['Cobertura do solo', 'Land cover', 'Contexto de uso e cobertura do solo integrado com o MapBiomas.', 'Land use and cover context integrated with MapBiomas.'],
+      ['Relatórios e monitoramento', 'Reports and monitoring', 'Exporte a evidência em relatórios e acompanhe tudo em uma central.', 'Export the evidence as reports and monitor everything from one center.'],
+    ].map((f, i) => ({ i: '0' + (i + 1), t: p({ pt: f[0], en: f[1] }), p: p({ pt: f[2], en: f[3] }) }));
     const advantages = [
       ['Constelação dedicada', 'Dedicated constellation', 'Observação persistente para acompanhar cada evento natural.', 'Persistent observation to follow every natural event.'],
       ['Fonte confiável', 'Reliable source', 'Radar que opera de dia, à noite e sob nuvens densas.', 'Radar that operates by day, at night and under dense clouds.'],
@@ -283,7 +302,7 @@ class Component extends DCLogic {
       ['SOUTH FLORIDA / EUA · JUN 2024', 'SOUTH FLORIDA / USA · JUN 2024', 'Seis leituras para acompanhar uma península.', 'Six readings to follow a peninsula.', 'Após chuvas intensas em meados de junho, a análise acompanhou Miami-Dade, Broward, Manatee, Fort Myers, Palm Beach e Glades. Entre 10 e 20 de junho, seis liberações sucessivas combinaram imagem SAR e análise multifuente para dimensionar edifícios impactados em diferentes trechos da Flórida.', 'After heavy rains in mid-June, the analysis followed Miami-Dade, Broward, Manatee, Fort Myers, Palm Beach and Glades. Between June 10 and 20, six successive releases combined SAR imagery and multi-source analysis to size impacted buildings across different parts of Florida.', 'https://www.iceye.com/hs-fs/hubfs/ICEYE_FI_After.jpg?width=1986&height=1770&name=ICEYE_FI_After.jpg', '1.105 km²', '0,10 m médio', '0.10 m avg', '10–20 JUN', '/cases/south-florida-2024'],
       ['JAPÃO / KYUSHU · SET 2022', 'JAPAN / KYUSHU · SEP 2022', 'Depois do tufão, a água ainda escreve o mapa.', 'After the typhoon, the water still writes the map.', 'O Tufão Nanmadol trouxe chuva intensa ao sul do Japão entre 17 e 20 de setembro. Em Kyushu, o evento provocou inundações, deslizamentos e evacuações; a análise inicial organizou a extensão e a profundidade por Miyazaki, Shintomi, Iwakuni e outras localidades afetadas.', 'Typhoon Nanmadol brought heavy rain to southern Japan between September 17 and 20. In Kyushu, the event caused floods, landslides and evacuations; the initial analysis organized extent and depth across Miyazaki, Shintomi, Iwakuni and other affected localities.', I.sar, '165,8 km²', '0,41 m médio', '0.41 m avg', '12–21 SET', '/cases/japan-kyushu-2022']
     ].map((c, i) => ({ n: '0' + (i + 1), eyebrow: p({ pt: c[0], en: c[1] }), title: p({ pt: c[2], en: c[3] }), copy: p({ pt: c[4], en: c[5] }), image: c[6], extent: c[7], depth: p({ pt: c[8], en: c[9] }), timeline: p({ pt: c[10], en: c[10].replace('ABR', 'APR').replace('MAI', 'MAY').replace('SET', 'SEP') }), href: c[11] }));
-    return { t, nav, steps, advantages, impacts, story, cur: story[this.state.story], sol, solTabs, tech, cases, langLabel: L === 'pt' ? 'PT / EN' : 'EN / PT', toggleLang: () => { const n = L === 'pt' ? 'en' : 'pt'; try { localStorage.setItem('lovac.site.lang', n); } catch (e) {} this.setState({ lang: n }); } };
+    return { t, nav, steps, platFeatures, advantages, impacts, story, cur: story[this.state.story], sol, solTabs, tech, cases, langLabel: L === 'pt' ? 'PT / EN' : 'EN / PT', toggleLang: () => { const n = L === 'pt' ? 'en' : 'pt'; try { localStorage.setItem('lovac.site.lang', n); } catch (e) {} this.setState({ lang: n }); } };
   }
 }
 </script>
