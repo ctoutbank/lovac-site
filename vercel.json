@@ -1,3 +1,7 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/eventos/:path*", "destination": "/page.html" },
+    { "source": "/cases", "destination": "/page.html" },
+    { "source": "/cases/:path*", "destination": "/page.html" }
+  ]
 }
