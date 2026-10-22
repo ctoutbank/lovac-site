@@ -243,7 +243,7 @@ class Component extends DCLogic {
       copy: ['© 2026 LOVAC. TODOS OS SINAIS RESERVADOS.', '© 2026 LOVAC. ALL SIGNALS RESERVED.']
     };
     const t = {}; Object.keys(T).forEach(k => t[k] = p({ pt: T[k][0], en: T[k][1] }));
-    const nav = [['Enchentes', 'Floods', '/eventos/enchentes'], ['Queimadas', 'Wildfires', '/eventos/queimadas'], ['Desmatamento', 'Deforestation', '/eventos/desmatamento'], ['Furacões', 'Hurricanes', '/eventos/furacoes'], ['Cases', 'Cases', '/cases']].map(n => ({ label: p({ pt: n[0], en: n[1] }), href: n[2] }));
+    const nav = [['Início', 'Home', '/'], ['Enchentes', 'Floods', '/eventos/enchentes'], ['Queimadas', 'Wildfires', '/eventos/queimadas'], ['Desmatamento', 'Deforestation', '/eventos/desmatamento'], ['Furacões', 'Hurricanes', '/eventos/furacoes'], ['Cases', 'Cases', '/cases']].map(n => ({ label: p({ pt: n[0], en: n[1] }), href: n[2] }));
     const steps = [['01', 'observação', 'observation'], ['02', 'interpretação', 'interpretation'], ['03', 'ação', 'action']].map(s => ({ n: s[0], l: p({ pt: s[1], en: s[2] }) }));
     const advantages = [
       ['Constelação dedicada', 'Dedicated constellation', 'Observação persistente para acompanhar cada evento natural.', 'Persistent observation to follow every natural event.'],

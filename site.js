@@ -31,6 +31,7 @@
   }
 
   var nav = [
+    ["Início", "Home", "/"],
     ["Enchentes", "Floods", "/eventos/enchentes"],
     ["Queimadas", "Wildfires", "/eventos/queimadas"],
     ["Desmatamento", "Deforestation", "/eventos/desmatamento"],
@@ -169,7 +170,7 @@
   function header() {
     var path = location.pathname;
     var links = nav.map(function (n) {
-      var on = path.indexOf(n[2]) === 0 ? " on" : "";
+      var on = (n[2] === "/" ? path === "/" : path.indexOf(n[2]) === 0) ? " on" : "";
       return '<a class="' + on.trim() + '" href="' + n[2] + '">' + esc(p({ pt: n[0], en: n[1] })) + "</a>";
     }).join("");
     return (
