@@ -47,6 +47,8 @@
     copy: ["© 2026 LOVAC. TODOS OS SINAIS RESERVADOS.", "© 2026 LOVAC. ALL SIGNALS RESERVED."],
     allcases: ["Ver todos os cases", "See all cases"],
     openCase: ["Abrir estudo de caso", "Open case study"],
+    pdf: ["Baixar PDF do case", "Download case PDF"],
+    pdfShort: ["PDF", "PDF"],
     extRef: ["Material público de referência", "Public reference material"],
     m1: ["extensão observada", "observed extent"],
     m2: ["nível médio", "average level"],
@@ -110,34 +112,87 @@
   };
 
   // ---- Cases ----
+  function st(vpt, ven, lpt, len) { return { v: [vpt, ven], l: [lpt, len] }; }
   var CASES = [
     {
-      slug: "washington-2022", n: "01",
+      slug: "washington-2022", n: "01", pdf: "/pdf-cases/washington-2022.pdf",
       eyebrow: ["WASHINGTON / EUA · JAN 2022", "WASHINGTON / USA · JAN 2022"],
       title: ["Quando a chuva interrompe a infraestrutura.", "When rain interrupts infrastructure."],
       copy: ["Uma sequência de tempestades atingiu o sudoeste de Washington entre 6 e 9 de janeiro. Chuvas de 75–125 mm, com picos locais de 200 mm, elevaram os rios Newaukum, Skookumchuck e Chehalis; a inundação fechou 32 km da Interstate 5 e isolou temporariamente Seattle da rede rodoviária do país.", "A sequence of storms hit southwest Washington between January 6 and 9. Rainfall of 75–125 mm, with local peaks of 200 mm, raised the Newaukum, Skookumchuck and Chehalis rivers; flooding closed 32 km of Interstate 5 and temporarily cut Seattle off from the national road network."],
-      image: ICEYE.washington, extent: "323 km²", depth: ["0,54 m médio", "0.54 m avg"], timeline: ["06–12 JAN", "06–12 JAN"],
+      image: ICEYE.washington,
+      stats: [st("323 km²", "323 km²", "extensão observada", "observed extent"), st("0,54 m", "0.54 m", "nível médio", "average level"), st("06–12 JAN", "06–12 JAN", "janela do briefing", "briefing window")],
     },
     {
-      slug: "red-river-2022", n: "02",
+      slug: "red-river-2022", n: "02", pdf: "/pdf-cases/red-river-2022.pdf",
       eyebrow: ["RED RIVER / EUA + CANADÁ · 2022", "RED RIVER / USA + CANADA · 2022"],
       title: ["Uma bacia não termina na fronteira.", "A basin does not end at the border."],
       copy: ["O degelo da primavera, combinado a rodadas de chuva, elevou o Red River of the North. Houve alagamento agrícola amplo e evacuação de mais de mil pessoas da Peguis First Nation. A leitura separou áreas protegidas por diques de comunidades e fazendas mais expostas.", "Spring thaw, combined with rounds of rain, raised the Red River of the North. There was widespread agricultural flooding and the evacuation of more than a thousand people from Peguis First Nation. The reading separated areas protected by levees from more exposed communities and farms."],
-      image: ICEYE.redriver, extent: "3.998 km²", depth: ["33 cm médio", "33 cm avg"], timeline: ["26 ABR–13 MAI", "26 APR–13 MAY"],
+      image: ICEYE.redriver,
+      stats: [st("3.998 km²", "3,998 km²", "extensão observada", "observed extent"), st("33 cm", "33 cm", "nível médio", "average level"), st("26 ABR–13 MAI", "26 APR–13 MAY", "janela do briefing", "briefing window")],
     },
     {
-      slug: "south-florida-2024", n: "03",
+      slug: "south-florida-2024", n: "03", pdf: "/pdf-cases/south-florida-2024.pdf",
       eyebrow: ["SOUTH FLORIDA / EUA · JUN 2024", "SOUTH FLORIDA / USA · JUN 2024"],
       title: ["Seis leituras para acompanhar uma península.", "Six readings to follow a peninsula."],
       copy: ["Após chuvas intensas em meados de junho, a análise acompanhou Miami-Dade, Broward, Manatee, Fort Myers, Palm Beach e Glades. Entre 10 e 20 de junho, seis liberações sucessivas combinaram imagem SAR e análise multifonte para dimensionar edifícios impactados em diferentes trechos da Flórida.", "After heavy rains in mid-June, the analysis followed Miami-Dade, Broward, Manatee, Fort Myers, Palm Beach and Glades. Between June 10 and 20, six successive releases combined SAR imagery and multi-source analysis to size impacted buildings across different parts of Florida."],
-      image: ICEYE.florida, extent: "1.105 km²", depth: ["0,10 m médio", "0.10 m avg"], timeline: ["10–20 JUN", "10–20 JUN"],
+      image: ICEYE.florida,
+      stats: [st("1.105 km²", "1,105 km²", "extensão observada", "observed extent"), st("0,10 m", "0.10 m", "nível médio", "average level"), st("10–20 JUN", "10–20 JUN", "janela do briefing", "briefing window")],
     },
     {
-      slug: "japan-kyushu-2022", n: "04",
+      slug: "japan-kyushu-2022", n: "04", pdf: "/pdf-cases/japan-kyushu-2022.pdf",
       eyebrow: ["JAPÃO / KYUSHU · SET 2022", "JAPAN / KYUSHU · SEP 2022"],
       title: ["Depois do tufão, a água ainda escreve o mapa.", "After the typhoon, the water still writes the map."],
       copy: ["O Tufão Nanmadol trouxe chuva intensa ao sul do Japão entre 17 e 20 de setembro. Em Kyushu, o evento provocou inundações, deslizamentos e evacuações; a análise inicial organizou a extensão e a profundidade por Miyazaki, Shintomi, Iwakuni e outras localidades afetadas.", "Typhoon Nanmadol brought heavy rain to southern Japan between September 17 and 20. In Kyushu, the event caused floods, landslides and evacuations; the initial analysis organized extent and depth across Miyazaki, Shintomi, Iwakuni and other affected localities."],
-      image: IMG.sar, extent: "165,8 km²", depth: ["0,41 m médio", "0.41 m avg"], timeline: ["12–21 SET", "12–21 SEP"],
+      image: IMG.sar,
+      stats: [st("165,8 km²", "165.8 km²", "extensão observada", "observed extent"), st("0,41 m", "0.41 m", "nível médio", "average level"), st("12–21 SET", "12–21 SEP", "janela do briefing", "briefing window")],
+    },
+    {
+      slug: "tc-narelle", n: "05", pdf: "/pdf-cases/tc-narelle.pdf",
+      eyebrow: ["AUSTRÁLIA / CICLONE NARELLE · MAR 2026", "AUSTRALIA / CYCLONE NARELLE · MAR 2026"],
+      title: ["O ciclone que inundou o norte e o oeste da Austrália.", "The cyclone that flooded northern and western Australia."],
+      copy: ["O Ciclone Tropical Severo Narelle provocou inundações generalizadas em Queensland, no Território do Norte e na Austrália Ocidental. O briefing mapeou a profundidade da água, de centímetros a vários metros, ao longo de rios como o Mitchell, em Queensland.", "Severe Tropical Cyclone Narelle triggered widespread flooding across Queensland, the Northern Territory and Western Australia. The briefing mapped water depth, from centimetres to several metres, along rivers such as the Mitchell, in Queensland."],
+      image: IMG.forecast,
+      stats: [st("QLD · NT · WA", "QLD · NT · WA", "regiões afetadas", "affected regions"), st("até 5 m", "up to 5 m", "profundidade mapeada", "mapped depth"), st("MAR 2026", "MAR 2026", "janela do briefing", "briefing window")],
+    },
+    {
+      slug: "transport-nsw", n: "06", pdf: "/pdf-cases/transport-nsw.pdf",
+      eyebrow: ["AUSTRÁLIA / CICLONE ALFRED · FEV 2025", "AUSTRALIA / CYCLONE ALFRED · FEB 2025"],
+      title: ["Consciência situacional durante o Ciclone Alfred.", "Situational awareness during Cyclone Alfred."],
+      copy: ["O Flood Insights do ICEYE apoiou a Transport for NSW com consciência situacional e validação pós-evento durante o ex-Ciclone Tropical Alfred, em fevereiro de 2025, ajudando a priorizar a resposta no sistema de transporte.", "ICEYE Flood Insights supported Transport for NSW with situational awareness and post-event validation during Ex-Tropical Cyclone Alfred, in February 2025, helping prioritize the response across the transport system."],
+      image: IMG.hero,
+      stats: [st("Transport for NSW", "Transport for NSW", "cliente", "client"), st("Ciclone Alfred", "Cyclone Alfred", "evento", "event"), st("FEV 2025", "FEB 2025", "período", "period")],
+    },
+    {
+      slug: "fema-2024", n: "07", pdf: "/pdf-cases/fema-2024.pdf",
+      eyebrow: ["EUA / FEMA · TEMPORADA 2024", "USA / FEMA · 2024 SEASON"],
+      title: ["Dados de inundação quase em tempo real para a FEMA.", "Near real-time flood data for FEMA."],
+      copy: ["Em colaboração com a New Light Technologies, o ICEYE entregou à FEMA dados geoespaciais de impacto de inundação quase em tempo real para grandes eventos nos EUA durante a temporada de furacões de 2024, apoiando resposta e recuperação.", "In collaboration with New Light Technologies, ICEYE delivered near real-time geospatial flood impact data to FEMA for major US events during the 2024 Atlantic hurricane season, supporting response and recovery."],
+      image: IMG.response,
+      stats: [st("FEMA / NLT", "FEMA / NLT", "parceria", "partnership"), st("2024", "2024", "temporada", "season"), st("EUA", "USA", "cobertura", "coverage")],
+    },
+    {
+      slug: "tokio-marine", n: "08", pdf: "/pdf-cases/tokio-marine.pdf",
+      eyebrow: ["JAPÃO / SEGUROS · 2023", "JAPAN / INSURANCE · 2023"],
+      title: ["Flood insights para agilizar o pagamento de sinistros.", "Flood insights to speed up claim payouts."],
+      copy: ["Após inundações severas no Japão em 2017 e 2018, a Tokio Marine & Nichido Fire Insurance buscou uma forma mais rápida e confiável de avaliar danos. A colaboração com o ICEYE, iniciada em 2020, usa dados de satélite para acelerar a gestão de sinistros.", "After severe flooding in Japan in 2017 and 2018, Tokio Marine & Nichido Fire Insurance sought a faster and more reliable way to assess damage. The collaboration with ICEYE, started in 2020, uses satellite data to speed up claims management."],
+      image: IMG.sar,
+      stats: [st("Tokio Marine", "Tokio Marine", "cliente", "client"), st("Desde 2020", "Since 2020", "parceria", "partnership"), st("Japão", "Japan", "cobertura", "coverage")],
+    },
+    {
+      slug: "arturo-suncorp", n: "09", pdf: "/pdf-cases/arturo-suncorp.pdf",
+      eyebrow: ["AUSTRÁLIA / SEGUROS · 2023", "AUSTRALIA / INSURANCE · 2023"],
+      title: ["Resposta rápida a catástrofes para a Suncorp.", "Rapid catastrophe response for Suncorp."],
+      copy: ["A parceria da Suncorp com a Arturo e o ICEYE acelerou o suporte ao cliente em pelo menos uma semana, combinando dados de satélite e inteligência por propriedade para agir mais rápido após eventos catastróficos.", "Suncorp's partnership with Arturo and ICEYE accelerated customer support by at least one week, combining satellite data and property intelligence to act faster after catastrophic events."],
+      image: IMG.floodHealth,
+      stats: [st("Suncorp / Arturo", "Suncorp / Arturo", "parceria", "partnership"), st("+1 semana", "+1 week", "mais rápido", "faster"), st("Austrália", "Australia", "cobertura", "coverage")],
+    },
+    {
+      slug: "fema-nlt-2022", n: "10", pdf: "/pdf-cases/fema-nlt-2022.pdf",
+      eyebrow: ["EUA / FEMA · TEMPORADA 2022", "USA / FEMA · 2022 SEASON"],
+      title: ["Soluções de governo: inteligência de inundação para resposta.", "Government solutions: flood intelligence for response."],
+      copy: ["O ICEYE entregou à FEMA dados de impacto de inundação quase em tempo real para grandes eventos nos EUA durante a temporada de furacões de 2022, em colaboração com a New Light Technologies, apoiando atividades de resposta e recuperação.", "ICEYE delivered near real-time flood impact data to FEMA for major US events during the 2022 Atlantic hurricane season, in collaboration with New Light Technologies, supporting response and recovery activities."],
+      image: IMG.forecast,
+      stats: [st("FEMA / NLT", "FEMA / NLT", "parceria", "partnership"), st("2022", "2022", "temporada", "season"), st("EUA", "USA", "cobertura", "coverage")],
     },
   ];
 
@@ -224,14 +279,16 @@
         '<span class="mono" style="font-size:10px;letter-spacing:.14em;color:#7fa6ff">' + esc(p(c.eyebrow)) + "</span>" +
         '<h3 style="font-weight:300;font-size:22px;line-height:1.2;margin:0">' + esc(p(c.title)) + "</h3>" +
         '<p style="margin:0;font-size:14px;line-height:1.6;color:#9fabc6;flex:1">' + esc(p(c.copy).slice(0, 150)) + "…</p>" +
-        '<a href="/cases/' + c.slug + '" style="font-size:13px">' + esc(p(tg.openCase)) + " ↗</a></div></article>"
+        '<div style="display:flex;gap:16px;align-items:center"><a href="/cases/' + c.slug + '" style="font-size:13px">' + esc(p(tg.openCase)) + " ↗</a>" +
+        (c.pdf ? '<a href="' + c.pdf + '" target="_blank" rel="noreferrer" class="mono" style="font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(tg.pdfShort)) + " ↓</a>" : "") +
+        "</div></div></article>"
       );
     }).join("");
     return (
       '<section class="wrap" style="padding-top:150px;padding-bottom:40px">' +
-      '<div class="eyebrow"><i class="dot"></i>' + esc(p(["07 / CASES DE ENCHENTES", "07 / FLOOD CASES"])) + "</div>" +
+      '<div class="eyebrow"><i class="dot"></i>' + esc(p(["ESTUDOS DE CASO · ICEYE", "CASE STUDIES · ICEYE"])) + "</div>" +
       '<h1 class="h1">' + esc(p(["Quando a água avança,", "When the water advances,"])) + '<br><span style="color:#a9c8ff">' + esc(p(["cada minuto de informação importa.", "every minute of information matters."])) + "</span></h1>" +
-      '<p class="lede">' + esc(p(["Quatro briefings públicos mostram como extensão, profundidade, cronologia e contexto territorial transformam imagens em leitura operacional.", "Four public briefings show how extent, depth, timeline and territorial context turn images into operational reading."])) + "</p></section>" +
+      '<p class="lede">' + esc(p(["Estudos públicos mostram como extensão, profundidade, cronologia e contexto transformam dados de satélite em decisão, de briefings de inundação a parcerias com seguradoras e governos. Cada case traz o PDF original.", "Public studies show how extent, depth, timeline and context turn satellite data into decisions, from flood briefings to partnerships with insurers and governments. Each case links to the original PDF."])) + "</p></section>" +
       '<section class="wrap" style="padding-bottom:120px"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))">' + cards + "</div></section>"
     );
   }
@@ -247,8 +304,10 @@
       '<section class="wrap" style="padding-bottom:40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px">' +
       '<p style="font-size:17px;line-height:1.7;color:#c4cde2;margin:0">' + esc(p(c.copy)) + "</p>" +
       '<div class="card" style="align-self:start"><div style="display:grid;grid-template-columns:1fr;gap:18px">' +
-      metric(c.extent, p(tg.m1)) + metric(p(c.depth), p(tg.m2)) + metric(p(c.timeline), p(tg.m3)) +
-      '</div><a href="https://www.iceye.com/solutions/flood-insights" target="_blank" rel="noreferrer" class="mono" style="display:inline-block;margin-top:20px;font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(tg.extRef)) + " ↗</a></div></section>" +
+      (c.stats || []).map(function (s) { return metric(p(s.v), p(s.l)); }).join("") +
+      "</div>" +
+      (c.pdf ? '<a href="' + c.pdf + '" target="_blank" rel="noreferrer" class="btn-solid" style="margin-top:22px;width:100%;justify-content:center">' + esc(p(tg.pdf)) + " ↓</a>" : "") +
+      '<a href="https://www.iceye.com/solutions/flood-insights" target="_blank" rel="noreferrer" class="mono" style="display:inline-block;margin-top:16px;font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(tg.extRef)) + " ↗</a></div></section>" +
       '<section class="wrap" style="padding-bottom:120px"><a class="btn-line" href="/cases">← ' + esc(p(tg.allcases)) + '</a> <a class="btn-solid" style="margin-left:10px" href="mailto:hello@lovac.space">' + esc(p(tg.talk)) + " ↗</a></section>"
     );
   }
