@@ -306,7 +306,8 @@
     return (
       '<footer class="wrap footer" style="padding-top:40px;padding-bottom:40px">' +
       '<img src="' + IMG.logo + '" alt="LOVAC" style="height:22px;filter:brightness(0) invert(1)">' +
-      '<p style="margin:0;font-size:13px;color:#9fabc6">' + esc(p(tg.foot)) + "</p>" +
+      '<p style="margin:0;font-size:13px;color:#9fabc6;max-width:280px">' + esc(p(tg.foot)) + "</p>" +
+      '<span class="mono" style="font-size:10px;line-height:1.8;letter-spacing:.08em;color:#8a94a3;text-align:left">Av. Ipiranga, 40 · Praia de Belas<br>Porto Alegre - RS · 90160-090<br>Salas 1212 e 1201</span>' +
       '<span class="mono" style="font-size:10px;letter-spacing:.12em;color:#586483">' + esc(p(tg.copy)) + "</span>" +
       "</footer>"
     );
