@@ -44,7 +44,7 @@ module.exports = async (req, res) => {
   try {
     const resend = new Resend(apiKey);
     await resend.emails.send({
-      from: "LOVAC Site <onboarding@resend.dev>",
+      from: process.env.CONTACT_FROM || "LOVAC Site <noreply@consolle.one>",
       to: [to],
       reply_to: email,
       subject: `Novo contato pelo site LOVAC — ${nome}`,
