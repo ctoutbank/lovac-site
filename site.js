@@ -317,7 +317,19 @@
     ".grid{display:grid;gap:18px}" +
     ".footer{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid rgba(160,190,255,.1);margin-top:40px}" +
     ".case-card{border-radius:26px;overflow:hidden;background:#080c18;border:1px solid rgba(160,190,255,.14);display:flex;flex-direction:column}" +
-    "@media(max-width:720px){.sp-h nav{display:none}}";
+    ".btn-solid,.btn-line{box-sizing:border-box}.sp img{max-width:100%}" +
+    ".sp-burger{display:none;width:40px;height:36px;padding:0;border-radius:999px;border:1px solid rgba(160,190,255,.25);background:transparent;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px}" +
+    ".sp-burger i{display:block;width:16px;height:1px;background:#cfe1ff}" +
+    ".sp-h .sp-mnav{display:none}.sp-h>a{flex-shrink:0}" +
+    "@media(max-width:960px){.sp-h nav.sp-nav{display:none}.sp-burger{display:flex}" +
+    ".sp-h .sp-mnav.is-open{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(100% + 10px);left:0;right:0;padding:10px;border-radius:22px;background:#080c18;border:1px solid rgba(160,190,255,.14);box-shadow:0 30px 70px rgba(0,0,0,.5)}" +
+    ".sp-h .sp-mnav a{padding:13px 16px;border-radius:14px;font-size:15px;color:#cfe1ff}.sp-h .sp-mnav a.on{color:#fff;background:rgba(127,166,255,.08)}" +
+    ".sp .sp-mnav a.btn-solid{margin-top:6px;justify-content:center;color:#04050b}" +
+    ".sp-2col{grid-template-columns:minmax(0,1fr)!important;gap:36px!important}.sp-sticky{position:static!important}}" +
+    "@media(max-width:640px){header.sp-h{top:10px;width:calc(100% - 20px);padding:8px 8px 8px 16px;gap:10px}.sp-h img{height:22px!important}.sp-hcta{display:none!important}" +
+    ".wrap{padding:0 20px}.sp-hero{padding:110px 20px 64px!important}.lede{font-size:17px}" +
+    ".sp-pb{padding-bottom:64px!important}.sp-top{padding-top:120px!important}.card{padding:22px}" +
+    ".footer{flex-direction:column;align-items:flex-start}.sp-quote{padding:22px!important}.sp-quote p{font-size:17px!important}}";
 
   function esc(s) { return String(s == null ? "" : s).replace(/[<>&]/g, function (c) { return { "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]; }); }
 
@@ -330,11 +342,14 @@
     return (
       '<header class="sp-h">' +
       '<a href="/"><img src="' + IMG.logo + '" alt="LOVAC" style="height:26px;display:block;filter:brightness(0) invert(1)"></a>' +
-      "<nav>" + links + "</nav>" +
+      '<nav class="sp-nav">' + links + "</nav>" +
       '<div style="display:flex;gap:10px;align-items:center">' +
       '<button class="btn-ghost" id="langToggle">' + (L() === "pt" ? "PT / EN" : "EN / PT") + "</button>" +
-      '<a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.contact)) + " <span>↗</span></a>" +
-      "</div></header>"
+      '<a class="btn-solid sp-hcta" href="mailto:hello@lovac.space">' + esc(p(tg.contact)) + " <span>↗</span></a>" +
+      '<button class="sp-burger" id="menuToggle" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>' +
+      "</div>" +
+      '<nav class="sp-mnav" id="mnav">' + links + '<a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.contact)) + " ↗</a></nav>" +
+      "</header>"
     );
   }
   function footer() {
@@ -364,7 +379,7 @@
       return '<span class="mono" style="font-size:11px;letter-spacing:.08em;color:#cfe1ff;border:1px solid rgba(160,190,255,.25);border-radius:999px;padding:9px 16px">' + esc(p(a)) + "</span>";
     }).join("");
     return (
-      '<section style="position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:0 40px 90px;overflow:hidden">' +
+      '<section class="sp-hero" style="position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:0 40px 90px;overflow:hidden">' +
       '<img src="' + ev.image + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85">' +
       '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,5,11,.45),rgba(4,5,11,.2) 40%,#04050b 100%)"></div>' +
       '<div class="wrap" style="position:relative;padding:0">' +
@@ -375,15 +390,15 @@
       '<div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.risk)) + ' <span>↗</span></a>' +
       '<a class="btn-line" href="/cases">' + esc(p(tg.allcases)) + " <span>+</span></a></div>" +
       "</div></section>" +
-      '<section class="wrap" style="padding-bottom:90px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:center">' +
+      '<section class="wrap sp-2col sp-pb" style="padding-bottom:90px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:center">' +
       '<p style="font-size:20px;line-height:1.6;color:#dfe6f2;margin:0">' + esc(p(ev.observation)) + "</p>" +
       '<div class="card"><div style="font-weight:200;font-size:56px;line-height:1;letter-spacing:-.02em">' + esc(p(ev.metric)) + "</div>" +
       '<div class="mono" style="font-size:11px;letter-spacing:.12em;color:#7d8aa6;margin-top:10px">' + esc(p(ev.metricLabel)) + "</div></div></section>" +
-      '<section class="wrap" style="padding-bottom:90px">' + sectLabel(p(tg.phasesTitle)) +
-      '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">' + phases + "</div></section>" +
-      '<section class="wrap" style="padding-bottom:90px">' + sectLabel(p(tg.layersTitle)) +
-      '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + layers + "</div></section>" +
-      '<section class="wrap" style="padding-bottom:130px">' + sectLabel(p(tg.appsTitle)) +
+      '<section class="wrap sp-pb" style="padding-bottom:90px">' + sectLabel(p(tg.phasesTitle)) +
+      '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">' + phases + "</div></section>" +
+      '<section class="wrap sp-pb" style="padding-bottom:90px">' + sectLabel(p(tg.layersTitle)) +
+      '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">' + layers + "</div></section>" +
+      '<section class="wrap sp-pb" style="padding-bottom:130px">' + sectLabel(p(tg.appsTitle)) +
       '<div style="display:flex;gap:12px;flex-wrap:wrap">' + apps + "</div></section>"
     );
   }
@@ -404,23 +419,23 @@
       );
     }).join("");
     return (
-      '<section class="wrap" style="padding-top:150px;padding-bottom:40px">' +
+      '<section class="wrap sp-top" style="padding-top:150px;padding-bottom:40px">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(["ESTUDOS DE CASO · ICEYE", "CASE STUDIES · ICEYE"])) + "</div>" +
       '<h1 class="h1">' + esc(p(["Quando a água avança,", "When the water advances,"])) + '<br><span style="color:#a9c8ff">' + esc(p(["cada minuto de informação importa.", "every minute of information matters."])) + "</span></h1>" +
       '<p class="lede">' + esc(p(["Estudos públicos mostram como extensão, profundidade, cronologia e contexto transformam dados de satélite em decisão, de briefings de inundação a parcerias com seguradoras e governos. Cada case traz o PDF original.", "Public studies show how extent, depth, timeline and context turn satellite data into decisions, from flood briefings to partnerships with insurers and governments. Each case links to the original PDF."])) + "</p></section>" +
-      '<section class="wrap" style="padding-bottom:120px"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))">' + cards + "</div></section>"
+      '<section class="wrap sp-pb" style="padding-bottom:120px"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))">' + cards + "</div></section>"
     );
   }
 
   function caseDetail(c) {
     return (
-      '<section style="position:relative;min-height:70vh;display:flex;align-items:flex-end;padding:0 40px 70px;overflow:hidden">' +
+      '<section class="sp-hero" style="position:relative;min-height:70vh;display:flex;align-items:flex-end;padding:0 40px 70px;overflow:hidden">' +
       '<img src="' + c.image + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85">' +
       '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,5,11,.3),rgba(4,5,11,.2) 35%,#04050b 100%)"></div>' +
       '<div class="wrap" style="position:relative;padding:0">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(c.eyebrow)) + "</div>" +
       '<h1 class="h1" style="max-width:900px">' + esc(p(c.title)) + "</h1></div></section>" +
-      '<section class="wrap" style="padding-bottom:40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:start">' +
+      '<section class="wrap sp-2col" style="padding-bottom:40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:start">' +
       "<div>" +
       '<p style="font-size:19px;line-height:1.65;color:#dfe6f2;margin:0 0 34px">' + esc(p(c.copy)) + "</p>" +
       ((DETAILS[c.slug] && DETAILS[c.slug].body) || []).map(function (s) {
@@ -428,17 +443,17 @@
           '<p style="font-size:16px;line-height:1.75;color:#b9c4dc;margin:0">' + esc(p(s.p)) + "</p></div>";
       }).join("") +
       (DETAILS[c.slug] && DETAILS[c.slug].quote ?
-        '<blockquote style="margin:36px 0 0;padding:28px 30px;border-left:2px solid #7fa6ff;background:rgba(127,166,255,.06);border-radius:0 14px 14px 0">' +
+        '<blockquote class="sp-quote" style="margin:36px 0 0;padding:28px 30px;border-left:2px solid #7fa6ff;background:rgba(127,166,255,.06);border-radius:0 14px 14px 0">' +
         '<p style="font-size:19px;line-height:1.5;color:#fff;margin:0 0 16px;font-weight:300">“' + esc(p(DETAILS[c.slug].quote.t)) + '”</p>' +
         '<cite class="mono" style="font-style:normal;font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(DETAILS[c.slug].quote.a)) + "</cite></blockquote>"
         : "") +
       "</div>" +
-      '<div class="card" style="position:sticky;top:100px"><div style="display:grid;grid-template-columns:1fr;gap:18px">' +
+      '<div class="card sp-sticky" style="position:sticky;top:100px"><div style="display:grid;grid-template-columns:1fr;gap:18px">' +
       (c.stats || []).map(function (s) { return metric(p(s.v), p(s.l)); }).join("") +
       "</div>" +
       (c.pdf ? '<a href="' + c.pdf + '" target="_blank" rel="noreferrer" class="btn-solid" style="margin-top:22px;width:100%;justify-content:center">' + esc(p(tg.pdf)) + " ↓</a>" : "") +
       '<p class="mono" style="margin:14px 0 0;font-size:10px;line-height:1.6;letter-spacing:.08em;color:#586483">' + esc(p(tg.pdfNote)) + "</p></div></section>" +
-      '<section class="wrap" style="padding-bottom:120px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn-line" href="/cases">← ' + esc(p(tg.allcases)) + '</a> <a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.talk)) + " ↗</a></section>"
+      '<section class="wrap sp-pb" style="padding-bottom:120px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn-line" href="/cases">← ' + esc(p(tg.allcases)) + '</a> <a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.talk)) + " ↗</a></section>"
     );
   }
   function metric(v, l) {
@@ -466,6 +481,11 @@
     if (lt) lt.addEventListener("click", function () {
       try { localStorage.setItem("lovac.site.lang", L() === "pt" ? "en" : "pt"); } catch (e) {}
       render();
+    });
+    var mt = document.getElementById("menuToggle"), mn = document.getElementById("mnav");
+    if (mt && mn) mt.addEventListener("click", function () {
+      var open = mn.classList.toggle("is-open");
+      mt.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
 
