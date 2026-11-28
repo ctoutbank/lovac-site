@@ -8,11 +8,67 @@
 <link rel="apple-touch-icon" href="/apple-icon.png" type="image/png" sizes="180x180">
 <link rel="stylesheet" href="/home-metrics.css">
 <script src="./support.js"></script>
-<style>.hero-card-label{white-space:nowrap;font-size:clamp(9px,0.85vw,11px);letter-spacing:-.02em}.hero-card{min-width:0}@media(max-width:380px){.hero-cards-grid{grid-template-columns:1fr!important}}</style>
+
 </head>
 <body>
 <x-dc>
 <helmet>
+<style>.hero-cards {
+  width: min(1160px, calc(100% - 80px));
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 0 40px 0;
+  border-top: 1px solid rgba(160,190,255,.1);
+  border-bottom: 1px solid rgba(160,190,255,.1);
+}
+.hero-cards-heading {
+  display: none;
+}
+.hero-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0,1fr));
+  gap: 14px;
+  padding: 20px 0;
+}
+.hero-card {
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: linear-gradient(180deg,rgba(20,30,56,.55),rgba(8,12,24,.5));
+  border: 1px solid rgba(160,190,255,.14);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.hero-card-eyebrow {
+  font: 400 10px 'JetBrains Mono', monospace;
+  letter-spacing: .14em;
+  color: #7fa6ff;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+.hero-card-value {
+  font-weight: 200;
+  font-size: 28px;
+  letter-spacing: -.01em;
+  color: #e8ecf5;
+  margin-bottom: 6px;
+  line-height: 1;
+}
+.hero-card-label {
+  font: 400 11px 'Manrope', sans-serif;
+  color: #9baac6;
+  line-height: 1.4;
+}
+@media(max-width:1000px) {
+  .hero-cards-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+}
+@media(max-width:640px) {
+  .hero-cards { width: calc(100% - 40px); padding: 0; }
+  .hero-cards-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; padding: 16px 0; }
+  .hero-card { padding: 16px; }
+  .hero-card-value { font-size: 22px; }
+}
+
+.hero-card{min-width:0;padding:20px 12px}.hero-card-eyebrow{letter-spacing:.06em;font-size:10px}.hero-card-label{white-space:nowrap;font-size:11px;letter-spacing:-.02em}@media(max-width:380px){.hero-cards-grid{grid-template-columns:1fr}}</style>
 <meta name="design_doc_mode" content="canvas">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -324,7 +380,7 @@ class Component extends DCLogic {
     const L = this.state.lang, p = (o) => o[L];
     const metricsHeading = p({ pt: 'em números', en: 'in numbers' });
     const iceyeMetrics = [
-      { value: ['84', '84'], label: ['Satélites lançados', 'Satellites launched'], eyebrow: ["LOVAC / INTELIGÊNCIA TERRITORIAL","LOVAC / TERRITORIAL INTELLIGENCE"] },
+      { value: ['84', '84'], label: ['Satélites lançados', 'Satellites launched'], eyebrow: ["CONSTELAÇÃO","CONSTELLATION"] },
       { value: ['25', '25'], label: ['Países atendidos', 'Countries served'], eyebrow: ['PRESENÇA GLOBAL', 'GLOBAL PRESENCE'] },
       { value: ['€ 1,5 bi', '€ 1.5 bn'], label: ['Contratos em carteira', 'Contract backlog'], eyebrow: ['CARTEIRA COMERCIAL', 'CONTRACT BACKLOG'] },
       { value: ['390', '390'], label: ['Monitorados em 2025', 'Monitored in 2025'], eyebrow: ['EVENTOS NATURAIS', 'NATURAL EVENTS'] },
@@ -340,7 +396,7 @@ class Component extends DCLogic {
     const I = { hero: M + 'lovac-hero-orbit_6afe3ca7.png', sar: M + 'lovac-sar-split_590c98e1.png', forecast: M + 'lovac-flood-insurance_6d86f99a.png', wildfire: M + 'lovac-wildfire-insurance_47d090b4.png', response: M + 'lovac-damage-intelligence_eb53ba18.png', deforestation: M + 'lovac-deforestation-impact_1787f6a7.png', floodHealth: M + 'lovac-flood-health_38332dd0.png', wildfireHealth: M + 'lovac-wildfire-health_f6ae1b18.png' };
     const T = {
       contact: ['Contato', 'Contact'], access: ['Acesso', 'Access'], orbit: ['ÓRBITA / 612 KM', 'ORBIT / 612 KM'],
-      eyebrow: ['LOVAC / INTELIGÊNCIA PARA SEGUROS / 2026', 'LOVAC / INSURANCE INTELLIGENCE / 2026'],
+      eyebrow: ["LOVAC / INTELIGÊNCIA TERRITORIAL","LOVAC / TERRITORIAL INTELLIGENCE"],
       h1a: ["Monitoramento territorial.","Territorial monitoring."], h1b: ["Decisões baseadas em dados.","Data-driven decisions."],
       lede: ["Dados satelitais e análises geoespaciais para avaliar riscos, proteger ativos e orientar a resposta a eventos naturais.","Satellite data and geospatial analysis to assess risks, protect assets and guide natural disaster response."],
       cta: ['Contato', 'Contact'], explore: ['Ver a plataforma', 'See the platform'], scroll: ['DESLIZE PARA EXPLORAR', 'SCROLL TO EXPLORE'],
