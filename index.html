@@ -13,7 +13,7 @@
 <body>
 <x-dc>
 <helmet>
-<style>#top .lv-lede{max-width:none!important;width:100%;white-space:normal}@media(min-width:1450px){#top .lv-lede{white-space:nowrap;font-size:clamp(14px,1.05vw,18px)!important}}</style>
+<style>#top .lv-lede{max-width:100%!important;width:100%;white-space:normal!important;overflow-wrap:break-word;text-wrap:pretty;box-sizing:border-box}#top .lv-hero-content{max-width:1160px;width:100%;min-width:0;box-sizing:border-box}@media(min-width:641px){#top.lv-hero{padding-bottom:clamp(110px,12vh,160px)!important}}@media(min-width:1450px){#top .lv-hero-content{max-width:calc(100% - 40px)} }</style>
 <style>@media(max-width:640px){#top.lv-hero{padding-top:120px!important;padding-bottom:70px!important}#top h1{font-size:clamp(34px,8vw,48px)!important;line-height:1.1!important}}</style>
 <style>.hero-cards {
   width: min(1160px, calc(100% - 80px));
@@ -157,7 +157,7 @@ img,video{max-width:100%}
 <div class="lv-hud" style="position:absolute;top:120px;right:max(40px,calc(50% - 560px));width:210px;padding:14px 16px;border-radius:14px;background:rgba(8,12,24,.55);backdrop-filter:blur(14px);border:1px solid rgba(160,190,255,.18);font:400 11px/1.9 'JetBrains Mono',monospace;color:#b9c4dc">
 <div style="display:flex;justify-content:space-between;color:#fff"><span>LOVAC / SAR</span><span style="display:flex;align-items:center;gap:6px"><i style="width:6px;height:6px;border-radius:50%;background:#7fe3a8;animation:pulse 2s infinite"></i>ON</span></div>
 <div>−23.5505° S</div><div>−46.6333° W</div><div>{{ t.orbit }}</div></div>
-<div style="position:relative;max-width:1160px;width:100%;margin:0 auto">
+<div class="lv-hero-content" style="position:relative;max-width:1160px;width:100%;margin:0 auto">
 <div style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#9fb4dc;margin-bottom:26px;display:flex;align-items:center;gap:10px"><i style="width:6px;height:6px;border-radius:50%;background:#7fe3a8;animation:pulse 2s infinite"></i>{{ t.eyebrow }}</div>
 <h1 style="font-weight:200;font-size:clamp(36px,5.5vw,80px);line-height:1.08;letter-spacing:-.025em;margin:0">{{ t.h1a }}<br><span style="color:#a9c8ff">{{ t.h1b }}</span></h1>
 <p class="lv-lede" style="font-size:clamp(15px,1.25vw,19px);line-height:1.6;color:#b9c4dc;max-width:none;width:100%;margin:28px 0 36px">{{ t.lede }}</p>
