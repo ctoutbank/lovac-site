@@ -114,7 +114,7 @@ img,video{max-width:100%}
 <h2 id="iceye-metrics-title" class="hero-cards-heading">ICEYE / <span>{{ metricsHeading }}</span></h2>
 <div class="hero-cards-grid">
 <sc-for list="{{ iceyeMetrics }}" as="metric" hint-placeholder-count="5">
-<div class="hero-card"><div class="hero-card-eyebrow">{{ metric.eyebrow }}</div><div class="hero-card-value">{{ metric.value }}</div><div class="hero-card-label">{{ metric.label }}</div></div>
+<div class="hero-card notranslate" translate="no"><div class="hero-card-eyebrow">{{ metric.eyebrow }}</div><div class="hero-card-value">{{ metric.value }}</div><div class="hero-card-label">{{ metric.label }}</div></div>
 </sc-for>
 </div>
 </section>
@@ -325,15 +325,15 @@ class Component extends DCLogic {
     const L = this.state.lang, p = (o) => o[L];
     const metricsHeading = p({ pt: 'em números', en: 'in numbers' });
     const iceyeMetrics = [
-      { value: ['84', '84'], label: ['Satélites lançados', 'Satellites launched'], eyebrow: '01 // FLEET' },
-      { value: ['25', '25'], label: ['Nações atendidas', 'Nations served'], eyebrow: '02 // GLOBAL' },
-      { value: ['€ 1,5 bi', '€ 1.5 bn'], label: ['Carteira de contratos', 'Contract backlog'], eyebrow: '03 // BACKLOG' },
-      { value: ['390', '390'], label: ['Eventos naturais analisados em 2025', 'Natural events analyzed in 2025'], eyebrow: '04 // MONITORING' },
-      { value: ['1.500+', '1,500+'], label: ['Colaboradores', 'Employees'], eyebrow: '05 // TEAM' },
+      { value: ['84', '84'], label: ['Satélites lançados', 'Satellites launched'], eyebrow: ['01 // CONSTELAÇÃO', '01 // CONSTELLATION'] },
+      { value: ['25', '25'], label: ['Países atendidos', 'Countries served'], eyebrow: ['02 // PRESENÇA GLOBAL', '02 // GLOBAL PRESENCE'] },
+      { value: ['€ 1,5 bi', '€ 1.5 bn'], label: ['Carteira de contratos', 'Contract backlog'], eyebrow: ['03 // CONTRATOS', '03 // CONTRACTS'] },
+      { value: ['390', '390'], label: ['Eventos naturais monitorados em 2025', 'Natural events monitored in 2025'], eyebrow: ['04 // MONITORAMENTO', '04 // MONITORING'] },
+      { value: ['1.500+', '1,500+'], label: ['Colaboradores', 'Employees'], eyebrow: ['05 // EQUIPE', '05 // TEAM'] },
     ].map(metric => ({
       value: p({ pt: metric.value[0], en: metric.value[1] }),
       label: p({ pt: metric.label[0], en: metric.label[1] }),
-      eyebrow: metric.eyebrow,
+      eyebrow: p({ pt: metric.eyebrow[0], en: metric.eyebrow[1] }),
       note: metric.note ? p({ pt: metric.note[0], en: metric.note[1] }) : '',
     }));
 
