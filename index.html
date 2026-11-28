@@ -13,6 +13,7 @@
 <body>
 <x-dc>
 <helmet>
+<style>@media(max-width:640px){#top.lv-hero{padding-top:120px!important;padding-bottom:70px!important}#top h1{font-size:clamp(34px,8vw,48px)!important;line-height:1.1!important}}</style>
 <style>.hero-cards {
   width: min(1160px, calc(100% - 80px));
   box-sizing: border-box;
@@ -149,7 +150,7 @@ img,video{max-width:100%}
 <nav class="lv-mnav {{ menuCls }}"><sc-for list="{{ nav }}" as="n" hint-placeholder-count="5"><a href="{{ n.href }}" onClick="{{ closeMenu }}">{{ n.label }}</a></sc-for><a href="https://app.lovac.space/login" target="_blank" rel="noreferrer" onClick="{{ closeMenu }}" class="lv-mnav-cta">{{ t.access }} ↗</a></nav>
 </header>
 
-<section id="top" class="lv-pad lv-hero" style="position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 40px 120px;box-sizing:border-box;overflow:hidden">
+<section id="top" class="lv-pad lv-hero" style="position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:140px 40px 100px;box-sizing:border-box;overflow:hidden">
 <video autoplay muted loop playsinline poster="manus-storage/lovac-hero-orbit_6afe3ca7.png" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:drift 30s ease-in-out infinite alternate"><source src="https://www.iceye.com/hubfs/_hero-video/iceye_cinematic_landscape_1080p.webm" type="video/webm"></video>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,5,11,.35) 0%,rgba(4,5,11,.15) 40%,#04050b 100%)"></div>
 <div class="lv-hud" style="position:absolute;top:120px;right:max(40px,calc(50% - 560px));width:210px;padding:14px 16px;border-radius:14px;background:rgba(8,12,24,.55);backdrop-filter:blur(14px);border:1px solid rgba(160,190,255,.18);font:400 11px/1.9 'JetBrains Mono',monospace;color:#b9c4dc">
@@ -157,7 +158,7 @@ img,video{max-width:100%}
 <div>−23.5505° S</div><div>−46.6333° W</div><div>{{ t.orbit }}</div></div>
 <div style="position:relative;max-width:1160px;width:100%;margin:0 auto">
 <div style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#9fb4dc;margin-bottom:26px;display:flex;align-items:center;gap:10px"><i style="width:6px;height:6px;border-radius:50%;background:#7fe3a8;animation:pulse 2s infinite"></i>{{ t.eyebrow }}</div>
-<h1 style="font-weight:200;font-size:clamp(48px,8vw,116px);line-height:.98;letter-spacing:-.025em;margin:0">{{ t.h1a }}<br><span style="color:#a9c8ff">{{ t.h1b }}</span></h1>
+<h1 style="font-weight:200;font-size:clamp(36px,5.5vw,80px);line-height:1.08;letter-spacing:-.025em;margin:0">{{ t.h1a }}<br><span style="color:#a9c8ff">{{ t.h1b }}</span></h1>
 <p class="lv-lede" style="font-size:19px;line-height:1.6;color:#b9c4dc;max-width:520px;margin:28px 0 36px">{{ t.lede }}</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
 <a href="#contact" style="display:flex;align-items:center;gap:12px;background:#f2f5fb;color:#04050b;border-radius:999px;padding:14px 26px;font-weight:500;font-size:14px">{{ t.cta }} <span>↗</span></a>
@@ -397,8 +398,8 @@ class Component extends DCLogic {
     const T = {
       contact: ['Contato', 'Contact'], access: ['Acesso', 'Access'], orbit: ['ÓRBITA / 612 KM', 'ORBIT / 612 KM'],
       eyebrow: ["LOVAC / INTELIGÊNCIA TERRITORIAL","LOVAC / TERRITORIAL INTELLIGENCE"],
-      h1a: ["Monitoramento territorial.","Territorial monitoring."], h1b: ["Decisões baseadas em dados.","Data-driven decisions."],
-      lede: ["Dados satelitais e análises geoespaciais para avaliar riscos, proteger ativos e orientar a resposta a eventos naturais.","Satellite data and geospatial analysis to assess risks, protect assets and guide natural disaster response."],
+      h1a: ["Antecipe riscos.","Anticipate risks."], h1b: ["Proteja seus ativos.","Protect your assets."],
+      lede: ["Monitoramento por radar satelital para identificar ameaças, avaliar impactos e proteger investimentos, infraestruturas e territórios.","Satellite radar monitoring to identify threats, assess impacts and protect investments, infrastructure and territories."],
       cta: ['Contato', 'Contact'], explore: ['Ver a plataforma', 'See the platform'], scroll: ['DESLIZE PARA EXPLORAR', 'SCROLL TO EXPLORE'],
       signal: ['SINAL / TERRITÓRIO', 'SIGNAL / TERRITORY'],
       tag1: ['01 / VANTAGEM COMPETITIVA', '01 / COMPETITIVE ADVANTAGE'],
