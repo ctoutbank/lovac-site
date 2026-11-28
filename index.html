@@ -324,11 +324,11 @@ class Component extends DCLogic {
     const L = this.state.lang, p = (o) => o[L];
     const metricsHeading = p({ pt: 'em números', en: 'in numbers' });
     const iceyeMetrics = [
-      { value: ['84', '84'], label: ['Satélites lançados', 'Satellites launched'], eyebrow: ['ESPAÇO', 'SPACE'] },
-      { value: ['25', '25'], label: ['Países atendidos', 'Countries served'], eyebrow: ['ALCANCE', 'REACH'] },
-      { value: ['€ 1,5 bi', '€ 1.5 bn'], label: ['Carteira de contratos', 'Contract backlog'], eyebrow: ['NEGÓCIOS', 'BUSINESS'] },
-      { value: ['390', '390'], label: ['Eventos monitorados', 'Events monitored'], eyebrow: ['2025', '2025'] },
-      { value: ['1.500+', '1,500+'], label: ['Colaboradores', 'Employees'], eyebrow: ['PESSOAS', 'PEOPLE'] },
+      { value: ['84', '84'], label: ['Satélites lançados', 'Satellites launched'], eyebrow: ['CONSTELAÇÃO', 'CONSTELLATION'] },
+      { value: ['25', '25'], label: ['Países atendidos', 'Countries served'], eyebrow: ['PRESENÇA GLOBAL', 'GLOBAL PRESENCE'] },
+      { value: ['€ 1,5 bi', '€ 1.5 bn'], label: ['Contratos firmados', 'Signed contracts'], eyebrow: ['CARTEIRA COMERCIAL', 'CONTRACT BACKLOG'] },
+      { value: ['390', '390'], label: ['Monitorados em 2025', 'Monitored in 2025'], eyebrow: ['EVENTOS NATURAIS', 'NATURAL EVENTS'] },
+      { value: ['1.500+', '1,500+'], label: ['Colaboradores', 'Employees'], eyebrow: ['EQUIPE GLOBAL', 'GLOBAL TEAM'] },
     ].map(metric => ({
       value: p({ pt: metric.value[0], en: metric.value[1] }),
       label: p({ pt: metric.label[0], en: metric.label[1] }),
