@@ -3,7 +3,7 @@
    O destino do contato continua via mailto (interceptado por contact-form.js). */
 (function () {
   "use strict";
-  var M = "/manus-storage/";
+  var M = "/lovac-site/manus-storage/";
   var IMG = {
     hero: M + "lovac-hero-orbit_6afe3ca7.png",
     sar: M + "lovac-sar-split_590c98e1.png",
@@ -31,13 +31,13 @@
   }
 
   var nav = [
-    ["Início", "Home", "/"],
-    ["Enchentes", "Floods", "/eventos/enchentes"],
-    ["Queimadas", "Wildfires", "/eventos/queimadas"],
-    ["Desmatamento", "Deforestation", "/eventos/desmatamento"],
-    ["Furacões", "Hurricanes", "/eventos/furacoes"],
-    ["Cases", "Cases", "/cases"],
-    ["Contato", "Contact", "/#contact"],
+    ["Início", "Home", "/lovac-site/"],
+    ["Enchentes", "Floods", "/lovac-site/eventos/enchentes"],
+    ["Queimadas", "Wildfires", "/lovac-site/eventos/queimadas"],
+    ["Desmatamento", "Deforestation", "/lovac-site/eventos/desmatamento"],
+    ["Furacões", "Hurricanes", "/lovac-site/eventos/furacoes"],
+    ["Cases", "Cases", "/lovac-site/cases"],
+    ["Contato", "Contact", "/lovac-site/#contact"],
   ];
   var tg = {
     contact: ["Contato", "Contact"],
@@ -162,7 +162,7 @@
       stats: [st("229,9 mm", "229.9 mm", "chuva em Juiz de Fora, 22 a 24 de fev.", "rain in Juiz de Fora, Feb 22 to 24"), st("170,3 mm", "170.3 mm", "média de fevereiro inteiro", "average for all of February"), st("FEV 2026", "FEB 2026", "período", "period")],
     },
     {
-      slug: "fema-2024", n: "02", pdf: "/pdf-cases/fema-2024.pdf",
+      slug: "fema-2024", n: "02", pdf: "/lovac-site/pdf-cases/fema-2024.pdf",
       eyebrow: ["EUA / FEMA · TEMPORADA 2024", "USA / FEMA · 2024 SEASON"],
       title: ["Menos de 24 horas do pico da cheia à primeira análise.", "Under 24 hours from flood peak to first analysis."],
       copy: ["Na temporada de furacões de 2024, Milton chegou à Flórida menos de duas semanas depois de Helene, com recursos já no limite em todos os níveis de governo. A ICEYE, em parceria com a New Light Technologies (NLT), entregou à FEMA a primeira análise de inundação em menos de 24 horas a partir do pico de cada cheia.", "In the 2024 hurricane season, Milton reached Florida less than two weeks after Helene, with resources already stretched at every level of government. ICEYE, in partnership with New Light Technologies (NLT), delivered its first flood analysis to FEMA in under 24 hours from the peak of each flood."],
@@ -170,7 +170,7 @@
       stats: [st("< 24 h", "< 24 h", "do pico da cheia à primeira análise", "from flood peak to first analysis"), st("≈ 39 mil km²", "≈ 15,000 sq mi", "inundação mapeada", "flooding mapped"), st("14", "14", "estados atingidos", "states affected"), st("5", "5", "furacões que tocaram terra", "landfalling hurricanes")],
     },
     {
-      slug: "transport-nsw", n: "03", pdf: "/pdf-cases/transport-nsw.pdf",
+      slug: "transport-nsw", n: "03", pdf: "/lovac-site/pdf-cases/transport-nsw.pdf",
       eyebrow: ["AUSTRÁLIA / CICLONE ALFRED · FEV 2025", "AUSTRALIA / CYCLONE ALFRED · FEB 2025"],
       title: ["Quando modelo, campo e terceiros discordam.", "When models, field reports and vendors disagree."],
       copy: ["Durante o ex-Ciclone Tropical Alfred, no início de 2025, a Transport for NSW já tinha modelagem própria de extensão da inundação, mas precisava confirmá-la com uma fonte externa. A observação por satélite da ICEYE entrou como referência independente, compartilhada entre agências.", "During Ex-Tropical Cyclone Alfred, in early 2025, Transport for NSW already had its own flood extent modelling but needed to confirm it with an external source. ICEYE's satellite observation came in as an independent reference, shared across agencies."],
@@ -178,7 +178,7 @@
       stats: [st("Transport for NSW", "Transport for NSW", "cliente", "client"), st("Ciclone Alfred", "Cyclone Alfred", "evento", "event"), st("2022 e 2025", "2022 and 2025", "eventos com uso do dado", "events using the data")],
     },
     {
-      slug: "fema-nlt-2022", n: "04", pdf: "/pdf-cases/fema-nlt-2022.pdf",
+      slug: "fema-nlt-2022", n: "04", pdf: "/lovac-site/pdf-cases/fema-nlt-2022.pdf",
       eyebrow: ["EUA / FEMA · TEMPORADA 2022", "USA / FEMA · 2022 SEASON"],
       title: ["Terreno difícil, comunidades remotas, dias de céu fechado.", "Hard terrain, remote communities, days of overcast skies."],
       copy: ["Em 2022, a FEMA enfrentou enchentes em Kentucky, no Alasca, em Porto Rico e na Flórida. Em cada lugar, a coleta tradicional de dados esbarrava em um obstáculo diferente. A ICEYE, com a New Light Technologies (NLT), entregou a primeira análise em menos de 24 horas a partir do pico de cada cheia.", "In 2022, FEMA faced floods in Kentucky, Alaska, Puerto Rico and Florida. In each place, traditional data gathering ran into a different obstacle. ICEYE, with New Light Technologies (NLT), delivered its first analysis in under 24 hours from the peak of each flood."],
@@ -186,7 +186,7 @@
       stats: [st("< 24 h", "< 24 h", "do pico da cheia à primeira análise", "from flood peak to first analysis"), st("4", "4", "cenários descritos no estudo", "scenarios described in the study"), st("II, IV e X", "II, IV and X", "regiões da FEMA que também usaram", "FEMA regions that also used it")],
     },
     {
-      slug: "washington-2022", n: "05", pdf: "/pdf-cases/washington-2022.pdf",
+      slug: "washington-2022", n: "05", pdf: "/lovac-site/pdf-cases/washington-2022.pdf",
       eyebrow: ["WASHINGTON / EUA · JAN 2022", "WASHINGTON / USA · JAN 2022"],
       title: ["Mesma contagem de prédios, gravidade muito diferente.", "Same building count, very different severity."],
       copy: ["Em janeiro de 2022, a análise da ICEYE no sudoeste de Washington mapeou 323 km² de inundação e 5.515 edificações atingidas. Chehalis e Centralia tiveram quase o mesmo número de prédios afetados, mas 41% estavam na categoria mais alta de profundidade em Chehalis, contra 3% em Centralia.", "In January 2022, ICEYE's analysis of southwest Washington mapped 323 km² of flooding and 5,515 affected buildings. Chehalis and Centralia had almost the same number of affected buildings, but 41% were in the highest depth category in Chehalis, against 3% in Centralia."],
@@ -194,7 +194,7 @@
       stats: [st("323 km²", "323 km²", "extensão observada", "observed extent"), st("5.515", "5,515", "edificações atingidas", "affected buildings"), st("926", "926", "na categoria mais alta", "in the highest category"), st("0,54 m", "0.54 m", "nível médio estimado por edificação", "estimated average at building level")],
     },
     {
-      slug: "south-florida-2024", n: "06", pdf: "/pdf-cases/south-florida-2024.pdf",
+      slug: "south-florida-2024", n: "06", pdf: "/lovac-site/pdf-cases/south-florida-2024.pdf",
       eyebrow: ["SOUTH FLORIDA / EUA · JUN 2024", "SOUTH FLORIDA / USA · JUN 2024"],
       title: ["Seis análises: o mapa precisa acompanhar o evento.", "Six analyses: the map has to follow the event."],
       copy: ["Em junho de 2024, chuvas intensas alagaram o sul da Flórida. A ICEYE começou a monitorar em 10 de junho, entregou a primeira análise em 13 de junho e a sexta em 20 de junho. A cada versão, mais áreas afetadas entraram na conta, até 1.105 km² e 7.605 edificações.", "In June 2024, heavy rains flooded South Florida. ICEYE began monitoring on June 10, delivered its first analysis on June 13 and its sixth on June 20. With each version, more affected areas were added, reaching 1,105 km² and 7,605 buildings."],
@@ -202,7 +202,7 @@
       stats: [st("6", "6", "análises sucessivas", "successive analyses"), st("1.105 km²", "1,105 km²", "extensão na versão final", "extent in the final version"), st("7.605", "7,605", "edificações atingidas", "affected buildings"), st("0,1 m", "0.1 m", "nível médio estimado por edificação", "estimated average at building level")],
     },
     {
-      slug: "red-river-2022", n: "07", pdf: "/pdf-cases/red-river-2022.pdf",
+      slug: "red-river-2022", n: "07", pdf: "/lovac-site/pdf-cases/red-river-2022.pdf",
       eyebrow: ["RED RIVER / EUA + CANADÁ · 2022", "RED RIVER / USA + CANADA · 2022"],
       title: ["Uma bacia não termina na fronteira.", "A basin does not end at the border."],
       copy: ["O degelo da primavera, combinado a rodadas de chuva, elevou o Red River of the North. Houve alagamento agrícola amplo e evacuação de mais de mil pessoas da Peguis First Nation. A leitura separou áreas protegidas por diques de comunidades e fazendas mais expostas.", "Spring thaw, combined with rounds of rain, raised the Red River of the North. There was widespread agricultural flooding and the evacuation of more than a thousand people from Peguis First Nation. The reading separated areas protected by levees from more exposed communities and farms."],
@@ -210,7 +210,7 @@
       stats: [st("3.998 km²", "3,998 km²", "extensão observada", "observed extent"), st("33 cm", "33 cm", "nível médio", "average level"), st("26 ABR–13 MAI", "26 APR–13 MAY", "janela do briefing", "briefing window")],
     },
     {
-      slug: "japan-kyushu-2022", n: "08", pdf: "/pdf-cases/japan-kyushu-2022.pdf",
+      slug: "japan-kyushu-2022", n: "08", pdf: "/lovac-site/pdf-cases/japan-kyushu-2022.pdf",
       eyebrow: ["JAPÃO / KYUSHU · SET 2022", "JAPAN / KYUSHU · SEP 2022"],
       title: ["Depois do tufão, a água ainda escreve o mapa.", "After the typhoon, the water still writes the map."],
       copy: ["O Tufão Nanmadol trouxe chuva intensa ao sul do Japão entre 17 e 20 de setembro. Em Kyushu, o evento provocou inundações, deslizamentos e evacuações; a análise inicial organizou a extensão e a profundidade por Miyazaki, Shintomi, Iwakuni e outras localidades afetadas.", "Typhoon Nanmadol brought heavy rain to southern Japan between September 17 and 20. In Kyushu, the event caused floods, landslides and evacuations; the initial analysis organized extent and depth across Miyazaki, Shintomi, Iwakuni and other affected localities."],
@@ -218,7 +218,7 @@
       stats: [st("165,8 km²", "165.8 km²", "extensão observada", "observed extent"), st("0,41 m", "0.41 m", "nível médio", "average level"), st("12–21 SET", "12–21 SEP", "janela do briefing", "briefing window")],
     },
     {
-      slug: "tc-narelle", n: "09", pdf: "/pdf-cases/tc-narelle.pdf",
+      slug: "tc-narelle", n: "09", pdf: "/lovac-site/pdf-cases/tc-narelle.pdf",
       eyebrow: ["AUSTRÁLIA / CICLONE NARELLE · MAR 2026", "AUSTRALIA / CYCLONE NARELLE · MAR 2026"],
       title: ["O ciclone que inundou o norte e o oeste da Austrália.", "The cyclone that flooded northern and western Australia."],
       copy: ["O Ciclone Tropical Severo Narelle provocou inundações generalizadas em Queensland, no Território do Norte e na Austrália Ocidental. O briefing mapeou a profundidade da água, de centímetros a vários metros, ao longo de rios como o Mitchell, em Queensland.", "Severe Tropical Cyclone Narelle triggered widespread flooding across Queensland, the Northern Territory and Western Australia. The briefing mapped water depth, from centimetres to several metres, along rivers such as the Mitchell, in Queensland."],
@@ -226,7 +226,7 @@
       stats: [st("QLD · NT · WA", "QLD · NT · WA", "regiões afetadas", "affected regions"), st("até 5 m", "up to 5 m", "profundidade mapeada", "mapped depth"), st("MAR 2026", "MAR 2026", "janela do briefing", "briefing window")],
     },
     {
-      slug: "tokio-marine", n: "10", pdf: "/pdf-cases/tokio-marine.pdf",
+      slug: "tokio-marine", n: "10", pdf: "/lovac-site/pdf-cases/tokio-marine.pdf",
       eyebrow: ["JAPÃO / SEGUROS · 2023", "JAPAN / INSURANCE · 2023"],
       title: ["Flood insights para agilizar o pagamento de sinistros.", "Flood insights to speed up claim payouts."],
       copy: ["Após inundações severas no Japão em 2017 e 2018, a Tokio Marine & Nichido Fire Insurance buscou uma forma mais rápida e confiável de avaliar danos. A colaboração com o LOVAC ICEYE, iniciada em 2020, usa dados de satélite para acelerar a gestão de sinistros.", "After severe flooding in Japan in 2017 and 2018, Tokio Marine & Nichido Fire Insurance sought a faster and more reliable way to assess damage. The collaboration with LOVAC ICEYE, started in 2020, uses satellite data to speed up claims management."],
@@ -234,7 +234,7 @@
       stats: [st("Tokio Marine", "Tokio Marine", "cliente", "client"), st("Desde 2020", "Since 2020", "parceria", "partnership"), st("Japão", "Japan", "cobertura", "coverage")],
     },
     {
-      slug: "arturo-suncorp", n: "11", pdf: "/pdf-cases/arturo-suncorp.pdf",
+      slug: "arturo-suncorp", n: "11", pdf: "/lovac-site/pdf-cases/arturo-suncorp.pdf",
       eyebrow: ["AUSTRÁLIA / SEGUROS · 2023", "AUSTRALIA / INSURANCE · 2023"],
       title: ["Resposta rápida a catástrofes para a Suncorp.", "Rapid catastrophe response for Suncorp."],
       copy: ["A parceria da Suncorp com a Arturo e o LOVAC ICEYE acelerou o suporte ao cliente em pelo menos uma semana, combinando dados de satélite e inteligência por propriedade para agir mais rápido após eventos catastróficos.", "Suncorp's partnership with Arturo and LOVAC ICEYE accelerated customer support by at least one week, combining satellite data and property intelligence to act faster after catastrophic events."],
@@ -940,14 +940,14 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[<>&]/g, function (c) { return { "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]; }); }
 
   function header() {
-    var path = location.pathname;
+    var path = location.pathname.replace(/^\/lovac-site(?=\/|$)/, "");
     var links = nav.map(function (n) {
-      var on = (n[2] === "/" ? path === "/" : path.indexOf(n[2]) === 0) ? " on" : "";
+      var on = (n[2] === "/lovac-site/" ? path === "/lovac-site/" : path.indexOf(n[2]) === 0) ? " on" : "";
       return '<a class="' + on.trim() + '" href="' + n[2] + '">' + esc(p({ pt: n[0], en: n[1] })) + "</a>";
     }).join("");
     return (
       '<header class="sp-h">' +
-      '<a href="/"><img src="' + IMG.logo + '" alt="LOVAC" style="height:26px;display:block;filter:brightness(0) invert(1)"></a>' +
+      '<a href="/lovac-site/"><img src="' + IMG.logo + '" alt="LOVAC" style="height:26px;display:block;filter:brightness(0) invert(1)"></a>' +
       '<nav class="sp-nav">' + links + "</nav>" +
       '<div style="display:flex;gap:10px;align-items:center">' +
       '<button class="btn-ghost" id="langToggle">' + (L() === "pt" ? "PT / EN" : "EN / PT") + "</button>" +
@@ -994,7 +994,7 @@
       '<p style="font-size:clamp(20px,3vw,30px);color:#a9c8ff;margin:18px 0 0;font-weight:200;letter-spacing:-.01em">' + esc(p(ev.accent)) + "</p>" +
       '<p class="lede">' + esc(p(ev.lede)) + "</p>" +
       '<div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.risk)) + ' <span>↗</span></a>' +
-      '<a class="btn-line" href="/cases">' + esc(p(tg.allcases)) + " <span>+</span></a></div>" +
+      '<a class="btn-line" href="/lovac-site/cases">' + esc(p(tg.allcases)) + " <span>+</span></a></div>" +
       "</div></section>" +
       '<section class="wrap" style="padding-bottom:90px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:center">' +
       '<p style="font-size:20px;line-height:1.6;color:#dfe6f2;margin:0">' + esc(p(ev.observation)) + "</p>" +
@@ -1019,7 +1019,7 @@
         '<span class="mono" style="font-size:10px;letter-spacing:.14em;color:#7fa6ff">' + esc(p(c.eyebrow)) + "</span>" +
         '<h3 style="font-weight:300;font-size:22px;line-height:1.2;margin:0">' + esc(p(c.title)) + "</h3>" +
         '<p style="margin:0;font-size:14px;line-height:1.6;color:#9fabc6;flex:1">' + esc(p(c.copy).slice(0, 150)) + "…</p>" +
-        '<div style="display:flex;gap:16px;align-items:center"><a href="/cases/' + c.slug + '" style="font-size:13px">' + esc(p(tg.openCase)) + " ↗</a>" +
+        '<div style="display:flex;gap:16px;align-items:center"><a href="/lovac-site/cases/' + c.slug + '" style="font-size:13px">' + esc(p(tg.openCase)) + " ↗</a>" +
         (c.pdf ? '<a href="' + c.pdf + '" target="_blank" rel="noreferrer" class="mono" style="font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(tg.pdfShort)) + " ↓</a>" : (c.src ? '<a href="' + c.src + '" target="_blank" rel="noreferrer" class="mono" style="font-size:11px;letter-spacing:.1em;color:#9fb4dc">LOVAC ICEYE ↗</a>' : "")) +
         "</div></div></article>"
       );
@@ -1059,7 +1059,7 @@
       "</div>" +
       (c.pdf ? '<a href="' + c.pdf + '" target="_blank" rel="noreferrer" class="btn-solid" style="margin-top:22px;width:100%;justify-content:center">' + esc(p(tg.pdf)) + " ↓</a>" : (c.src ? '<a href="' + c.src + '" target="_blank" rel="noreferrer" class="btn-line" style="margin-top:22px;width:100%;justify-content:center">' + esc(p(tg.extRef)) + " ↗</a>" : "")) +
       '<p class="mono" style="margin:14px 0 0;font-size:10px;line-height:1.6;letter-spacing:.08em;color:#586483">' + esc(p(c.pdf ? tg.pdfNote : tg.pdfSrcNote)) + "</p></div></section>" +
-      '<section class="wrap" style="padding-bottom:120px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn-line" href="/cases">← ' + esc(p(tg.allcases)) + '</a> <a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.talk)) + " ↗</a></section>"
+      '<section class="wrap" style="padding-bottom:120px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn-line" href="/lovac-site/cases">← ' + esc(p(tg.allcases)) + '</a> <a class="btn-solid" href="mailto:hello@lovac.space">' + esc(p(tg.talk)) + " ↗</a></section>"
     );
   }
   function metric(v, l) {
@@ -1067,10 +1067,10 @@
   }
 
   function route() {
-    var path = location.pathname.replace(/\/+$/, "");
+    var path = location.pathname.replace(/^\/lovac-site(?=\/|$)/, "").replace(/\/+$/, "");
     var m;
     if ((m = path.match(/^\/eventos\/([a-z]+)$/)) && EVENTS[m[1]]) return eventPage(EVENTS[m[1]]);
-    if (path === "/cases") return casesIndex();
+    if (path === "/lovac-site/cases") return casesIndex();
     if ((m = path.match(/^\/cases\/([a-z0-9-]+)$/))) {
       var c = CASES.filter(function (x) { return x.slug === m[1]; })[0];
       if (c) return caseDetail(c);
