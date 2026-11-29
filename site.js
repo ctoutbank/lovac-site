@@ -32,9 +32,9 @@
 
   var nav = [
     ["Início", "Home", "/"],
-    ["Soluções","Solutions","/#solucoes"],
+    ["Soluções","Solutions","/solucoes"],
     ["Setores","Industries","/setores"],
-    ["Tecnologia","Technology","/#technical"],
+    ["Tecnologia","Technology","/tecnologia"],
     ["Estudos de caso","Case studies","/cases"],
     ["Contato", "Contact", "/#contact"],
   ];
