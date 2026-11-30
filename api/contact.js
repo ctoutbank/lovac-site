@@ -16,7 +16,7 @@ module.exports = async (req, res) => {
       body = {};
     }
   }
-  const { nome, email, mensagem, empresa, website } = body || {};
+  const { nome, email, mensagem, empresa, telefone, website } = body || {};
 
   // Honeypot anti-spam: bots preenchem "website"; humanos não veem o campo.
   if (website) return res.status(200).json({ ok: true });
@@ -53,6 +53,7 @@ module.exports = async (req, res) => {
           <h2 style="margin:0 0 12px">Novo contato pelo site</h2>
           <p><b>Nome:</b> ${esc(nome)}</p>
           <p><b>E-mail:</b> ${esc(email)}</p>
+          ${telefone ? `<p><b>Telefone:</b> ${esc(telefone)}</p>` : ""}
           ${empresa ? `<p><b>Empresa:</b> ${esc(empresa)}</p>` : ""}
           <p><b>Mensagem:</b></p>
           <p style="white-space:pre-wrap;background:#f4f4f4;padding:12px;border-radius:6px">${esc(mensagem)}</p>
