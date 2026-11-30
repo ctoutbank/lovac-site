@@ -30,14 +30,7 @@
     return o[L()];
   }
 
-  var nav = [
-    ["Início", "Home", "/"],
-    ["Soluções","Solutions","/solucoes/"],
-    ["Corporate","Corporate","/setores/corporate/"],["Government","Government","/setores/government/"],["Setores","Industries","/setores/"],
-    ["Tecnologia","Technology","/tecnologia"],
-    ["Estudos de caso","Case studies","/cases"],
-    ["Contato", "Contact", "/#contact"],
-  ];
+  var nav = [["Soluções","Solutions","/setores/"],["Tecnologia","Technology","/tecnologia"],["Estudos de caso","Case studies","/cases"],["Clientes e parceiros","Clients and partners","/clientes-parceiros/"],["Empresa","Company","/empresa/"],["Contato","Contact","/#contact"]];
   var tg = {
     contact: ["Contato", "Contact"],
     access: ["Acesso", "Access"],
@@ -1073,7 +1066,7 @@ function nasaPage(){return '<section class="sp-hero" style="position:relative;mi
   function route() {
     var path = location.pathname.replace(/\/+$/, "");
     var m;
-    if(path === "/clientes-parceiros") return partnersPage(); if(path === "/solucoes") return solutionsIndex(); if(path === "/setores") return divisionIndex(); if(path==="/setores/corporate")return divisionPage(divisions[0]);if(path==="/setores/government")return governmentHero(divisions[1])+govPartnerSection()+govSupport(); if(path.startsWith("/setores/")){const a=industryData.find(x=>path==="/setores/"+x[0]);if(a)return industryPage(a); }
+    if(path === "/empresa") return '<section class="wrap" style="padding-top:150px;padding-bottom:90px"><div class="eyebrow">LOVAC / INSTITUCIONAL</div><h1>LOVAC Satelital</h1><p class="lede">'+p(["Inteligência territorial por radar satelital para empresas e governos. A LOVAC integra dados de observação da Terra e análises geoespaciais para apoiar a proteção de ativos, a gestão de riscos e o planejamento territorial.","Satellite radar intelligence for businesses and governments. LOVAC integrates Earth observation data and geospatial analysis to support asset protection, risk management and territorial planning."])+'</p><p><a href="/tecnologia">Tecnologia ICEYE</a> · <a href="/clientes-parceiros/">Clientes e parceiros</a> · <a href="/projetos/nasa/">NASA</a></p></section>'; if(path === "/clientes-parceiros") return partnersPage(); if(path === "/solucoes") return solutionsIndex(); if(path === "/setores") return divisionIndex(); if(path==="/setores/corporate")return divisionPage(divisions[0]);if(path==="/setores/government")return governmentHero(divisions[1])+govPartnerSection()+govSupport(); if(path.startsWith("/setores/")){const a=industryData.find(x=>path==="/setores/"+x[0]);if(a)return industryPage(a); }
     if(path === "/projetos/nasa") return nasaPage();
     if ((m = path.match(/^\/eventos\/([a-z]+)$/)) && EVENTS[m[1]]) return eventPage(EVENTS[m[1]]) + eventExtras(EVENTS[m[1]]);
     if (path === "/cases") return casesIndex();
