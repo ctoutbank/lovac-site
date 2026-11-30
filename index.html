@@ -187,15 +187,9 @@ img,video{max-width:100%}
 <div style="font:400 10px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#7d8aa6;margin-bottom:22px">{{ sectorSectionNote }}</div>
 <div class="lv-sector-intro-row"><h2 style="font-weight:200;font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-.02em;margin:0 0 20px">{{ sectorHeroA }}<br><span style="color:#83baff">{{ sectorHeroB }}</span></h2>
 <p style="max-width:760px;font-size:16px;line-height:1.7;color:#c4cde2;margin:0">{{ sectorHeroIntro }}</p></div>
-<div style="display:flex;gap:9px;flex-wrap:wrap;margin-bottom:24px">
-<sc-for list="{{ sectorVisuals }}" as="b" hint-placeholder-count="5"><button onClick="{{ b.pick }}" style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;cursor:pointer;border-radius:999px;padding:11px 20px;border:1px solid rgba(160,190,255,.3);background:{{ b.bg }};color:{{ b.fg }}"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="{{ b.iconPath }}"></path></svg><span>{{ b.title }}</span></button></sc-for></div>
-<div class="lv-solcard" style="display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:stretch;padding:32px 48px;border-radius:30px;background:rgba(8,12,24,.62);backdrop-filter:blur(16px);border:1px solid rgba(160,190,255,.16)">
-<div><div style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:#7fa6ff;margin-bottom:14px">{{ selectedSector.title }}</div>
-<h3 style="font-weight:300;font-size:clamp(24px,3vw,38px);line-height:1.15;margin:0 0 16px">{{ selectedSector.headline }}</h3>
-<p style="margin:0 0 22px;font-size:16px;line-height:1.65;color:#b9c4dc;max-width:600px">{{ selectedSector.panelCopy }}</p>
-<a href="{{ selectedSector.href }}" style="font-size:14px">{{ sectorAction }} →</a></div>
-<div class="lv-sector-brand-column"><div class="lv-sector-brand-label">{{ sectorBrandsLabel }}</div><div class="lv-sector-partner-logos"><sc-for list="{{ selectedSector.brands }}" as="brand"><div class="lv-sector-brand-entry"><img src="{{ brand.logo }}" alt="{{ brand.name }}" title="{{ brand.name }}" loading="lazy" onError="{{ brand.hide }}"><div><strong>{{ brand.name }}</strong><p>{{ brand.description }}</p></div></div></sc-for></div></div>
-</div><div class="lv-sector-card-grid"><sc-for list="{{ sectorVisuals }}" as="v"><a href="{{ v.href }}" class="lv-sector-link-card"><img src="{{ v.thumb }}" alt="" loading="lazy" decoding="async"><div><h3>{{ v.title }}</h3><p>{{ v.cardCopy }}</p><span>{{ sectorAction }} ↗</span></div></a></sc-for></div></div></section>
+<div style="display:flex;gap:9px;flex-wrap:wrap;margin-bottom:0">
+<sc-for list="{{ sectorVisuals }}" as="b" hint-placeholder-count="5"><a href="{{ b.href }}" style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;cursor:pointer;border-radius:999px;padding:11px 20px;border:1px solid rgba(160,190,255,.3);background:rgba(8,12,24,.65);color:#e1eaff;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="{{ b.iconPath }}"></path></svg><span>{{ b.title }}</span></a></sc-for></div>
+</div></section>
 
 <section style="padding:110px 0 50px;overflow:hidden">
 <div class="lv-pad" style="max-width:1160px;margin:0 auto;padding:0 40px">
