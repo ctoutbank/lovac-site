@@ -44,19 +44,36 @@
   function init() {
     if (document.getElementById("lovac-cf-ov")) return;
     var style = document.createElement("style");
-    style.textContent = css;
+    style.textContent = css + "#lovac-cf-ov.cf-inline{position:relative;inset:auto;z-index:auto;display:block;padding:0;background:none;backdrop-filter:none;margin:0 auto;max-width:640px;text-align:left}#lovac-cf-ov.cf-inline #lovac-cf{max-width:none;width:100%;box-sizing:border-box;background:none;border:0;box-shadow:none;padding:0;font-family:inherit}#lovac-cf-ov.cf-inline #lovac-cf-top,#lovac-cf-ov.cf-inline .cf-sub{display:none}#lovac-cf-ov.cf-inline label{color:#b9c4dc;font-size:11px}#lovac-cf-ov.cf-inline input,#lovac-cf-ov.cf-inline textarea{background:rgba(8,12,24,.75);border-color:rgba(160,190,255,.3)}#lovac-cf-ov.cf-inline .cf-send{flex:0 1 auto;padding:14px 32px;background:#f2f5fb;color:#04050b;border-radius:999px}#lovac-cf-ov.cf-inline .cf-row{justify-content:center}";
     document.head.appendChild(style);
 
     var ov = document.createElement("div");
     ov.id = "lovac-cf-ov";
     ov.innerHTML = html;
     document.body.appendChild(ov);
+    var inline = false;
+    function mountInline() {
+      var section = document.querySelector("#contact .lv-contact-content");
+      if (!section) return;
+      var link = section.querySelector('a[href^="mailto:"]');
+      if (link) { link.style.display = "none"; link.setAttribute("aria-hidden","true"); }
+      if (ov.parentNode !== section) {
+        section.insertBefore(ov, link || null);
+        ov.classList.add("cf-inline");
+        ov.querySelector("#lovac-cf").removeAttribute("role");
+        ov.querySelector("#lovac-cf").removeAttribute("aria-modal");
+        inline = true;
+      }
+    }
+    mountInline();
+    new MutationObserver(mountInline).observe(document.body,{childList:true,subtree:true});
 
     var form = ov.querySelector("#lovac-cf-form");
     var msg = ov.querySelector(".cf-msg");
     var sendBtn = ov.querySelector(".cf-send");
 
     function open() {
+      if (inline) { ov.scrollIntoView({behavior:"smooth",block:"center"}); form.elements.nome.focus({preventScroll:true}); return; }
       msg.textContent = "";
       msg.className = "cf-msg";
       ov.classList.add("on");
@@ -66,6 +83,7 @@
       }, 50);
     }
     function close() {
+      if (inline) return;
       ov.classList.remove("on");
     }
 
