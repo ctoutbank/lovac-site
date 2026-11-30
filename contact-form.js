@@ -33,9 +33,9 @@
     '<p class="cf-sub">Conte qual risco você precisa enxergar. Retornamos pelo seu e-mail.</p>' +
     '<form id="lovac-cf-form" novalidate>' +
     '<input class="cf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-    '<label>Nome</label><input name="nome" type="text" required autocomplete="name">' +
-    '<label>E-mail</label><input name="email" type="email" required autocomplete="email" placeholder="voce@empresa.com">' +
-    '<label>Empresa (opcional)</label><input name="empresa" type="text" autocomplete="organization">' +
+    '<div class="cf-fields"><div><label>Nome</label><input name="nome" type="text" required autocomplete="name"></div>' +
+    '<div><label>E-mail</label><input name="email" type="email" required autocomplete="email" placeholder="voce@empresa.com"></div>' +
+    '<div><label>Telefone</label><input name="telefone" type="tel" autocomplete="tel"></div><div><label>Empresa (opcional)</label><input name="empresa" type="text" autocomplete="organization"></div></div>' +
     '<label>Mensagem</label><textarea name="mensagem" required placeholder="Que risco você precisa enxergar?"></textarea>' +
     '<div class="cf-msg" aria-live="polite"></div>' +
     '<div class="cf-row"><button type="submit" class="cf-send">Enviar</button></div>' +
@@ -44,7 +44,7 @@
   function init() {
     if (document.getElementById("lovac-cf-ov")) return;
     var style = document.createElement("style");
-    style.textContent = css + "#lovac-cf-ov.cf-inline{position:relative;inset:auto;z-index:auto;display:block;padding:0;background:none;backdrop-filter:none;margin:0 auto;max-width:640px;text-align:left}#lovac-cf-ov.cf-inline #lovac-cf{max-width:none;width:100%;box-sizing:border-box;background:none;border:0;box-shadow:none;padding:0;font-family:inherit}#lovac-cf-ov.cf-inline #lovac-cf-top,#lovac-cf-ov.cf-inline .cf-sub{display:none}#lovac-cf-ov.cf-inline label{color:#b9c4dc;font-size:11px}#lovac-cf-ov.cf-inline input,#lovac-cf-ov.cf-inline textarea{background:rgba(8,12,24,.75);border-color:rgba(160,190,255,.3)}#lovac-cf-ov.cf-inline .cf-send{flex:0 1 auto;padding:14px 32px;background:#f2f5fb;color:#04050b;border-radius:999px}#lovac-cf-ov.cf-inline .cf-row{justify-content:center}";
+    style.textContent = css + "#lovac-cf .cf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}@media(max-width:480px){#lovac-cf .cf-fields{grid-template-columns:1fr}}" + "#lovac-cf-ov.cf-inline{position:relative;inset:auto;z-index:auto;display:block;padding:0;background:none;backdrop-filter:none;margin:0 auto;max-width:640px;text-align:left}#lovac-cf-ov.cf-inline #lovac-cf{max-width:none;width:100%;box-sizing:border-box;background:none;border:0;box-shadow:none;padding:0;font-family:inherit}#lovac-cf-ov.cf-inline #lovac-cf-top,#lovac-cf-ov.cf-inline .cf-sub{display:none}#lovac-cf-ov.cf-inline label{color:#b9c4dc;font-size:11px}#lovac-cf-ov.cf-inline input,#lovac-cf-ov.cf-inline textarea{background:rgba(8,12,24,.75);border-color:rgba(160,190,255,.3)}#lovac-cf-ov.cf-inline .cf-send{flex:0 1 auto;padding:14px 32px;background:#f2f5fb;color:#04050b;border-radius:999px}#lovac-cf-ov.cf-inline .cf-row{justify-content:center}";
     document.head.appendChild(style);
 
     var ov = document.createElement("div");
@@ -119,6 +119,7 @@
         nome: form.nome.value.trim(),
         email: form.email.value.trim(),
         empresa: form.empresa.value.trim(),
+        telefone: form.telefone.value.trim(),
         mensagem: form.mensagem.value.trim(),
         website: form.website.value,
       };
