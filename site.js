@@ -30,7 +30,7 @@
     return o[L()];
   }
 
-  var nav = [["Home","Home","/"],["Soluções","Solutions","/setores/"],["Tecnologia","Technology","/tecnologia"],["Clientes e parceiros","Clients and partners","/clientes-parceiros/"],["Empresa","Company","/empresa/"],["Estudos de caso","Case studies","/cases"],["Contato","Contact","/#contact"]];
+  var nav = [["Home","Home","/"],["Soluções","Solutions","/setores/"],["Clientes e parceiros","Clients and partners","/clientes-parceiros/"],["Estudos de caso","Case studies","/cases"],["Tecnologia","Technology","/tecnologia"],["Empresa","Company","/empresa/"],["Contato","Contact","/#contact"]];
   var tg = {
     contact: ["Contato", "Contact"],
     access: ["Acesso", "Access"],
