@@ -190,7 +190,7 @@ img,video{max-width:100%}
 <div style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:#7d8aa6;margin-bottom:18px">{{ t.featTag }}</div>
 <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:42px">
 <h2 style="font-weight:200;font-size:clamp(30px,4vw,50px);line-height:1.08;letter-spacing:-.02em;margin:0;max-width:720px">{{ t.featA }}</h2>
-<div style="max-width:380px"><p style="margin:0 0 12px;font-size:14px;line-height:1.7;color:#b9c4dc">{{ t.featSub }}</p><p style="margin:0;font-size:14px;line-height:1.7;color:#9fb4dc">{{ t.featSub2 }} <a href="/cases" style="color:#cfe1ff;font-weight:500;white-space:nowrap">{{ t.featLink }} →</a></p></div></div></div>
+<div style="max-width:380px"><p style="margin:0 0 12px;font-size:14px;line-height:1.7;color:#b9c4dc;text-wrap:pretty">{{ t.featSub }}</p><p style="margin:0;font-size:14px;line-height:1.7;color:#9fb4dc">{{ t.featSub2 }} <a href="/cases" style="color:#cfe1ff;font-weight:500;white-space:nowrap">{{ t.featLink }} →</a></p></div></div></div>
 <div class="feat-vp">
 <div class="feat-track">
 <sc-for list="{{ featured }}" as="f" hint-placeholder-count="10">
@@ -354,7 +354,7 @@ class Component extends DCLogic {
       copy: ["© 2026 LOVAC. TODOS OS DIREITOS RESERVADOS.","© 2026 LOVAC. ALL RIGHTS RESERVED."],
       featTag: ["ESTUDOS DE CASO EM DESTAQUE","FEATURED CASE STUDIES"],
       featA: ["Mais de 1.200 eventos monitorados em todo o mundo.","More than 1,200 events monitored worldwide."],
-      featSub: ['Conheça aplicações reais da tecnologia ICEYE e descubra como a observação por radar satelital ajuda governos e empresas a antecipar riscos, dimensionar danos, proteger investimentos e acelerar decisões quando cada minuto importa.', 'Explore real-world applications of ICEYE technology and discover how satellite radar observation helps governments and businesses anticipate risks, assess damage, protect investments and accelerate decisions when every minute counts.'],
+      featSub: ['Conheça aplicações reais da tecnologia ICEYE e descubra como a observação por radar satelital ajuda governos e empresas a antecipar riscos, dimensionar danos, proteger investimentos e acelerar decisões quando cada minuto importa.', 'Explore real-world applications of ICEYE technology and discover how satellite radar observation helps governments and businesses anticipate risks, assess damage, protect investments and accelerate decisions when every minute counts.'],
       featSub2: ["Confira uma seleção de estudos de caso internacionais.","Explore a selection of international case studies."],
       featLink: ["Ver todos os estudos de caso","View all case studies"]
     };
