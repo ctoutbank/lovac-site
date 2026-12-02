@@ -11,6 +11,13 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Prévia:** cada branch ganha uma prévia automática em
   `https://<nome-do-branch-sanitizado>.lovac-site.pages.dev`. Mudanças passam por branch, prévia
   e aprovação antes do `main`.
+- **Fluxo de trabalho (regra fixa):** toda alteração termina com commit e push no branch da
+  sessão, sem esperar pedido; o push gera a prévia automática daquele branch no Cloudflare.
+  Cada sessão trabalha no **próprio branch** (servidor de prévia próprio), para uma não
+  atrasar a outra; não faça push no branch de outra sessão. Se o push for recusado porque o
+  branch remoto avançou, junte (`git merge`), confira e envie de novo. Depois do push, confira
+  a prévia e envie o link. O `main` (lovac.space) só recebe mudanças quando o responsável
+  disser "pode publicar".
 - **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg).
 - **Demais páginas:** renderizadas por `site.js` (função `route()`), a partir do caminho da URL.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
