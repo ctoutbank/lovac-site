@@ -141,6 +141,22 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   Aparece no menu em Empresa até existir a página Parceria ICEYE.
 - `/entrada/` — tela só com o logo (sem menu); definir se continua.
 
+## Posicionamento
+
+- **Frase:** "Inteligência territorial para proteger ativos, antecipar riscos e orientar decisões."
+- **Assinatura:** "Tecnologia ICEYE. Inteligência LOVAC."
+- A LOVAC não é só desastres naturais ou meio ambiente: a comunicação cobre negócios,
+  segurança e gestão pública.
+- A visão estratégica completa (oportunidade de longo prazo, prioridades comerciais,
+  ressalvas) está em `docs/estrategia.md`, **documento interno que nunca vai para páginas do
+  site**. Onde cada parte do posicionamento entra no site ainda está em definição.
+
+## Arquivos internos
+
+O Cloudflare publica a raiz do repositório. `functions/_middleware.js` (com `_routes.json`)
+devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json` e
+`api/contact.js`. Qualquer novo arquivo interno vai em `docs/` ou entra nessa lista.
+
 ## Decisões de conteúdo já tomadas
 
 - **Prova vem de estudos de caso**, não de demonstração. Não oferecer "demonstração" nem
@@ -153,7 +169,11 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   Não usar Brandfetch (bloqueia uso direto e as imagens somem).
 - **Textos de projetos e parcerias:** escritos a partir dos comunicados oficiais em inglês da
   ICEYE ou das instituições, com link para a fonte. Números só os publicados.
-- Relação LOVAC ↔ ICEYE: usar a forma neutra "tecnologia ICEYE" até decisão da empresa.
+- Relação LOVAC ↔ ICEYE: assinatura "Tecnologia ICEYE. Inteligência LOVAC."; não afirmar
+  exclusividade (a abrangência do contrato não foi verificada).
+- Segmentos com respaldo comercial nas soluções publicadas pela ICEYE: bancos, seguros,
+  enchentes e desmatamento. Nos demais, descrever aplicações sem prometer resultados
+  comprovados até haver validação técnica e comercial.
 
 ## Pendências conhecidas
 
