@@ -15,6 +15,9 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Demais páginas:** renderizadas por `site.js` (função `route()`), a partir do caminho da URL.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
   `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a home (não há página 404).
+- **Páginas pré-renderizadas:** `docs/tools/prerender.js <pagina>` grava no `index.html` o HTML
+  já montado (inglês, o padrão, e português num `<template>`), para a página aparecer antes do
+  `site.js` carregar; o `site.js` carrega em seguida e liga os eventos. Hoje: `clientes-parceiros`.
 - **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao`; troque a
   versão no `index.html` da página quando alterar o código dela.
 - **Menu:** `menu.js` é a fonte única do menu (home, `tecnologia/` e páginas do `site.js`). Cada
@@ -137,8 +140,12 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `alemanha`, `polonia`, `finlandia`, `suecia`, `paises-baixos`, `portugal`, `grecia`,
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
-- `/clientes-parceiros/` — diretório de organizações; cada país tem âncora (`#alemanha`...).
-  Aparece no menu em Empresa até existir a página Parceria ICEYE.
+- `/clientes-parceiros/` — clientes e parceiros da ICEYE em cartões, por grupo (âncoras
+  `#governos`, `#seguros`, `#organizacoes`, `#infraestrutura`; cada país tem a sua, ex.
+  `#alemanha`). Item próprio no menu, **Clientes**, logo depois de Setores. Governos usam o
+  brasão (`governos/<pais>.webp`); empresas e organizações usam o nome em tipografia
+  padronizada, sem logos externos. A página é **pré-renderizada**: depois de mudar o
+  `site.js`, o `menu.js` ou o conteúdo dela, rode `node docs/tools/prerender.js clientes-parceiros`.
 - `/entrada/` — tela só com o logo (sem menu); definir se continua.
 
 ## Posicionamento
@@ -186,4 +193,5 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 1. Formulário de contato: a função já existe; falta cadastrar `RESEND_API_KEY` e `CONTACT_TO`
    no painel do Cloudflare Pages (até lá, o envio responde "não configurado").
 2. Sem página 404: endereços inexistentes mostram a home.
-3. `clientes-parceiros` ainda usa logos do Brandfetch que não carregam.
+3. Os logos do Brandfetch ainda aparecem na faixa de referências das páginas de setor
+   (`govPartnerSection`); a página `clientes-parceiros` já não usa.

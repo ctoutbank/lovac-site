@@ -36,6 +36,13 @@
         ["Defesa e segurança nacional", "Defence and national security", "/setores/defesa/", true]
       ] }
     ] },
+    { l: ["Clientes", "Clients"], href: "/clientes-parceiros/", ready: true, groups: [{ items: [
+      ["Todos os clientes e parceiros", "All clients and partners", "/clientes-parceiros/", true],
+      ["Governos e agências públicas", "Governments and public agencies", "/clientes-parceiros/#governos", true],
+      ["Seguros e serviços financeiros", "Insurance and financial services", "/clientes-parceiros/#seguros", true],
+      ["Organizações internacionais e indústria", "International organisations and industry", "/clientes-parceiros/#organizacoes", true],
+      ["Infraestrutura e meio ambiente", "Infrastructure and environment", "/clientes-parceiros/#infraestrutura", true]
+    ] }] },
     { l: ["Tecnologia", "Technology"], href: "/tecnologia/", ready: true, groups: [{ items: [
       ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", false],
       ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", false],
@@ -63,7 +70,6 @@
     { l: ["Empresa", "Company"], href: "/empresa/", ready: true, groups: [{ items: [
       ["Sobre a LOVAC", "About LOVAC", "/empresa/", true],
       ["Parceria ICEYE", "ICEYE partnership", "/empresa/parceria-iceye/", false],
-      ["Clientes e parceiros", "Clients and partners", "/clientes-parceiros/", true],
       ["Programa de parceiros", "Partner programme", "/empresa/programa-de-parceiros/", false],
       ["Contato", "Contact", "/#contact", true]
     ] }] }
@@ -118,9 +124,9 @@
     + ".lv-mnav.is-open,.sp-h .sp-mnav.is-open{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}.lvm-mobile .lvm-msec{padding:6px 0;border-bottom:1px solid rgba(160,190,255,.1)}.lvm-mobile .lvm-msec a{display:block}.lvm-mobile .lvm-msec a.lvm-mtop{padding:10px 16px;font-size:15px;color:#fff}.lvm-mobile .lvm-msec a.lvm-mgroup{padding:8px 16px 4px;font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#7fa6ff}.lvm-mobile .lvm-msec a.lvm-mlink{padding:7px 16px 7px 28px;font-size:14px;color:#b9c4dc}";
 
   function injectCSS() {
-    if (document.getElementById("lvm-css")) return;
-    var st = document.createElement("style"); st.id = "lvm-css"; st.textContent = CSS;
-    (document.head || document.documentElement).appendChild(st);
+    var st = document.getElementById("lvm-css");
+    if (!st) { st = document.createElement("style"); st.id = "lvm-css"; (document.head || document.documentElement).appendChild(st); }
+    if (st.textContent !== CSS) st.textContent = CSS;
   }
 
   // Mesmos dados, no formato do template da home (x-dc não tem "if": esconde com style).
