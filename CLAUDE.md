@@ -186,9 +186,12 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   matérias exclusivas. Estudos escondidos ficam com `hidden: true` em `CASES` (ex.:
   `brazil-minas-2026`, que redireciona para `/cases/`). A página Estudos de caso > Brasil
   fica fora do menu até lá.
-- **Governos e defesa civil (`/setores/government/`):** página organizada pelos quatro
-  segmentos (Defesa, Defesa Civil, Meio ambiente, Gestão pública), cada um com um estudo de
-  caso; não citar o mercado brasileiro nessa página.
+- **Governos e defesa civil (`/setores/government/`):** segue o padrão da ICEYE (páginas
+  `iceye.com/solutions/government` e `iceye.com/defense-and-intelligence`): duas frentes,
+  Resposta a desastres (benefícios, soluções Enchentes, Ventos, Incêndios florestais e
+  Desmatamento) e Defesa e inteligência (casos de uso, modalidades de acesso, missões
+  soberanas). Gestão pública entra pelo bloco "Transforme o planejamento público". A faixa de
+  brasões continua. Não citar o mercado brasileiro nessa página.
 - **Marcas de governos:** sempre o brasão nacional, no mesmo formato (`governos/<pais>.webp`,
   licenças em `governos/LICENSES.md`). Nunca misturar brasão, bandeira e logotipo na mesma faixa.
   Não usar Brandfetch (bloqueia uso direto e as imagens somem).
