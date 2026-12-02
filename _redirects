@@ -1,1 +1,2 @@
-
+/eventos/:slug/ /solucoes/:slug/ 301
+/eventos/:slug /solucoes/:slug/ 301

@@ -18,8 +18,11 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao`; troque a
   versão no `index.html` da página quando alterar o código dela.
 - **Idiomas:** PT e EN. Todo texto novo vai como par `p(["português","english"])`.
-- **`vercel.json` e `api/contact.js` são da hospedagem antiga (Vercel)** e não funcionam no
-  Cloudflare. O formulário de contato (`contact-form.js` → `/api/contact`) responde 405 hoje.
+- **Formulário de contato:** `contact-form.js` envia para `/api/contact`, atendido pela Pages
+  Function `functions/api/contact.js` (Resend). Precisa das variáveis `RESEND_API_KEY` e
+  `CONTACT_TO` (e opcionalmente `CONTACT_FROM`) no painel do Cloudflare Pages.
+- **`vercel.json` e `api/contact.js` são da hospedagem antiga (Vercel)** e não têm efeito no
+  Cloudflare; redirecionamentos ficam em `_redirects`.
 
 ## Mapa de navegação (estrutura-alvo)
 
@@ -32,20 +35,31 @@ Legenda de situação: **existe** · **renomear** (existe com outro nome ou URL)
 
 | Página | URL-alvo | Situação hoje |
 |---|---|---|
-| Enchentes e inundações | `/solucoes/enchentes/` | quebrado: era `/eventos/enchentes` |
-| Desmatamento | `/solucoes/desmatamento/` | quebrado: era `/eventos/desmatamento` |
-| Queimadas e incêndios | `/solucoes/queimadas/` | quebrado: era `/eventos/queimadas` |
-| Furacões e tempestades | `/solucoes/furacoes/` | quebrado: era `/eventos/furacoes` |
+| Enchentes e inundações | `/solucoes/enchentes/` | existe (antes `/eventos/enchentes`, que redireciona) |
+| Desmatamento | `/solucoes/desmatamento/` | existe (antes `/eventos/desmatamento`, que redireciona) |
+| Queimadas e incêndios | `/solucoes/queimadas/` | existe (antes `/eventos/queimadas`, que redireciona) |
+| Furacões e tempestades | `/solucoes/furacoes/` | existe (antes `/eventos/furacoes`, que redireciona) |
 | Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | renomear: hoje é o setor `/setores/defesa/` |
 | Monitoramento marítimo | `/solucoes/monitoramento-maritimo/` | falta |
 | Monitoramento de ativos | `/solucoes/monitoramento-ativos/` | falta |
 | Movimentação de terrenos | `/solucoes/movimentacao-terrenos/` | falta |
 | Riscos climáticos e ambientais | `/solucoes/riscos-climaticos/` | falta (parte do conteúdo está em `/setores/meio-ambiente/`) |
 
-O conteúdo das quatro páginas de eventos já existe em `site.js` (objeto `EVENTS`, função
-`eventPage`); falta só a rota e os arquivos estáticos nas URLs novas.
+As quatro páginas usam o objeto `EVENTS` e a função `eventPage` de `site.js`. Os endereços
+antigos `/eventos/<slug>` redirecionam (301) via `_redirects`.
 
 ### Setores — `/setores/` (14 páginas; índice existe)
+
+Os setores se dividem em duas divisões, cada uma com página própria:
+
+- **Corporate** — `/setores/corporate/`: os 12 setores empresariais (Bancos até Indústria).
+- **Government** — `/setores/government/` ("Governos e defesa civil") e `/setores/defesa/`
+  ("Defesa e segurança nacional"). A página Government reúne os segmentos Defesa Civil
+  (`/setores/defesa-civil/`), Meio ambiente (`/setores/meio-ambiente/`) e Gestão pública
+  (`/setores/gestao-publica/`), que são subpáginas dela.
+
+No menu, Setores mostra os dois grupos. A divisão vem do array `divisions` em `site.js`
+(índices de `industryData`: Corporate 0–11, Government 12–15).
 
 | Página | URL-alvo | Situação hoje |
 |---|---|---|
@@ -64,10 +78,7 @@ O conteúdo das quatro páginas de eventos já existe em `site.js` (objeto `EVEN
 | Governos e defesa civil | `/setores/government/` | existe (página redesenhada em dez/2026) |
 | Defesa e segurança nacional | `/setores/defesa/` | renomear: título hoje é "Defesa e fronteiras" |
 
-Os setores vêm do array `industryData` em `site.js`. Páginas de setor que **não estão no mapa**
-e precisam de destino: `/setores/corporate/` (divisão Corporate), `/setores/defesa-civil/`,
-`/setores/meio-ambiente/` e `/setores/gestao-publica/` (os três últimos são os segmentos da
-página Governos e defesa civil).
+Os setores vêm do array `industryData` em `site.js`.
 
 ### Tecnologia — `/tecnologia/` (6 páginas; hoje é uma página única)
 
@@ -80,7 +91,7 @@ página Governos e defesa civil).
 | Inteligência geoespacial | `/tecnologia/inteligencia-geoespacial/` | falta |
 | Integrações e APIs | `/tecnologia/integracoes-apis/` | falta |
 
-### Estudos de caso — `/cases/` (6 páginas; 56 estudos existem em `/cases/<slug>/`)
+### Estudos de caso — `/cases/` (7 páginas; 56 estudos existem em `/cases/<slug>/`)
 
 | Página | URL-alvo | Situação hoje |
 |---|---|---|
@@ -88,12 +99,12 @@ página Governos e defesa civil).
 | Brasil | `/cases/brasil/` | falta (filtro por região) |
 | América do Norte | `/cases/america-do-norte/` | falta |
 | Europa | `/cases/europa/` | falta |
+| América Latina | `/cases/america-latina/` | falta |
 | Ásia | `/cases/asia/` | falta |
 | Oceania | `/cases/oceania/` | falta |
 
-Os estudos vêm do array `CASES` em `site.js`; a região está no campo `eyebrow`. Honduras,
-Porto Rico e México não se encaixam bem nas cinco regiões: decidir entre "América do Norte"
-ou uma região "América Latina".
+Os estudos vêm do array `CASES` em `site.js`; a região está no campo `eyebrow`. América
+Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e Canadá.
 
 ### Recursos — `/recursos/` (5 páginas; nada existe)
 
@@ -142,11 +153,9 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 
 ## Pendências conhecidas
 
-1. Formulário de contato quebrado no Cloudflare (`/api/contact` → 405): reescrever como
-   Pages Function (`functions/api/contact.js`) e cadastrar `RESEND_API_KEY` e `CONTACT_TO`
-   no painel do Cloudflare.
-2. Páginas `/eventos/*` quebradas: migrar para `/solucoes/<slug>/` (ver Soluções).
-3. Sem página 404: endereços inexistentes mostram a home.
-4. `clientes-parceiros` ainda usa logos do Brandfetch que não carregam.
-5. Menu atual (`nav` em `site.js`) não segue o mapa: "Soluções" aponta para `/setores/`,
+1. Formulário de contato: a função já existe; falta cadastrar `RESEND_API_KEY` e `CONTACT_TO`
+   no painel do Cloudflare Pages (até lá, o envio responde "não configurado").
+2. Sem página 404: endereços inexistentes mostram a home.
+3. `clientes-parceiros` ainda usa logos do Brandfetch que não carregam.
+4. Menu atual (`nav` em `site.js`) não segue o mapa: "Soluções" aponta para `/setores/`,
    e não há Recursos.
