@@ -187,10 +187,11 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   `brazil-minas-2026`, que redireciona para `/cases/`). A página Estudos de caso > Brasil
   fica fora do menu até lá.
 - **Governos e defesa civil (`/setores/government/`):** segue o padrão da ICEYE (páginas
-  `iceye.com/solutions/government` e `iceye.com/defense-and-intelligence`), em poucas seções
-  e cards grandes, com pouco texto: 01 Resposta a desastres (cards Enchentes, Ventos,
-  Incêndios florestais, Desmatamento e um card largo de Planejamento e gestão pública) e
-  02 Defesa e inteligência (três casos de uso, modalidades de acesso, missões soberanas).
+  `iceye.com/solutions/government` e `iceye.com/defense-and-intelligence`), em faixas de largura
+  total no estilo das seções NASA e Nokia da home (imagem de fundo, degradê, sobretítulo, título,
+  frase curta, botão contornado e um dado com ícone no canto), com pouco texto: 01 Resposta a
+  desastres (faixas Enchentes, Ventos, Incêndios florestais, Desmatamento e Planejamento e gestão
+  pública) e 02 Defesa e inteligência (faixas Defesa e segurança nacional e Missões soberanas).
   Depois, 3 estudos de caso e os programas. A faixa de brasões continua. Não citar o
   mercado brasileiro nessa página.
 - **Marcas de governos:** sempre o brasão nacional, no mesmo formato (`governos/<pais>.webp`,
