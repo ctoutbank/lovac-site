@@ -36,13 +36,7 @@
         ["Defesa e segurança nacional", "Defence and national security", "/setores/defesa/", true]
       ] }
     ] },
-    { l: ["Clientes", "Clients"], href: "/clientes-parceiros/", ready: true, groups: [{ items: [
-      ["Todos os clientes e parceiros", "All clients and partners", "/clientes-parceiros/", true],
-      ["Governos e agências públicas", "Governments and public agencies", "/clientes-parceiros/#governos", true],
-      ["Seguros e serviços financeiros", "Insurance and financial services", "/clientes-parceiros/#seguros", true],
-      ["Organizações internacionais e indústria", "International organisations and industry", "/clientes-parceiros/#organizacoes", true],
-      ["Infraestrutura e meio ambiente", "Infrastructure and environment", "/clientes-parceiros/#infraestrutura", true]
-    ] }] },
+    { l: ["Clientes e parceiros", "Clients and partners"], href: "/clientes-parceiros/", ready: true, groups: [] },
     { l: ["Tecnologia", "Technology"], href: "/tecnologia/", ready: true, groups: [{ items: [
       ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", false],
       ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", false],
