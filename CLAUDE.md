@@ -144,7 +144,9 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes**, logo depois de
   Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
   `localPartnerLogos` (`site.js`); quem não tem logo aparece com o nome escrito (hoje Rheinmetall
-  e IHI). Órgãos de governo sem logo próprio usam o brasão nacional. A página é
+  e IHI). Órgãos de governo sem logo próprio usam o brasão nacional. Os logos têm o mesmo peso visual
+  porque cada um é dimensionado pela área do desenho (`LOGO_BOX` em `site.js`, medido com
+  `docs/tools/logo-box.js`); logo novo sem medida aparece no tamanho padrão. A página é
   **pré-renderizada**: depois de mudar o `site.js`, o `menu.js` ou o conteúdo dela, rode
   `node docs/tools/prerender.js clientes-parceiros`.
 - `/entrada/` — tela só com o logo (sem menu); definir se continua.
