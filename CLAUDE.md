@@ -16,8 +16,10 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   Cada sessão trabalha no **próprio branch** (servidor de prévia próprio), para uma não
   atrasar a outra; não faça push no branch de outra sessão. Se o push for recusado porque o
   branch remoto avançou, junte (`git merge`), confira e envie de novo. Depois do push, confira
-  a prévia e envie o link. O `main` (lovac.space) só recebe mudanças quando o responsável
-  disser "pode publicar".
+  a prévia e envie o link. **Publicação no `main` é padrão** (autorizada pelo responsável em
+  dez/2026: "sempre pode publicar"): depois do push e do build da prévia sem erro, junte o branch
+  da sessão no `main` (`git fetch origin main`, merge, push `origin HEAD:main`), o que publica em
+  lovac.space. Se o `main` tiver avançado, junte-o primeiro no branch da sessão e confira.
 - **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg).
 - **Demais páginas:** renderizadas por `site.js` (função `route()`), a partir do caminho da URL.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
