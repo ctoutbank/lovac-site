@@ -142,8 +142,8 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
 - `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
-  cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes**, logo depois de
-  Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
+  cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes e parceiros** (link direto, sem
+  submenu), logo depois de Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
   `localPartnerLogos` (`site.js`); quem não tem logo aparece com o nome escrito (hoje Rheinmetall
   e IHI). Órgãos de governo sem logo próprio usam o brasão nacional. Os logos têm o mesmo peso visual
   porque cada um é dimensionado pela área do desenho (`LOGO_BOX` em `site.js`, medido com
