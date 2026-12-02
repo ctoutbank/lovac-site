@@ -8,30 +8,29 @@
     "#lovac-cf-ov{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,8,14,.72);backdrop-filter:blur(4px)}" +
     "#lovac-cf-ov.on{display:flex}" +
     "#lovac-cf{width:100%;max-width:460px;background:#0c1118;border:1px solid rgba(150,170,200,.18);border-radius:12px;padding:30px 28px 26px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,Arial,sans-serif}" +
-    "#lovac-cf .cf-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#8a96a6}" +
-    "#lovac-cf h3{margin:8px 0 4px;font-size:24px;font-weight:600;color:#fff}" +
-    "#lovac-cf p.cf-sub{margin:0 0 20px;font-size:13px;line-height:1.5;color:#8a96a6}" +
+    "#lovac-cf .cf-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#8a96a6}" +
+    "#lovac-cf h3{margin:10px 0 8px;font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-.01em;color:#fff}" +
+    "#lovac-cf p.cf-sub{margin:0 0 22px;font-size:15px;line-height:1.55;color:#a3afc0}" +
     "#lovac-cf label{display:block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#6f7c8d;margin:14px 0 6px}" +
-    "#lovac-cf input,#lovac-cf textarea{width:100%;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(150,170,200,.18);border-radius:6px;padding:12px 13px;color:#eef2f7;font-size:14px;font-family:inherit;outline:none;transition:border-color .15s}" +
+    "#lovac-cf input,#lovac-cf textarea{width:100%;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(150,170,200,.18);border-radius:6px;padding:12px 13px;color:#eef2f7;font-size:15px;font-family:inherit;outline:none;transition:border-color .15s}" +
     "#lovac-cf input:focus,#lovac-cf textarea:focus{border-color:#d79a4e}" +
-    "#lovac-cf textarea{min-height:92px;resize:vertical}" +
+    "#lovac-cf textarea{min-height:92px;resize:vertical;margin-top:12px}" +
     "#lovac-cf .cf-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}" +
     "#lovac-cf .cf-row{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:22px}" +
-    "#lovac-cf .cf-send{flex:1;padding:14px;background:#d79a4e;color:#0a1017;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;border:none;border-radius:6px;cursor:pointer;transition:filter .15s}" +
+    "#lovac-cf .cf-send{flex:1;padding:15px;background:#d79a4e;color:#0a1017;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;border:none;border-radius:6px;cursor:pointer;transition:filter .15s}" +
     "#lovac-cf .cf-send:hover{filter:brightness(1.08)}" +
     "#lovac-cf .cf-send:disabled{opacity:.6;cursor:default}" +
+    "#lovac-cf .cf-send::before,#lovac-cf .cf-send::after{content:none!important}" +
     "#lovac-cf .cf-x{background:none;border:none;color:#8a96a6;font-size:22px;cursor:pointer;line-height:1;padding:0 4px}" +
-    "#lovac-cf .cf-msg{margin-top:14px;font-size:13px;line-height:1.5;min-height:18px}" +
+    "#lovac-cf .cf-msg{margin-top:14px;font-size:14px;line-height:1.5;min-height:18px}" +
     "#lovac-cf .cf-msg.ok{color:#53c07a}#lovac-cf .cf-msg.err{color:#e5736b}" +
     "#lovac-cf-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}" +
-    "#lovac-cf .cf-brand{display:flex;align-items:center;gap:14px}" +
-    "#lovac-cf .cf-logo{width:52px;height:52px;flex:none;display:block}";
+    "#lovac-cf .cf-brand{display:flex;align-items:center;gap:18px;min-width:0}#lovac-cf .cf-icon{flex:0 0 auto;width:72px;height:72px;margin-left:-8px}@media(max-width:480px){#lovac-cf .cf-brand{gap:12px}#lovac-cf .cf-icon{width:56px;height:56px;margin-left:-6px}#lovac-cf h3{font-size:22px}}";
 
   var html =
-    '<div id="lovac-cf" role="dialog" aria-modal="true" aria-label="Fale com o LOVAC">' +
-    '<div id="lovac-cf-top"><div class="cf-brand">' +
-    '<img class="cf-logo" src="/icon.png" alt="" aria-hidden="true" width="52" height="52">' +
-    '<div><div class="cf-k">Canal aberto</div><h3>Fale com o LOVAC</h3></div></div>' +
+    '<div id="lovac-cf" role="dialog" aria-modal="true" aria-label="Fale com a LOVAC">' +
+    '<div id="lovac-cf-top"><div class="cf-brand"><img class="cf-icon" src="/icon.png" alt="" width="72" height="72"><div>' +
+    '<div class="cf-k">Canal aberto</div><h3>Fale com a LOVAC</h3></div></div>' +
     '<button type="button" class="cf-x" aria-label="Fechar">&times;</button></div>' +
     '<p class="cf-sub">Conte qual risco você precisa enxergar. Retornamos pelo seu e-mail.</p>' +
     '<form id="lovac-cf-form" novalidate>' +

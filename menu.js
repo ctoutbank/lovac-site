@@ -1,0 +1,137 @@
+/* Menu do site, igual ao mapa de navegação do CLAUDE.md.
+   Fonte única: usado pela home (index.html) e pelas demais páginas (site.js).
+   Cada item tem [português, inglês, URL, pronto]. Itens com pronto=false ficam fora do menu
+   até a página existir; ao criar a página, troque para true. Uma seção sem itens prontos
+   e sem página própria não aparece. */
+(function () {
+  var MENU = [
+    { l: ["Home", "Home"], href: "/", ready: true, groups: [] },
+    { l: ["Soluções", "Solutions"], href: "/solucoes/", ready: true, groups: [{ items: [
+      ["Enchentes e inundações", "Floods", "/solucoes/enchentes/", true],
+      ["Desmatamento", "Deforestation", "/solucoes/desmatamento/", true],
+      ["Queimadas e incêndios", "Wildfires", "/solucoes/queimadas/", true],
+      ["Furacões e tempestades", "Hurricanes and storms", "/solucoes/furacoes/", true],
+      ["Defesa e fronteiras", "Defence and borders", "/solucoes/defesa-fronteiras/", false],
+      ["Monitoramento marítimo", "Maritime monitoring", "/solucoes/monitoramento-maritimo/", false],
+      ["Monitoramento de ativos", "Asset monitoring", "/solucoes/monitoramento-ativos/", false],
+      ["Movimentação de terrenos", "Ground movement", "/solucoes/movimentacao-terrenos/", false],
+      ["Riscos climáticos e ambientais", "Climate and environmental risk", "/solucoes/riscos-climaticos/", false]
+    ] }] },
+    { l: ["Setores", "Industries"], href: "/setores/", ready: true, groups: [
+      { l: ["Corporate", "Corporate"], href: "/setores/corporate/", items: [
+        ["Bancos e instituições financeiras", "Banks and financial institutions", "/setores/bancos/", true],
+        ["Seguros e resseguros", "Insurance and reinsurance", "/setores/seguros/", true],
+        ["Energia elétrica", "Electric power", "/setores/energia/", true],
+        ["Agronegócio", "Agribusiness", "/setores/agro/", true],
+        ["Mineração", "Mining", "/setores/mineracao/", true],
+        ["Petróleo e gás", "Oil and gas", "/setores/petroleo-gas/", true],
+        ["Rodovias e ferrovias", "Roads and railways", "/setores/rodovias-ferrovias/", true],
+        ["Portos e logística", "Ports and logistics", "/setores/portos-logistica/", true],
+        ["Saneamento", "Water and sanitation", "/setores/saneamento/", true],
+        ["Mercado imobiliário", "Real estate", "/setores/imobiliario/", true],
+        ["Fundos e investimentos ESG", "ESG funds and investment", "/setores/esg/", true],
+        ["Indústria", "Industry", "/setores/industria/", true]
+      ] },
+      { l: ["Government", "Government"], href: "/setores/government/", items: [
+        ["Governos e defesa civil", "Government and civil protection", "/setores/government/", true],
+        ["Defesa e segurança nacional", "Defence and national security", "/setores/defesa/", true]
+      ] }
+    ] },
+    { l: ["Clientes e parceiros", "Clients and partners"], href: "/clientes-parceiros/", ready: true, groups: [] },
+    { l: ["Tecnologia", "Technology"], href: "/tecnologia/", ready: true, groups: [{ items: [
+      ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", false],
+      ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", false],
+      ["Plataforma LOVAC", "LOVAC platform", "/tecnologia/plataforma/", false],
+      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/imagens-dados/", false],
+      ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/inteligencia-geoespacial/", false],
+      ["Integrações e APIs", "Integrations and APIs", "/tecnologia/integracoes-apis/", false]
+    ] }] },
+    { l: ["Estudos de caso", "Case studies"], href: "/cases/", ready: true, groups: [{ items: [
+      ["Todos os estudos", "All case studies", "/cases/", true],
+      ["Brasil", "Brazil", "/cases/brasil/", false],
+      ["América do Norte", "North America", "/cases/america-do-norte/", false],
+      ["América Latina", "Latin America", "/cases/america-latina/", false],
+      ["Europa", "Europe", "/cases/europa/", false],
+      ["Ásia", "Asia", "/cases/asia/", false],
+      ["Oceania", "Oceania", "/cases/oceania/", false]
+    ] }] },
+    { l: ["Recursos", "Resources"], href: "/recursos/", ready: false, groups: [{ items: [
+      ["Artigos", "Articles", "/recursos/artigos/", false],
+      ["Relatórios técnicos", "Technical reports", "/recursos/relatorios-tecnicos/", false],
+      ["Publicações científicas", "Scientific publications", "/recursos/publicacoes-cientificas/", false],
+      ["Materiais institucionais", "Corporate materials", "/recursos/materiais-institucionais/", false],
+      ["Perguntas frequentes", "FAQ", "/recursos/perguntas-frequentes/", false]
+    ] }] },
+    { l: ["Empresa", "Company"], href: "/empresa/", ready: true, groups: [{ items: [
+      ["Sobre a LOVAC", "About LOVAC", "/empresa/", true],
+      ["Parceria ICEYE", "ICEYE partnership", "/empresa/parceria-iceye/", false],
+      ["Programa de parceiros", "Partner programme", "/empresa/programa-de-parceiros/", false]
+    ] }] }
+  ];
+
+  function lang() {
+    try { return localStorage.getItem("lovac.site.lang") === "en" ? 1 : 0; } catch (e) { return 0; }
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  // Seções visíveis, só com itens prontos.
+  function sections() {
+    var i = lang();
+    return MENU.map(function (s) {
+      var groups = s.groups.map(function (g) {
+        return { label: g.l ? g.l[i] : "", href: g.href || "", items: g.items.filter(function (x) { return x[3]; }).map(function (x) { return { label: x[i], href: x[2] }; }) };
+      }).filter(function (g) { return g.items.length; });
+      return { label: s.l[i], href: s.href, ready: s.ready, groups: groups };
+    }).filter(function (s) { return s.ready || s.groups.length; });
+  }
+
+  function active(href) {
+    var path = location.pathname.replace(/\/+$/, "/");
+    return href !== "/" && href.charAt(0) === "/" && href.indexOf("#") < 0 && path.indexOf(href) === 0;
+  }
+
+  // Menu de desktop: item principal com painel ao passar o mouse ou focar.
+  function desktopHTML() {
+    return sections().map(function (s) {
+      var single = s.groups.length === 1 && s.groups[0].items.length === 1 && s.groups[0].items[0].href === s.href;
+      var panel = single || !s.groups.length ? "" : '<div class="lvm-panel' + (s.groups.length > 1 ? " lvm-wide" : "") + '">' + s.groups.map(function (g) {
+        return '<div class="lvm-group">' + (g.label ? '<a class="lvm-group-title" href="' + esc(g.href) + '">' + esc(g.label) + "</a>" : "") + g.items.map(function (x) {
+          return '<a href="' + esc(x.href) + '">' + esc(x.label) + "</a>";
+        }).join("") + "</div>";
+      }).join("") + "</div>";
+      return '<div class="lvm-item' + (panel ? " lvm-has" : "") + '"><a class="lvm-top' + (active(s.href) ? " on" : "") + '" href="' + esc(s.href) + '">' + esc(s.label) + "</a>" + panel + "</div>";
+    }).join("");
+  }
+
+  // Menu do celular: seções com os itens embaixo.
+  function mobileHTML() {
+    return sections().map(function (s) {
+      return '<div class="lvm-msec"><a class="lvm-mtop" href="' + esc(s.href) + '">' + esc(s.label) + "</a>" + s.groups.map(function (g) {
+        return (g.label ? '<a class="lvm-mgroup" href="' + esc(g.href) + '">' + esc(g.label) + "</a>" : "") + g.items.filter(function (x) { return x.href !== s.href; }).map(function (x) {
+          return '<a class="lvm-mlink" href="' + esc(x.href) + '">' + esc(x.label) + "</a>";
+        }).join("");
+      }).join("") + "</div>";
+    }).join("");
+  }
+
+  var CSS = ".lvm.lvm{display:flex;gap:4px;align-items:center;font-size:13px}.lvm-item{position:relative}.lvm .lvm-top{display:block;padding:8px 10px;border-radius:999px;color:#b9c4dc;white-space:nowrap}.lvm .lvm-top:hover,.lvm .lvm-top.on,.lvm .lvm-on>.lvm-top,.lvm-item:focus-within .lvm-top{color:#fff}.lvm-has>.lvm-top:after{content:'';display:inline-block;width:5px;height:5px;margin-left:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.7}.lvm-panel{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:240px;padding:12px;margin-top:10px;border-radius:18px;background:#080c18;border:1px solid rgba(160,190,255,.16);box-shadow:0 30px 70px rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s;z-index:60}.lvm-panel:before{content:'';position:absolute;left:0;right:0;top:-12px;height:12px}.lvm-item:hover .lvm-panel,.lvm-item:focus-within .lvm-panel{opacity:1;visibility:visible}.lvm-wide{display:grid;grid-template-columns:repeat(2,minmax(220px,1fr));gap:8px;min-width:520px}.lvm .lvm-panel a{display:block;padding:8px 12px;border-radius:10px;color:#cfe1ff;font-size:13.5px;line-height:1.3;white-space:nowrap}.lvm .lvm-panel a:hover{background:rgba(127,166,255,.1);color:#fff}.lvm .lvm-panel a.lvm-group-title{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#7fa6ff;padding-top:6px}"
+    + ".lv-mnav.is-open,.sp-h .sp-mnav.is-open{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}.lvm-mobile .lvm-msec{padding:6px 0;border-bottom:1px solid rgba(160,190,255,.1)}.lvm-mobile .lvm-msec a{display:block}.lvm-mobile .lvm-msec a.lvm-mtop{padding:10px 16px;font-size:15px;color:#fff}.lvm-mobile .lvm-msec a.lvm-mgroup{padding:8px 16px 4px;font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#7fa6ff}.lvm-mobile .lvm-msec a.lvm-mlink{padding:7px 16px 7px 28px;font-size:14px;color:#b9c4dc}";
+
+  function injectCSS() {
+    var st = document.getElementById("lvm-css");
+    if (!st) { st = document.createElement("style"); st.id = "lvm-css"; (document.head || document.documentElement).appendChild(st); }
+    if (st.textContent !== CSS) st.textContent = CSS;
+  }
+
+  // Mesmos dados, no formato do template da home (x-dc não tem "if": esconde com style).
+  function templateSections() {
+    return sections().map(function (s) {
+      var single = !s.groups.length || (s.groups.length === 1 && s.groups[0].items.length === 1 && s.groups[0].items[0].href === s.href);
+      return { label: s.label, href: s.href, cls: (single ? "" : "lvm-has") + (active(s.href) ? " lvm-on" : ""), wide: s.groups.length > 1 ? "lvm-wide" : "", panelStyle: single ? "display:none" : "",
+        groups: s.groups.map(function (g) { return { label: g.label, href: g.href || s.href, titleStyle: g.label ? "" : "display:none", items: g.items, mitems: g.items.filter(function (x) { return x.href !== s.href; }) }; }) };
+    });
+  }
+
+  window.LovacMenu = { sections: sections, templateSections: templateSections, desktopHTML: desktopHTML, mobileHTML: mobileHTML, injectCSS: injectCSS };
+  injectCSS();
+})();

@@ -1,1 +1,4 @@
-
+/eventos/:slug/ /solucoes/:slug/ 301
+/eventos/:slug /solucoes/:slug/ 301
+/cases/brazil-minas-2026/ /cases/ 302
+/cases/brazil-minas-2026 /cases/ 302

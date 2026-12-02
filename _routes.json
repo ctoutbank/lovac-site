@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/api/*", "/CLAUDE.md", "/README.md", "/docs/*", "/package.json", "/package-lock.json", "/vercel.json"],
+  "exclude": []
+}

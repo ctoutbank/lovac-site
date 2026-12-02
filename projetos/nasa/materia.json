@@ -1,0 +1,114 @@
+{
+ "articles": [
+  {
+   "publisher": "NASA",
+   "source": "https://www.nasa.gov/news-release/nasa-awards-agreement-for-synthetic-aperture-radar-commercial-data/",
+   "title": {
+    "en": "NASA Awards Agreement for Synthetic Aperture Radar Commercial Data",
+    "pt": "NASA firma acordo para dados comerciais de radar de abertura sintética"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "CONTRACT RELEASE C23-003",
+     "pt": "COMUNICADO DE CONTRATO C23-003"
+    },
+    {
+     "t": "p",
+     "en": "NASA has awarded a sole source Blanket Purchase Agreement (BPA) to ICEYE, US, Inc., of Irvine, California, for the delivery of its high-resolution Synthetic Aperture Radar (SAR) (1 meter to 15 meters) commercial Earth observation data products, in support of NASA’s Commercial SmallSat Data Acquisition (CSDA) Program.",
+     "pt": "A NASA firmou, sem concorrência (fornecedor único), um Acordo de Compra Geral (BPA, na sigla em inglês) com a ICEYE, US, Inc., de Irvine, Califórnia, para o fornecimento de seus produtos comerciais de dados de observação da Terra por Radar de Abertura Sintética (SAR) de alta resolução (de 1 a 15 metros), em apoio ao Commercial SmallSat Data Acquisition (CSDA) Program, o programa da NASA de aquisição de dados comerciais de pequenos satélites."
+    },
+    {
+     "t": "p",
+     "en": "Under this agreement, the government will issue fixed-price BPA Calls for these products, at a not-to exceed value of $7 million per call. The period of performance is for five years from the effective date the agreement.",
+     "pt": "Pelo acordo, o governo emitirá pedidos de preço fixo (BPA Calls) para esses produtos, com valor máximo de US$ 7 milhões por pedido. O período de execução é de cinco anos a partir da data de entrada em vigor do acordo."
+    },
+    {
+     "t": "p",
+     "en": "The contractor is responsible for the delivery of a comprehensive catalogue of its high-resolution SAR commercial Earth observation data products including the data sets, associated metadata and ancillary information; data cadence; data latency; area coverage; and data usage policy. Specifically, NASA is procuring, for detailed evaluation and assessment, small constellation satellite data products that might augment NASA-collected data.",
+     "pt": "A contratada é responsável pela entrega de um catálogo abrangente de seus produtos comerciais de dados de observação da Terra por SAR de alta resolução, incluindo os conjuntos de dados, os metadados associados e as informações complementares; a cadência dos dados; a latência dos dados; a área de cobertura; e a política de uso dos dados. Especificamente, a NASA está adquirindo, para avaliação e análise detalhadas, produtos de dados de pequenas constelações de satélites que possam complementar os dados coletados pela própria NASA."
+    },
+    {
+     "t": "p",
+     "en": "To facilitate standard scientific collaborations, NASA requires compliance with a government-defined End User License Agreement (EULA) to enable broad levels of dissemination and shareability of the commercial data with the US government agencies and partners.",
+     "pt": "Para facilitar as colaborações científicas habituais, a NASA exige o cumprimento de um Contrato de Licença de Usuário Final (EULA, na sigla em inglês) definido pelo governo, que permita ampla divulgação e compartilhamento dos dados comerciais com as agências e os parceiros do governo dos Estados Unidos."
+    },
+    {
+     "t": "p",
+     "en": "The work will be performed at the contractor’s facilities in Irvine, California, and/or other locations as specified in individual calls issued.",
+     "pt": "O trabalho será realizado nas instalações da contratada em Irvine, Califórnia, e/ou em outros locais especificados em cada pedido emitido."
+    }
+   ]
+  },
+  {
+   "publisher": "NASA",
+   "source": "https://www.nasa.gov/news-release/nasa-selects-companies-for-commercial-smallsat-services-award/",
+   "title": {
+    "en": "NASA Selects Companies for Commercial SmallSat Services Award",
+    "pt": "NASA seleciona empresas para contrato de serviços comerciais de pequenos satélites"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "NASA has selected eight companies for a new award to help acquire Earth observation data and provide related services for the agency.",
+     "pt": "A NASA selecionou oito empresas para um novo contrato destinado a ajudar a agência a adquirir dados de observação da Terra e a prestar serviços relacionados."
+    },
+    {
+     "t": "p",
+     "en": "The Commercial SmallSat Data Acquisition Program On-Ramp1 Multiple Award contract is a firm-fixed-price indefinite-delivery/indefinite-quantity multiple-award contract with a maximum value of $476 million, cumulatively amongst all the selected contractors, and a performance period through Nov. 15, 2028.",
+     "pt": "O contrato múltiplo On-Ramp 1 do Commercial SmallSat Data Acquisition Program (programa da NASA de aquisição de dados comerciais de pequenos satélites) é um contrato de preço fixo, de entrega e quantidade indefinidas, com múltiplos contratados, de valor máximo de US$ 476 milhões somados entre todas as empresas selecionadas, e período de execução até 15 de novembro de 2028."
+    },
+    {
+     "t": "p",
+     "en": "The selectees are:",
+     "pt": "As empresas selecionadas são:"
+    },
+    {
+     "t": "li",
+     "en": "BlackSky Geospatial Solutions, Inc. in Herndon, Virginia",
+     "pt": "BlackSky Geospatial Solutions, Inc., de Herndon, Virgínia"
+    },
+    {
+     "t": "li",
+     "en": "ICEYE US Inc. in Irvine, California",
+     "pt": "ICEYE US Inc., de Irvine, Califórnia"
+    },
+    {
+     "t": "li",
+     "en": "MDA Geospatial Service Inc. in Richmond, British Columbia, Canada",
+     "pt": "MDA Geospatial Service Inc., de Richmond, Colúmbia Britânica, Canadá"
+    },
+    {
+     "t": "li",
+     "en": "Pixxel Space Technologies, Inc in El Segundo, California",
+     "pt": "Pixxel Space Technologies, Inc, de El Segundo, Califórnia"
+    },
+    {
+     "t": "li",
+     "en": "Planet Labs Federal, Inc. in Arlington, Virginia",
+     "pt": "Planet Labs Federal, Inc., de Arlington, Virgínia"
+    },
+    {
+     "t": "li",
+     "en": "Satellogic Federal, LLC in Davidson, North Carolina",
+     "pt": "Satellogic Federal, LLC, de Davidson, Carolina do Norte"
+    },
+    {
+     "t": "li",
+     "en": "Teledyne Brown Engineering, Inc. in Huntsville, Alabama",
+     "pt": "Teledyne Brown Engineering, Inc., de Huntsville, Alabama"
+    },
+    {
+     "t": "li",
+     "en": "The Tomorrow Companies Inc. in Boston",
+     "pt": "The Tomorrow Companies Inc., de Boston"
+    },
+    {
+     "t": "p",
+     "en": "Under the contract, the recipients will be responsible for acquiring observation data from commercial sources that support NASA’s Earth science research and application activities that help improve life on the planet. The goal of the awards is to give NASA a cost-effective way to augment or complement the Earth observations acquired by the agency and other U.S. government and international agencies for the benefit of all.",
+     "pt": "Pelo contrato, as empresas serão responsáveis por adquirir, de fontes comerciais, dados de observação que apoiem as atividades de pesquisa e aplicação em ciências da Terra da NASA, que ajudam a melhorar a vida no planeta. O objetivo dos contratos é oferecer à NASA uma forma economicamente vantajosa de ampliar ou complementar as observações da Terra obtidas pela agência e por outros órgãos do governo dos Estados Unidos e agências internacionais, em benefício de todos."
+    }
+   ]
+  }
+ ]
+}
