@@ -140,12 +140,13 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `alemanha`, `polonia`, `finlandia`, `suecia`, `paises-baixos`, `portugal`, `grecia`,
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
-- `/clientes-parceiros/` — clientes e parceiros da ICEYE em cartões, por grupo (âncoras
-  `#governos`, `#seguros`, `#organizacoes`, `#infraestrutura`; cada país tem a sua, ex.
-  `#alemanha`). Item próprio no menu, **Clientes**, logo depois de Setores. Governos usam o
-  brasão (`governos/<pais>.webp`); empresas e organizações usam o nome em tipografia
-  padronizada, sem logos externos. A página é **pré-renderizada**: depois de mudar o
-  `site.js`, o `menu.js` ou o conteúdo dela, rode `node docs/tools/prerender.js clientes-parceiros`.
+- `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
+  cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes**, logo depois de
+  Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
+  `localPartnerLogos` (`site.js`); quem não tem logo aparece com o nome escrito (hoje Rheinmetall
+  e IHI). Órgãos de governo sem logo próprio usam o brasão nacional. A página é
+  **pré-renderizada**: depois de mudar o `site.js`, o `menu.js` ou o conteúdo dela, rode
+  `node docs/tools/prerender.js clientes-parceiros`.
 - `/entrada/` — tela só com o logo (sem menu); definir se continua.
 
 ## Posicionamento
@@ -193,5 +194,5 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 1. Formulário de contato: a função já existe; falta cadastrar `RESEND_API_KEY` e `CONTACT_TO`
    no painel do Cloudflare Pages (até lá, o envio responde "não configurado").
 2. Sem página 404: endereços inexistentes mostram a home.
-3. Os logos do Brandfetch ainda aparecem na faixa de referências das páginas de setor
-   (`govPartnerSection`); a página `clientes-parceiros` já não usa.
+3. Faltam os logos oficiais da Rheinmetall e da IHI (hoje aparecem só com o nome). Nenhuma
+   página usa mais o Brandfetch.
