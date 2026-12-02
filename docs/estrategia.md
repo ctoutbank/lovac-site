@@ -32,6 +32,32 @@ Uma região monitorada gera valor para vários clientes ao mesmo tempo. Exemplo 
 
 Fonte citada na proposta: bloomberglinea.com.br (link a confirmar).
 
+## 2b. O trabalho da LOVAC não termina na imagem (para uso público, com ajustes)
+
+O patrimônio mais importante a construir nos próximos anos é uma **base brasileira de
+inteligência territorial**.
+
+**Fontes de informação:** ICEYE SAR · INPE · MapBiomas · ANA · INMET · IBGE · CAR e SIGEF ·
+dados privados · sensores terrestres.
+(Hoje o site já cita MapBiomas e o Censo 2022 do IBGE como integrados à plataforma; as demais
+fontes precisam ser confirmadas antes de aparecerem como integradas.)
+
+**LOVAC Intelligence Engine** — processamento e cruzamento de dados:
+- detecção de alterações territoriais
+- monitoramento de ativos
+- modelagem de riscos
+- registro de evidências históricas
+- análise de exposição econômica
+
+**Entregas:** alertas · indicadores de risco · mapas especializados · relatórios técnicos ·
+integrações API · histórico territorial.
+
+**Exemplo:** um banco envia as coordenadas de 100 mil propriedades financiadas. A LOVAC passa a
+acompanhá-las, cruzando com ocorrências ambientais e alterações territoriais. O banco não
+precisa comprar imagem, interpretar radar nem montar uma equipe de geoprocessamento: recebe a
+informação relevante para a operação. A LOVAC deixa de ser só fornecedora de dados e passa a
+participar dos processos operacionais do cliente. (Cenário ilustrativo, não um caso real.)
+
 ## 3. Oportunidade de longo prazo (interno)
 
 - Maior que vender os 13 segmentos isoladamente: criar uma **infraestrutura compartilhada de
@@ -56,6 +82,12 @@ como demonstração nacional da capacidade da LOVAC e porta de entrada para os d
 
 Não apenas vender tecnologia ICEYE no Brasil, mas usar a parceria para consolidar a LOVAC como
 uma das principais empresas brasileiras de inteligência territorial e gestão de riscos.
+
+## 6b. Estudos de caso no Brasil
+
+Por enquanto, nenhum estudo de caso feito no Brasil aparece no site. Eles virão depois, como
+matérias exclusivas. O estudo da Zona da Mata (MG, 2026) está escondido (`hidden: true` em
+`CASES`) e seu endereço redireciona para `/cases/`.
 
 ## 7. Onde cada parte entra no site
 

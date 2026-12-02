@@ -100,7 +100,7 @@ Os setores vêm do array `industryData` em `site.js`.
 | Página | URL-alvo | Situação hoje |
 |---|---|---|
 | Todos os estudos | `/cases/` | existe |
-| Brasil | `/cases/brasil/` | falta (filtro por região) |
+| Brasil | `/cases/brasil/` | adiada: estudos do Brasil virão como matérias exclusivas |
 | América do Norte | `/cases/america-do-norte/` | falta |
 | Europa | `/cases/europa/` | falta |
 | América Latina | `/cases/america-latina/` | falta |
@@ -161,6 +161,10 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 
 - **Prova vem de estudos de caso**, não de demonstração. Não oferecer "demonstração" nem
   "mostramos o seu território": acesso aos dados só depois da contratação.
+- **Nenhum estudo de caso feito no Brasil aparece no site por enquanto**; virão depois como
+  matérias exclusivas. Estudos escondidos ficam com `hidden: true` em `CASES` (ex.:
+  `brazil-minas-2026`, que redireciona para `/cases/`). A página Estudos de caso > Brasil
+  fica fora do menu até lá.
 - **Governos e defesa civil (`/setores/government/`):** página organizada pelos quatro
   segmentos (Defesa, Defesa Civil, Meio ambiente, Gestão pública), cada um com um estudo de
   caso; não citar o mercado brasileiro nessa página.

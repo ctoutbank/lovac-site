@@ -146,7 +146,8 @@
   function st(vpt, ven, lpt, len) { return { v: [vpt, ven], l: [lpt, len] }; }
   var CASES = [
     {
-      slug: "brazil-minas-2026", n: "01", src: "https://www.iceye.com/government/solutions/zona-da-mata-minas-gerais-brazil-flood-briefing",
+      slug: "brazil-minas-2026", n: "01", hidden: true, // estudos do Brasil ficam fora do site por enquanto (viram matérias exclusivas)
+      src: "https://www.iceye.com/government/solutions/zona-da-mata-minas-gerais-brazil-flood-briefing",
       eyebrow: ["MINAS GERAIS / BRASIL · FEV 2026", "MINAS GERAIS / BRAZIL · FEB 2026"],
       title: ["Inundações na Zona da Mata mineira","Flooding in Minas Gerais"],
       copy: ["Entre 22 e 24 de fevereiro de 2026, Juiz de Fora acumulou 229,9 mm de chuva, mais do que a média de fevereiro inteiro (170,3 mm). Enchentes, deslizamentos e desabamentos causaram 72 mortes em Juiz de Fora e Ubá, segundo a Polícia Civil de Minas Gerais. Este estudo de caso mostra o que a observação por radar pode e o que não pode responder em um evento assim.", "Between February 22 and 24, 2026, Juiz de Fora received 229.9 mm of rain, more than the average for the whole of February (170.3 mm). Floods, landslides and building collapses caused 72 deaths in Juiz de Fora and Ubá, according to the Minas Gerais Civil Police. This case shows what radar observation can and cannot answer in an event like this."],
@@ -594,6 +595,7 @@
       stats: [st("QUANG TRI / VIETNÃ", "QUANG TRI / VIETNAM", "regi\u00e3o", "region"), st("Tempestade Linfa", "Storm Linfa", "evento", "event"), st("OUT 2020", "OCT 2020", "per\u00edodo", "period")],
     },
   ];
+  CASES = CASES.filter(function (c) { return !c.hidden; });
 
   // Narrativa expandida por case (traduzida dos PDFs oficiais da ICEYE).
   function sec(hpt, hen, ppt, pen) { return { h: [hpt, hen], p: [ppt, pen] }; }
