@@ -14,9 +14,13 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg).
 - **Demais páginas:** renderizadas por `site.js` (função `route()`), a partir do caminho da URL.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
-  `/site.js`); sem ele, o Cloudflare devolve a home (não há página 404).
+  `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a home (não há página 404).
 - **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao`; troque a
   versão no `index.html` da página quando alterar o código dela.
+- **Menu:** `menu.js` é a fonte única do menu (home, `tecnologia/` e páginas do `site.js`). Cada
+  item tem `pronto` (true/false); o menu mostra só os prontos. Ao criar uma página do mapa:
+  1) crie `<caminho>/index.html` carregando `/menu.js` e depois `/site.js`; 2) adicione a rota
+  em `site.js`; 3) marque o item como `true` em `menu.js`.
 - **Idiomas:** PT e EN. Todo texto novo vai como par `p(["português","english"])`.
 - **Formulário de contato:** `contact-form.js` envia para `/api/contact`, atendido pela Pages
   Function `functions/api/contact.js` (Resend). Precisa das variáveis `RESEND_API_KEY` e
@@ -39,7 +43,7 @@ Legenda de situação: **existe** · **renomear** (existe com outro nome ou URL)
 | Desmatamento | `/solucoes/desmatamento/` | existe (antes `/eventos/desmatamento`, que redireciona) |
 | Queimadas e incêndios | `/solucoes/queimadas/` | existe (antes `/eventos/queimadas`, que redireciona) |
 | Furacões e tempestades | `/solucoes/furacoes/` | existe (antes `/eventos/furacoes`, que redireciona) |
-| Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | renomear: hoje é o setor `/setores/defesa/` |
+| Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | falta (o conteúdo de fronteiras está no setor `/setores/defesa/`) |
 | Monitoramento marítimo | `/solucoes/monitoramento-maritimo/` | falta |
 | Monitoramento de ativos | `/solucoes/monitoramento-ativos/` | falta |
 | Movimentação de terrenos | `/solucoes/movimentacao-terrenos/` | falta |
@@ -63,7 +67,7 @@ No menu, Setores mostra os dois grupos. A divisão vem do array `divisions` em `
 
 | Página | URL-alvo | Situação hoje |
 |---|---|---|
-| Bancos e instituições financeiras | `/setores/bancos/` | renomear: título hoje é "Bancos e crédito" |
+| Bancos e instituições financeiras | `/setores/bancos/` | existe |
 | Seguros e resseguros | `/setores/seguros/` | existe |
 | Energia elétrica | `/setores/energia/` | existe |
 | Agronegócio | `/setores/agro/` | existe |
@@ -76,7 +80,7 @@ No menu, Setores mostra os dois grupos. A divisão vem do array `divisions` em `
 | Fundos e investimentos ESG | `/setores/esg/` | existe |
 | Indústria | `/setores/industria/` | existe |
 | Governos e defesa civil | `/setores/government/` | existe (página redesenhada em dez/2026) |
-| Defesa e segurança nacional | `/setores/defesa/` | renomear: título hoje é "Defesa e fronteiras" |
+| Defesa e segurança nacional | `/setores/defesa/` | existe |
 
 Os setores vêm do array `industryData` em `site.js`.
 
@@ -134,8 +138,8 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
 - `/clientes-parceiros/` — diretório de organizações; cada país tem âncora (`#alemanha`...).
-  Candidato a ir para Empresa > Parceria ICEYE.
-- `/entrada/` — página de entrada; definir se continua.
+  Aparece no menu em Empresa até existir a página Parceria ICEYE.
+- `/entrada/` — tela só com o logo (sem menu); definir se continua.
 
 ## Decisões de conteúdo já tomadas
 
@@ -157,5 +161,3 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
    no painel do Cloudflare Pages (até lá, o envio responde "não configurado").
 2. Sem página 404: endereços inexistentes mostram a home.
 3. `clientes-parceiros` ainda usa logos do Brandfetch que não carregam.
-4. Menu atual (`nav` em `site.js`) não segue o mapa: "Soluções" aponta para `/setores/`,
-   e não há Recursos.
