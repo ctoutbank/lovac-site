@@ -23,12 +23,15 @@
     "#lovac-cf .cf-x{background:none;border:none;color:#8a96a6;font-size:22px;cursor:pointer;line-height:1;padding:0 4px}" +
     "#lovac-cf .cf-msg{margin-top:14px;font-size:13px;line-height:1.5;min-height:18px}" +
     "#lovac-cf .cf-msg.ok{color:#53c07a}#lovac-cf .cf-msg.err{color:#e5736b}" +
-    "#lovac-cf-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}";
+    "#lovac-cf-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}" +
+    "#lovac-cf .cf-brand{display:flex;align-items:center;gap:14px}" +
+    "#lovac-cf .cf-logo{width:52px;height:52px;flex:none;display:block}";
 
   var html =
     '<div id="lovac-cf" role="dialog" aria-modal="true" aria-label="Fale com o LOVAC">' +
-    '<div id="lovac-cf-top"><div>' +
-    '<div class="cf-k">Canal aberto</div><h3>Fale com o LOVAC</h3></div>' +
+    '<div id="lovac-cf-top"><div class="cf-brand">' +
+    '<img class="cf-logo" src="/icon.png" alt="" aria-hidden="true" width="52" height="52">' +
+    '<div><div class="cf-k">Canal aberto</div><h3>Fale com o LOVAC</h3></div></div>' +
     '<button type="button" class="cf-x" aria-label="Fechar">&times;</button></div>' +
     '<p class="cf-sub">Conte qual risco você precisa enxergar. Retornamos pelo seu e-mail.</p>' +
     '<form id="lovac-cf-form" novalidate>' +
