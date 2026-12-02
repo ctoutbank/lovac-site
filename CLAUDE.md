@@ -150,6 +150,8 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 - A visão estratégica completa (oportunidade de longo prazo, prioridades comerciais,
   ressalvas) está em `docs/estrategia.md`, **documento interno que nunca vai para páginas do
   site**. Onde cada parte do posicionamento entra no site ainda está em definição.
+- Os 13 segmentos comerciais (alvos de prospecção, contatos, receita e notas estratégicas) estão
+  em `docs/segmentos-comerciais.md`, também interno; o conteúdo público fica em `industryData`.
 
 ## Arquivos internos
 
