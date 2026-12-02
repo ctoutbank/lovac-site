@@ -20,6 +20,7 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   `site.js` carregar; o `site.js` carrega em seguida e liga os eventos. Hoje: `clientes-parceiros`.
 - **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao`; troque a
   versão no `index.html` da página quando alterar o código dela.
+- **Menu:** Empresa não tem submenu enquanto Parceria ICEYE e Programa de parceiros não existirem: o clique vai direto para `/empresa/` (Sobre a LOVAC).
 - **Menu:** `menu.js` é a fonte única do menu (home, `tecnologia/` e páginas do `site.js`). Cada
   item tem `pronto` (true/false); o menu mostra só os prontos. Ao criar uma página do mapa:
   1) crie `<caminho>/index.html` carregando `/menu.js` e depois `/site.js`; 2) adicione a rota
@@ -132,7 +133,7 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 | Sobre a LOVAC | `/empresa/` | existe |
 | Parceria ICEYE | `/empresa/parceria-iceye/` | falta |
 | Programa de parceiros | `/empresa/programa-de-parceiros/` | falta |
-| Contato | `/contato/` | falta (hoje é a âncora `/#contact`, e o formulário não envia) |
+| Contato | `/contato/` | falta. Fora do menu: o rodapé de todas as páginas tem "Fale com a LOVAC", que abre o formulário (na home, rola até ele) |
 
 ### Páginas de apoio (fora do menu, ligadas a partir das páginas do mapa)
 
@@ -141,8 +142,8 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
 - `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
-  cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes**, logo depois de
-  Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
+  cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes e parceiros** (link direto, sem
+  submenu), logo depois de Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
   `localPartnerLogos` (`site.js`); quem não tem logo aparece com o nome escrito (hoje Rheinmetall
   e IHI). Órgãos de governo sem logo próprio usam o brasão nacional. Os logos têm o mesmo peso visual
   porque cada um é dimensionado pela área do desenho (`LOGO_BOX` em `site.js`, medido com
