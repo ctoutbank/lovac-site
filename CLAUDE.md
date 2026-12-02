@@ -185,6 +185,11 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   Não usar Brandfetch (bloqueia uso direto e as imagens somem).
 - **Textos de projetos e parcerias:** escritos a partir dos comunicados oficiais em inglês da
   ICEYE ou das instituições, com link para a fonte. Números só os publicados.
+- **Fontes:** o link de cada organização (botão "Consultar" em `clientes-parceiros`, mapa
+  `OFFICIAL` em `site.js`) vai para a matéria no site da própria organização ou do parceiro
+  do projeto; sem matéria oficial conferida, fica o comunicado da ICEYE. Matérias extras de um
+  projeto entram como fontes na página do projeto (`src` em `GOV_PROJECTS`). Só entram links
+  abertos e conferidos.
 - Relação LOVAC ↔ ICEYE: assinatura "Tecnologia ICEYE. Inteligência LOVAC."; não afirmar
   exclusividade (a abrangência do contrato não foi verificada).
 - Segmentos com respaldo comercial nas soluções publicadas pela ICEYE: bancos, seguros,
