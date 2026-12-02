@@ -5,6 +5,7 @@
    e sem página própria não aparece. */
 (function () {
   var MENU = [
+    { l: ["Home", "Home"], href: "/", ready: true, groups: [] },
     { l: ["Soluções", "Solutions"], href: "/solucoes/", ready: true, groups: [{ items: [
       ["Enchentes e inundações", "Floods", "/solucoes/enchentes/", true],
       ["Desmatamento", "Deforestation", "/solucoes/desmatamento/", true],
