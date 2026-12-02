@@ -4,47 +4,70 @@
 (function () {
   "use strict";
 
+  // Idioma do site (mesma chave do site.js e da home).
+  var EN = false;
+  try { EN = localStorage.getItem("lovac.site.lang") === "en"; } catch (e) {}
+  function T(pt, en) { return EN ? en : pt; }
+
   var css =
-    "#lovac-cf-ov{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,8,14,.72);backdrop-filter:blur(4px)}" +
+    "#lovac-cf-ov{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(4,6,12,.74);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}" +
     "#lovac-cf-ov.on{display:flex}" +
-    "#lovac-cf{width:100%;max-width:460px;background:#0c1118;border:1px solid rgba(150,170,200,.18);border-radius:12px;padding:30px 28px 26px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,Arial,sans-serif}" +
-    "#lovac-cf .cf-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#8a96a6}" +
-    "#lovac-cf h3{margin:8px 0 4px;font-size:24px;font-weight:600;color:#fff}" +
-    "#lovac-cf p.cf-sub{margin:0 0 20px;font-size:13px;line-height:1.5;color:#8a96a6}" +
-    "#lovac-cf label{display:block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#6f7c8d;margin:14px 0 6px}" +
-    "#lovac-cf input,#lovac-cf textarea{width:100%;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(150,170,200,.18);border-radius:6px;padding:12px 13px;color:#eef2f7;font-size:14px;font-family:inherit;outline:none;transition:border-color .15s}" +
-    "#lovac-cf input:focus,#lovac-cf textarea:focus{border-color:#d79a4e}" +
-    "#lovac-cf textarea{min-height:92px;resize:vertical}" +
+    "#lovac-cf{position:relative;width:100%;max-width:560px;max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow:auto;box-sizing:border-box;background:#0b1019;border:1px solid rgba(160,190,255,.16);border-radius:20px;padding:36px 36px 30px;box-shadow:0 40px 100px rgba(0,0,0,.55);font-family:Manrope,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#e8eefc;text-align:left}" +
+    "#lovac-cf *{box-sizing:border-box}" +
+    "#lovac-cf .cf-k{display:block;margin:0 0 12px;font:500 11px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#7fa6ff}" +
+    "#lovac-cf h3{margin:0;font-size:30px;line-height:1.15;font-weight:500;letter-spacing:-.02em;color:#fff}" +
+    "#lovac-cf p.cf-sub{margin:12px 0 28px;font-size:16px;line-height:1.55;color:#a9b5cc;max-width:440px}" +
+    "#lovac-cf .cf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}" +
+    "#lovac-cf .cf-f{display:flex;flex-direction:column;gap:8px;min-width:0}#lovac-cf .cf-full{grid-column:1/-1}" +
+    "#lovac-cf label{font-size:13px;font-weight:600;line-height:1.2;color:#cfd8ea}" +
+    "#lovac-cf label i{font-style:normal;font-weight:400;color:#7d8aa3}" +
+    "#lovac-cf input,#lovac-cf textarea{width:100%;height:48px;margin:0;background:#121a28;border:1px solid rgba(160,190,255,.2);border-radius:10px;padding:0 14px;color:#fff;font-family:inherit;font-size:15px;font-weight:400;line-height:1.4;outline:none;transition:border-color .15s,box-shadow .15s}" +
+    "#lovac-cf textarea{height:auto;min-height:120px;padding:12px 14px;resize:vertical}" +
+    "#lovac-cf input::placeholder,#lovac-cf textarea::placeholder{color:#6f7d96;opacity:1}" +
+    "#lovac-cf input:focus,#lovac-cf textarea:focus{border-color:#7fa6ff;box-shadow:0 0 0 3px rgba(127,166,255,.18)}" +
     "#lovac-cf .cf-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}" +
-    "#lovac-cf .cf-row{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:22px}" +
-    "#lovac-cf .cf-send{flex:1;padding:14px;background:#d79a4e;color:#0a1017;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;border:none;border-radius:6px;cursor:pointer;transition:filter .15s}" +
-    "#lovac-cf .cf-send:hover{filter:brightness(1.08)}" +
-    "#lovac-cf .cf-send:disabled{opacity:.6;cursor:default}" +
-    "#lovac-cf .cf-x{background:none;border:none;color:#8a96a6;font-size:22px;cursor:pointer;line-height:1;padding:0 4px}" +
-    "#lovac-cf .cf-msg{margin-top:14px;font-size:13px;line-height:1.5;min-height:18px}" +
-    "#lovac-cf .cf-msg.ok{color:#53c07a}#lovac-cf .cf-msg.err{color:#e5736b}" +
-    "#lovac-cf-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}";
+    "#lovac-cf .cf-row{margin-top:24px}" +
+    "#lovac-cf .cf-send{display:flex;align-items:center;justify-content:center;width:100%;height:52px;padding:0 24px;border:0;border-radius:999px;background:#f2f5fb;color:#04050b;font-family:inherit;font-size:16px;font-weight:700;line-height:1;letter-spacing:0;text-transform:none;cursor:pointer;transition:background .15s,transform .15s}" +
+    "#lovac-cf .cf-send:hover{background:#fff}#lovac-cf .cf-send:active{transform:translateY(1px)}#lovac-cf .cf-send:disabled{opacity:.6;cursor:default}" +
+    "#lovac-cf .cf-send::before,#lovac-cf .cf-send::after{content:none!important}" +
+    "#lovac-cf .cf-send:focus-visible,#lovac-cf .cf-x:focus-visible{outline:2px solid #7fa6ff;outline-offset:3px}" +
+    "#lovac-cf .cf-x{position:absolute;top:18px;right:18px;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid rgba(160,190,255,.18);border-radius:999px;background:transparent;color:#cfd8ea;font-size:22px;line-height:1;cursor:pointer;padding:0}" +
+    "#lovac-cf .cf-x:hover{background:rgba(127,166,255,.12);color:#fff}" +
+    "#lovac-cf .cf-msg{margin-top:14px;font-size:14px;line-height:1.5}#lovac-cf .cf-msg:empty{display:none}" +
+    "#lovac-cf .cf-msg.ok{color:#5fd08a}#lovac-cf .cf-msg.err{color:#ff8a80}" +
+    "#lovac-cf .cf-note{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:#7d8aa3;text-align:center}" +
+    "@media(max-width:560px){#lovac-cf{padding:28px 20px 22px;border-radius:16px}#lovac-cf h3{font-size:25px}#lovac-cf p.cf-sub{font-size:15px;margin-bottom:22px}#lovac-cf .cf-fields{grid-template-columns:1fr;gap:16px}#lovac-cf .cf-x{top:12px;right:12px}}" +
+    /* Versão embutida na seção de contato da home */
+    "#lovac-cf-ov.cf-inline{position:relative;inset:auto;z-index:auto;display:block;padding:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;margin:0 auto;max-width:640px}" +
+    "#lovac-cf-ov.cf-inline #lovac-cf{max-width:none;max-height:none;overflow:visible;background:none;border:0;box-shadow:none;padding:0}" +
+    "#lovac-cf-ov.cf-inline .cf-head,#lovac-cf-ov.cf-inline .cf-x{display:none}" +
+    "#lovac-cf-ov.cf-inline input,#lovac-cf-ov.cf-inline textarea{background:rgba(8,12,24,.75);border-color:rgba(160,190,255,.3)}" +
+    "#lovac-cf-ov.cf-inline .cf-send{max-width:280px;margin:0 auto}";
 
   var html =
-    '<div id="lovac-cf" role="dialog" aria-modal="true" aria-label="Fale com o LOVAC">' +
-    '<div id="lovac-cf-top"><div>' +
-    '<div class="cf-k">Canal aberto</div><h3>Fale com o LOVAC</h3></div>' +
-    '<button type="button" class="cf-x" aria-label="Fechar">&times;</button></div>' +
-    '<p class="cf-sub">Conte qual risco você precisa enxergar. Retornamos pelo seu e-mail.</p>' +
+    '<div id="lovac-cf" role="dialog" aria-modal="true" aria-labelledby="lovac-cf-title">' +
+    '<button type="button" class="cf-x" aria-label="' + T("Fechar", "Close") + '">&times;</button>' +
+    '<div class="cf-head"><span class="cf-k">' + T("Canal aberto", "Open channel") + '</span>' +
+    '<h3 id="lovac-cf-title">' + T("Fale com a LOVAC", "Contact LOVAC") + '</h3>' +
+    '<p class="cf-sub">' + T("Conte qual risco ou território você precisa acompanhar. Nossa equipe responde pelo seu e-mail.", "Tell us which risk or territory you need to monitor. Our team will reply by email.") + '</p></div>' +
     '<form id="lovac-cf-form" novalidate>' +
     '<input class="cf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-    '<div class="cf-fields"><div><input name="nome" type="text" required autocomplete="name" aria-label="Nome" placeholder="Nome completo"></div>' +
-    '<div><input name="email" type="email" required autocomplete="email" aria-label="E-mail" placeholder="E-mail profissional"></div>' +
-    '<div><input name="telefone" type="tel" autocomplete="tel" aria-label="Telefone" placeholder="Telefone com DDD"></div><div><input name="empresa" type="text" autocomplete="organization" aria-label="Empresa (opcional)" placeholder="Nome da empresa (opcional)"></div></div>' +
-    '<textarea name="mensagem" required aria-label="Mensagem" placeholder="Conte-nos sobre seu projeto ou necessidade de monitoramento."></textarea>' +
+    '<div class="cf-fields">' +
+    '<div class="cf-f"><label for="cf-nome">' + T("Nome", "Name") + '</label><input id="cf-nome" name="nome" type="text" required autocomplete="name" placeholder="' + T("Nome completo", "Full name") + '"></div>' +
+    '<div class="cf-f"><label for="cf-email">' + T("E-mail profissional", "Work email") + '</label><input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="nome@empresa.com"></div>' +
+    '<div class="cf-f"><label for="cf-tel">' + T("Telefone", "Phone") + ' <i>(' + T("opcional", "optional") + ')</i></label><input id="cf-tel" name="telefone" type="tel" autocomplete="tel" placeholder="' + T("Com DDD", "With area code") + '"></div>' +
+    '<div class="cf-f"><label for="cf-empresa">' + T("Empresa", "Company") + ' <i>(' + T("opcional", "optional") + ')</i></label><input id="cf-empresa" name="empresa" type="text" autocomplete="organization" placeholder="' + T("Nome da empresa", "Company name") + '"></div>' +
+    '<div class="cf-f cf-full"><label for="cf-msg">' + T("Mensagem", "Message") + '</label><textarea id="cf-msg" name="mensagem" required placeholder="' + T("Conte sobre seu projeto ou necessidade de monitoramento.", "Tell us about your project or monitoring needs.") + '"></textarea></div>' +
+    '</div>' +
     '<div class="cf-msg" aria-live="polite"></div>' +
-    '<div class="cf-row"><button type="submit" class="cf-send">Enviar</button></div>' +
+    '<div class="cf-row"><button type="submit" class="cf-send">' + T("Enviar", "Send") + '</button></div>' +
+    '<p class="cf-note">' + T("Usamos seus dados apenas para responder a este contato.", "We use your details only to reply to this message.") + '</p>' +
     "</form></div>";
 
   function init() {
     if (document.getElementById("lovac-cf-ov")) return;
     var style = document.createElement("style");
-    style.textContent = css + "#lovac-cf-ov.cf-inline textarea{margin-top:12px}#lovac-cf input::placeholder,#lovac-cf textarea::placeholder{color:#a0adc1;opacity:1}#lovac-cf-ov.cf-inline .cf-row{margin-top:12px}#lovac-cf-ov.cf-inline .cf-msg:empty{display:none}" + "#lovac-cf .cf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}@media(max-width:480px){#lovac-cf .cf-fields{grid-template-columns:1fr}}" + "#lovac-cf-ov.cf-inline{position:relative;inset:auto;z-index:auto;display:block;padding:0;background:none;backdrop-filter:none;margin:0 auto;max-width:640px;text-align:left}#lovac-cf-ov.cf-inline #lovac-cf{max-width:none;width:100%;box-sizing:border-box;background:none;border:0;box-shadow:none;padding:0;font-family:inherit}#lovac-cf-ov.cf-inline #lovac-cf-top,#lovac-cf-ov.cf-inline .cf-sub{display:none}#lovac-cf-ov.cf-inline label{color:#b9c4dc;font-size:11px}#lovac-cf-ov.cf-inline input,#lovac-cf-ov.cf-inline textarea{background:rgba(8,12,24,.75);border-color:rgba(160,190,255,.3)}#lovac-cf-ov.cf-inline .cf-send{flex:0 1 auto;padding:14px 32px;background:#f2f5fb;color:#04050b;border-radius:999px}#lovac-cf-ov.cf-inline .cf-row{justify-content:center}";
+    style.textContent = css;
     document.head.appendChild(style);
 
     var ov = document.createElement("div");
@@ -125,11 +148,11 @@
       };
       if (!data.nome || !data.email || !data.mensagem) {
         msg.className = "cf-msg err";
-        msg.textContent = "Preencha nome, e-mail e mensagem.";
+        msg.textContent = T("Preencha nome, e-mail e mensagem.", "Please fill in name, email and message.");
         return;
       }
       sendBtn.disabled = true;
-      sendBtn.textContent = "Enviando…";
+      sendBtn.textContent = T("Enviando…", "Sending…");
       fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -141,18 +164,18 @@
           });
         })
         .then(function (res) {
-          if (!res.ok) throw new Error(res.j.error || "Falha ao enviar.");
+          if (!res.ok) throw new Error(res.j.error || T("Falha ao enviar.", "Could not send."));
           msg.className = "cf-msg ok";
-          msg.textContent = "Mensagem enviada. Retornaremos em breve.";
+          msg.textContent = T("Mensagem enviada. Retornaremos em breve.", "Message sent. We will get back to you soon.");
           form.reset();
         })
         .catch(function (err) {
           msg.className = "cf-msg err";
-          msg.textContent = err.message || "Falha ao enviar. Tente novamente.";
+          msg.textContent = err.message || T("Falha ao enviar. Tente novamente.", "Could not send. Please try again.");
         })
         .finally(function () {
           sendBtn.disabled = false;
-          sendBtn.textContent = "Enviar";
+          sendBtn.textContent = T("Enviar", "Send");
         });
     });
   }
