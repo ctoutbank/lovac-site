@@ -20,6 +20,7 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   `site.js` carregar; o `site.js` carrega em seguida e liga os eventos. Hoje: `clientes-parceiros`.
 - **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao`; troque a
   versão no `index.html` da página quando alterar o código dela.
+- **Menu:** o primeiro item é Home (`/`), sem submenu.
 - **Menu:** Empresa não tem submenu enquanto Parceria ICEYE e Programa de parceiros não existirem: o clique vai direto para `/empresa/` (Sobre a LOVAC).
 - **Menu:** `menu.js` é a fonte única do menu (home, `tecnologia/` e páginas do `site.js`). Cada
   item tem `pronto` (true/false); o menu mostra só os prontos. Ao criar uma página do mapa:
