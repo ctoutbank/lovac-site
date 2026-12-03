@@ -151,6 +151,17 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `alemanha`, `polonia`, `finlandia`, `suecia`, `paises-baixos`, `portugal`, `grecia`,
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
+- `/setores/<segmento>/<slug>/` — páginas de aplicação com o conteúdo completo da página
+  correspondente da ICEYE, na mesma ordem, em EN e PT (dados em `DEF_USE` no `site.js`; mídias
+  copiadas em `midia/<segmento>/<slug>/`). Modelos: `useCasePage` (casos de uso ISR),
+  `useAppPage` (aplicações: óleo, gelo), `useExPage` (exercícios) e `useBlkPage` (por blocos, para
+  as demais). Defesa: `padrao-de-vida`, `fronteiras`, `seguranca-maritima`, `portos`,
+  `ordem-de-batalha`, `alvos-e-danos`, `derramamento-de-oleo`, `gelo-marinho`,
+  `exercicios-militares`. Defesa civil: `resposta-a-desastres`, `enchentes`,
+  `impacto-de-enchentes`, `incendios`, `furacoes`, `monitoramento-persistente`. Meio ambiente:
+  `desmatamento`, `copernicus`, `dados-abertos`. Os cards de aplicações dos setores
+  (`SECTOR_APPS`) levam à âncora exata dessas páginas. Artigos do blog da ICEYE ainda apontam
+  para a ICEYE (virão depois). "Request a demo" vira "Fale com nossa equipe".
 - `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
   cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes e parceiros** (link direto, sem
   submenu), logo depois de Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
