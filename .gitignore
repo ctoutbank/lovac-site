@@ -1,3 +1,8 @@
 .vercel
 .claude/settings.local.json
 .claude/hooks/
+
+# arquivos de trabalho das paginas de aplicacao (originais antes da compressao)
+midia/**/*orig*
+midia/**/*.tmp.*
+midia/**/v[0-9].mp4
