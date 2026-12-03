@@ -225,6 +225,9 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   logo abaixo do topo (cards ou lista de aplicações); textos de contexto, números e demais seções
   vêm depois. Ex.: Bancos ("Como os principais bancos usam..."), Defesa ("Tudo o que o radar por
   satélite faz pela defesa").
+- **Países logo abaixo do topo (regra fixa):** em toda página que mostra países (brasões ou
+  cards de nações), essa faixa vem imediatamente abaixo da imagem ou vídeo do topo, antes de
+  qualquer outra seção.
 - **Quem já usa (regra fixa):** toda página de solução ou setor traz os governos, parceiros e
   clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
   (Empresas e instituições), como em Seguros. Só entra quem tem relação publicada com o tema
