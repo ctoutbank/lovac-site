@@ -23,7 +23,7 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg).
 - **Demais páginas:** renderizadas por `site.js` (função `route()`), a partir do caminho da URL.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
-  `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a home (não há página 404).
+  `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a página 404 (`404.html`).
 - **Páginas pré-renderizadas:** `docs/tools/prerender.js <pagina>` grava no `index.html` o HTML
   já montado (inglês, o padrão, e português num `<template>`), para a página aparecer antes do
   `site.js` carregar; o `site.js` carrega em seguida e liga os eventos. Hoje: `clientes-parceiros`.
@@ -57,13 +57,15 @@ Legenda de situação: **existe** · **renomear** (existe com outro nome ou URL)
 | Desmatamento | `/solucoes/desmatamento/` | existe (antes `/eventos/desmatamento`, que redireciona) |
 | Queimadas e incêndios | `/solucoes/queimadas/` | existe (antes `/eventos/queimadas`, que redireciona) |
 | Furacões e tempestades | `/solucoes/furacoes/` | existe (antes `/eventos/furacoes`, que redireciona) |
-| Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | falta (o conteúdo de fronteiras está no setor `/setores/defesa/`) |
-| Monitoramento marítimo | `/solucoes/monitoramento-maritimo/` | falta |
-| Monitoramento de ativos | `/solucoes/monitoramento-ativos/` | falta |
-| Movimentação de terrenos | `/solucoes/movimentacao-terrenos/` | falta |
-| Riscos climáticos e ambientais | `/solucoes/riscos-climaticos/` | falta (parte do conteúdo está em `/setores/meio-ambiente/`) |
+| Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | existe (página-índice) |
+| Monitoramento marítimo | `/solucoes/monitoramento-maritimo/` | existe (página-índice) |
+| Monitoramento de ativos | `/solucoes/monitoramento-ativos/` | existe (página-índice) |
+| Movimentação de terrenos | `/solucoes/movimentacao-terrenos/` | existe (página-índice; só capacidades, sem prometer resultados) |
+| Riscos climáticos e ambientais | `/solucoes/riscos-climaticos/` | existe (página-índice) |
 
-As quatro páginas usam o objeto `EVENTS` e a função `eventPage` de `site.js`. Os endereços
+As quatro primeiras usam o objeto `EVENTS` e a função `eventPage` de `site.js`. As cinco páginas-índice
+(defesa-fronteiras a riscos-climaticos) usam `SOL_HUBS` e `solutionHub`: abrem com as soluções em faixas
+(mesmo formato de `SECTOR_APPS`, chaves `sol-<slug>`), cada uma levando à página de aplicação interna. Os endereços
 antigos `/eventos/<slug>` redirecionam (301) via `_redirects`.
 
 ### Setores — `/setores/` (14 páginas; índice existe)
@@ -98,16 +100,19 @@ No menu, Setores mostra os dois grupos. A divisão vem do array `divisions` em `
 
 Os setores vêm do array `industryData` em `site.js`.
 
-### Tecnologia — `/tecnologia/` (6 páginas; hoje é uma página única)
+### Tecnologia — `/tecnologia/` (6 páginas)
+
+As subpáginas ficam no `DEF_USE` com `parent: "tecnologia"` e `slug` (chaves `tec-<slug>`), mídias em
+`midia/tecnologia/<slug>/`; a rota `/tecnologia/<slug>` usa `useCasePage`. `/tecnologia/` continua a página própria (support.js).
 
 | Página | URL-alvo | Situação hoje |
 |---|---|---|
-| Tecnologia SAR | `/tecnologia/sar/` | falta (conteúdo parcial em `/tecnologia/`) |
-| Constelação ICEYE | `/tecnologia/constelacao-iceye/` | falta |
-| Plataforma LOVAC | `/tecnologia/plataforma/` | falta |
-| Imagens e dados satelitais | `/tecnologia/imagens-dados/` | falta |
-| Inteligência geoespacial | `/tecnologia/inteligencia-geoespacial/` | falta |
-| Integrações e APIs | `/tecnologia/integracoes-apis/` | falta |
+| Tecnologia SAR | `/tecnologia/sar/` | existe (espelho de iceye.com/technology) |
+| Constelação ICEYE | `/tecnologia/constelacao-iceye/` | existe (espelho de iceye.com/satellites/design) |
+| Plataforma LOVAC | `/tecnologia/plataforma/` | falta (precisa de informações da própria LOVAC) |
+| Imagens e dados satelitais | `/tecnologia/imagens-dados/` | existe (espelho de iceye.com/satellite-data) |
+| Inteligência geoespacial | `/tecnologia/inteligencia-geoespacial/` | existe (série The Value of SAR) |
+| Integrações e APIs | `/tecnologia/integracoes-apis/` | existe (API, Tasking e SaVoir da ICEYE) |
 
 ### Estudos de caso — `/cases/` (7 páginas; 56 estudos existem em `/cases/<slug>/`)
 
@@ -153,7 +158,7 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 | Sobre a LOVAC | `/empresa/` | existe |
 | Parceria ICEYE | `/empresa/parceria-iceye/` | falta |
 | Programa de parceiros | `/empresa/programa-de-parceiros/` | falta |
-| Contato | `/contato/` | falta. Fora do menu: o rodapé de todas as páginas tem "Fale com a LOVAC", que abre o formulário (na home, rola até ele) |
+| Contato | `/contato/` | existe (`contactPage`, formulário embutido). Fora do menu: o rodapé de todas as páginas tem "Fale com a LOVAC", que abre o formulário (na home, rola até ele) |
 
 ### Páginas de apoio (fora do menu, ligadas a partir das páginas do mapa)
 
@@ -247,6 +252,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 
 1. Formulário de contato: a função já existe; falta cadastrar `RESEND_API_KEY` e `CONTACT_TO`
    no painel do Cloudflare Pages (até lá, o envio responde "não configurado").
-2. Sem página 404: endereços inexistentes mostram a home.
+2. Página 404: `404.html` (define `window.LV404` e o `site.js` mostra `notFoundPage`). O Cloudflare a serve
+   para endereços sem arquivo; por isso toda URL nova precisa do seu `index.html`.
 3. Faltam os logos oficiais da Rheinmetall e da IHI (hoje aparecem só com o nome). Nenhuma
    página usa mais o Brandfetch.

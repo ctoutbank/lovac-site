@@ -42,7 +42,7 @@
       ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", true],
       ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", true],
       ["Plataforma LOVAC", "LOVAC platform", "/tecnologia/plataforma/", false],
-      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/imagens-dados/", false],
+      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/imagens-dados/", true],
       ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/inteligencia-geoespacial/", true],
       ["Integrações e APIs", "Integrations and APIs", "/tecnologia/integracoes-apis/", true]
     ] }] },
