@@ -25,9 +25,9 @@
         ["Agronegócio", "Agribusiness", "/setores/agro/", false],
         ["Mineração", "Mining", "/setores/mineracao/", false],
         ["Petróleo e gás", "Oil and gas", "/setores/petroleo-gas/", true],
-        ["Rodovias e ferrovias", "Roads and railways", "/setores/rodovias-ferrovias/", true],
+        ["Rodovias e ferrovias", "Roads and railways", "/setores/rodovias-ferrovias/", false],
         ["Portos e logística", "Ports and logistics", "/setores/portos-logistica/", true],
-        ["Saneamento", "Water and sanitation", "/setores/saneamento/", true],
+        ["Saneamento", "Water and sanitation", "/setores/saneamento/", false],
         ["Mercado imobiliário", "Real estate", "/setores/imobiliario/", true],
         ["Fundos e investimentos ESG", "ESG funds and investment", "/setores/esg/", false],
         ["Indústria", "Industry", "/setores/industria/", false]

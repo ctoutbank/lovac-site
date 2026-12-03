@@ -100,7 +100,7 @@ No menu, Setores mostra os dois grupos. A divisão vem do array `divisions` em `
 
 Os setores vêm do array `industryData` em `site.js`.
 
-**Setores ocultos (dez/2026):** Agronegócio, Mineração, Indústria e Fundos ESG saíram do menu, do índice
+**Setores ocultos (dez/2026):** Agronegócio, Mineração, Indústria, Fundos ESG, Rodovias e ferrovias e Saneamento saíram do menu, do índice
 Corporate, do índice de Setores e dos links das Soluções, porque a ICEYE não tem conteúdo próprio para eles.
 As páginas continuam no ar pelo endereço direto. A lista fica em `HIDDEN_SECTORS` (`site.js`) e os itens
 estão com `false` no `menu.js`. Regra: página de setor só com conteúdo da ICEYE que trate do setor.
