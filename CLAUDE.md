@@ -230,6 +230,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   (Empresas e instituições), como em Seguros. Só entra quem tem relação publicada com o tema
   (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Logo que não fica legível em branco
   (ex.: NASA, ESA) fica de fora até haver versão monocromática.
+- **Depoimentos com marca (regra fixa):** todo depoimento ou citação de empresa, governo, seguradora ou instituição leva a logomarca de quem fala (governo = brasão nacional). Corporate: 5º item do array em `quotes` (`{src,h}` ou o nome em texto, se não houver logo); páginas `DEF_USE`: campo `logo` no bloco `quote`, ou automático por `qLogo` (pessoas da ICEYE → logo ICEYE; `QLOGO_COA` → brasão). Sem logo disponível, o nome aparece escrito (hoje: Juniper Re).
 - **Textos com conteúdo estratégico:** páginas comerciais trazem dados publicados (com link da
   fonte), quem decide e o que precisa saber, como a entrega funciona e provas. Não repetir o que
   outra página já diz, salvo com outra abordagem. Ícones sempre do mesmo conjunto (traço 1,5,
