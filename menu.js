@@ -11,11 +11,11 @@
       ["Desmatamento", "Deforestation", "/solucoes/desmatamento/", true],
       ["Queimadas e incêndios", "Wildfires", "/solucoes/queimadas/", true],
       ["Furacões e tempestades", "Hurricanes and storms", "/solucoes/furacoes/", true],
-      ["Defesa e fronteiras", "Defence and borders", "/solucoes/defesa-fronteiras/", false],
-      ["Monitoramento marítimo", "Maritime monitoring", "/solucoes/monitoramento-maritimo/", false],
-      ["Monitoramento de ativos", "Asset monitoring", "/solucoes/monitoramento-ativos/", false],
-      ["Movimentação de terrenos", "Ground movement", "/solucoes/movimentacao-terrenos/", false],
-      ["Riscos climáticos e ambientais", "Climate and environmental risk", "/solucoes/riscos-climaticos/", false]
+      ["Defesa e fronteiras", "Defence and borders", "/solucoes/defesa-fronteiras/", true],
+      ["Monitoramento marítimo", "Maritime monitoring", "/solucoes/monitoramento-maritimo/", true],
+      ["Monitoramento de ativos", "Asset monitoring", "/solucoes/monitoramento-ativos/", true],
+      ["Movimentação de terrenos", "Ground movement", "/solucoes/movimentacao-terrenos/", true],
+      ["Riscos climáticos e ambientais", "Climate and environmental risk", "/solucoes/riscos-climaticos/", true]
     ] }] },
     { l: ["Setores", "Industries"], href: "/setores/", ready: true, groups: [
       { l: ["Corporate", "Corporate"], href: "/setores/corporate/", items: [
@@ -39,22 +39,22 @@
     ] },
     { l: ["Clientes e parceiros", "Clients and partners"], href: "/clientes-parceiros/", ready: true, groups: [] },
     { l: ["Tecnologia", "Technology"], href: "/tecnologia/", ready: true, groups: [{ items: [
-      ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", false],
-      ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", false],
+      ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", true],
+      ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", true],
       ["Plataforma LOVAC", "LOVAC platform", "/tecnologia/plataforma/", false],
-      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/imagens-dados/", false],
-      ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/inteligencia-geoespacial/", false],
-      ["Integrações e APIs", "Integrations and APIs", "/tecnologia/integracoes-apis/", false]
+      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/imagens-dados/", true],
+      ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/inteligencia-geoespacial/", true],
+      ["Integrações e APIs", "Integrations and APIs", "/tecnologia/integracoes-apis/", true]
     ] }] },
     { l: ["Estudos de caso", "Case studies"], href: "/cases/", ready: true, groups: [{ items: [
       ["Todos os estudos", "All case studies", "/cases/", true],
       ["Artigos", "Articles", "/recursos/artigos/", false],
       ["Brasil", "Brazil", "/cases/brasil/", false],
-      ["América do Norte", "North America", "/cases/america-do-norte/", false],
-      ["América Latina", "Latin America", "/cases/america-latina/", false],
-      ["Europa", "Europe", "/cases/europa/", false],
-      ["Ásia", "Asia", "/cases/asia/", false],
-      ["Oceania", "Oceania", "/cases/oceania/", false]
+      ["América do Norte", "North America", "/cases/america-do-norte/", true],
+      ["América Latina", "Latin America", "/cases/america-latina/", true],
+      ["Europa", "Europe", "/cases/europa/", true],
+      ["Ásia", "Asia", "/cases/asia/", true],
+      ["Oceania", "Oceania", "/cases/oceania/", true]
     ] }] },
     { l: ["Recursos", "Resources"], href: "/recursos/", ready: false, groups: [{ items: [
       ["Artigos", "Articles", "/recursos/artigos/", false],
