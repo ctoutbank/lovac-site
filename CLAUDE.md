@@ -157,9 +157,14 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `useAppPage` (aplicações: óleo, gelo), `useExPage` (exercícios) e `useBlkPage` (por blocos, para
   as demais). Defesa: `padrao-de-vida`, `fronteiras`, `seguranca-maritima`, `portos`,
   `ordem-de-batalha`, `alvos-e-danos`, `derramamento-de-oleo`, `gelo-marinho`,
-  `exercicios-militares`. Defesa civil: `resposta-a-desastres`, `enchentes`,
-  `impacto-de-enchentes`, `incendios`, `furacoes`, `monitoramento-persistente`. Meio ambiente:
-  `desmatamento`, `copernicus`, `dados-abertos`. Os cards de aplicações dos setores
+  `exercicios-militares`, `missoes-soberanas`, `sistema-isr`, `isr-cell`, `modos-de-imagem`,
+  `copernicus-seguranca`. Defesa civil: `resposta-a-desastres`, `enchentes`,
+  `impacto-de-enchentes`, `incendios`, `furacoes`, `monitoramento-persistente`,
+  `monitoramento-persistente-tecnologia`, `monitoramento-persistente-visao`. Meio ambiente:
+  `desmatamento`, `copernicus`, `dados-abertos`, `esa-tpm`. Seguros: `enchentes`, `incendios`
+  (chaves internas `seguros-enchentes` e `seguros-incendios`; a rota acha a página por segmento +
+  nome, campo `slug`). Vídeos originais e arquivos de trabalho ficam fora do Git (`.gitignore`);
+  nenhum arquivo de mídia pode passar de 25 MB (limite do Cloudflare). Os cards de aplicações dos setores
   (`SECTOR_APPS`) levam à âncora exata dessas páginas. Artigos do blog da ICEYE ainda apontam
   para a ICEYE (virão depois). "Request a demo" vira "Fale com nossa equipe".
 - `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
