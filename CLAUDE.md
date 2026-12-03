@@ -16,12 +16,14 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   Cada sessão trabalha no **próprio branch** (servidor de prévia próprio), para uma não
   atrasar a outra; não faça push no branch de outra sessão. Se o push for recusado porque o
   branch remoto avançou, junte (`git merge`), confira e envie de novo. Depois do push, confira
-  a prévia e envie o link. O `main` (lovac.space) só recebe mudanças quando o responsável
-  disser "pode publicar".
+  a prévia e envie o link. **Publicação no `main` é padrão** (autorizada pelo responsável em
+  dez/2026: "sempre pode publicar"): depois do push e do build da prévia sem erro, junte o branch
+  da sessão no `main` (`git fetch origin main`, merge, push `origin HEAD:main`), o que publica em
+  lovac.space. Se o `main` tiver avançado, junte-o primeiro no branch da sessão e confira.
 - **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg).
 - **Demais páginas:** renderizadas por `site.js` (função `route()`), a partir do caminho da URL.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
-  `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a home (não há página 404).
+  `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a página 404 (`404.html`).
 - **Páginas pré-renderizadas:** `docs/tools/prerender.js <pagina>` grava no `index.html` o HTML
   já montado (inglês, o padrão, e português num `<template>`), para a página aparecer antes do
   `site.js` carregar; o `site.js` carrega em seguida e liga os eventos. Hoje: `clientes-parceiros`.
@@ -55,13 +57,17 @@ Legenda de situação: **existe** · **renomear** (existe com outro nome ou URL)
 | Desmatamento | `/solucoes/desmatamento/` | existe (antes `/eventos/desmatamento`, que redireciona) |
 | Queimadas e incêndios | `/solucoes/queimadas/` | existe (antes `/eventos/queimadas`, que redireciona) |
 | Furacões e tempestades | `/solucoes/furacoes/` | existe (antes `/eventos/furacoes`, que redireciona) |
-| Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | falta (o conteúdo de fronteiras está no setor `/setores/defesa/`) |
-| Monitoramento marítimo | `/solucoes/monitoramento-maritimo/` | falta |
-| Monitoramento de ativos | `/solucoes/monitoramento-ativos/` | falta |
-| Movimentação de terrenos | `/solucoes/movimentacao-terrenos/` | falta |
-| Riscos climáticos e ambientais | `/solucoes/riscos-climaticos/` | falta (parte do conteúdo está em `/setores/meio-ambiente/`) |
+| Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | existe (página-índice) |
+| Monitoramento marítimo | `/solucoes/monitoramento-maritimo/` | existe (página-índice) |
+| Monitoramento de ativos | `/solucoes/monitoramento-ativos/` | existe (página-índice) |
+| Movimentação de terrenos | `/solucoes/movimentacao-terrenos/` | existe (página-índice; só capacidades, sem prometer resultados) |
+| Riscos climáticos e ambientais | `/solucoes/riscos-climaticos/` | existe (página-índice) |
 
-As quatro páginas usam o objeto `EVENTS` e a função `eventPage` de `site.js`. Os endereços
+As quatro primeiras usam o objeto `EVENTS` e a função `eventPage` de `site.js`. As cinco páginas-índice
+(defesa-fronteiras a riscos-climaticos) usam `SOL_HUBS` e `solutionHub`: abrem com as soluções em faixas
+(mesmo formato de `SECTOR_APPS`, chaves `sol-<slug>`), cada uma levando à página de aplicação interna; depois vêm
+dados estratégicos (`stats`), Quem já usa (`govs`, `orgs`), decisões (`dec`), como funciona (`flow`), estudos de caso
+(`proof`) e a chamada para a equipe. Os endereços
 antigos `/eventos/<slug>` redirecionam (301) via `_redirects`.
 
 ### Setores — `/setores/` (14 páginas; índice existe)
@@ -96,16 +102,24 @@ No menu, Setores mostra os dois grupos. A divisão vem do array `divisions` em `
 
 Os setores vêm do array `industryData` em `site.js`.
 
-### Tecnologia — `/tecnologia/` (6 páginas; hoje é uma página única)
+**Setores ocultos (dez/2026):** Agronegócio, Mineração, Indústria, Fundos ESG, Rodovias e ferrovias e Saneamento saíram do menu, do índice
+Corporate, do índice de Setores e dos links das Soluções, porque a ICEYE não tem conteúdo próprio para eles.
+As páginas continuam no ar pelo endereço direto. A lista fica em `HIDDEN_SECTORS` (`site.js`) e os itens
+estão com `false` no `menu.js`. Regra: página de setor só com conteúdo da ICEYE que trate do setor.
+
+### Tecnologia — `/tecnologia/` (6 páginas)
+
+As subpáginas ficam no `DEF_USE` com `parent: "tecnologia"` e `slug` (chaves `tec-<slug>`), mídias em
+`midia/tecnologia/<slug>/`; a rota `/tecnologia/<slug>` usa `useCasePage`. `/tecnologia/` continua a página própria (support.js).
 
 | Página | URL-alvo | Situação hoje |
 |---|---|---|
-| Tecnologia SAR | `/tecnologia/sar/` | falta (conteúdo parcial em `/tecnologia/`) |
-| Constelação ICEYE | `/tecnologia/constelacao-iceye/` | falta |
-| Plataforma LOVAC | `/tecnologia/plataforma/` | falta |
-| Imagens e dados satelitais | `/tecnologia/imagens-dados/` | falta |
-| Inteligência geoespacial | `/tecnologia/inteligencia-geoespacial/` | falta |
-| Integrações e APIs | `/tecnologia/integracoes-apis/` | falta |
+| Tecnologia SAR | `/tecnologia/sar/` | existe (espelho de iceye.com/technology) |
+| Constelação ICEYE | `/tecnologia/constelacao-iceye/` | existe (espelho de iceye.com/satellites/design) |
+| Plataforma LOVAC | `/tecnologia/plataforma/` | falta (precisa de informações da própria LOVAC) |
+| Imagens e dados satelitais | `/tecnologia/imagens-dados/` | existe (espelho de iceye.com/satellite-data) |
+| Inteligência geoespacial | `/tecnologia/inteligencia-geoespacial/` | existe (série The Value of SAR) |
+| Integrações e APIs | `/tecnologia/integracoes-apis/` | existe (API, Tasking e SaVoir da ICEYE) |
 
 ### Estudos de caso — `/cases/` (7 páginas; 56 estudos existem em `/cases/<slug>/`)
 
@@ -113,24 +127,34 @@ Os setores vêm do array `industryData` em `site.js`.
 |---|---|---|
 | Todos os estudos | `/cases/` | existe |
 | Brasil | `/cases/brasil/` | adiada: estudos do Brasil virão como matérias exclusivas |
-| América do Norte | `/cases/america-do-norte/` | falta |
-| Europa | `/cases/europa/` | falta |
-| América Latina | `/cases/america-latina/` | falta |
-| Ásia | `/cases/asia/` | falta |
-| Oceania | `/cases/oceania/` | falta |
+| América do Norte | `/cases/america-do-norte/` | existe |
+| Europa | `/cases/europa/` | existe |
+| América Latina | `/cases/america-latina/` | existe |
+| Ásia | `/cases/asia/` | existe |
+| Oceania | `/cases/oceania/` | existe |
 
 Os estudos vêm do array `CASES` em `site.js`; a região está no campo `eyebrow`. América
-Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e Canadá.
+Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e Canadá. As páginas de região
+usam `casesIndex(regiao)` e `CASE_REGIONS` (região tirada do `eyebrow`); o índice tem filtros por região.
 
-### Recursos — `/recursos/` (5 páginas; nada existe)
+### Recursos — `/recursos/` (5 páginas; Artigos existe)
+
+Recursos e Artigos estão ocultos no menu. Por decisão de dez/2026, as páginas do site não mostram
+blogs nem artigos (nem chamadas, listas ou links para eles), para cada página tratar só do seu
+assunto; as páginas `/recursos/artigos/<slug>/` continuam no ar, fora da navegação.
 
 | Página | URL-alvo |
 |---|---|
-| Artigos | `/recursos/artigos/` |
+| Artigos | `/recursos/artigos/` (existe; `/recursos/` mostra o mesmo índice) |
 | Relatórios técnicos | `/recursos/relatorios-tecnicos/` |
 | Publicações científicas | `/recursos/publicacoes-cientificas/` |
 | Materiais institucionais | `/recursos/materiais-institucionais/` |
 | Perguntas frequentes | `/recursos/perguntas-frequentes/` |
+
+Artigos: cada artigo do blog da ICEYE vira `/recursos/artigos/<slug>/` (slug da ICEYE em ASCII),
+com texto completo em EN e PT e as mídias em `midia/artigos/<slug>/`. Os dados ficam no `DEF_USE`
+com `parent: "artigos"`, `slug`, `date` e `meta`; o índice (`articlesIndex` em `site.js`) ordena
+por data. 
 
 Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 
@@ -141,7 +165,7 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 | Sobre a LOVAC | `/empresa/` | existe |
 | Parceria ICEYE | `/empresa/parceria-iceye/` | falta |
 | Programa de parceiros | `/empresa/programa-de-parceiros/` | falta |
-| Contato | `/contato/` | falta. Fora do menu: o rodapé de todas as páginas tem "Fale com a LOVAC", que abre o formulário (na home, rola até ele) |
+| Contato | `/contato/` | existe (`contactPage`, formulário embutido). Fora do menu: o rodapé de todas as páginas tem "Fale com a LOVAC", que abre o formulário (na home, rola até ele) |
 
 ### Páginas de apoio (fora do menu, ligadas a partir das páginas do mapa)
 
@@ -149,6 +173,23 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `alemanha`, `polonia`, `finlandia`, `suecia`, `paises-baixos`, `portugal`, `grecia`,
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
+- `/setores/<segmento>/<slug>/` — páginas de aplicação com o conteúdo completo da página
+  correspondente da ICEYE, na mesma ordem, em EN e PT (dados em `DEF_USE` no `site.js`; mídias
+  copiadas em `midia/<segmento>/<slug>/`). Modelos: `useCasePage` (casos de uso ISR),
+  `useAppPage` (aplicações: óleo, gelo), `useExPage` (exercícios) e `useBlkPage` (por blocos, para
+  as demais). Defesa: `padrao-de-vida`, `fronteiras`, `seguranca-maritima`, `portos`,
+  `ordem-de-batalha`, `alvos-e-danos`, `derramamento-de-oleo`, `gelo-marinho`,
+  `exercicios-militares`, `missoes-soberanas`, `sistema-isr`, `isr-cell`, `modos-de-imagem`,
+  `copernicus-seguranca`, `modo-dwell`, `gen5`, `dados-sar`, `federacao`, `connect`,
+  `software-de-inteligencia`. Defesa civil: `resposta-a-desastres`, `enchentes`,
+  `impacto-de-enchentes`, `incendios`, `furacoes`, `monitoramento-persistente`,
+  `monitoramento-persistente-tecnologia`, `monitoramento-persistente-visao`, `solucoes`. Meio ambiente:
+  `desmatamento`, `copernicus`, `dados-abertos`, `esa-tpm`, `blue-horizons`. Seguros: `enchentes`, `incendios`
+  (chaves internas `seguros-enchentes` e `seguros-incendios`; a rota acha a página por segmento +
+  nome, campo `slug`). Vídeos originais e arquivos de trabalho ficam fora do Git (`.gitignore`);
+  nenhum arquivo de mídia pode passar de 25 MB (limite do Cloudflare). Os cards de aplicações dos setores
+  (`SECTOR_APPS`) levam à âncora exata dessas páginas. Os artigos do blog da ICEYE estão em
+  `/recursos/artigos/`. "Request a demo" vira "Fale com nossa equipe".
 - `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
   cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes e parceiros** (link direto, sem
   submenu), logo depois de Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
@@ -180,6 +221,19 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 
 ## Decisões de conteúdo já tomadas
 
+- **Estrutura das páginas:** toda página de setor ou segmento abre com as principais soluções
+  logo abaixo do topo (cards ou lista de aplicações); textos de contexto, números e demais seções
+  vêm depois. Ex.: Bancos ("Como os principais bancos usam..."), Defesa ("Tudo o que o radar por
+  satélite faz pela defesa").
+- **Quem já usa (regra fixa):** toda página de solução ou setor traz os governos, parceiros e
+  clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
+  (Empresas e instituições), como em Seguros. Só entra quem tem relação publicada com o tema
+  (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Logo que não fica legível em branco
+  (ex.: NASA, ESA) fica de fora até haver versão monocromática.
+- **Textos com conteúdo estratégico:** páginas comerciais trazem dados publicados (com link da
+  fonte), quem decide e o que precisa saber, como a entrega funciona e provas. Não repetir o que
+  outra página já diz, salvo com outra abordagem. Ícones sempre do mesmo conjunto (traço 1,5,
+  24×24, `SOL_ICO`/`ICO`).
 - **Prova vem de estudos de caso**, não de demonstração. Não oferecer "demonstração" nem
   "mostramos o seu território": acesso aos dados só depois da contratação.
 - **Nenhum estudo de caso feito no Brasil aparece no site por enquanto**; virão depois como
@@ -215,6 +269,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 
 1. Formulário de contato: a função já existe; falta cadastrar `RESEND_API_KEY` e `CONTACT_TO`
    no painel do Cloudflare Pages (até lá, o envio responde "não configurado").
-2. Sem página 404: endereços inexistentes mostram a home.
+2. Página 404: `404.html` (define `window.LV404` e o `site.js` mostra `notFoundPage`). O Cloudflare a serve
+   para endereços sem arquivo; por isso toda URL nova precisa do seu `index.html`.
 3. Faltam os logos oficiais da Rheinmetall e da IHI (hoje aparecem só com o nome). Nenhuma
    página usa mais o Brandfetch.
