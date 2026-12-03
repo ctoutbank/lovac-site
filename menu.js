@@ -48,7 +48,7 @@
     ] }] },
     { l: ["Estudos de caso", "Case studies"], href: "/cases/", ready: true, groups: [{ items: [
       ["Todos os estudos", "All case studies", "/cases/", true],
-      ["Artigos", "Articles", "/recursos/artigos/", true],
+      ["Artigos", "Articles", "/recursos/artigos/", false],
       ["Brasil", "Brazil", "/cases/brasil/", false],
       ["América do Norte", "North America", "/cases/america-do-norte/", false],
       ["América Latina", "Latin America", "/cases/america-latina/", false],

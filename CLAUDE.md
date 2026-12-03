@@ -126,7 +126,9 @@ Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e C
 
 ### Recursos — `/recursos/` (5 páginas; Artigos existe)
 
-Recursos está oculto no menu (`ready: false`); Artigos aparece no submenu de Estudos de caso.
+Recursos e Artigos estão ocultos no menu. Por decisão de dez/2026, as páginas do site não mostram
+blogs nem artigos (nem chamadas, listas ou links para eles), para cada página tratar só do seu
+assunto; as páginas `/recursos/artigos/<slug>/` continuam no ar, fora da navegação.
 
 | Página | URL-alvo |
 |---|---|
@@ -139,7 +141,7 @@ Recursos está oculto no menu (`ready: false`); Artigos aparece no submenu de Es
 Artigos: cada artigo do blog da ICEYE vira `/recursos/artigos/<slug>/` (slug da ICEYE em ASCII),
 com texto completo em EN e PT e as mídias em `midia/artigos/<slug>/`. Os dados ficam no `DEF_USE`
 com `parent: "artigos"`, `slug`, `date` e `meta`; o índice (`articlesIndex` em `site.js`) ordena
-por data. Links para o blog da ICEYE dentro das páginas apontam para esses artigos.
+por data. 
 
 Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 
