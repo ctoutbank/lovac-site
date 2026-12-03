@@ -48,6 +48,7 @@
     ] }] },
     { l: ["Estudos de caso", "Case studies"], href: "/cases/", ready: true, groups: [{ items: [
       ["Todos os estudos", "All case studies", "/cases/", true],
+      ["Artigos", "Articles", "/recursos/artigos/", true],
       ["Brasil", "Brazil", "/cases/brasil/", false],
       ["América do Norte", "North America", "/cases/america-do-norte/", false],
       ["América Latina", "Latin America", "/cases/america-latina/", false],
@@ -55,8 +56,8 @@
       ["Ásia", "Asia", "/cases/asia/", false],
       ["Oceania", "Oceania", "/cases/oceania/", false]
     ] }] },
-    { l: ["Recursos", "Resources"], href: "/recursos/", ready: true, groups: [{ items: [
-      ["Artigos", "Articles", "/recursos/artigos/", true],
+    { l: ["Recursos", "Resources"], href: "/recursos/", ready: false, groups: [{ items: [
+      ["Artigos", "Articles", "/recursos/artigos/", false],
       ["Relatórios técnicos", "Technical reports", "/recursos/relatorios-tecnicos/", false],
       ["Publicações científicas", "Scientific publications", "/recursos/publicacoes-cientificas/", false],
       ["Materiais institucionais", "Corporate materials", "/recursos/materiais-institucionais/", false],

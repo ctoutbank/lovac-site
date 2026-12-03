@@ -126,6 +126,8 @@ Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e C
 
 ### Recursos — `/recursos/` (5 páginas; Artigos existe)
 
+Recursos está oculto no menu (`ready: false`); Artigos aparece no submenu de Estudos de caso.
+
 | Página | URL-alvo |
 |---|---|
 | Artigos | `/recursos/artigos/` (existe; `/recursos/` mostra o mesmo índice) |
