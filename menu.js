@@ -22,15 +22,15 @@
         ["Bancos e instituições financeiras", "Banks and financial institutions", "/setores/bancos/", true],
         ["Seguros e resseguros", "Insurance and reinsurance", "/setores/seguros/", true],
         ["Energia elétrica", "Electric power", "/setores/energia/", true],
-        ["Agronegócio", "Agribusiness", "/setores/agro/", true],
-        ["Mineração", "Mining", "/setores/mineracao/", true],
+        ["Agronegócio", "Agribusiness", "/setores/agro/", false],
+        ["Mineração", "Mining", "/setores/mineracao/", false],
         ["Petróleo e gás", "Oil and gas", "/setores/petroleo-gas/", true],
         ["Rodovias e ferrovias", "Roads and railways", "/setores/rodovias-ferrovias/", true],
         ["Portos e logística", "Ports and logistics", "/setores/portos-logistica/", true],
         ["Saneamento", "Water and sanitation", "/setores/saneamento/", true],
         ["Mercado imobiliário", "Real estate", "/setores/imobiliario/", true],
-        ["Fundos e investimentos ESG", "ESG funds and investment", "/setores/esg/", true],
-        ["Indústria", "Industry", "/setores/industria/", true]
+        ["Fundos e investimentos ESG", "ESG funds and investment", "/setores/esg/", false],
+        ["Indústria", "Industry", "/setores/industria/", false]
       ] },
       { l: ["Government", "Government"], href: "/setores/government/", items: [
         ["Governos e defesa civil", "Government and civil protection", "/setores/government/", true],
