@@ -1006,13 +1006,29 @@ function eventExtras(ev){var slug=location.pathname.split("/").filter(Boolean).p
     );
   }
 
-  function casesIndex() {
+  var CASE_REGIONS = {
+    "america-do-norte": [["América do Norte", "North America"], /EUA|CANAD|ALASCA/],
+    "america-latina": [["América Latina", "Latin America"], /M[ÉE]XICO|HONDURAS|PORTO RICO/],
+    "europa": [["Europa", "Europe"], /ESPANHA|PORTUGAL|FRAN[ÇC]A|REINO UNIDO|EUROPA/],
+    "asia": [["Ásia", "Asia"], /JAP[ÃA]O|TAIL[ÂA]NDIA|[ÍI]NDIA|FILIPINAS|VIETN/],
+    "oceania": [["Oceania", "Oceania"], /AUSTR[ÁA]LIA|NOVA ZEL[ÂA]NDIA/]
+  };
+  function caseRegion(c) { var e = (c.eyebrow && c.eyebrow[0]) || ""; for (var k in CASE_REGIONS) if (CASE_REGIONS[k][1].test(e)) return k; return ""; }
+  function casesIndex(region) {
+    var list = region ? CASES.filter(function (c) { return caseRegion(c) === region; }) : CASES;
+    var tabs = '<nav class="lv-case-tabs"><a href="/cases/"' + (region ? "" : ' class="on"') + ">" + esc(p(["Todos", "All"])) + " <small>" + CASES.length + "</small></a>" + Object.keys(CASE_REGIONS).map(function (k) { var n = CASES.filter(function (c) { return caseRegion(c) === k; }).length; return '<a href="/cases/' + k + '/"' + (region === k ? ' class="on"' : "") + ">" + esc(p(CASE_REGIONS[k][0])) + " <small>" + n + "</small></a>"; }).join("") + "</nav><style>.lv-case-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}.lv-case-tabs a{border:1px solid #2a3650;border-radius:999px;padding:9px 16px;font-size:14px;color:#c9d3e6}.lv-case-tabs a small{color:#7f8ca6;margin-left:4px}.lv-case-tabs a.on,.lv-case-tabs a:hover{background:#fff;color:#0b1220;border-color:#fff}.lv-case-tabs a.on small{color:#4a5873}</style>";
+    if (region) return (
+      '<section class="wrap" style="padding-top:150px;padding-bottom:40px">' +
+      '<div class="eyebrow"><i class="dot"></i>' + esc(p(["ESTUDOS DE CASO · ", "CASE STUDIES · "]) + p(CASE_REGIONS[region][0]).toUpperCase()) + "</div>" +
+      '<h1 class="h1" style="font-size:clamp(22px,3.2vw,38px);line-height:1.14">' + esc(p(CASE_REGIONS[region][0])) + '<br><span style="color:#a9c8ff">' + esc(p([list.length + " eventos monitorados pela ICEYE.", list.length + " events monitored by ICEYE."])) + "</span></h1>" + tabs + "</section>" +
+      '<section class="wrap" style="padding-bottom:120px"><div class="lv-photo-grid">' + list.map(c=>photoCard("/cases/"+c.slug+"/",c.image,p(c.eyebrow),p(c.title),p(c.copy).slice(0,150)+"…",p(tg.openCase))).join("") + "</div></section>"
+    );
     var cards = CASES.map(c=>photoCard("/cases/"+c.slug+"/",c.image,p(c.eyebrow),p(c.title),p(c.copy).slice(0,150)+"…",p(tg.openCase))).join("");
     return (
       '<section class="wrap" style="padding-top:150px;padding-bottom:40px">' +
       '<div class="eyebrow"><i class="dot"></i>' + esc(p(["ESTUDOS DE CASO · ICEYE", "CASE STUDIES · ICEYE"])) + "</div>" +
       '<h1 class="h1" style="font-size:clamp(22px,3.2vw,38px);line-height:1.14">' + esc(p(["Mais de 1.200 eventos monitorados.", "More than 1,200 events monitored."])) + '<br><span style="color:#a9c8ff">' + esc(p(["Experiência real aplicada a decisões críticas.", "Real-world experience for critical decisions."])) + "</span></h1>" +
-      '<p class="lede">' + esc(p(["Da prevenção à recuperação, a tecnologia ICEYE ajuda governos, seguradoras e empresas a compreender a dimensão dos eventos naturais, avaliar a exposição de ativos e direcionar recursos com maior precisão. Conheça uma seleção de estudos de caso reais que demonstram o valor econômico e operacional da inteligência satelital, acompanhados dos materiais originais.", "From prevention to recovery, ICEYE technology helps governments, insurers and businesses understand the scale of natural events, assess asset exposure and allocate resources more precisely. Explore selected real-world case studies demonstrating the economic and operational value of satellite intelligence, with original reference materials."])) + "</p></section>" +
+      '<p class="lede">' + esc(p(["Da prevenção à recuperação, a tecnologia ICEYE ajuda governos, seguradoras e empresas a compreender a dimensão dos eventos naturais, avaliar a exposição de ativos e direcionar recursos com maior precisão. Conheça uma seleção de estudos de caso reais que demonstram o valor econômico e operacional da inteligência satelital, acompanhados dos materiais originais.", "From prevention to recovery, ICEYE technology helps governments, insurers and businesses understand the scale of natural events, assess asset exposure and allocate resources more precisely. Explore selected real-world case studies demonstrating the economic and operational value of satellite intelligence, with original reference materials."])) + "</p>" + tabs + "</section>" +
       '<section class="wrap" style="padding-bottom:120px"><div class="lv-photo-grid">' + cards + "</div></section>"
     );
   }
@@ -1506,6 +1522,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     if((m=path.match(/^\/projetos\/([a-z-]+)$/))&&GOV_PROJECTS[m[1]])return govProjectPage(GOV_PROJECTS[m[1]]);
     if ((m = path.match(/^\/(?:solucoes|eventos)\/([a-z]+)$/)) && EVENTS[m[1]]) return eventPage(EVENTS[m[1]]) + eventExtras(EVENTS[m[1]]);
     if (path === "/cases") return casesIndex();
+    if ((m = path.match(/^\/cases\/(america-do-norte|america-latina|europa|asia|oceania)$/))) return casesIndex(m[1]);
     if ((m = path.match(/^\/cases\/([a-z0-9-]+)$/))) {
       var c = CASES.filter(function (x) { return x.slug === m[1]; })[0];
       if (c) return caseDetail(c);

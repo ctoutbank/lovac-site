@@ -115,14 +115,15 @@ Os setores vêm do array `industryData` em `site.js`.
 |---|---|---|
 | Todos os estudos | `/cases/` | existe |
 | Brasil | `/cases/brasil/` | adiada: estudos do Brasil virão como matérias exclusivas |
-| América do Norte | `/cases/america-do-norte/` | falta |
-| Europa | `/cases/europa/` | falta |
-| América Latina | `/cases/america-latina/` | falta |
-| Ásia | `/cases/asia/` | falta |
-| Oceania | `/cases/oceania/` | falta |
+| América do Norte | `/cases/america-do-norte/` | existe |
+| Europa | `/cases/europa/` | existe |
+| América Latina | `/cases/america-latina/` | existe |
+| Ásia | `/cases/asia/` | existe |
+| Oceania | `/cases/oceania/` | existe |
 
 Os estudos vêm do array `CASES` em `site.js`; a região está no campo `eyebrow`. América
-Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e Canadá.
+Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e Canadá. As páginas de região
+usam `casesIndex(regiao)` e `CASE_REGIONS` (região tirada do `eyebrow`); o índice tem filtros por região.
 
 ### Recursos — `/recursos/` (5 páginas; Artigos existe)
 

@@ -50,11 +50,11 @@
       ["Todos os estudos", "All case studies", "/cases/", true],
       ["Artigos", "Articles", "/recursos/artigos/", false],
       ["Brasil", "Brazil", "/cases/brasil/", false],
-      ["América do Norte", "North America", "/cases/america-do-norte/", false],
-      ["América Latina", "Latin America", "/cases/america-latina/", false],
-      ["Europa", "Europe", "/cases/europa/", false],
-      ["Ásia", "Asia", "/cases/asia/", false],
-      ["Oceania", "Oceania", "/cases/oceania/", false]
+      ["América do Norte", "North America", "/cases/america-do-norte/", true],
+      ["América Latina", "Latin America", "/cases/america-latina/", true],
+      ["Europa", "Europe", "/cases/europa/", true],
+      ["Ásia", "Asia", "/cases/asia/", true],
+      ["Oceania", "Oceania", "/cases/oceania/", true]
     ] }] },
     { l: ["Recursos", "Resources"], href: "/recursos/", ready: false, groups: [{ items: [
       ["Artigos", "Articles", "/recursos/artigos/", false],
