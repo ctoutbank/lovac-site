@@ -208,6 +208,10 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 
 ## Decisões de conteúdo já tomadas
 
+- **Estrutura das páginas:** toda página de setor ou segmento abre com as principais soluções
+  logo abaixo do topo (cards ou lista de aplicações); textos de contexto, números e demais seções
+  vêm depois. Ex.: Bancos ("Como os principais bancos usam..."), Defesa ("Tudo o que o radar por
+  satélite faz pela defesa").
 - **Prova vem de estudos de caso**, não de demonstração. Não oferecer "demonstração" nem
   "mostramos o seu território": acesso aos dados só depois da contratação.
 - **Nenhum estudo de caso feito no Brasil aparece no site por enquanto**; virão depois como
