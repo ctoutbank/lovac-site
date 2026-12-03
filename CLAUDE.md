@@ -65,7 +65,9 @@ Legenda de situação: **existe** · **renomear** (existe com outro nome ou URL)
 
 As quatro primeiras usam o objeto `EVENTS` e a função `eventPage` de `site.js`. As cinco páginas-índice
 (defesa-fronteiras a riscos-climaticos) usam `SOL_HUBS` e `solutionHub`: abrem com as soluções em faixas
-(mesmo formato de `SECTOR_APPS`, chaves `sol-<slug>`), cada uma levando à página de aplicação interna. Os endereços
+(mesmo formato de `SECTOR_APPS`, chaves `sol-<slug>`), cada uma levando à página de aplicação interna; depois vêm
+dados estratégicos (`stats`), Quem já usa (`govs`, `orgs`), decisões (`dec`), como funciona (`flow`), estudos de caso
+(`proof`) e a chamada para a equipe. Os endereços
 antigos `/eventos/<slug>` redirecionam (301) via `_redirects`.
 
 ### Setores — `/setores/` (14 páginas; índice existe)
@@ -223,6 +225,15 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   logo abaixo do topo (cards ou lista de aplicações); textos de contexto, números e demais seções
   vêm depois. Ex.: Bancos ("Como os principais bancos usam..."), Defesa ("Tudo o que o radar por
   satélite faz pela defesa").
+- **Quem já usa (regra fixa):** toda página de solução ou setor traz os governos, parceiros e
+  clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
+  (Empresas e instituições), como em Seguros. Só entra quem tem relação publicada com o tema
+  (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Logo que não fica legível em branco
+  (ex.: NASA, ESA) fica de fora até haver versão monocromática.
+- **Textos com conteúdo estratégico:** páginas comerciais trazem dados publicados (com link da
+  fonte), quem decide e o que precisa saber, como a entrega funciona e provas. Não repetir o que
+  outra página já diz, salvo com outra abordagem. Ícones sempre do mesmo conjunto (traço 1,5,
+  24×24, `SOL_ICO`/`ICO`).
 - **Prova vem de estudos de caso**, não de demonstração. Não oferecer "demonstração" nem
   "mostramos o seu território": acesso aos dados só depois da contratação.
 - **Nenhum estudo de caso feito no Brasil aparece no site por enquanto**; virão depois como
