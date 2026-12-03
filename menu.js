@@ -55,8 +55,8 @@
       ["Ásia", "Asia", "/cases/asia/", false],
       ["Oceania", "Oceania", "/cases/oceania/", false]
     ] }] },
-    { l: ["Recursos", "Resources"], href: "/recursos/", ready: false, groups: [{ items: [
-      ["Artigos", "Articles", "/recursos/artigos/", false],
+    { l: ["Recursos", "Resources"], href: "/recursos/", ready: true, groups: [{ items: [
+      ["Artigos", "Articles", "/recursos/artigos/", true],
       ["Relatórios técnicos", "Technical reports", "/recursos/relatorios-tecnicos/", false],
       ["Publicações científicas", "Scientific publications", "/recursos/publicacoes-cientificas/", false],
       ["Materiais institucionais", "Corporate materials", "/recursos/materiais-institucionais/", false],

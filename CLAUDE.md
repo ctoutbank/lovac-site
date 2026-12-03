@@ -124,15 +124,20 @@ Os setores vêm do array `industryData` em `site.js`.
 Os estudos vêm do array `CASES` em `site.js`; a região está no campo `eyebrow`. América
 Latina reúne México, Honduras e Porto Rico; América do Norte fica com EUA e Canadá.
 
-### Recursos — `/recursos/` (5 páginas; nada existe)
+### Recursos — `/recursos/` (5 páginas; Artigos existe)
 
 | Página | URL-alvo |
 |---|---|
-| Artigos | `/recursos/artigos/` |
+| Artigos | `/recursos/artigos/` (existe; `/recursos/` mostra o mesmo índice) |
 | Relatórios técnicos | `/recursos/relatorios-tecnicos/` |
 | Publicações científicas | `/recursos/publicacoes-cientificas/` |
 | Materiais institucionais | `/recursos/materiais-institucionais/` |
 | Perguntas frequentes | `/recursos/perguntas-frequentes/` |
+
+Artigos: cada artigo do blog da ICEYE vira `/recursos/artigos/<slug>/` (slug da ICEYE em ASCII),
+com texto completo em EN e PT e as mídias em `midia/artigos/<slug>/`. Os dados ficam no `DEF_USE`
+com `parent: "artigos"`, `slug`, `date` e `meta`; o índice (`articlesIndex` em `site.js`) ordena
+por data. Links para o blog da ICEYE dentro das páginas apontam para esses artigos.
 
 Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 
@@ -158,10 +163,11 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   as demais). Defesa: `padrao-de-vida`, `fronteiras`, `seguranca-maritima`, `portos`,
   `ordem-de-batalha`, `alvos-e-danos`, `derramamento-de-oleo`, `gelo-marinho`,
   `exercicios-militares`, `missoes-soberanas`, `sistema-isr`, `isr-cell`, `modos-de-imagem`,
-  `copernicus-seguranca`. Defesa civil: `resposta-a-desastres`, `enchentes`,
+  `copernicus-seguranca`, `modo-dwell`, `gen5`, `dados-sar`, `federacao`, `connect`,
+  `software-de-inteligencia`. Defesa civil: `resposta-a-desastres`, `enchentes`,
   `impacto-de-enchentes`, `incendios`, `furacoes`, `monitoramento-persistente`,
-  `monitoramento-persistente-tecnologia`, `monitoramento-persistente-visao`. Meio ambiente:
-  `desmatamento`, `copernicus`, `dados-abertos`, `esa-tpm`. Seguros: `enchentes`, `incendios`
+  `monitoramento-persistente-tecnologia`, `monitoramento-persistente-visao`, `solucoes`. Meio ambiente:
+  `desmatamento`, `copernicus`, `dados-abertos`, `esa-tpm`, `blue-horizons`. Seguros: `enchentes`, `incendios`
   (chaves internas `seguros-enchentes` e `seguros-incendios`; a rota acha a página por segmento +
   nome, campo `slug`). Vídeos originais e arquivos de trabalho ficam fora do Git (`.gitignore`);
   nenhum arquivo de mídia pode passar de 25 MB (limite do Cloudflare). Os cards de aplicações dos setores
