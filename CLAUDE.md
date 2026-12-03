@@ -171,8 +171,8 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   (chaves internas `seguros-enchentes` e `seguros-incendios`; a rota acha a página por segmento +
   nome, campo `slug`). Vídeos originais e arquivos de trabalho ficam fora do Git (`.gitignore`);
   nenhum arquivo de mídia pode passar de 25 MB (limite do Cloudflare). Os cards de aplicações dos setores
-  (`SECTOR_APPS`) levam à âncora exata dessas páginas. Artigos do blog da ICEYE ainda apontam
-  para a ICEYE (virão depois). "Request a demo" vira "Fale com nossa equipe".
+  (`SECTOR_APPS`) levam à âncora exata dessas páginas. Os artigos do blog da ICEYE estão em
+  `/recursos/artigos/`. "Request a demo" vira "Fale com nossa equipe".
 - `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
   cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes e parceiros** (link direto, sem
   submenu), logo depois de Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
