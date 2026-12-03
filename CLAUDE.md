@@ -228,6 +228,11 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Países logo abaixo do topo (regra fixa):** em toda página que mostra países (brasões ou
   cards de nações), essa faixa vem imediatamente abaixo da imagem ou vídeo do topo, antes de
   qualquer outra seção.
+- **Uma página por relação (regra fixa):** cada relação da ICEYE com um país ou uma empresa tem
+  página própria, com os serviços prestados em detalhe e os benefícios para o cliente. Países em
+  `/projetos/<pais>/` (`GOV_PROJECTS`; o campo `ext` acrescenta seções com `govExt`: números,
+  formas de trabalhar, benefícios, marcos e estudos de caso). Se a ICEYE tiver página do país
+  (ex.: `iceye.com/au`), todo o conteúdo dela entra na página. Feito: Austrália (dez/2026).
 - **Quem já usa (regra fixa):** toda página de solução ou setor traz os governos, parceiros e
   clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
   (Empresas e instituições), como em Seguros. Só entra quem tem relação publicada com o tema
