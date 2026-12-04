@@ -56,7 +56,7 @@
     var inline = false;
     var home = null, modal = false;
     function mountInline() {
-      if (modal) return;
+      if (modal || ov.classList.contains("on")) return;
       var section = document.querySelector("#contact .lv-contact-content");
       if (!section) return;
       var link = section.querySelector('a[href^="mailto:"]');
@@ -125,6 +125,12 @@
 
     // API pública caso algum botão queira abrir o formulário.
     window.LovacContact = { open: open, close: close };
+    // Pedido feito antes do carregamento, ou chegada por /contato/ (redirecionado para /?contato).
+    if (window.__lvOpenContact || /[?&]contato(=|&|$)/.test(location.search)) {
+      window.__lvOpenContact = false;
+      if (/[?&]contato/.test(location.search)) history.replaceState(null, "", location.pathname + location.hash);
+      open();
+    }
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();

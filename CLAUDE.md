@@ -165,7 +165,7 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 | Sobre a LOVAC | `/empresa/` | existe |
 | Parceria ICEYE | `/empresa/parceria-iceye/` | falta |
 | Programa de parceiros | `/empresa/programa-de-parceiros/` | falta |
-| Contato | `/contato/` | existe (`contactPage`, formulário embutido). Fora do menu: o rodapé de todas as páginas tem "Fale com a LOVAC", que abre o formulário (na home, rola até ele) |
+| Contato | `/contato/` | **não abre página (regra fixa):** todo link de contato (`/contato/`, `/#contact`, `mailto:`, contato da ICEYE) abre o modal centralizado de `contact-form.js`, em todas as páginas, inclusive na home. Quem acessa `/contato/` direto vai para `/?contato` (home com o modal aberto). Link que aponta para `#contact` sem ser contato leva `data-no-modal` |
 
 ### Páginas de apoio (fora do menu, ligadas a partir das páginas do mapa)
 

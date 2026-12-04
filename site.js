@@ -1,6 +1,18 @@
 /* Sub-páginas do lovac.space no estilo da home (eventos + cases).
    Renderiza header/footer, toggle PT/EN e o conteúdo da rota atual.
    O destino do contato continua via mailto (interceptado por contact-form.js). */
+/* Contato: todo link para /contato/, /#contact, mailto ou contato da ICEYE abre o modal,
+   mesmo antes de contact-form.js carregar (o pedido fica guardado e o modal abre ao carregar). */
+(function () {
+  var RX = /^(mailto:|\/contato\/?(#.*)?$|(\/)?#contact$|https?:\/\/(www\.)?iceye\.com\/contact)/i;
+  window.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || a.hasAttribute("data-no-modal") || e.ctrlKey || e.metaKey || e.shiftKey || !RX.test(a.getAttribute("href"))) return;
+    e.preventDefault(); e.stopPropagation();
+    if (window.LovacContact) window.LovacContact.open(); else window.__lvOpenContact = true;
+  }, true);
+  if (location.pathname.replace(/\/+$/, "") === "/contato") location.replace("/?contato");
+})();
 (function () {
   "use strict";
   var M = "/manus-storage/";
