@@ -68,7 +68,7 @@ desmatamento, que antes usavam `EVENTS`/`eventPage`); os dados novos ficam na li
 antes de `solutionHub`. Campos extras: `q` (depoimentos com logo), `ex`/`exh` (cards "Na prática") e `tema`
 (atalho para `/cases/?tema=<tema>`, filtro de `CASE_THEMES`/`casesOfTheme`). **Ordem de venda (dez/2026, pedido do responsável):** topo com vídeo
 (`video`, cortes em `midia/solucoes/<slug>/topo.mp4`, sem legenda nem áudio) → Quem já usa → Dados estratégicos →
-soluções em cards → Como funciona (fundo com imagem) → Quem decide (fundo claro) → Depoimentos → Estudos de caso →
+Como funciona (fundo com imagem) → soluções em cards → Quem decide (fundo claro) → Depoimentos → Estudos de caso →
 Na prática → Setores relacionados e contato. Dados e funcionamento nunca vão para o fim da página. Todas: abrem com as soluções em faixas
 (mesmo formato de `SECTOR_APPS`, chaves `sol-<slug>`), cada uma levando à página de aplicação interna; depois vêm
 dados estratégicos (`stats`), Quem já usa (`govs`, `orgs`), decisões (`dec`), como funciona (`flow`), estudos de caso
