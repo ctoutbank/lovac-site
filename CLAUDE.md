@@ -67,7 +67,7 @@ As nove páginas usam `SOL_HUBS` e `solutionHub` (desde dez/2026 também enchent
 desmatamento, que antes usavam `EVENTS`/`eventPage`); os dados novos ficam na linha `Object.assign(SOL_HUBS,...)` logo
 antes de `solutionHub`. Campos extras: `q` (depoimentos com logo), `ex`/`exh` (cards "Na prática") e `tema`
 (atalho para `/cases/?tema=<tema>`, filtro de `CASE_THEMES`/`casesOfTheme`). **Ordem de venda (dez/2026, pedido do responsável):** topo com vídeo
-(`video`, cortes em `midia/solucoes/<slug>/topo.mp4`, sem legenda nem áudio) → Quem já usa → Dados estratégicos →
+(`video`, cortes em `midia/solucoes/<slug>/topo.mp4`, sem legenda nem áudio; **regra fixa:** vídeo de topo nunca mostra entrevista nem pessoa falando, só cenas; entrevista só no vídeo completo dentro do corpo da página, conferido quadro a quadro) → Quem já usa → Dados estratégicos →
 Como funciona (fundo com imagem) → soluções em cards → Quem decide (fundo claro) → Depoimentos → Estudos de caso →
 Na prática → Setores relacionados e contato. Dados e funcionamento nunca vão para o fim da página. Todas: abrem com as soluções em faixas
 (mesmo formato de `SECTOR_APPS`, chaves `sol-<slug>`), cada uma levando à página de aplicação interna; depois vêm
