@@ -112,8 +112,10 @@
     document.addEventListener(
       "click",
       function (e) {
-        var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
-        if (a) {
+        // E-mail, /contato/, /#contact e páginas de contato da ICEYE: tudo abre o modal.
+        var a = e.target.closest && e.target.closest("a[href]");
+        if (a && !a.hasAttribute("data-no-modal") && !e.ctrlKey && !e.metaKey && !e.shiftKey &&
+            /^(mailto:|\/contato\/?(#.*)?$|(\/)?#contact$|https?:\/\/(www\.)?iceye\.com\/contact)/i.test(a.getAttribute("href"))) {
           e.preventDefault();
           open();
         }
