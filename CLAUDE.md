@@ -228,6 +228,10 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Países logo abaixo do topo (regra fixa):** em toda página que mostra países (brasões ou
   cards de nações), essa faixa vem imediatamente abaixo da imagem ou vídeo do topo, antes de
   qualquer outra seção.
+- **Contato (regra fixa):** toda chamada para falar com a equipe usa a mesma faixa da página
+  Defesa: `lvContact(sobretítulo, título, texto, botão)` em `site.js` (imagem de fundo do satélite,
+  mesma altura, botão para `/contato/`). Uma faixa por página (o `render()` remove as repetidas).
+  Chamadas que não são contato (baixar e-book, ler estudo) continuam no formato próprio.
 - **Uma página por relação (regra fixa):** cada relação da ICEYE com um país ou uma empresa tem
   página própria, com os serviços prestados em detalhe e os benefícios para o cliente. Países em
   `/projetos/<pais>/` (`GOV_PROJECTS`; o campo `ext` acrescenta seções com `govExt`: números,
