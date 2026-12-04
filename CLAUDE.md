@@ -63,8 +63,10 @@ Legenda de situação: **existe** · **renomear** (existe com outro nome ou URL)
 | Movimentação de terrenos | `/solucoes/movimentacao-terrenos/` | existe (página-índice; só capacidades, sem prometer resultados) |
 | Riscos climáticos e ambientais | `/solucoes/riscos-climaticos/` | existe (página-índice) |
 
-As quatro primeiras usam o objeto `EVENTS` e a função `eventPage` de `site.js`. As cinco páginas-índice
-(defesa-fronteiras a riscos-climaticos) usam `SOL_HUBS` e `solutionHub`: abrem com as soluções em faixas
+As nove páginas usam `SOL_HUBS` e `solutionHub` (desde dez/2026 também enchentes, queimadas, furacoes e
+desmatamento, que antes usavam `EVENTS`/`eventPage`); os dados novos ficam na linha `Object.assign(SOL_HUBS,...)` logo
+antes de `solutionHub`. Campos extras: `q` (depoimentos com logo), `ex`/`exh` (cards "Na prática") e `tema`
+(atalho para `/cases/?tema=<tema>`, filtro de `CASE_THEMES`/`casesOfTheme`). Todas: abrem com as soluções em faixas
 (mesmo formato de `SECTOR_APPS`, chaves `sol-<slug>`), cada uma levando à página de aplicação interna; depois vêm
 dados estratégicos (`stats`), Quem já usa (`govs`, `orgs`), decisões (`dec`), como funciona (`flow`), estudos de caso
 (`proof`) e a chamada para a equipe. Os endereços
