@@ -20,7 +20,9 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   dez/2026: "sempre pode publicar"): depois do push e do build da prévia sem erro, junte o branch
   da sessão no `main` (`git fetch origin main`, merge, push `origin HEAD:main`), o que publica em
   lovac.space. Se o `main` tiver avançado, junte-o primeiro no branch da sessão e confira.
-- **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg).
+- **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg). O topo alterna em fade suave
+  (CSS `lvHeroX`, 28 s) o vídeo da ICEYE e o de Defesa e fronteiras (`.lv-hero-x`); logo abaixo do subtítulo vem a
+  faixa de brasões dos governos que usam a ICEYE em defesa (`homeGovs`, links para `/projetos/<pais>/`).
 - **Demais páginas:** renderizadas por `site.js` (função `route()`), a partir do caminho da URL.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
   `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a página 404 (`404.html`).
