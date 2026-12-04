@@ -228,6 +228,11 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Países logo abaixo do topo (regra fixa):** em toda página que mostra países (brasões ou
   cards de nações), essa faixa vem imediatamente abaixo da imagem ou vídeo do topo, antes de
   qualquer outra seção.
+- **Links para seções (regra fixa):** se o assunto tem página própria, o link leva ao topo dessa
+  página; trecho no meio da página (âncora `#`) só para assunto sem página própria. Nos cards de
+  aplicações (`sectorAppsSection`), o primeiro card que leva a cada página vai para o topo e os
+  demais para o trecho. Toda âncora abre com o título da seção logo abaixo do menu
+  (`scroll-margin-top`), nunca no meio da tela.
 - **Contato (regra fixa):** toda chamada para falar com a equipe usa a mesma faixa da página
   Defesa: `lvContact(sobretítulo, título, texto, botão)` em `site.js` (imagem de fundo do satélite,
   mesma altura, botão para `/contato/`). Uma faixa por página (o `render()` remove as repetidas).
