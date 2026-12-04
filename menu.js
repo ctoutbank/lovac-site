@@ -133,6 +133,22 @@
     });
   }
 
+  // Itens com submenu não abrem página: o clique só abre o submenu (desktop e celular).
+  document.addEventListener("click", function (e) {
+    var t = (e.composedPath && e.composedPath()[0]) || e.target; var a = t && t.closest && t.closest("a.lvm-top, a.lvm-mtop");
+    if (!a) return;
+    if (a.classList.contains("lvm-top")) {
+      var it = a.closest(".lvm-item");
+      if (!it || !it.classList.contains("lvm-has")) return;
+      e.preventDefault(); a.focus();
+    } else {
+      var sec = a.closest(".lvm-msec");
+      var subs = sec ? [].filter.call(sec.querySelectorAll("a"), function (x) { return x !== a && x.offsetParent !== null; }) : [];
+      if (!subs.length) return;
+      e.preventDefault(); e.stopPropagation();
+    }
+  }, true);
+
   window.LovacMenu = { sections: sections, templateSections: templateSections, desktopHTML: desktopHTML, mobileHTML: mobileHTML, injectCSS: injectCSS };
   injectCSS();
 })();
