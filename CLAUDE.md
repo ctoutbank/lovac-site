@@ -225,11 +225,29 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   logo abaixo do topo (cards ou lista de aplicações); textos de contexto, números e demais seções
   vêm depois. Ex.: Bancos ("Como os principais bancos usam..."), Defesa ("Tudo o que o radar por
   satélite faz pela defesa").
+- **Países logo abaixo do topo (regra fixa):** em toda página que mostra países (brasões ou
+  cards de nações), essa faixa vem imediatamente abaixo da imagem ou vídeo do topo, antes de
+  qualquer outra seção.
+- **Links para seções (regra fixa):** se o assunto tem página própria, o link leva ao topo dessa
+  página; trecho no meio da página (âncora `#`) só para assunto sem página própria. Nos cards de
+  aplicações (`sectorAppsSection`), o primeiro card que leva a cada página vai para o topo e os
+  demais para o trecho. Toda âncora abre com o título da seção logo abaixo do menu
+  (`scroll-margin-top`), nunca no meio da tela.
+- **Contato (regra fixa):** toda chamada para falar com a equipe usa a mesma faixa da página
+  Defesa: `lvContact(sobretítulo, título, texto, botão)` em `site.js` (imagem de fundo do satélite,
+  mesma altura, botão para `/contato/`). Uma faixa por página (o `render()` remove as repetidas).
+  Chamadas que não são contato (baixar e-book, ler estudo) continuam no formato próprio.
+- **Uma página por relação (regra fixa):** cada relação da ICEYE com um país ou uma empresa tem
+  página própria, com os serviços prestados em detalhe e os benefícios para o cliente. Países em
+  `/projetos/<pais>/` (`GOV_PROJECTS`; o campo `ext` acrescenta seções com `govExt`: números,
+  formas de trabalhar, benefícios, marcos e estudos de caso). Se a ICEYE tiver página do país
+  (ex.: `iceye.com/au`), todo o conteúdo dela entra na página. Feito: Austrália (dez/2026).
 - **Quem já usa (regra fixa):** toda página de solução ou setor traz os governos, parceiros e
   clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
   (Empresas e instituições), como em Seguros. Só entra quem tem relação publicada com o tema
   (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Logo que não fica legível em branco
   (ex.: NASA, ESA) fica de fora até haver versão monocromática.
+- **Depoimentos com marca (regra fixa):** todo depoimento ou citação de empresa, governo, seguradora ou instituição leva a logomarca de quem fala (governo = brasão nacional). Corporate: 5º item do array em `quotes` (`{src,h}` ou o nome em texto, se não houver logo); páginas `DEF_USE`: campo `logo` no bloco `quote`, ou automático por `qLogo` (pessoas da ICEYE → logo ICEYE; `QLOGO_COA` → brasão). Sem logo disponível, o nome aparece escrito (hoje: Juniper Re).
 - **Textos com conteúdo estratégico:** páginas comerciais trazem dados publicados (com link da
   fonte), quem decide e o que precisa saber, como a entrega funciona e provas. Não repetir o que
   outra página já diz, salvo com outra abordagem. Ícones sempre do mesmo conjunto (traço 1,5,
@@ -246,7 +264,8 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   frase curta, botão contornado e um dado com ícone no canto), com pouco texto: 01 Resposta a
   desastres (faixas Enchentes, Ventos, Incêndios florestais, Desmatamento e Planejamento e gestão
   pública) e 02 Defesa e inteligência (faixas Defesa e segurança nacional e Missões soberanas).
-  Depois, 3 estudos de caso e os programas. A faixa de brasões continua. Não citar o
+  Sem as seções de estudos de caso e de programas (removidas em 02/12; os governos ficam em
+  Clientes e parceiros). Os três benefícios ficam centralizados acima de 01. A faixa de brasões continua. Não citar o
   mercado brasileiro nessa página.
 - **Marcas de governos:** sempre o brasão nacional, no mesmo formato (`governos/<pais>.webp`,
   licenças em `governos/LICENSES.md`). Nunca misturar brasão, bandeira e logotipo na mesma faixa.

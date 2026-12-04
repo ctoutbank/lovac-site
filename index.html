@@ -247,7 +247,7 @@ img,video{max-width:100%}
 <div><div style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:#7fa6ff;margin-bottom:14px">{{ sol.eyebrow }}</div>
 <h3 style="font-weight:300;font-size:clamp(24px,3vw,38px);line-height:1.15;margin:0 0 16px">{{ sol.title }}</h3>
 <p style="margin:0 0 22px;font-size:16px;line-height:1.65;color:#b9c4dc;max-width:600px">{{ sol.copy }}</p>
-<a href="#contact" style="font-size:14px">{{ t.soLink }} →</a></div>
+<a href="#contact" data-no-modal style="font-size:14px">{{ t.soLink }} →</a></div>
 <div class="lv-stat" style="text-align:right"><div class="lv-statn" style="font-weight:200;font-size:72px;line-height:1;letter-spacing:-.02em">{{ sol.stat }}</div><div style="font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;color:#7d8aa6;margin-top:8px">{{ sol.statLabel }}</div></div>
 </div><div class="lv-insurance-logos" aria-label="Insurance organizations"><div><img src="/logos/swissre.svg" alt="Swiss Re" loading="lazy"></div><div><img src="/logo-tokio-marine_logo-1.png.webp" alt="Tokio Marine" loading="lazy" onerror="this.style.display='none'"></div><div><img src="/logos/axa.svg" alt="AXA" loading="lazy"></div><div><img src="/Suncorp_Bank_logo_PNG2%20(1)-1.png.webp" alt="Suncorp" loading="lazy" onerror="this.style.display='none'"></div><p class="lv-insurance-label">{{ t.insuranceTrust }}</p></div></div></section>
 
@@ -427,7 +427,7 @@ class Component extends DCLogic {
   }
 }
 </script>
-<script src="/contact-form.js" defer></script>
+<script src="/contact-form.js?v=20261204-links" defer></script>
 <script>
 /* Garante o loop do vídeo do hero: o runtime do Claude Design remove os
    atributos loop/muted, então reforçamos por JS e reaplicamos após re-render. */
