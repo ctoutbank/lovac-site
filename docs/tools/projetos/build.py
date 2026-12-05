@@ -5,7 +5,7 @@ import json,glob,os,re,subprocess,sys
 R='/home/user/lovac-site/'
 UA='Mozilla/5.0 (X11; Linux x86_64)'
 EXISTING_DOMAINS=None
-LOCAL_LOGO={'otan':'/nato-flag-circle-logo-editorial-north-atlantic-treaty-organization-circle-flag-icon-symbol-badge-background-sticker-banner-button-sign-free-png.webp',
+LOCAL_LOGO={'otan':'/logos/otan.png',
  'swiss-re':'/logos/swissre.svg','axa':'/logos/axa.svg','munich-re':'/logos/munichre.svg','guidewire':'/logos/guidewire.svg'}
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':'))
 def have(key):
@@ -82,7 +82,7 @@ BASE_GOV=[('de','/projetos/alemanha/','defence-borders government'),('pl','/proj
  ('dk','/setores/defesa/exercicios-militares/#dinamarca','defence-borders')]
 BASE_ORG=[('/logos/nasa.png','NASA','/projetos/nasa/','environment climate-risk government technology'),
  ('/esa%20icone.png','ESA','/setores/meio-ambiente/esa-tpm/','environment technology'),
- (0,'Rheinmetall','/projetos/alemanha/','defence-borders technology'),(0,'Nokia','/projetos/nokia/','defence-borders technology'),
+ ('/logos/rheinmetall.png','Rheinmetall','/projetos/alemanha/','defence-borders technology'),(0,'Nokia','/projetos/nokia/','defence-borders technology'),
  ('/space42.jpeg','Space42','/projetos/emirados-arabes/','defence-borders technology'),(0,'Bayanat','/projetos/emirados-arabes/','defence-borders'),
  (0,'Yahsat','/projetos/emirados-arabes/','defence-borders'),(0,'CTI Aeroespacial','/projetos/portugal/','defence-borders'),
  (0,'NVE','/projetos/noruega/','floods civil-protection environment'),(0,'FEMA','/cases/fema-2024/','floods hurricanes civil-protection government'),
