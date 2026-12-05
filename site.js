@@ -1916,9 +1916,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       try { localStorage.setItem("lovac.site.lang", L() === "pt" ? "en" : "pt"); } catch (e) {}
       render();
     });
-<<<<<<< HEAD
     try{lvVideos(app)}catch(e){console.error(e)}
-=======
     fitHeroTitle();
   }
 
@@ -1938,7 +1936,6 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     run();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
     if (!window.lvFitBound) { window.lvFitBound = 1; var t; addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fitHeroTitle, 150); }); }
->>>>>>> origin/main
   }
 
   function init() {
