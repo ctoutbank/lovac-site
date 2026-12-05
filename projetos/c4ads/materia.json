@@ -1,0 +1,24 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/lp/case-study-detecting-oil-trafficking-from-space",
+   "title": {
+    "en": "C4ADS Case Study: Dark vessels brought to light",
+    "pt": "Estudo de caso da C4ADS: embarcações sem rastreio trazidas à luz"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "Dark vessels brought to light: Detecting oil trafficking from space",
+     "pt": "Embarcações sem rastreio trazidas à luz: detectando o tráfico de petróleo a partir do espaço"
+    },
+    {
+     "t": "p",
+     "en": "Discover how ICEYE SAR satellite data and Windward’s maritime AI enabled C4ADS to detect a likely ship-to-ship oil transfer under the cover of night.",
+     "pt": "Descubra como os dados de satélites SAR da ICEYE e a IA marítima da Windward permitiram à C4ADS detectar uma provável transferência de petróleo de navio para navio sob a cobertura da noite."
+    }
+   ]
+  }
+ ]
+}

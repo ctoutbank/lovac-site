@@ -1,0 +1,39 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/eigenrisk-adds-iceyes-flood-insights-to-its-global-catastrophe-risk-management-platform",
+   "title": {
+    "en": "New agreement between EigenRisk® and ICEYE",
+    "pt": "Novo acordo entre a EigenRisk® e a ICEYE"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – April 20, 2022 – ICEYE, a world-leading SAR data provider and expert in environmental flood hazard data, and EigenRisk®, a leading and independent insurance technology platform provider, have today announced a new agreement to incorporate ICEYE's unique flood insights for large-scale flood events into the EigenPrism® catastrophe risk management platform.",
+     "pt": "Helsinque, FINLÂNDIA, 20 de abril de 2022. A ICEYE, provedora líder mundial de dados SAR e especialista em dados de perigo de inundação ambiental, e a EigenRisk®, provedora líder e independente de plataformas de tecnologia para seguros, anunciaram hoje um novo acordo para incorporar as informações exclusivas de inundação da ICEYE para eventos de grande escala à plataforma de gestão de risco de catástrofes EigenPrism®."
+    },
+    {
+     "t": "p",
+     "en": "EigenPrism provides a single, cloud-based platform for catastrophe data, analytics, modeling and reporting. Spanning all major perils, the system is designed to support enhanced planning, monitoring and response capabilities for global catastrophes.",
+     "pt": "A EigenPrism oferece uma plataforma única, baseada em nuvem, para dados, análises, modelagem e relatórios de catástrofes. Abrangendo todos os principais perigos, o sistema foi concebido para apoiar melhores capacidades de planejamento, monitoramento e resposta a catástrofes globais."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE owns and operates the world’s largest SAR satellite constellation. By combining high-resolution satellite imagery with auxiliary information sources, the company generates unique flood observation data anywhere in the world in near real-time, including accurate flood extent footprints and detailed flood depth measurements at the individual building level.",
+     "pt": "A ICEYE possui e opera a maior constelação de satélites SAR do mundo. Ao combinar imagens de satélite de alta resolução com fontes auxiliares de informação, a empresa gera dados exclusivos de observação de inundações em qualquer lugar do mundo, em tempo quase real, incluindo pegadas precisas da extensão da inundação e medições detalhadas de profundidade em nível de cada edificação."
+    },
+    {
+     "t": "p",
+     "en": "“With the impact of global climate change, flood exposures now pose more significant threats than ever to businesses, communities and government entities in all areas of the world, and difficult challenges for commercial and residential insurers, and reinsurance companies,” said Deepak Badoni, president, EigenRisk. “Our relationship with ICEYE provides access to valuable data to quickly evaluate inland or coastal flood footprints anywhere in the world, which can help facilitate timely event response and loss sizing exercises.”",
+     "pt": "“Com o impacto das mudanças climáticas globais, a exposição a enchentes representa hoje ameaças mais significativas do que nunca para empresas, comunidades e entidades governamentais em todas as regiões do mundo, e desafios difíceis para seguradoras comerciais e residenciais e para resseguradoras”, disse Deepak Badoni, presidente da EigenRisk. “Nossa relação com a ICEYE dá acesso a dados valiosos para avaliar rapidamente pegadas de inundações interiores ou costeiras em qualquer lugar do mundo, o que pode ajudar a viabilizar a resposta oportuna a eventos e os exercícios de estimativa de perdas.”"
+    },
+    {
+     "t": "p",
+     "en": "\"We're pleased to work with EigenRisk as one of our ICEYE Solutions Partners and to offer our market-leading flood insights to the risk management and insurance community through their EigenPrism platform,\" said Rafal Modrzewski, chief executive officer and co-founder, ICEYE. “Our satellite-based flood monitoring tools deliver precise assessments in near real-time regardless of weather conditions, which make them critical resources for effective flood risk management and disaster response.”",
+     "pt": "“Temos satisfação em trabalhar com a EigenRisk como uma das nossas ICEYE Solutions Partners e em oferecer nossas informações de inundação, líderes de mercado, à comunidade de gestão de riscos e de seguros por meio da plataforma EigenPrism”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Nossas ferramentas de monitoramento de inundações por satélite entregam avaliações precisas em tempo quase real, independentemente das condições meteorológicas, o que as torna recursos críticos para a gestão eficaz do risco de enchentes e a resposta a desastres.”"
+    }
+   ]
+  }
+ ]
+}

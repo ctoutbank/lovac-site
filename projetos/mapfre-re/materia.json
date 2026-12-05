@@ -1,0 +1,44 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/mapfre-re-signs-agreement-to-license-iceyes-global-flood-data",
+   "title": {
+    "en": "MAPFRE RE signs agreement to license ICEYE’s global flood data",
+    "pt": "A MAPFRE RE assina acordo para licenciar os dados globais de enchentes da ICEYE"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Helsinki - July 2, 2025 - MAPFRE RE, a leading global reinsurer, has entered into an agreement with ICEYE, an expert in satellite-based disaster management solutions, to license its Flood Insights data globally. This collaboration is designed to enhance MAPFRE RE’s ability to respond swiftly and effectively to natural catastrophe events.",
+     "pt": "Helsinque, 2 de julho de 2025: a MAPFRE RE, resseguradora global líder, firmou um acordo com a ICEYE, especialista em soluções de gestão de desastres por satélite, para licenciar globalmente os dados do Flood Insights. A colaboração foi pensada para reforçar a capacidade da MAPFRE RE de responder com rapidez e eficácia a eventos de catástrofes naturais."
+    },
+    {
+     "t": "p",
+     "en": "Through this agreement, MAPFRE RE will integrate ICEYE’s near real-time flood data into its existing catastrophe event response framework. Access to this high-resolution damage information will enable MAPFRE RE to rapidly estimate losses and gain immediate situational awareness of financial impacts across its reinsurance portfolios. The data will also support critical communication with key stakeholders as the event unfolds.",
+     "pt": "Com o acordo, a MAPFRE RE integrará os dados de enchentes da ICEYE, em tempo quase real, ao seu atual marco de resposta a eventos de catástrofe. O acesso a essas informações de danos em alta resolução permitirá à MAPFRE RE estimar perdas rapidamente e ter consciência situacional imediata dos impactos financeiros em suas carteiras de resseguro. Os dados também apoiarão a comunicação crítica com as principais partes interessadas à medida que o evento se desenrola."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE's synthetic aperture radar (SAR) satellite constellation provides detailed flood extent and building-level inundation data globally, often within hours of an event. This capability is especially valuable in regions such as Latin America, where access to near real-time Earth observation data has traditionally been limited.",
+     "pt": "A constelação de satélites de radar de abertura sintética (SAR) da ICEYE fornece dados detalhados da extensão das enchentes e da inundação por edificação em todo o mundo, muitas vezes em poucas horas após o evento. Essa capacidade é especialmente valiosa em regiões como a América Latina, onde o acesso a dados de observação da Terra em tempo quase real sempre foi limitado."
+    },
+    {
+     "t": "p",
+     "en": "MAPFRE RE is also analyzing and evaluating the possibility of working with ICEYE's Hurricane Solution as part of its catastrophe event response. This solution, launched in March in anticipation of the U.S. hurricane season, provides an integrated view of wind and flood-related damage across the U.S. within 24 hours of landfall, identifying areas of impact along a hurricane's path.",
+     "pt": "A MAPFRE RE também analisa e avalia a possibilidade de trabalhar com a Hurricane Solution da ICEYE como parte de sua resposta a eventos de catástrofe. A solução, lançada em março em antecipação à temporada de furacões nos EUA, oferece uma visão integrada dos danos causados por vento e por enchentes em todo o país em até 24 horas após a chegada do furacão à costa, identificando as áreas de impacto ao longo da trajetória."
+    },
+    {
+     "t": "p",
+     "en": "Rupert Bidwell, VP Insurance Solutions, ICEYE, said: “Today’s announcement marks an exciting step forward in our data collaboration with MAPFRE RE. By integrating the full capabilities of our flood solution into their existing response infrastructure and demonstrating the potential of our hurricane product, we’re equipping their teams with the most current, high-resolution damage data available. This will empower MAPFRE RE to establish much greater control over the financial impact of catastrophe events much earlier in the response process.”",
+     "pt": "Rupert Bidwell, vice-presidente de Soluções para Seguros da ICEYE, disse: “O anúncio de hoje marca um passo importante em nossa colaboração de dados com a MAPFRE RE. Ao integrar todas as capacidades de nossa solução de enchentes à infraestrutura de resposta que eles já têm e ao demonstrar o potencial de nosso produto para furacões, damos às suas equipes os dados de danos mais atuais e de maior resolução disponíveis. Isso permitirá à MAPFRE RE ter muito mais controle sobre o impacto financeiro de eventos de catástrofe bem mais cedo no processo de resposta.”"
+    },
+    {
+     "t": "p",
+     "en": "Miriam García, Manager of the Natural Perils Area at MAPFRE RE, commented, \"At MAPFRE RE, we are committed to ensuring that our response to extreme weather events is grounded in rapid access to high-quality data. Our agreement with ICEYE will provide us a new level of hazard insight, heightening our situational awareness and enabling us to identify impact areas within hours and gain a clear understanding of the potential impact across our portfolios.\"",
+     "pt": "Miriam García, gerente da Área de Perigos Naturais da MAPFRE RE, comentou: “Na MAPFRE RE, estamos comprometidos em garantir que nossa resposta a eventos climáticos extremos se baseie no acesso rápido a dados de alta qualidade. Nosso acordo com a ICEYE nos dará um novo nível de conhecimento sobre o perigo, aumentando nossa consciência situacional e permitindo identificar áreas de impacto em horas e entender com clareza o impacto potencial em nossas carteiras.”"
+    }
+   ]
+  }
+ ]
+}

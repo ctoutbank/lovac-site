@@ -1,0 +1,34 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-announces-a-framework-contract-with-european-maritime-safety-agency",
+   "title": {
+    "en": "ICEYE Announces a framework contract with European Maritime Safety Agency (EMSA) to Enhance Maritime Operations through the usage of Radar Satellite Imagery",
+    "pt": "ICEYE anuncia contrato-quadro com a Agência Europeia de Segurança Marítima (EMSA) para aprimorar operações marítimas com o uso de imagens de radar por satélite"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – December 7, 2022 – ICEYE, the global leader in satellite persistent monitoring of the planet and an expert in natural catastrophe solutions, today announced the start of a multi-year  framework contract with the European Maritime Safety Agency (EMSA) to support their efforts in managing various aspects of maritime operations with SAR data. Among its many missions, the European Maritime Safety Agency, a European Union agency, provides technical expertise and operational assistance in reducing the risk of maritime accidents and assisting in response and recovery from marine pollution from ships and oil installations. The Agency supports the maritime surveillance activities of the national authorities of EU Member States linked with a wide range of coast guard functions. ICEYE will deliver SAR imagery to EMSA over these next years to enhance their operational support to a wide range of European organizations, in the scope of EMSA’s Earth Observation Services.",
+     "pt": "Helsinque, FINLÂNDIA, 7 de dezembro de 2022. A ICEYE, líder global em monitoramento persistente do planeta por satélite e especialista em soluções para catástrofes naturais, anunciou hoje o início de um contrato-quadro plurianual com a Agência Europeia de Segurança Marítima (EMSA) para apoiar seus esforços na gestão de diversos aspectos das operações marítimas com dados SAR. Entre suas várias missões, a Agência Europeia de Segurança Marítima, agência da União Europeia, presta conhecimento técnico e assistência operacional para reduzir o risco de acidentes marítimos e apoiar a resposta e a recuperação da poluição marinha causada por navios e instalações de petróleo. A Agência apoia as atividades de vigilância marítima das autoridades nacionais dos Estados-Membros da UE ligadas a uma ampla gama de funções de guarda costeira. A ICEYE fornecerá imagens SAR à EMSA nos próximos anos para reforçar seu apoio operacional a uma ampla gama de organizações europeias, no escopo dos Serviços de Observação da Terra da EMSA."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE owns the world's largest SAR satellite constellation and the data from its spaceborne sensors can be combined with multiple auxiliary information sources from the ground. ICEYE expects that this agreement will improve the efficiency and speed of the incredible work EMSA is doing already.",
+     "pt": "A ICEYE possui a maior constelação de satélites SAR do mundo, e os dados de seus sensores espaciais podem ser combinados com várias fontes auxiliares de informação em terra. A ICEYE espera que este acordo melhore a eficiência e a rapidez do excelente trabalho que a EMSA já realiza."
+    },
+    {
+     "t": "p",
+     "en": "“Just like our satellites, maritime operations operate around the clock. Radar imaging technology can see the earth day and night and in all weather conditions”, said Pekka Laurila, ICEYE Co-Founder and Chief Strategy Officer. “Space based imagery is an ideal tool to quickly, efficiently and effectively support maritime disaster response and recovery operations, as well as to enforce EU maritime regulations and support local authorities.”",
+     "pt": "“Assim como nossos satélites, as operações marítimas funcionam 24 horas por dia. A tecnologia de imagens de radar enxerga a Terra de dia e de noite e em qualquer condição meteorológica”, disse Pekka Laurila, cofundador e diretor de Estratégia da ICEYE. “As imagens espaciais são uma ferramenta ideal para apoiar, de forma rápida, eficiente e eficaz, as operações de resposta e recuperação em desastres marítimos, bem como para aplicar a regulamentação marítima da UE e apoiar as autoridades locais.”"
+    },
+    {
+     "t": "p",
+     "en": "At any given time, 70% of the Earth is covered in clouds or darkness. Unlike traditional Earth observation satellites, ICEYE’s small radar imaging satellites can form high-resolution images of areas of the Earth in daylight, at night, and through cloud cover. In other words, they can “see” any part of the Earth multiple times a day. ICEYE’s satellites can collect images over wide areas and even more detailed images over smaller points of interest such as a ship or oil facility. This provides customers with persistent coverage of fast breaking events on the ground in all weather conditions. ICEYE applauds EMSA and the pioneering role they have taken over the past several years working with private partners to establish NRT operations that support the real operational needs of their European national stakeholders.",
+     "pt": "A qualquer momento, 70% da Terra está coberta por nuvens ou escuridão. Diferentemente dos satélites tradicionais de observação da Terra, os pequenos satélites de imagens de radar da ICEYE formam imagens de alta resolução de áreas da Terra de dia, à noite e através de nuvens. Em outras palavras, podem “ver” qualquer parte da Terra várias vezes ao dia. Os satélites da ICEYE podem captar imagens de áreas amplas e imagens ainda mais detalhadas de pontos de interesse menores, como um navio ou uma instalação de petróleo. Isso dá aos clientes cobertura persistente de eventos de rápida evolução em terra, em qualquer condição meteorológica. A ICEYE elogia a EMSA e o papel pioneiro que ela assumiu nos últimos anos ao trabalhar com parceiros privados para estabelecer operações em tempo quase real (NRT) que atendem às reais necessidades operacionais de suas partes interessadas nacionais europeias."
+    }
+   ]
+  }
+ ]
+}

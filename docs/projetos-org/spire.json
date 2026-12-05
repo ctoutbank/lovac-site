@@ -1,0 +1,229 @@
+{
+ "slug": "spire",
+ "kind": "company",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/img/media/releases/spire-logo-443.jpg",
+ "name": [
+  "Spire Global",
+  "Spire Global"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "22 de janeiro de 2019",
+  "January 22, 2019"
+ ],
+ "img": "https://www.iceye.com/hubfs/ICEYE-SAR-Spire-AIS-Example-Indonesia-2.webp",
+ "title": [
+  "ICEYE e Spire unem SAR e AIS para monitorar embarcações sem sinal em todo o mundo",
+  "ICEYE and Spire enable global monitoring of dark vessels at sea"
+ ],
+ "sub": [
+  "Nova oferta conjunta combina o AIS por satélite da Spire com as imagens de radar da ICEYE para detectar embarcações com o AIS desligado e atividades ilegais no mar.",
+  "A new joint offering combines Spire's satellite AIS with ICEYE's SAR imaging to detect vessels that do not report their activity and illegal activities at sea."
+ ],
+ "secs": [
+  [
+   [
+    "O que foi anunciado",
+    "What was announced"
+   ],
+   [
+    "A ICEYE e a Spire Global anunciaram uma tecnologia colaborativa para detectar embarcações “escuras”, que não transmitem o sinal AIS obrigatório, e atividades ilegais no mar. O serviço dá a usuários das duas empresas uma capacidade inédita de apoiar a detecção e o combate à pesca ilegal e ao transbordo ilegal, e oferece aos países um nível de visibilidade das embarcações em suas zonas econômicas exclusivas que antes não existia.",
+    "ICEYE and Spire Global announced a collaborative technology to enable the detection of dark vessels, which do not have their required AIS tracking turned on, and illegal activities at sea. The service gives both companies' users a new capability to assist in detecting and eliminating illegal fishing and illegal transshipment, and gives countries a never-before-available level of visibility of vessels within their exclusive economic zones."
+   ]
+  ],
+  [
+   [
+    "Como funciona",
+    "How it works"
+   ],
+   [
+    "O serviço usa o AIS por satélite da Spire, empregado no monitoramento contínuo de embarcações no mundo, em conjunto com as imagens de radar de abertura sintética da ICEYE, concebidas para enxergar embarcações que não informam sua atividade. A Spire usará a alta taxa de revisita da ICEYE, várias vezes ao dia e em qualquer lugar da Terra, com imagens que funcionam através de nuvens e a qualquer hora, o que gera um conjunto de dados mais rico, com taxas de revisita antes impossíveis.",
+    "The service taps into Spire's Satellite AIS, used for continuous monitoring of vessels around the globe, in tandem with ICEYE's satellite-based synthetic aperture radar imaging, designed to see dark vessels when they don't report on their activity. Spire will use ICEYE's reliable, high revisit rates, multiple times each day from anywhere on Earth, with imaging that works through clouds at any time of day, producing a more substantial data set at revisit rates never before possible."
+   ]
+  ],
+  [
+   [
+    "Exemplo: pesca de lulas na Argentina",
+    "Example: squid fishing off Argentina"
+   ],
+   [
+    "Em uma imagem SAR do ICEYE-X2 de pesca de lulas perto da zona econômica exclusiva da Argentina, embarcações pesqueiras chinesas aparecem com o AIS ligado, enquanto outras estão com o AIS desligado e, sem ele, permanecem sem identificação. A Argentina enfrenta aumento da pesca ilegal de lulas em sua zona, com estoques em queda e capturas menores. O novo serviço traz monitoramento sistemático para casos como esse.",
+    "In an ICEYE-X2 SAR image of squid fishing near the Exclusive Economic Zone of Argentina, Chinese squid fishing vessels appear with their AIS tracking turned on, while other vessels have their AIS off and, without AIS, remain unidentified. Argentina has been suffering an increase in illegal squid fishing within its zone, with depleting stocks and smaller catches. The new service brings systematic monitoring for cases such as this."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "A tecnologia também permite rastrear com mais precisão embarcações envolvidas em tráfico de armas, drogas, mercadorias e pessoas que querem evitar ser vistas. A ICEYE estima que o valor econômico da pesca ilegal chegue a até 23 bilhões de dólares por ano e afirma que a solução foi criada para tratar de questões econômicas, ambientais, de direitos humanos e de segurança do setor.",
+    "The technology also allows a new level of accuracy in tracking vessels involved in trafficking of arms, drugs, commodities and people that want to avoid being seen. With the economic value of illegal fishing estimated at up to 23B USD annually, the release says the solution was developed to directly address a combination of economic, environmental, human rights and industry-wide security issues."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "23 bi USD",
+   "USD 23B",
+   "valor anual estimado da pesca ilegal, até esse teto",
+   "estimated annual value of illegal fishing, up to"
+  ],
+  [
+   "SAR + AIS",
+   "SAR + AIS",
+   "fusão de radar por satélite e rastreio de embarcações",
+   "fusion of satellite radar and vessel tracking"
+  ],
+  [
+   "Desde 2019",
+   "Since 2019",
+   "parceria anunciada em janeiro",
+   "partnership announced in January"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-spire-join-forces-enable-global-monitoring-dark-vessels-at-sea",
+   [
+    "Comunicado da ICEYE (jan/2019)",
+    "ICEYE press release (Jan 2019)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-spire-join-forces-enable-global-monitoring-dark-vessels-at-sea",
+    "title": {
+     "en": "ICEYE and Spire Enable Global Monitoring Of Dark Vessels At Sea",
+     "pt": "ICEYE e Spire viabilizam o monitoramento global de embarcações “escuras” no mar"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "Unrivaled new satellite data combats illegal fishing and transshipment in exclusive economic zones.",
+      "pt": "Novos dados de satélite inéditos combatem a pesca ilegal e o transbordo em zonas econômicas exclusivas."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – January 22 – ICEYE, the leader in synthetic-aperture radar (SAR) technology for microsatellites, and Spire Global Inc, the world’s largest space-to-cloud analytics company, announced today a new collaborative technology to enable the detection of dark vessels and illegal activities at sea. This new service offering will give both ICEYE and Spire’s users a completely new satellite capability to assist in the detection and elimination of illegal fishing. The new product will assist in the detection of illegal transshipment and enable countries with a never before available level of visibility and awareness of vessels within exclusive economic zones. This new solution will also greatly reduce security threats and provide the industry a new way to monitor maritime trafficking.",
+      "pt": "Helsinque, FINLÂNDIA, 22 de janeiro. A ICEYE, líder em tecnologia de radar de abertura sintética (SAR) para microssatélites, e a Spire Global Inc, a maior empresa de análise do espaço à nuvem do mundo, anunciaram hoje uma nova tecnologia colaborativa para viabilizar a detecção de embarcações “escuras” e de atividades ilegais no mar. A nova oferta de serviço dará aos usuários da ICEYE e da Spire uma capacidade de satélite totalmente nova para ajudar a detectar e eliminar a pesca ilegal. O novo produto ajudará a detectar o transbordo ilegal e dará aos países um nível de visibilidade e de consciência das embarcações em zonas econômicas exclusivas nunca antes disponível. Essa nova solução também reduzirá bastante as ameaças à segurança e dará ao setor uma nova forma de monitorar o tráfico marítimo."
+     },
+     {
+      "t": "p",
+      "en": "VISUALIZATION:Detecting dark vessels that do not have their required AIS tracking turned on.",
+      "pt": "VISUALIZAÇÃO: detecção de embarcações escuras que não ligaram o rastreamento AIS exigido."
+     },
+     {
+      "t": "p",
+      "en": "In addition to detecting dark vessels, this technology partnership will allow users a new level of accuracy in tracking vessels involved in trafficking of everything from arms, drugs, commodities, and people that want to avoid being seen. With the economic value of illegal fishing estimated to be up to 23B USD annually, this solution was developed to directly address this combination of economic, environmental, human rights, and industry-wide security issues.",
+      "pt": "Além de detectar embarcações escuras, essa parceria tecnológica permitirá aos usuários um novo nível de precisão no rastreamento de embarcações envolvidas no tráfico de tudo, de armas, drogas e mercadorias a pessoas, que querem evitar ser vistas. Com o valor econômico da pesca ilegal estimado em até 23 bilhões de dólares por ano, essa solução foi desenvolvida para tratar diretamente dessa combinação de questões econômicas, ambientais, de direitos humanos e de segurança do setor."
+     },
+     {
+      "t": "p",
+      "en": "“We are constantly seeking partnerships that complete ICEYE’s near real-time satellite monitoring capability and help us create new services for our customers. To that end, we’re thrilled to work with Spire as it has become an industry leader with its approach in the development of its nanosatellite constellation,” said Pekka Laurila, CSO, and Co-Founder, ICEYE. “This alliance will provide more businesses and governments with a new and increased ability to monitor maritime traffic, including vessels that want to avoid detection.”",
+      "pt": "“Buscamos constantemente parcerias que complementem a capacidade de monitoramento por satélite em tempo quase real da ICEYE e nos ajudem a criar novos serviços para nossos clientes. Por isso, estamos entusiasmados em trabalhar com a Spire, que se tornou líder do setor com sua abordagem no desenvolvimento de sua constelação de nanossatélites”, disse Pekka Laurila, diretor de Estratégia e cofundador da ICEYE. “Esta aliança dará a mais empresas e governos uma capacidade nova e ampliada de monitorar o tráfego marítimo, inclusive embarcações que querem evitar a detecção.”"
+     },
+     {
+      "t": "p",
+      "en": "The service will tap into Spire’s Satellite AIS (Automatic Identification System), which is currently used for continuous monitoring of vessels around the globe, in tandem with ICEYE’s satellite-based synthetic aperture radar imaging, which was designed to see dark vessels when they don’t report on their activity. Spire will utilize ICEYE’s unique ability to provide reliable, high revisit rates for radar satellite imaging, multiple times each day from anywhere on Earth, with imaging that functions through clouds at any time of day. This will allow both Spire and ICEYE to produce and provide a new data set of more substantial information at revisit rates never before possible.",
+      "pt": "O serviço usará o AIS (Sistema de Identificação Automática) por satélite da Spire, hoje empregado no monitoramento contínuo de embarcações em todo o mundo, em conjunto com as imagens de radar de abertura sintética por satélite da ICEYE, concebidas para enxergar embarcações escuras quando elas não informam sua atividade. A Spire usará a capacidade única da ICEYE de oferecer altas taxas de revisita confiáveis em imagens de radar por satélite, várias vezes ao dia e em qualquer lugar da Terra, com imagens que funcionam através de nuvens a qualquer hora do dia. Isso permitirá que a Spire e a ICEYE produzam e ofereçam um novo conjunto de dados, com informações mais substanciais, em taxas de revisita nunca antes possíveis."
+     },
+     {
+      "t": "p",
+      "en": "EXAMPLE CASE: Squid fishing near the Exclusive Economic Zone (EEZ) of Argentina. In the colored ICEYE-X2 SAR image above, there are Chinese squid fishing vessels that have their AIS tracking turned on, while other vessels have their AIS off. Without AIS, detected vessels remain unidentified.",
+      "pt": "CASO EXEMPLO: pesca de lulas perto da Zona Econômica Exclusiva (ZEE) da Argentina. Na imagem SAR colorida do ICEYE-X2 acima, há embarcações chinesas de pesca de lulas com o rastreamento AIS ligado, enquanto outras estão com o AIS desligado. Sem o AIS, as embarcações detectadas permanecem sem identificação."
+     },
+     {
+      "t": "p",
+      "en": "Argentina has been suffering from an increase in illegal squid fishing within its EEZ - the squid stocks are depleting and the available catch are decreasing in size. There have been incidents where the Argentine Coast Guard has had to take reactive actions against illegal vessels. This new dark vessel monitoring service from ICEYE and Spire brings systematic monitoring for cases such as this.",
+      "pt": "A Argentina vem sofrendo com o aumento da pesca ilegal de lulas em sua ZEE: os estoques estão diminuindo e as capturas disponíveis estão ficando menores. Houve incidentes em que a Guarda Costeira argentina precisou tomar ações reativas contra embarcações ilegais. Esse novo serviço de monitoramento de embarcações escuras da ICEYE e da Spire traz monitoramento sistemático para casos como esse."
+     },
+     {
+      "t": "p",
+      "en": "“Data fusion holds an enormous potential impact for our world. By combining data sets like AIS and SAR, we gain previously unrealized insights in the movement of goods and people around the globe. Our relationship with ICEYE means that never before available tools will suddenly be an actionable resource to those committed to securing our oceans.” said John Lusk, General Manager, Spire Maritime.",
+      "pt": "“A fusão de dados tem um impacto potencial enorme para o nosso mundo. Ao combinar conjuntos de dados como AIS e SAR, obtemos percepções antes inalcançáveis sobre a movimentação de mercadorias e pessoas pelo globo. Nossa relação com a ICEYE significa que ferramentas nunca antes disponíveis passarão a ser, de repente, um recurso acionável para quem está empenhado em proteger nossos oceanos”, disse John Lusk, gerente-geral da Spire Maritime."
+     },
+     {
+      "t": "p",
+      "en": "Spire has become an industry standard for data collection in the commercial aerospace sector and operates one of the largest constellations of private nanosatellites and ground station networks in the world. The company has also launched strategic partnerships across a myriad of verticals including deals with NASA, ESA and key players in the weather, maritime and aviation sectors.",
+      "pt": "A Spire tornou-se um padrão do setor na coleta de dados no setor aeroespacial comercial e opera uma das maiores constelações de nanossatélites privados e redes de estações terrestres do mundo. A empresa também firmou parcerias estratégicas em uma infinidade de segmentos, incluindo acordos com a NASA, a ESA e atores-chave dos setores de clima, marítimo e aviação."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE successfully launched its second SAR satellite, ICEYE-X2, on 3rd of December, 2018. The satellite launch is an initial step to creating the necessary SAR satellite constellation of ICEYE for frequent and reliable satellite-based information about any location on Earth. ICEYE is establishing the Internet of Locations to support vast economic growth in Finland in the various parts of generating, analyzing and consuming satellite data for operational uses.",
+      "pt": "A ICEYE lançou com sucesso seu segundo satélite SAR, o ICEYE-X2, em 3 de dezembro de 2018. O lançamento é um passo inicial para criar a constelação de satélites SAR necessária à ICEYE para obter informações por satélite frequentes e confiáveis sobre qualquer lugar da Terra. A ICEYE está construindo a Internet of Locations para apoiar o grande crescimento econômico da Finlândia nas várias etapas de geração, análise e consumo de dados de satélite para usos operacionais."
+     },
+     {
+      "t": "p",
+      "en": "WEBINAR Feb 12th, 2019:Fusing AIS Data and SAR to enable global monitoring of dark vessels",
+      "pt": "WEBINAR, 12 de fevereiro de 2019: fusão de dados AIS e SAR para viabilizar o monitoramento global de embarcações escuras."
+     },
+     {
+      "t": "p",
+      "en": "Join us on February 12th, 2019 at 8:00 am PST (11:00 am EST, 5:00 pm CET) for an ICEYE + Spire webinar “Fusing AIS Data and SAR to enable global monitoring of dark vessels,” to learn about the ICEYE + Spire collaboration and how it is enabling the detection of dark vessels and illegal activities out at sea. Spire's Satellite AIS is used for continuous monitoring of vessels around the globe. ICEYE's radar satellite imaging is used for seeing dark vessels when they don’t report on their activity.",
+      "pt": "Participe em 12 de fevereiro de 2019, às 8h PST (11h EST, 17h CET), do webinar ICEYE + Spire “Fusão de dados AIS e SAR para viabilizar o monitoramento global de embarcações escuras”, para conhecer a colaboração entre ICEYE e Spire e como ela está viabilizando a detecção de embarcações escuras e de atividades ilegais no mar. O AIS por satélite da Spire é usado no monitoramento contínuo de embarcações em todo o mundo. As imagens de radar por satélite da ICEYE são usadas para enxergar embarcações escuras quando elas não informam sua atividade."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Spire Global",
+  "domain": "spire.com",
+  "desc": "Empresa de dados e análises do espaço à nuvem, com constelação de nanossatélites.",
+  "country": "EUA",
+  "sector": "Marítimo",
+  "relation": "Parceiro tecnológico",
+  "explanation": "Serviço conjunto que combina o AIS por satélite da Spire com imagens SAR da ICEYE para detectar embarcações com o AIS desligado e atividades ilegais no mar."
+ },
+ "topics": [
+  "maritime",
+  "defence-borders"
+ ],
+ "es": {
+  "Spire Global": "Spire Global",
+  "Estados Unidos": "Estados Unidos",
+  "22 de janeiro de 2019": "22 de enero de 2019",
+  "ICEYE e Spire unem SAR e AIS para monitorar embarcações sem sinal em todo o mundo": "ICEYE y Spire combinan SAR y AIS para monitorear buques sin señal en todo el mundo",
+  "Nova oferta conjunta combina o AIS por satélite da Spire com as imagens de radar da ICEYE para detectar embarcações com o AIS desligado e atividades ilegais no mar.": "Una nueva oferta conjunta combina el AIS satelital de Spire con las imágenes de radar de ICEYE para detectar buques con el AIS apagado y actividades ilegales en el mar.",
+  "O que foi anunciado": "Qué se anunció",
+  "A ICEYE e a Spire Global anunciaram uma tecnologia colaborativa para detectar embarcações “escuras”, que não transmitem o sinal AIS obrigatório, e atividades ilegais no mar. O serviço dá a usuários das duas empresas uma capacidade inédita de apoiar a detecção e o combate à pesca ilegal e ao transbordo ilegal, e oferece aos países um nível de visibilidade das embarcações em suas zonas econômicas exclusivas que antes não existia.": "ICEYE y Spire Global anunciaron una tecnología colaborativa para detectar buques “oscuros”, que no tienen activado el rastreo AIS exigido, y actividades ilegales en el mar. El servicio da a los usuarios de ambas empresas una capacidad inédita para apoyar la detección y el combate de la pesca ilegal y el transbordo ilegal, y ofrece a los países un nivel de visibilidad de los buques en sus zonas económicas exclusivas que antes no existía.",
+  "Como funciona": "Cómo funciona",
+  "O serviço usa o AIS por satélite da Spire, empregado no monitoramento contínuo de embarcações no mundo, em conjunto com as imagens de radar de abertura sintética da ICEYE, concebidas para enxergar embarcações que não informam sua atividade. A Spire usará a alta taxa de revisita da ICEYE, várias vezes ao dia e em qualquer lugar da Terra, com imagens que funcionam através de nuvens e a qualquer hora, o que gera um conjunto de dados mais rico, com taxas de revisita antes impossíveis.": "El servicio aprovecha el AIS satelital de Spire, usado para el monitoreo continuo de buques en todo el mundo, junto con las imágenes de radar de apertura sintética de ICEYE, diseñadas para ver los buques que no informan su actividad. Spire usará las altas tasas de revisita de ICEYE, varias veces al día desde cualquier lugar de la Tierra, con imágenes que funcionan a través de las nubes a cualquier hora, lo que genera un conjunto de datos más completo, con tasas de revisita antes imposibles.",
+  "Exemplo: pesca de lulas na Argentina": "Ejemplo: pesca de calamar en Argentina",
+  "Em uma imagem SAR do ICEYE-X2 de pesca de lulas perto da zona econômica exclusiva da Argentina, embarcações pesqueiras chinesas aparecem com o AIS ligado, enquanto outras estão com o AIS desligado e, sem ele, permanecem sem identificação. A Argentina enfrenta aumento da pesca ilegal de lulas em sua zona, com estoques em queda e capturas menores. O novo serviço traz monitoramento sistemático para casos como esse.": "En una imagen SAR del ICEYE-X2 de pesca de calamar cerca de la zona económica exclusiva de Argentina, buques pesqueros chinos aparecen con el AIS encendido, mientras que otros lo tienen apagado y, sin AIS, permanecen sin identificar. Argentina ha sufrido un aumento de la pesca ilegal de calamar en su zona, con stocks en descenso y capturas más pequeñas. El nuevo servicio aporta monitoreo sistemático para casos como este.",
+  "Por que importa": "Por qué importa",
+  "A tecnologia também permite rastrear com mais precisão embarcações envolvidas em tráfico de armas, drogas, mercadorias e pessoas que querem evitar ser vistas. A ICEYE estima que o valor econômico da pesca ilegal chegue a até 23 bilhões de dólares por ano e afirma que a solução foi criada para tratar de questões econômicas, ambientais, de direitos humanos e de segurança do setor.": "La tecnología también permite rastrear con mayor precisión los buques involucrados en el tráfico de armas, drogas, mercancías y personas que quieren evitar ser vistos. Con un valor económico de la pesca ilegal estimado en hasta 23.000 millones de dólares al año, el comunicado afirma que la solución se desarrolló para abordar directamente cuestiones económicas, ambientales, de derechos humanos y de seguridad del sector.",
+  "valor anual estimado da pesca ilegal, até esse teto": "valor anual estimado de la pesca ilegal, hasta ese tope",
+  "fusão de radar por satélite e rastreio de embarcações": "fusión de radar satelital y rastreo de buques",
+  "Desde 2019": "Desde 2019",
+  "parceria anunciada em janeiro": "alianza anunciada en enero",
+  "Comunicado da ICEYE (jan/2019)": "Comunicado de ICEYE (ene/2019)",
+  "ICEYE e Spire viabilizam o monitoramento global de embarcações “escuras” no mar": "ICEYE y Spire hacen posible el monitoreo global de buques “oscuros” en el mar",
+  "Novos dados de satélite inéditos combatem a pesca ilegal e o transbordo em zonas econômicas exclusivas.": "Nuevos datos satelitales sin precedentes combaten la pesca ilegal y el transbordo en zonas económicas exclusivas.",
+  "Helsinque, FINLÂNDIA, 22 de janeiro. A ICEYE, líder em tecnologia de radar de abertura sintética (SAR) para microssatélites, e a Spire Global Inc, a maior empresa de análise do espaço à nuvem do mundo, anunciaram hoje uma nova tecnologia colaborativa para viabilizar a detecção de embarcações “escuras” e de atividades ilegais no mar. A nova oferta de serviço dará aos usuários da ICEYE e da Spire uma capacidade de satélite totalmente nova para ajudar a detectar e eliminar a pesca ilegal. O novo produto ajudará a detectar o transbordo ilegal e dará aos países um nível de visibilidade e de consciência das embarcações em zonas econômicas exclusivas nunca antes disponível. Essa nova solução também reduzirá bastante as ameaças à segurança e dará ao setor uma nova forma de monitorar o tráfico marítimo.": "Helsinki, FINLANDIA, 22 de enero. ICEYE, líder en tecnología de radar de apertura sintética (SAR) para microsatélites, y Spire Global Inc, la mayor empresa de analítica del espacio a la nube del mundo, anunciaron hoy una nueva tecnología colaborativa para hacer posible la detección de buques “oscuros” y de actividades ilegales en el mar. La nueva oferta de servicio dará a los usuarios de ICEYE y de Spire una capacidad satelital completamente nueva para ayudar a detectar y eliminar la pesca ilegal. El nuevo producto ayudará a detectar el transbordo ilegal y dará a los países un nivel de visibilidad y de conciencia de los buques en zonas económicas exclusivas nunca antes disponible. Esta nueva solución también reducirá considerablemente las amenazas a la seguridad y dará al sector una nueva forma de monitorear el tráfico marítimo.",
+  "VISUALIZAÇÃO: detecção de embarcações escuras que não ligaram o rastreamento AIS exigido.": "VISUALIZACIÓN: detección de buques oscuros que no tienen activado el rastreo AIS exigido.",
+  "Além de detectar embarcações escuras, essa parceria tecnológica permitirá aos usuários um novo nível de precisão no rastreamento de embarcações envolvidas no tráfico de tudo, de armas, drogas e mercadorias a pessoas, que querem evitar ser vistas. Com o valor econômico da pesca ilegal estimado em até 23 bilhões de dólares por ano, essa solução foi desenvolvida para tratar diretamente dessa combinação de questões econômicas, ambientais, de direitos humanos e de segurança do setor.": "Además de detectar buques oscuros, esta alianza tecnológica permitirá a los usuarios un nuevo nivel de precisión en el rastreo de buques involucrados en el tráfico de todo, desde armas, drogas y mercancías hasta personas, que quieren evitar ser vistos. Con un valor económico de la pesca ilegal estimado en hasta 23.000 millones de dólares al año, esta solución se desarrolló para abordar directamente esta combinación de cuestiones económicas, ambientales, de derechos humanos y de seguridad del sector.",
+  "“Buscamos constantemente parcerias que complementem a capacidade de monitoramento por satélite em tempo quase real da ICEYE e nos ajudem a criar novos serviços para nossos clientes. Por isso, estamos entusiasmados em trabalhar com a Spire, que se tornou líder do setor com sua abordagem no desenvolvimento de sua constelação de nanossatélites”, disse Pekka Laurila, diretor de Estratégia e cofundador da ICEYE. “Esta aliança dará a mais empresas e governos uma capacidade nova e ampliada de monitorar o tráfego marítimo, inclusive embarcações que querem evitar a detecção.”": "“Buscamos constantemente alianzas que completen la capacidad de monitoreo satelital en tiempo casi real de ICEYE y nos ayuden a crear nuevos servicios para nuestros clientes. Por eso, estamos encantados de trabajar con Spire, que se ha convertido en líder del sector con su enfoque en el desarrollo de su constelación de nanosatélites”, dijo Pekka Laurila, director de Estrategia y cofundador de ICEYE. “Esta alianza dará a más empresas y gobiernos una capacidad nueva y ampliada de monitorear el tráfico marítimo, incluidos los buques que quieren evitar ser detectados.”",
+  "O serviço usará o AIS (Sistema de Identificação Automática) por satélite da Spire, hoje empregado no monitoramento contínuo de embarcações em todo o mundo, em conjunto com as imagens de radar de abertura sintética por satélite da ICEYE, concebidas para enxergar embarcações escuras quando elas não informam sua atividade. A Spire usará a capacidade única da ICEYE de oferecer altas taxas de revisita confiáveis em imagens de radar por satélite, várias vezes ao dia e em qualquer lugar da Terra, com imagens que funcionam através de nuvens a qualquer hora do dia. Isso permitirá que a Spire e a ICEYE produzam e ofereçam um novo conjunto de dados, com informações mais substanciais, em taxas de revisita nunca antes possíveis.": "El servicio aprovechará el AIS (Sistema de Identificación Automática) satelital de Spire, que hoy se usa para el monitoreo continuo de buques en todo el mundo, junto con las imágenes de radar de apertura sintética por satélite de ICEYE, diseñadas para ver los buques oscuros cuando no informan su actividad. Spire usará la capacidad única de ICEYE de ofrecer altas tasas de revisita confiables en imágenes de radar satelital, varias veces al día desde cualquier lugar de la Tierra, con imágenes que funcionan a través de las nubes a cualquier hora del día. Esto permitirá a Spire e ICEYE producir y ofrecer un nuevo conjunto de datos, con información más sustancial, a tasas de revisita nunca antes posibles.",
+  "CASO EXEMPLO: pesca de lulas perto da Zona Econômica Exclusiva (ZEE) da Argentina. Na imagem SAR colorida do ICEYE-X2 acima, há embarcações chinesas de pesca de lulas com o rastreamento AIS ligado, enquanto outras estão com o AIS desligado. Sem o AIS, as embarcações detectadas permanecem sem identificação.": "CASO DE EJEMPLO: pesca de calamar cerca de la Zona Económica Exclusiva (ZEE) de Argentina. En la imagen SAR en color del ICEYE-X2 de arriba, hay buques chinos de pesca de calamar con el rastreo AIS encendido, mientras que otros tienen el AIS apagado. Sin AIS, los buques detectados permanecen sin identificar.",
+  "A Argentina vem sofrendo com o aumento da pesca ilegal de lulas em sua ZEE: os estoques estão diminuindo e as capturas disponíveis estão ficando menores. Houve incidentes em que a Guarda Costeira argentina precisou tomar ações reativas contra embarcações ilegais. Esse novo serviço de monitoramento de embarcações escuras da ICEYE e da Spire traz monitoramento sistemático para casos como esse.": "Argentina ha sufrido un aumento de la pesca ilegal de calamar en su ZEE: los stocks están disminuyendo y las capturas disponibles son cada vez más pequeñas. Hubo incidentes en los que la Guardia Costera argentina tuvo que tomar acciones reactivas contra buques ilegales. Este nuevo servicio de monitoreo de buques oscuros de ICEYE y Spire aporta monitoreo sistemático para casos como este.",
+  "“A fusão de dados tem um impacto potencial enorme para o nosso mundo. Ao combinar conjuntos de dados como AIS e SAR, obtemos percepções antes inalcançáveis sobre a movimentação de mercadorias e pessoas pelo globo. Nossa relação com a ICEYE significa que ferramentas nunca antes disponíveis passarão a ser, de repente, um recurso acionável para quem está empenhado em proteger nossos oceanos”, disse John Lusk, gerente-geral da Spire Maritime.": "“La fusión de datos tiene un impacto potencial enorme para nuestro mundo. Al combinar conjuntos de datos como AIS y SAR, obtenemos conocimientos antes inalcanzables sobre el movimiento de mercancías y personas en el planeta. Nuestra relación con ICEYE significa que herramientas nunca antes disponibles pasarán de repente a ser un recurso accionable para quienes están comprometidos con proteger nuestros océanos”, dijo John Lusk, gerente general de Spire Maritime.",
+  "A Spire tornou-se um padrão do setor na coleta de dados no setor aeroespacial comercial e opera uma das maiores constelações de nanossatélites privados e redes de estações terrestres do mundo. A empresa também firmou parcerias estratégicas em uma infinidade de segmentos, incluindo acordos com a NASA, a ESA e atores-chave dos setores de clima, marítimo e aviação.": "Spire se ha convertido en un estándar del sector en la recolección de datos en el sector aeroespacial comercial y opera una de las mayores constelaciones de nanosatélites privados y redes de estaciones terrestres del mundo. La empresa también ha establecido alianzas estratégicas en una gran variedad de segmentos, incluidos acuerdos con la NASA, la ESA y actores clave de los sectores del clima, marítimo y aviación.",
+  "A ICEYE lançou com sucesso seu segundo satélite SAR, o ICEYE-X2, em 3 de dezembro de 2018. O lançamento é um passo inicial para criar a constelação de satélites SAR necessária à ICEYE para obter informações por satélite frequentes e confiáveis sobre qualquer lugar da Terra. A ICEYE está construindo a Internet of Locations para apoiar o grande crescimento econômico da Finlândia nas várias etapas de geração, análise e consumo de dados de satélite para usos operacionais.": "ICEYE lanzó con éxito su segundo satélite SAR, el ICEYE-X2, el 3 de diciembre de 2018. El lanzamiento es un paso inicial para crear la constelación de satélites SAR que ICEYE necesita para obtener información satelital frecuente y confiable sobre cualquier lugar de la Tierra. ICEYE está estableciendo la Internet of Locations para apoyar el gran crecimiento económico de Finlandia en las diversas etapas de generación, análisis y consumo de datos satelitales para usos operativos.",
+  "WEBINAR, 12 de fevereiro de 2019: fusão de dados AIS e SAR para viabilizar o monitoramento global de embarcações escuras.": "WEBINAR, 12 de febrero de 2019: fusión de datos AIS y SAR para hacer posible el monitoreo global de buques oscuros.",
+  "Participe em 12 de fevereiro de 2019, às 8h PST (11h EST, 17h CET), do webinar ICEYE + Spire “Fusão de dados AIS e SAR para viabilizar o monitoramento global de embarcações escuras”, para conhecer a colaboração entre ICEYE e Spire e como ela está viabilizando a detecção de embarcações escuras e de atividades ilegais no mar. O AIS por satélite da Spire é usado no monitoramento contínuo de embarcações em todo o mundo. As imagens de radar por satélite da ICEYE são usadas para enxergar embarcações escuras quando elas não informam sua atividade.": "Únase el 12 de febrero de 2019, a las 8:00 h PST (11:00 h EST, 17:00 h CET), al webinar ICEYE + Spire “Fusión de datos AIS y SAR para hacer posible el monitoreo global de buques oscuros”, para conocer la colaboración entre ICEYE y Spire y cómo está haciendo posible la detección de buques oscuros y de actividades ilegales en el mar. El AIS satelital de Spire se usa para el monitoreo continuo de buques en todo el mundo. Las imágenes de radar satelital de ICEYE se usan para ver los buques oscuros cuando no informan su actividad.",
+  "Empresa de dados e análises do espaço à nuvem, com constelação de nanossatélites.": "Empresa de datos y analítica del espacio a la nube, con constelación de nanosatélites.",
+  "Serviço conjunto que combina o AIS por satélite da Spire com imagens SAR da ICEYE para detectar embarcações com o AIS desligado e atividades ilegais no mar.": "Servicio conjunto que combina el AIS satelital de Spire con imágenes SAR de ICEYE para detectar buques con el AIS apagado y actividades ilegales en el mar.",
+  "EUA": "EE. UU.",
+  "Marítimo": "Marítimo",
+  "Parceiro tecnológico": "Socio tecnológico"
+ }
+}

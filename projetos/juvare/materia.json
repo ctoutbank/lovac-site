@@ -1,0 +1,69 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-juvare-announce-strategic-partnership-to-enhance-disaster-response-with-real-time-satellite-driven-solutions",
+   "title": {
+    "en": "ICEYE and Juvare announce strategic partnership to enhance disaster response with real-time satellite-driven solutions",
+    "pt": "ICEYE e Juvare anunciam parceria estratégica para reforçar a resposta a desastres com soluções por satélite em tempo real"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "Empowering emergency management with advanced satellite technology for rapid, accurate decision-making in crisis situations.",
+     "pt": "Tecnologia de satélite avançada para a gestão de emergências, com decisões rápidas e precisas em situações de crise."
+    },
+    {
+     "t": "p",
+     "en": "Atlanta, GA, March 20, 2025 - ICEYE, the industry pioneer in synthetic aperture radar (SAR) satellite data and Juvare, the global leader in crisis and emergency management technology, are pleased to announce a strategic partnership aimed at providing emergency management teams, insurers, and government agencies with unmatched situational awareness during natural disasters. Through this collaboration, ICEYE’s high-resolution, all-weather satellite solutions will be integrated into Juvare’s WebEOC® platform, enhancing the ability to respond swiftly and effectively to critical incidents.",
+     "pt": "Atlanta, Geórgia, 20 de março de 2025. A ICEYE, pioneira em dados de satélites de radar de abertura sintética (SAR), e a Juvare, líder global em tecnologia de gestão de crises e emergências, anunciam uma parceria estratégica para dar a equipes de gestão de emergências, seguradoras e órgãos públicos uma consciência situacional incomparável durante desastres naturais. Com a colaboração, as soluções de satélite de alta resolução e para qualquer clima da ICEYE serão integradas à plataforma WebEOC® da Juvare, ampliando a capacidade de responder com rapidez e eficácia a incidentes críticos."
+    },
+    {
+     "t": "p",
+     "en": "The partnership combines Juvare’s expertise in incident management solutions with ICEYE’s unique synthetic aperture radar (SAR) satellite-driven solutions, that offer uninterrupted views of hazard impacts in near-real time, regardless of weather conditions or time of day. This integration allows Juvare clients to access accurate, timely data on floods, wildfires, and other natural hazards, providing clear insights into the scope and severity of disasters.",
+     "pt": "A parceria une a experiência da Juvare em soluções de gestão de incidentes às soluções exclusivas da ICEYE baseadas em satélites SAR, que oferecem visão ininterrupta dos impactos de ameaças em tempo quase real, independentemente do clima ou da hora do dia. A integração permite que clientes da Juvare acessem dados precisos e atuais sobre enchentes, incêndios florestais e outros perigos naturais, com informação clara sobre o alcance e a gravidade dos desastres."
+    },
+    {
+     "t": "p",
+     "en": "Key Benefits of the Juvare-ICEYE Partnership:",
+     "pt": "Principais benefícios da parceria Juvare-ICEYE:"
+    },
+    {
+     "t": "li",
+     "en": "24/7 Situational Awareness: ICEYE’s SAR-derived insights will empower emergency managers with continuous, near real-time monitoring, through clouds, smoke or at night . This ability to “see through” adverse conditions ensures that decision-makers have reliable information when it’s needed most.",
+     "pt": "Consciência situacional 24/7: os insights derivados de SAR da ICEYE darão aos gestores de emergência monitoramento contínuo, em tempo quase real, através de nuvens, fumaça ou à noite. Essa capacidade de “enxergar” através de condições adversas garante informação confiável a quem decide, quando ela é mais necessária."
+    },
+    {
+     "t": "li",
+     "en": "Rapid Impact Assessment: ICEYE’s high-resolution imagery and advanced analytics provide immediate insights into flood extents, burn areas, and structural impacts, allowing emergency managers to assess damage quickly and allocate resources effectively.",
+     "pt": "Avaliação rápida de impacto: as imagens de alta resolução e a análise avançada da ICEYE dão informação imediata sobre extensão de enchentes, áreas queimadas e impactos em estruturas, permitindo avaliar danos com rapidez e alocar recursos com eficácia."
+    },
+    {
+     "t": "li",
+     "en": "Automated Alerts and Data-Driven Workflows: By feeding ICEYE’s insights into WebEOC, emergency managers will receive automated alerts based on specific event parameters, supporting proactive response efforts with seamless, data-driven workflows.",
+     "pt": "Alertas automáticos e fluxos de trabalho baseados em dados: ao levar os insights da ICEYE ao WebEOC, os gestores de emergência receberão alertas automáticos com base em parâmetros específicos do evento, apoiando ações proativas com fluxos de trabalho contínuos e orientados por dados."
+    },
+    {
+     "t": "li",
+     "en": "Global Reach with Local Impact: ICEYE owns and operates the world’s largest SAR satellite constellation offering worldwide coverage. Utilizing this, Juvare clients can monitor and respond to incidents across multiple regions, enabling coordinated disaster response on both local and global scales.",
+     "pt": "Alcance global com impacto local: a ICEYE possui e opera a maior constelação de satélites SAR do mundo, com cobertura global. Com isso, clientes da Juvare podem monitorar e responder a incidentes em várias regiões, coordenando a resposta a desastres em escala local e global."
+    },
+    {
+     "t": "p",
+     "en": "\"We are thrilled to partner with ICEYE to bring this unprecedented level of situational awareness to our clients,\" said Rajib Roy, CEO of Juvare. \"Incorporating ICEYE’s SAR satellite data into WebEOC reinforces Juvare’s commitment to providing the most comprehensive and actionable insights for emergency response. This partnership allows our users to respond faster and more accurately, ultimately protecting lives and property.\"",
+     "pt": "“Temos grande satisfação em nos associar à ICEYE para levar esse nível inédito de consciência situacional aos nossos clientes”, disse Rajib Roy, CEO da Juvare. “Incorporar os dados de satélite SAR da ICEYE ao WebEOC reforça o compromisso da Juvare de oferecer os insights mais completos e acionáveis para a resposta a emergências. A parceria permite que nossos usuários respondam com mais rapidez e precisão, protegendo vidas e patrimônio.”"
+    },
+    {
+     "t": "p",
+     "en": "\"Juvare, through its WebEOC® platform, is the gold standard in crisis management software, and we are excited to integrate our satellite insights into their platform,\" said Andy Read, Vice President of Global Government Solutions at ICEYE. \"Our combined solution will reach far more emergency management professionals, supporting informed and timely decision-making, even in the most challenging circumstances. Together, we are setting a new standard for resilience in disaster management.\"",
+     "pt": "“A Juvare, com sua plataforma WebEOC®, é o padrão-ouro em software de gestão de crises, e temos grande satisfação em integrar nossos insights de satélite à plataforma”, disse Andy Read, vice-presidente de Soluções Globais para Governos da ICEYE. “Nossa solução combinada chegará a muito mais profissionais de gestão de emergências, apoiando decisões informadas e oportunas mesmo nas circunstâncias mais difíceis. Juntas, estamos definindo um novo padrão de resiliência na gestão de desastres.”"
+    },
+    {
+     "t": "p",
+     "en": "The integration of ICEYE’s satellite solutions into Juvare’s platforms will be available to clients immediately. For more information on this partnership and the benefits it brings to emergency management, visit www.juvare.com.",
+     "pt": "A integração das soluções de satélite da ICEYE às plataformas da Juvare estará disponível para os clientes imediatamente. Para mais informações sobre a parceria e seus benefícios para a gestão de emergências, acesse www.juvare.com."
+    }
+   ]
+  }
+ ]
+}

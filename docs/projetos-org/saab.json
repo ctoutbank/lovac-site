@@ -1,0 +1,182 @@
+{
+ "slug": "saab",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "img": "https://www.iceye.com/hubfs/Press_Releases/ICEYE%20-%20Stockholm%2c%20Sweden_CSI.png",
+ "name": [
+  "Saab",
+  "Saab"
+ ],
+ "country": [
+  "Suécia",
+  "Sweden"
+ ],
+ "date": [
+  "5 de março de 2025",
+  "March 5, 2025"
+ ],
+ "title": [
+  "ICEYE e Saab firmam memorando para integrar dados de radar espacial aos sistemas militares de comando e controle",
+  "ICEYE and Saab sign MoU to integrate space-based radar data into military command and control systems"
+ ],
+ "sub": [
+  "As empresas vão cooperar para integrar as soluções SAR da ICEYE aos sistemas de Comando e Controle (C2) da Saab, para melhorar a decisão tática e a consciência situacional em defesa.",
+  "The companies will cooperate to integrate ICEYE’s SAR solutions into Saab’s Command and Control (C2) systems, enhancing tactical decision-making and situational awareness in defence."
+ ],
+ "secs": [
+  [
+   [
+    "O memorando",
+    "The memorandum"
+   ],
+   [
+    "Em 5 de março de 2025, em Helsinque, a ICEYE e a Saab anunciaram um Memorando de Entendimento (MoU) para cooperar no desenvolvimento e na integração de dados avançados de radar espacial nos sistemas de Comando e Controle (C2) da Saab. A cooperação é de caráter estratégico e reúne a tecnologia SAR da ICEYE e os sistemas de C2 da empresa sueca.",
+    "On March 5, 2025, in Helsinki, ICEYE and Saab announced a Memorandum of Understanding (MoU) to cooperate on the development and integration of advanced space-based radar data in Saab’s Command and Control (C2) systems. The cooperation is strategic in nature and brings together ICEYE’s SAR technology and the Swedish company’s C2 systems."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE contributes"
+   ],
+   [
+    "A ICEYE contribui com capacidades de consciência situacional aprimorada (ISR), designação de alvos de longo alcance e melhor tomada de decisão tática, integradas aos sistemas de comando da Saab. A empresa opera a maior constelação de satélites SAR do mundo, que fornece dados objetivos, quase em tempo real, de dia ou de noite e mesmo em condições ambientais difíceis.",
+    "ICEYE contributes Enhanced Situational Awareness (ISR), Long-Range Targeting and Improved Tactical Decision Making capabilities, integrated with Saab’s command systems. The company owns the world’s largest SAR satellite constellation, which provides objective, near real-time data, day or night and even in challenging environmental conditions."
+   ]
+  ],
+  [
+   [
+    "Foco inicial: operações multidomínio",
+    "Initial focus: multi-domain operations"
+   ],
+   [
+    "O MoU estabelece as bases, com foco inicial em investigar e demonstrar a integração para Operações Multidomínio (MDO). Os benefícios previstos são consciência situacional espacial avançada e proteção de infraestruturas críticas, com informações úteis a autoridades civis e militares em tempos de paz, de zona cinzenta ou de conflito.",
+    "The MoU lays the foundations, with an initial focus on investigating and demonstrating integration for Multi-Domain Operations (MDO). The expected benefits are advanced space situational awareness and critical infrastructure protection, with insights for civilian and military authorities in times of peace, grey zone or conflict."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo o comunicado, sensores espaciais se tornam cruciais para forças armadas modernas, pois dão acesso a informações críticas em ambientes difíceis. Para Pekka Laurila, CSO e cofundador da ICEYE, a combinação do SAR com os sistemas de C2 da Saab busca manter a vantagem por meio de melhor vigilância e proteção.",
+    "According to the release, space-based sensors are becoming crucial for modern militaries, providing access to critical information in challenging environments. For Pekka Laurila, CSO and Co-founder of ICEYE, combining SAR with Saab’s C2 systems aims to maintain the advantage through better surveillance and protection."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "5 mar 2025",
+   "Mar 5, 2025",
+   "memorando assinado",
+   "MoU announced"
+  ],
+  [
+   "C2",
+   "C2",
+   "sistemas de comando e controle da Saab",
+   "Saab’s Command and Control systems"
+  ],
+  [
+   "MDO",
+   "MDO",
+   "foco inicial: operações multidomínio",
+   "initial focus: multi-domain operations"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-and-saab-cooperate-to-integrate-advanced-space-based-radar-data-to-military-command-systems",
+   [
+    "Comunicado da ICEYE (mar/2025)",
+    "ICEYE press release (Mar 2025)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-saab-cooperate-to-integrate-advanced-space-based-radar-data-to-military-command-systems",
+    "title": {
+     "en": "ICEYE and Saab cooperate to integrate advanced space-based radar data to military command systems",
+     "pt": "ICEYE e Saab cooperam para integrar dados avançados de radar espacial a sistemas militares de comando"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "This strategic cooperation aims to integrate ICEYE's cutting-edge SAR technology solutions into Saab's Command and Control systems, enhancing tactical decision-making and situational awareness in defence.",
+      "pt": "Esta cooperação estratégica visa integrar as soluções de tecnologia SAR de ponta da ICEYE aos sistemas de Comando e Controle da Saab, aprimorando a tomada de decisão tática e a consciência situacional na defesa."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, Finland - March 5, 2025 - ICEYE, the global leader in synthetic aperture radar (SAR) satellites, and Saab today announced a Memorandum of Understanding (MoU) to cooperate on the development and integration of advanced space-based radar data in Saab’s Command and Control Systems (C2).",
+      "pt": "Helsinque, Finlândia, 5 de março de 2025. A ICEYE, líder global em satélites de radar de abertura sintética (SAR), e a Saab anunciaram hoje um Memorando de Entendimento (MoU) para cooperar no desenvolvimento e na integração de dados avançados de radar espacial nos Sistemas de Comando e Controle (C2) da Saab."
+     },
+     {
+      "t": "p",
+      "en": "Space-based sensor capabilities are becoming crucial for modern militaries, providing access to critical information in challenging environments. This cooperation intends to deliver tangible value to customers by integrating ICEYE's Enhanced Situational Awareness (ISR), Long-Range Targeting, and Improved Tactical Decision Making capabilities with Saab’s Command and Control Systems.",
+      "pt": "As capacidades de sensores espaciais estão se tornando cruciais para as forças armadas modernas, ao dar acesso a informações críticas em ambientes difíceis. Esta cooperação pretende entregar valor concreto aos clientes ao integrar as capacidades de Consciência Situacional Aprimorada (ISR), Designação de Alvos de Longo Alcance e Melhor Tomada de Decisão Tática da ICEYE aos Sistemas de Comando e Controle da Saab."
+     },
+     {
+      "t": "p",
+      "en": "The MoU lays the foundations with the initial focus on investigating and demonstrating integration to Multi-Domain-Operations (MDO). The benefits would enable advanced space situational awareness and critical infrastructure protection capabilities, providing valuable insights for both civilian and military authorities in times of peace, grey zone, or conflict.",
+      "pt": "O MoU estabelece as bases, com foco inicial em investigar e demonstrar a integração para Operações Multidomínio (MDO). Os benefícios permitiriam consciência situacional espacial avançada e capacidades de proteção de infraestruturas críticas, oferecendo informações valiosas a autoridades civis e militares em tempos de paz, de zona cinzenta ou de conflito."
+     },
+     {
+      "t": "p",
+      "en": "Pekka Laurila, CSO and Co-founder of ICEYE: “It is crucial to remain one step ahead and effective situational awareness is a key tenet of this. We are bringing together cutting-edge SAR technology from ICEYE, and the finest C2 systems from Saab, to look at new and improved ways to maintain the advantage through enhanced situational awareness, leading to better surveillance and protection.”",
+      "pt": "Pekka Laurila, CSO e cofundador da ICEYE: “É fundamental permanecer um passo à frente, e a consciência situacional eficaz é um princípio essencial disso. Estamos reunindo a tecnologia SAR de ponta da ICEYE e os melhores sistemas de C2 da Saab para buscar formas novas e melhores de manter a vantagem por meio de maior consciência situacional, o que leva a melhor vigilância e proteção.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Saab",
+  "domain": "saab.com",
+  "desc": "Empresa sueca de defesa e segurança.",
+  "country": "Suécia",
+  "sector": "Defesa",
+  "relation": "Parceiro tecnológico",
+  "explanation": "Memorando de Entendimento (mar/2025) para integrar dados SAR da ICEYE aos sistemas de Comando e Controle (C2) da Saab, com foco inicial em operações multidomínio."
+ },
+ "topics": [
+  "defence-borders",
+  "technology"
+ ],
+ "es": {
+  "Saab": "Saab",
+  "Suécia": "Suecia",
+  "5 de março de 2025": "5 de marzo de 2025",
+  "ICEYE e Saab firmam memorando para integrar dados de radar espacial aos sistemas militares de comando e controle": "ICEYE y Saab firman un memorando para integrar datos de radar espacial a los sistemas militares de mando y control",
+  "As empresas vão cooperar para integrar as soluções SAR da ICEYE aos sistemas de Comando e Controle (C2) da Saab, para melhorar a decisão tática e a consciência situacional em defesa.": "Las empresas cooperarán para integrar las soluciones SAR de ICEYE a los sistemas de Mando y Control (C2) de Saab, con el fin de mejorar la decisión táctica y la conciencia situacional en defensa.",
+  "O memorando": "El memorando",
+  "Em 5 de março de 2025, em Helsinque, a ICEYE e a Saab anunciaram um Memorando de Entendimento (MoU) para cooperar no desenvolvimento e na integração de dados avançados de radar espacial nos sistemas de Comando e Controle (C2) da Saab. A cooperação é de caráter estratégico e reúne a tecnologia SAR da ICEYE e os sistemas de C2 da empresa sueca.": "El 5 de marzo de 2025, en Helsinki, ICEYE y Saab anunciaron un Memorando de Entendimiento (MoU) para cooperar en el desarrollo y la integración de datos avanzados de radar espacial en los sistemas de Mando y Control (C2) de Saab. La cooperación es de carácter estratégico y reúne la tecnología SAR de ICEYE y los sistemas de C2 de la empresa sueca.",
+  "O que a ICEYE entrega": "Qué aporta ICEYE",
+  "A ICEYE contribui com capacidades de consciência situacional aprimorada (ISR), designação de alvos de longo alcance e melhor tomada de decisão tática, integradas aos sistemas de comando da Saab. A empresa opera a maior constelação de satélites SAR do mundo, que fornece dados objetivos, quase em tempo real, de dia ou de noite e mesmo em condições ambientais difíceis.": "ICEYE aporta capacidades de conciencia situacional mejorada (ISR), designación de objetivos de largo alcance y mejor toma de decisiones tácticas, integradas a los sistemas de mando de Saab. La empresa opera la mayor constelación de satélites SAR del mundo, que entrega datos objetivos, casi en tiempo real, de día o de noche y aun en condiciones ambientales difíciles.",
+  "Foco inicial: operações multidomínio": "Enfoque inicial: operaciones multidominio",
+  "O MoU estabelece as bases, com foco inicial em investigar e demonstrar a integração para Operações Multidomínio (MDO). Os benefícios previstos são consciência situacional espacial avançada e proteção de infraestruturas críticas, com informações úteis a autoridades civis e militares em tempos de paz, de zona cinzenta ou de conflito.": "El MoU sienta las bases, con un enfoque inicial en investigar y demostrar la integración para Operaciones Multidominio (MDO). Los beneficios previstos son conciencia situacional espacial avanzada y protección de infraestructuras críticas, con información útil para autoridades civiles y militares en tiempos de paz, de zona gris o de conflicto.",
+  "Por que importa": "Por qué importa",
+  "Segundo o comunicado, sensores espaciais se tornam cruciais para forças armadas modernas, pois dão acesso a informações críticas em ambientes difíceis. Para Pekka Laurila, CSO e cofundador da ICEYE, a combinação do SAR com os sistemas de C2 da Saab busca manter a vantagem por meio de melhor vigilância e proteção.": "Según el comunicado, los sensores espaciales se vuelven cruciales para las fuerzas armadas modernas, pues dan acceso a información crítica en entornos difíciles. Para Pekka Laurila, CSO y cofundador de ICEYE, la combinación del SAR con los sistemas de C2 de Saab busca mantener la ventaja mediante mejor vigilancia y protección.",
+  "5 mar 2025": "5 mar 2025",
+  "memorando assinado": "memorando anunciado",
+  "C2": "C2",
+  "sistemas de comando e controle da Saab": "sistemas de mando y control de Saab",
+  "MDO": "MDO",
+  "foco inicial: operações multidomínio": "enfoque inicial: operaciones multidominio",
+  "Comunicado da ICEYE (mar/2025)": "Comunicado de ICEYE (mar/2025)",
+  "ICEYE e Saab cooperam para integrar dados avançados de radar espacial a sistemas militares de comando": "ICEYE y Saab cooperan para integrar datos avanzados de radar espacial a sistemas militares de mando",
+  "Esta cooperação estratégica visa integrar as soluções de tecnologia SAR de ponta da ICEYE aos sistemas de Comando e Controle da Saab, aprimorando a tomada de decisão tática e a consciência situacional na defesa.": "Esta cooperación estratégica tiene como objetivo integrar las soluciones de tecnología SAR de vanguardia de ICEYE a los sistemas de Mando y Control de Saab, mejorando la toma de decisiones tácticas y la conciencia situacional en defensa.",
+  "Helsinque, Finlândia, 5 de março de 2025. A ICEYE, líder global em satélites de radar de abertura sintética (SAR), e a Saab anunciaram hoje um Memorando de Entendimento (MoU) para cooperar no desenvolvimento e na integração de dados avançados de radar espacial nos Sistemas de Comando e Controle (C2) da Saab.": "Helsinki, Finlandia, 5 de marzo de 2025. ICEYE, líder global en satélites de radar de apertura sintética (SAR), y Saab anunciaron hoy un Memorando de Entendimiento (MoU) para cooperar en el desarrollo y la integración de datos avanzados de radar espacial en los Sistemas de Mando y Control (C2) de Saab.",
+  "As capacidades de sensores espaciais estão se tornando cruciais para as forças armadas modernas, ao dar acesso a informações críticas em ambientes difíceis. Esta cooperação pretende entregar valor concreto aos clientes ao integrar as capacidades de Consciência Situacional Aprimorada (ISR), Designação de Alvos de Longo Alcance e Melhor Tomada de Decisão Tática da ICEYE aos Sistemas de Comando e Controle da Saab.": "Las capacidades de sensores espaciales se están volviendo cruciales para las fuerzas armadas modernas, al dar acceso a información crítica en entornos difíciles. Esta cooperación pretende entregar valor concreto a los clientes integrando las capacidades de Conciencia Situacional Mejorada (ISR), Designación de Objetivos de Largo Alcance y Mejor Toma de Decisiones Tácticas de ICEYE a los Sistemas de Mando y Control de Saab.",
+  "O MoU estabelece as bases, com foco inicial em investigar e demonstrar a integração para Operações Multidomínio (MDO). Os benefícios permitiriam consciência situacional espacial avançada e capacidades de proteção de infraestruturas críticas, oferecendo informações valiosas a autoridades civis e militares em tempos de paz, de zona cinzenta ou de conflito.": "El MoU sienta las bases, con un enfoque inicial en investigar y demostrar la integración para Operaciones Multidominio (MDO). Los beneficios permitirían conciencia situacional espacial avanzada y capacidades de protección de infraestructuras críticas, ofreciendo información valiosa a autoridades civiles y militares en tiempos de paz, de zona gris o de conflicto.",
+  "Pekka Laurila, CSO e cofundador da ICEYE: “É fundamental permanecer um passo à frente, e a consciência situacional eficaz é um princípio essencial disso. Estamos reunindo a tecnologia SAR de ponta da ICEYE e os melhores sistemas de C2 da Saab para buscar formas novas e melhores de manter a vantagem por meio de maior consciência situacional, o que leva a melhor vigilância e proteção.”": "Pekka Laurila, CSO y cofundador de ICEYE: “Es fundamental mantenerse un paso adelante, y la conciencia situacional eficaz es un principio esencial de ello. Estamos reuniendo la tecnología SAR de vanguardia de ICEYE y los mejores sistemas de C2 de Saab para buscar formas nuevas y mejores de mantener la ventaja mediante mayor conciencia situacional, lo que lleva a mejor vigilancia y protección.”",
+  "Empresa sueca de defesa e segurança.": "Empresa sueca de defensa y seguridad.",
+  "Defesa": "Defensa",
+  "Parceiro tecnológico": "Socio tecnológico",
+  "Memorando de Entendimento (mar/2025) para integrar dados SAR da ICEYE aos sistemas de Comando e Controle (C2) da Saab, com foco inicial em operações multidomínio.": "Memorando de Entendimiento (mar/2025) para integrar datos SAR de ICEYE a los sistemas de Mando y Control (C2) de Saab, con enfoque inicial en operaciones multidominio."
+ }
+}

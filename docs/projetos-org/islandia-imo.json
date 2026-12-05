@@ -1,0 +1,261 @@
+{
+ "slug": "islandia-imo",
+ "kind": "government",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "Serviço Meteorológico da Islândia",
+  "Icelandic Meteorological Office"
+ ],
+ "country": [
+  "Islândia",
+  "Iceland"
+ ],
+ "date": [
+  "17 de novembro de 2023",
+  "November 17, 2023"
+ ],
+ "img": "https://www.iceye.com/hubfs/Blog/Feature%20images/Reykjanes-Peninsula_Iceland_blog.webp",
+ "title": [
+  "O InSAR da ICEYE ajuda o Serviço Meteorológico da Islândia a mapear a deformação do terreno na península de Reykjanes",
+  "ICEYE InSAR helps the Icelandic Met Office map ground deformation on the Reykjanes peninsula"
+ ],
+ "sub": [
+  "Os interferogramas da ICEYE, usados desde julho de 2023, permitem ao Serviço Meteorológico da Islândia mapear a deformação do terreno e a intrusão de magma, e as imagens da ICEYE mapearam a extensão dos fluxos de lava nas erupções de 2024 e 2025.",
+  "ICEYE interferograms, used since July 2023, let the Icelandic Met Office map ground deformation and magma intrusion, and ICEYE imagery has mapped lava-flow extent in the 2024 and 2025 eruptions."
+ ],
+ "secs": [
+  [
+   [
+    "A situação",
+    "The situation"
+   ],
+   [
+    "Desde o fim de outubro de 2023, a península de Reykjanes registrou dezenas de milhares de terremotos, um precursor comum de atividade vulcânica, entre eles mais de 700 em 25 de outubro. Um evento sísmico semelhante, em julho de 2023, havia levado a uma erupção. A ICEYE passou a monitorar a área programando pares coerentes com curto intervalo de tempo, para que o InSAR detecte deformações sutis do terreno.",
+    "Since late October 2023 the Reykjanes peninsula has had tens of thousands of earthquakes, a common precursor of volcanic activity, including more than 700 on October 25. A similar seismic event in July 2023 had led to an eruption. ICEYE began monitoring the area by tasking coherent pairs with a short time interval, so that InSAR can detect subtle ground deformation."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "A ICEYE forneceu a análise InSAR e os pares interferométricos ao Serviço Meteorológico da Islândia. Seus especialistas os usaram para medir e mapear a deformação do terreno na península. Combinados com outros dados, como os deslocamentos medidos por GNSS, esses mapas ajudam a identificar o mecanismo por trás da sismicidade e a modelar o possível movimento do magma.",
+    "ICEYE supplied its InSAR analysis and interferometric pairs to the Icelandic Met Office. Its experts used them to measure and map ground deformation on the peninsula. Combined with other data, such as GNSS displacements, these maps help identify the mechanism driving the seismicity and model the possible movement of magma."
+   ]
+  ],
+  [
+   [
+    "O que os dados mostraram",
+    "What the data showed"
+   ],
+   [
+    "Um interferograma de 10 a 11 de novembro de 2023 mostrou o terreno afundando até 39 cm e se elevando até 12 cm na linha de visada do satélite, com os primeiros sinais de intrusão de magma em 10 de novembro. Um interferograma posterior, de 14 de novembro, apontou deformação menor perto de Grindavík. Em 12 de novembro, o governo da Islândia declarou estado de emergência e ordenou a evacuação de Grindavík.",
+    "An interferogram for November 10 to 11, 2023 showed the ground subsiding by up to 39 cm and rising by up to 12 cm along the satellite line of sight, with the first signs of magma intrusion on November 10. A later interferogram, from November 14, pointed to a smaller deformation near Grindavík. On November 12 the Icelandic government declared a state of emergency and ordered Grindavík evacuated."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "A velocidade é essencial: as autoridades precisam de mapas de deformação atualizados antes da formação do dique e da erupção para alertar os moradores e planejar evacuações. A ICEYE informa que o Serviço Meteorológico da Islândia usa seus interferogramas desde julho de 2023 e suas imagens para mapear a extensão dos fluxos de lava nas erupções de 2024 e 2025. A empresa observa que a capacidade de InSAR ainda estava em P&D na data do artigo.",
+    "Speed is key: authorities need updated deformation maps before dyke formation and eruption to warn residents and plan evacuations. ICEYE says the Icelandic Met Office has used its interferograms since July 2023, and its imagery to map lava-flow extent during the 2024 and 2025 eruptions. ICEYE notes its InSAR capability was still in R&D at the time of the blog post."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "39 cm",
+   "39 cm",
+   "afundamento máximo medido entre 10 e 11/11/2023",
+   "maximum subsidence measured on Nov 10 to 11, 2023"
+  ],
+  [
+   "12 cm",
+   "12 cm",
+   "soerguimento máximo no mesmo período",
+   "maximum uplift in the same period"
+  ],
+  [
+   "Desde jul/2023",
+   "Since Jul 2023",
+   "interferogramas da ICEYE em uso pelo serviço",
+   "ICEYE interferograms in use by the office"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/blog/iceye-interferometric-analysis-monitoring-potential-volcanic-eruption-in-iceland",
+   [
+    "Artigo no blog da ICEYE (nov/2023)",
+    "ICEYE blog post (Nov 2023)"
+   ]
+  ],
+  [
+   "https://www.iceye.com/quality",
+   [
+    "Página de qualidade da ICEYE",
+    "ICEYE quality page"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/blog/iceye-interferometric-analysis-monitoring-potential-volcanic-eruption-in-iceland",
+    "title": {
+     "en": "ICEYE Interferometric Analysis: Monitoring Potential Volcanic Eruption in Iceland",
+     "pt": "Análise interferométrica da ICEYE: monitorando uma possível erupção vulcânica na Islândia"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "Our Interferometric Synthetic Aperture Radar (InSAR) is assisting the Icelandic Met Office with identifying the area of a potential volcanic eruption.",
+      "pt": "Nosso radar interferométrico de abertura sintética (InSAR) está ajudando o Serviço Meteorológico da Islândia a identificar a área de uma possível erupção vulcânica."
+     },
+     {
+      "t": "p",
+      "en": "Since late October, the Reykjanes Peninsula has experienced tens of thousands of earthquakes, a common precursor to volcanic activity. On October 25th, 2023, over 700 earthquakes were reported in the area, echoing a similar seismic event in July 2023 that led to a volcanic eruption.",
+      "pt": "Desde o fim de outubro, a península de Reykjanes registrou dezenas de milhares de terremotos, um precursor comum de atividade vulcânica. Em 25 de outubro de 2023, mais de 700 terremotos foram relatados na área, repetindo um evento sísmico semelhante de julho de 2023 que levou a uma erupção vulcânica."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE began monitoring these activities by tasking coherent pairs with a short time interval. This approach allows for the detection of subtle ground deformations using Interferometric Synthetic Aperture Radar (InSAR). As of November 17th, the collection of coherent imagery of this region is still ongoing.",
+      "pt": "A ICEYE começou a monitorar essa atividade programando pares coerentes com curto intervalo de tempo. Essa abordagem permite detectar deformações sutis do terreno por meio de radar interferométrico de abertura sintética (InSAR). Até 17 de novembro, a coleta de imagens coerentes da região continuava."
+     },
+     {
+      "t": "h",
+      "en": "How InSAR helps locate volcanic activity",
+      "pt": "Como o InSAR ajuda a localizar atividade vulcânica"
+     },
+     {
+      "t": "p",
+      "en": "The results of our InSAR analysis and interferometric pairs have been sourced to the Icelandic Met Office. Their expert team used the data to measure and map the ground deformation in the peninsula. Such deformation maps – created frequently from coherent pairs with a short time interval – help to identify the driving mechanism for ongoing seismicity and, combined with other data such as GNSS displacements, can help to model the potential magma motion.",
+      "pt": "Os resultados da nossa análise InSAR e os pares interferométricos foram repassados ao Serviço Meteorológico da Islândia. A equipe de especialistas usou os dados para medir e mapear a deformação do terreno na península. Esses mapas de deformação, criados com frequência a partir de pares coerentes com curto intervalo de tempo, ajudam a identificar o mecanismo por trás da sismicidade em curso e, combinados com outros dados, como os deslocamentos medidos por GNSS, podem ajudar a modelar o possível movimento do magma."
+     },
+     {
+      "t": "p",
+      "en": "A deformation map generated from ICEYE's interferometric pair by the Icelandic Met Office. Source: Michael Wollersheim, Director of Analytics at ICEYE, on LinkedIn.",
+      "pt": "Mapa de deformação gerado pelo Serviço Meteorológico da Islândia a partir de um par interferométrico da ICEYE. Fonte: Michael Wollersheim, diretor de Análise da ICEYE, no LinkedIn."
+     },
+     {
+      "t": "p",
+      "en": "In the current situation, the speed of data processing is key. Authorities need access to updated deformation maps before the dyke formation and actual eruption to be able to warn the residents and plan the evacuation process.",
+      "pt": "Na situação atual, a velocidade do processamento dos dados é essencial. As autoridades precisam de mapas de deformação atualizados antes da formação do dique e da erupção propriamente dita para poder alertar os moradores e planejar a evacuação."
+     },
+     {
+      "t": "p",
+      "en": "“It seems that insights from seismic sensors and GPS only give clues and indications of what may occur. But to really see the whole picture, our InSAR data plays a key role,” said Valentyn Tolpekin, Senior Remote Sensing Engineer at ICEYE. “Fortunately, our rapid data can be relied upon for a fast-developing event like this, where things can change constantly.”",
+      "pt": "“Parece que os insights de sensores sísmicos e de GPS dão apenas pistas e indicações do que pode acontecer. Mas, para ver o quadro completo, nossos dados InSAR têm um papel fundamental”, disse Valentyn Tolpekin, engenheiro sênior de sensoriamento remoto da ICEYE. “Felizmente, nossos dados rápidos são confiáveis para um evento de evolução veloz como este, em que tudo pode mudar a todo momento.”"
+     },
+     {
+      "t": "h",
+      "en": "What does ICEYE InSAR analysis show in the Reykjanes Peninsula?",
+      "pt": "O que a análise InSAR da ICEYE mostra na península de Reykjanes?"
+     },
+     {
+      "t": "p",
+      "en": "Our analysis reveals the progression of ground deformation patterns over the last few weeks. The sequence includes a swarm of earthquakes, a period of uplift, a series of stronger earthquakes, and a distinct deformation pattern, accompanied by the first signs of magma intrusion on November 10th. This shows that the magma moved to a shallower depth within the Earth's crust, significantly raising the likelihood of an eruption.",
+      "pt": "Nossa análise revela a progressão dos padrões de deformação do terreno nas últimas semanas. A sequência inclui um enxame de terremotos, um período de soerguimento, uma série de terremotos mais fortes e um padrão de deformação distinto, acompanhado dos primeiros sinais de intrusão de magma em 10 de novembro. Isso mostra que o magma subiu para uma profundidade menor na crosta terrestre, o que aumenta significativamente a probabilidade de erupção."
+     },
+     {
+      "t": "p",
+      "en": "This interferogram, generated from SAR Interferometry of coherent pairs of images, reveals the pattern, location, and measurements of ground displacement between November 10th and 11th. Applying phase unwrapping to this interferogram, we can observe that the ground has subsided up to 39 cm and uplifted by up to 12 cm (excluding the decorrelated area), in the satellite line of sight direction.",
+      "pt": "Este interferograma, gerado por interferometria SAR de pares coerentes de imagens, revela o padrão, a localização e as medidas do deslocamento do terreno entre 10 e 11 de novembro. Aplicando o desdobramento de fase (phase unwrapping) a esse interferograma, observamos que o terreno afundou até 39 cm e se elevou até 12 cm (excluindo a área decorrelacionada), na direção da linha de visada do satélite."
+     },
+     {
+      "t": "p",
+      "en": "Figure 1. An interferogram, generated using two coherent SAR images from ICEYE.",
+      "pt": "Figura 1. Interferograma gerado com duas imagens SAR coerentes da ICEYE."
+     },
+     {
+      "t": "p",
+      "en": "One of the latest interferograms from November 14th points to a smaller deformation magnitude and a more localized area near Grindavík. This indicates that the impact will likely be confined to this smaller area.",
+      "pt": "Um dos interferogramas mais recentes, de 14 de novembro, aponta para uma deformação de menor magnitude e uma área mais localizada perto de Grindavík. Isso indica que o impacto provavelmente ficará restrito a essa área menor."
+     },
+     {
+      "t": "p",
+      "en": "Figure 2. An interferogram, generated using two coherent SAR images from ICEYE.",
+      "pt": "Figura 2. Interferograma gerado com duas imagens SAR coerentes da ICEYE."
+     },
+     {
+      "t": "h",
+      "en": "What happens next?",
+      "pt": "O que acontece a seguir?"
+     },
+     {
+      "t": "p",
+      "en": "On November 12th, the Icelandic government declared a state of emergency and ordered the evacuation of Grindavík. Nevertheless, the movement of magma under the surface is hard to predict, so it is essential to continue monitoring the deformation in this area for the coming days.",
+      "pt": "Em 12 de novembro, o governo da Islândia declarou estado de emergência e ordenou a evacuação de Grindavík. Mesmo assim, o movimento do magma sob a superfície é difícil de prever, e é essencial continuar monitorando a deformação nessa área nos próximos dias."
+     },
+     {
+      "t": "p",
+      "en": "As the situation develops, ICEYE is committed to supporting governments, local authorities, and communities with SAR data. Our InSAR capability is currently in R&D as we explore new ways to provide timely and accurate Earth observation insights. For more frequent updates on the seismic activities in the Reykjanes Peninsula, check the Icelandic Met Office website.",
+      "pt": "À medida que a situação evolui, a ICEYE continua comprometida em apoiar governos, autoridades locais e comunidades com dados SAR. Nossa capacidade de InSAR está atualmente em P&D, enquanto exploramos novas formas de oferecer insights de observação da Terra oportunos e precisos. Para atualizações mais frequentes sobre a atividade sísmica na península de Reykjanes, consulte o site do Serviço Meteorológico da Islândia."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Icelandic Meteorological Office",
+  "domain": "en.vedur.is",
+  "desc": "Serviço meteorológico e de monitoramento geofísico da Islândia.",
+  "country": "Islândia",
+  "sector": "Meio ambiente",
+  "relation": "Estudo aplicado",
+  "explanation": "Desde julho de 2023, o serviço usa interferogramas da ICEYE para mapear deformação do terreno e intrusão de magma em Reykjanes, com até 39 cm de subsidência medida em novembro de 2023."
+ },
+ "topics": [
+  "ground-movement",
+  "environment",
+  "civil-protection"
+ ],
+ "es": {
+  "Nosso radar interferométrico de abertura sintética (InSAR) está ajudando o Serviço Meteorológico da Islândia a identificar a área de uma possível erupção vulcânica.": "Nuestro radar interferométrico de apertura sintética (InSAR) está ayudando a la Oficina Meteorológica de Islandia a identificar el área de una posible erupción volcánica.",
+  "Desde o fim de outubro, a península de Reykjanes registrou dezenas de milhares de terremotos, um precursor comum de atividade vulcânica. Em 25 de outubro de 2023, mais de 700 terremotos foram relatados na área, repetindo um evento sísmico semelhante de julho de 2023 que levou a uma erupção vulcânica.": "Desde fines de octubre, la península de Reykjanes ha experimentado decenas de miles de terremotos, un precursor común de la actividad volcánica. El 25 de octubre de 2023 se reportaron más de 700 terremotos en la zona, repitiendo un evento sísmico similar de julio de 2023 que llevó a una erupción volcánica.",
+  "A ICEYE começou a monitorar essa atividade programando pares coerentes com curto intervalo de tempo. Essa abordagem permite detectar deformações sutis do terreno por meio de radar interferométrico de abertura sintética (InSAR). Até 17 de novembro, a coleta de imagens coerentes da região continuava.": "ICEYE comenzó a monitorear esta actividad programando pares coherentes con un intervalo de tiempo corto. Este enfoque permite detectar deformaciones sutiles del terreno mediante radar interferométrico de apertura sintética (InSAR). Hasta el 17 de noviembre, la captura de imágenes coherentes de la región continuaba.",
+  "Como o InSAR ajuda a localizar atividade vulcânica": "Cómo ayuda el InSAR a localizar la actividad volcánica",
+  "Os resultados da nossa análise InSAR e os pares interferométricos foram repassados ao Serviço Meteorológico da Islândia. A equipe de especialistas usou os dados para medir e mapear a deformação do terreno na península. Esses mapas de deformação, criados com frequência a partir de pares coerentes com curto intervalo de tempo, ajudam a identificar o mecanismo por trás da sismicidade em curso e, combinados com outros dados, como os deslocamentos medidos por GNSS, podem ajudar a modelar o possível movimento do magma.": "Los resultados de nuestro análisis InSAR y los pares interferométricos fueron entregados a la Oficina Meteorológica de Islandia. Su equipo de expertos usó los datos para medir y mapear la deformación del terreno en la península. Estos mapas de deformación, creados con frecuencia a partir de pares coherentes con un intervalo de tiempo corto, ayudan a identificar el mecanismo que impulsa la sismicidad en curso y, combinados con otros datos, como los desplazamientos medidos por GNSS, pueden ayudar a modelar el posible movimiento del magma.",
+  "Mapa de deformação gerado pelo Serviço Meteorológico da Islândia a partir de um par interferométrico da ICEYE. Fonte: Michael Wollersheim, diretor de Análise da ICEYE, no LinkedIn.": "Mapa de deformación generado por la Oficina Meteorológica de Islandia a partir de un par interferométrico de ICEYE. Fuente: Michael Wollersheim, director de Analítica de ICEYE, en LinkedIn.",
+  "Na situação atual, a velocidade do processamento dos dados é essencial. As autoridades precisam de mapas de deformação atualizados antes da formação do dique e da erupção propriamente dita para poder alertar os moradores e planejar a evacuação.": "En la situación actual, la velocidad del procesamiento de datos es clave. Las autoridades necesitan mapas de deformación actualizados antes de la formación del dique y de la erupción propiamente dicha para poder alertar a los residentes y planificar la evacuación.",
+  "“Parece que os insights de sensores sísmicos e de GPS dão apenas pistas e indicações do que pode acontecer. Mas, para ver o quadro completo, nossos dados InSAR têm um papel fundamental”, disse Valentyn Tolpekin, engenheiro sênior de sensoriamento remoto da ICEYE. “Felizmente, nossos dados rápidos são confiáveis para um evento de evolução veloz como este, em que tudo pode mudar a todo momento.”": "“Parece que la información de los sensores sísmicos y del GPS solo da pistas e indicios de lo que puede ocurrir. Pero para ver el panorama completo, nuestros datos InSAR cumplen un papel clave”, dijo Valentyn Tolpekin, ingeniero sénior de teledetección de ICEYE. “Por suerte, nuestros datos rápidos son confiables para un evento de evolución veloz como este, donde todo puede cambiar constantemente.”",
+  "O que a análise InSAR da ICEYE mostra na península de Reykjanes?": "¿Qué muestra el análisis InSAR de ICEYE en la península de Reykjanes?",
+  "Nossa análise revela a progressão dos padrões de deformação do terreno nas últimas semanas. A sequência inclui um enxame de terremotos, um período de soerguimento, uma série de terremotos mais fortes e um padrão de deformação distinto, acompanhado dos primeiros sinais de intrusão de magma em 10 de novembro. Isso mostra que o magma subiu para uma profundidade menor na crosta terrestre, o que aumenta significativamente a probabilidade de erupção.": "Nuestro análisis revela la progresión de los patrones de deformación del terreno durante las últimas semanas. La secuencia incluye un enjambre de terremotos, un período de levantamiento, una serie de terremotos más fuertes y un patrón de deformación distinto, acompañado de las primeras señales de intrusión de magma el 10 de noviembre. Esto muestra que el magma ascendió a una profundidad menor en la corteza terrestre, lo que aumenta significativamente la probabilidad de una erupción.",
+  "Este interferograma, gerado por interferometria SAR de pares coerentes de imagens, revela o padrão, a localização e as medidas do deslocamento do terreno entre 10 e 11 de novembro. Aplicando o desdobramento de fase (phase unwrapping) a esse interferograma, observamos que o terreno afundou até 39 cm e se elevou até 12 cm (excluindo a área decorrelacionada), na direção da linha de visada do satélite.": "Este interferograma, generado por interferometría SAR de pares coherentes de imágenes, revela el patrón, la ubicación y las mediciones del desplazamiento del terreno entre el 10 y el 11 de noviembre. Al aplicar el desenvolvimiento de fase (phase unwrapping) a este interferograma, observamos que el terreno se hundió hasta 39 cm y se elevó hasta 12 cm (excluyendo el área decorrelacionada), en la dirección de la línea de visión del satélite.",
+  "Figura 1. Interferograma gerado com duas imagens SAR coerentes da ICEYE.": "Figura 1. Interferograma generado con dos imágenes SAR coherentes de ICEYE.",
+  "Um dos interferogramas mais recentes, de 14 de novembro, aponta para uma deformação de menor magnitude e uma área mais localizada perto de Grindavík. Isso indica que o impacto provavelmente ficará restrito a essa área menor.": "Uno de los interferogramas más recientes, del 14 de noviembre, apunta a una deformación de menor magnitud y a un área más localizada cerca de Grindavík. Esto indica que el impacto probablemente quedará confinado a esa área más pequeña.",
+  "Figura 2. Interferograma gerado com duas imagens SAR coerentes da ICEYE.": "Figura 2. Interferograma generado con dos imágenes SAR coherentes de ICEYE.",
+  "O que acontece a seguir?": "¿Qué sucede ahora?",
+  "Em 12 de novembro, o governo da Islândia declarou estado de emergência e ordenou a evacuação de Grindavík. Mesmo assim, o movimento do magma sob a superfície é difícil de prever, e é essencial continuar monitorando a deformação nessa área nos próximos dias.": "El 12 de noviembre, el gobierno de Islandia declaró estado de emergencia y ordenó la evacuación de Grindavík. Aun así, el movimiento del magma bajo la superficie es difícil de predecir, y es esencial seguir monitoreando la deformación en esta zona durante los próximos días.",
+  "À medida que a situação evolui, a ICEYE continua comprometida em apoiar governos, autoridades locais e comunidades com dados SAR. Nossa capacidade de InSAR está atualmente em P&D, enquanto exploramos novas formas de oferecer insights de observação da Terra oportunos e precisos. Para atualizações mais frequentes sobre a atividade sísmica na península de Reykjanes, consulte o site do Serviço Meteorológico da Islândia.": "A medida que la situación evoluciona, ICEYE se mantiene comprometida a apoyar a gobiernos, autoridades locales y comunidades con datos SAR. Nuestra capacidad de InSAR está actualmente en I+D, mientras exploramos nuevas formas de ofrecer información de observación de la Tierra oportuna y precisa. Para actualizaciones más frecuentes sobre la actividad sísmica en la península de Reykjanes, consulte el sitio de la Oficina Meteorológica de Islandia.",
+  "Análise interferométrica da ICEYE: monitorando uma possível erupção vulcânica na Islândia": "Análisis interferométrico de ICEYE: monitoreo de una posible erupción volcánica en Islandia",
+  "Serviço Meteorológico da Islândia": "Oficina Meteorológica de Islandia",
+  "Islândia": "Islandia",
+  "17 de novembro de 2023": "17 de noviembre de 2023",
+  "O InSAR da ICEYE ajuda o Serviço Meteorológico da Islândia a mapear a deformação do terreno na península de Reykjanes": "El InSAR de ICEYE ayuda a la Oficina Meteorológica de Islandia a mapear la deformación del terreno en la península de Reykjanes",
+  "Os interferogramas da ICEYE, usados desde julho de 2023, permitem ao Serviço Meteorológico da Islândia mapear a deformação do terreno e a intrusão de magma, e as imagens da ICEYE mapearam a extensão dos fluxos de lava nas erupções de 2024 e 2025.": "Los interferogramas de ICEYE, usados desde julio de 2023, permiten a la Oficina Meteorológica de Islandia mapear la deformación del terreno y la intrusión de magma, y las imágenes de ICEYE han mapeado la extensión de los flujos de lava en las erupciones de 2024 y 2025.",
+  "A situação": "La situación",
+  "Desde o fim de outubro de 2023, a península de Reykjanes registrou dezenas de milhares de terremotos, um precursor comum de atividade vulcânica, entre eles mais de 700 em 25 de outubro. Um evento sísmico semelhante, em julho de 2023, havia levado a uma erupção. A ICEYE passou a monitorar a área programando pares coerentes com curto intervalo de tempo, para que o InSAR detecte deformações sutis do terreno.": "Desde fines de octubre de 2023, la península de Reykjanes ha tenido decenas de miles de terremotos, un precursor común de la actividad volcánica, entre ellos más de 700 el 25 de octubre. Un evento sísmico similar en julio de 2023 había llevado a una erupción. ICEYE comenzó a monitorear la zona programando pares coherentes con un intervalo de tiempo corto, para que el InSAR detecte deformaciones sutiles del terreno.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "A ICEYE forneceu a análise InSAR e os pares interferométricos ao Serviço Meteorológico da Islândia. Seus especialistas os usaram para medir e mapear a deformação do terreno na península. Combinados com outros dados, como os deslocamentos medidos por GNSS, esses mapas ajudam a identificar o mecanismo por trás da sismicidade e a modelar o possível movimento do magma.": "ICEYE entregó su análisis InSAR y los pares interferométricos a la Oficina Meteorológica de Islandia. Sus expertos los usaron para medir y mapear la deformación del terreno en la península. Combinados con otros datos, como los desplazamientos medidos por GNSS, estos mapas ayudan a identificar el mecanismo que impulsa la sismicidad y a modelar el posible movimiento del magma.",
+  "O que os dados mostraram": "Qué mostraron los datos",
+  "Um interferograma de 10 a 11 de novembro de 2023 mostrou o terreno afundando até 39 cm e se elevando até 12 cm na linha de visada do satélite, com os primeiros sinais de intrusão de magma em 10 de novembro. Um interferograma posterior, de 14 de novembro, apontou deformação menor perto de Grindavík. Em 12 de novembro, o governo da Islândia declarou estado de emergência e ordenou a evacuação de Grindavík.": "Un interferograma del 10 al 11 de noviembre de 2023 mostró el terreno hundiéndose hasta 39 cm y elevándose hasta 12 cm en la línea de visión del satélite, con las primeras señales de intrusión de magma el 10 de noviembre. Un interferograma posterior, del 14 de noviembre, apuntó a una deformación menor cerca de Grindavík. El 12 de noviembre, el gobierno de Islandia declaró estado de emergencia y ordenó evacuar Grindavík.",
+  "Por que importa": "Por qué importa",
+  "A velocidade é essencial: as autoridades precisam de mapas de deformação atualizados antes da formação do dique e da erupção para alertar os moradores e planejar evacuações. A ICEYE informa que o Serviço Meteorológico da Islândia usa seus interferogramas desde julho de 2023 e suas imagens para mapear a extensão dos fluxos de lava nas erupções de 2024 e 2025. A empresa observa que a capacidade de InSAR ainda estava em P&D na data do artigo.": "La velocidad es clave: las autoridades necesitan mapas de deformación actualizados antes de la formación del dique y de la erupción para alertar a los residentes y planificar las evacuaciones. ICEYE informa que la Oficina Meteorológica de Islandia usa sus interferogramas desde julio de 2023 y sus imágenes para mapear la extensión de los flujos de lava en las erupciones de 2024 y 2025. La empresa señala que su capacidad de InSAR aún estaba en I+D en la fecha del artículo.",
+  "Artigo no blog da ICEYE (nov/2023)": "Artículo en el blog de ICEYE (nov/2023)",
+  "Página de qualidade da ICEYE": "Página de calidad de ICEYE",
+  "Serviço meteorológico e de monitoramento geofísico da Islândia.": "Servicio meteorológico y de monitoreo geofísico de Islandia.",
+  "Meio ambiente": "Medio ambiente",
+  "Estudo aplicado": "Estudio aplicado",
+  "Desde julho de 2023, o serviço usa interferogramas da ICEYE para mapear deformação do terreno e intrusão de magma em Reykjanes, com até 39 cm de subsidência medida em novembro de 2023.": "Desde julio de 2023, el servicio usa interferogramas de ICEYE para mapear la deformación del terreno y la intrusión de magma en Reykjanes, con hasta 39 cm de subsidencia medida en noviembre de 2023.",
+  "afundamento máximo medido entre 10 e 11/11/2023": "hundimiento máximo medido entre el 10 y el 11/11/2023",
+  "soerguimento máximo no mesmo período": "levantamiento máximo en el mismo período",
+  "Desde jul/2023": "Desde jul/2023",
+  "interferogramas da ICEYE em uso pelo serviço": "interferogramas de ICEYE en uso por el servicio"
+ }
+}

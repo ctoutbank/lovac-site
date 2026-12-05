@@ -1,0 +1,144 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/ksat-and-iceye-extend-partnership-with-more-radar-satellite-imagery-and-faster-data-analysis",
+   "title": {
+    "en": "KSAT and ICEYE Extend Partnership with More Radar Satellite Imagery and Faster Data Analysis",
+    "pt": "KSAT e ICEYE ampliam parceria com mais imagens de satélite por radar e análise de dados mais rápida"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE and KSAT have signed an extended cooperation agreement to provide Near Real-Time radar satellite imagery and data analysis at high speeds to customers.",
+     "pt": "A ICEYE e a KSAT assinaram um acordo de cooperação ampliado para fornecer imagens de satélite por radar e análise de dados quase em tempo real, em alta velocidade, aos clientes."
+    },
+    {
+     "t": "p",
+     "en": "Tromsø and Helsinki – September 25, 2019 – ICEYE, the global leader in small satellite synthetic-aperture radar (SAR) technology, and Kongsberg Satellite Services (KSAT), today announced they have signed an extended cooperation agreement on providing Near Real-Time (NRT) SAR data services for government and commercial customers. The newly signed contract covers further data purchases and extended operations of ICEYE’s Near Real-Time SAR processor within the KSAT Ground Network, resulting in an extremely fast delivery chain for data and value-added products for customers.",
+     "pt": "Tromsø e Helsinque – 25 de setembro de 2019 – A ICEYE, líder global em tecnologia de radar de abertura sintética (SAR) para pequenos satélites, e a Kongsberg Satellite Services (KSAT) anunciaram hoje a assinatura de um acordo de cooperação ampliado para a prestação de serviços de dados SAR quase em tempo real (NRT) a clientes governamentais e comerciais. O novo contrato abrange novas compras de dados e a operação ampliada do processador SAR quase em tempo real da ICEYE dentro da Rede Terrestre da KSAT, resultando em uma cadeia de entrega extremamente rápida de dados e produtos de valor agregado aos clientes."
+    },
+    {
+     "t": "p",
+     "en": "The collaborative solution between KSAT and ICEYE enables streaming satellite data directly to the ICEYE SAR processor running on the KSAT local infrastructure. This unique setup enables information extraction immediately from the arrival of the first data bytes of satellite data, resulting in delivery times of vessel detection results in less than 15 minutes.",
+     "pt": "A solução colaborativa entre a KSAT e a ICEYE permite transmitir os dados de satélite diretamente ao processador SAR da ICEYE, que roda na infraestrutura local da KSAT. Essa configuração única permite extrair informação já a partir da chegada dos primeiros bytes de dados do satélite, com tempos de entrega de resultados de detecção de embarcações inferiores a 15 minutos."
+    },
+    {
+     "t": "p",
+     "en": "KSAT has installed the ICEYE SAR processor for direct downlink capabilities, offering customers an unparalleled access to ICEYE SAR satellite constellation data. The KSAT stream currently supports the current ICEYE SAR satellite constellation of 3 satellite units, and the new system architecture is designed to handle increasing volumes of data from the growing ICEYE SAR satellite constellation.",
+     "pt": "A KSAT instalou o processador SAR da ICEYE para capacidade de downlink direto, oferecendo aos clientes acesso inigualável aos dados da constelação de satélites SAR da ICEYE. O fluxo da KSAT atende hoje à constelação SAR atual da ICEYE, de 3 satélites, e a nova arquitetura foi projetada para lidar com volumes crescentes de dados à medida que a constelação cresce."
+    },
+    {
+     "t": "p",
+     "en": "As a world leading provider of time-critical monitoring services based on a combination of multiple satellites, KSAT welcomes the contribution the ICEYE SAR satellite constellation brings to the market.",
+     "pt": "Como líder mundial em serviços de monitoramento de tempo crítico baseados na combinação de vários satélites, a KSAT recebe bem a contribuição da constelação de satélites SAR da ICEYE ao mercado."
+    },
+    {
+     "t": "p",
+     "en": "“KSAT has already used ICEYE satellites for critical maritime operations that we have supported. We are impressed with the quality of the data and we are looking forward to fully integrate future satellite units from the ICEYE constellation into our services” says Marte Indregard, VP of Energy, Environment and Security in KSAT.",
+     "pt": "“A KSAT já usou satélites da ICEYE em operações marítimas críticas que apoiamos. Ficamos impressionados com a qualidade dos dados e esperamos integrar plenamente as futuras unidades da constelação da ICEYE aos nossos serviços”, disse Marte Indregard, vice-presidente de Energia, Meio Ambiente e Segurança da KSAT."
+    },
+    {
+     "t": "p",
+     "en": "KSAT has for more than 20 years pioneered the market when it comes to Near Real-Time applications such as oil spill detection, vessel tracking and ice information, currently providing more than 1000 products per week to customers all over the world.",
+     "pt": "A KSAT é pioneira há mais de 20 anos em aplicações quase em tempo real, como detecção de derramamentos de óleo, rastreamento de embarcações e informação sobre gelo, e hoje entrega mais de 1.000 produtos por semana a clientes em todo o mundo."
+    },
+    {
+     "t": "p",
+     "en": "Indregard continues: “The SAR sensor is a truly unique tool as it sees in the dark, penetrates clouds and while covering large areas, we are still able to detect what we want to see. The SAR sensor is a key component in all our operative maritime monitoring services. To meet the increasing demands for timely information and frequent updates from existing and future customers, the ICEYE SAR constellations provides a valuable addition to our portfolio.”",
+     "pt": "Indregard continua: “O sensor SAR é uma ferramenta realmente única, pois enxerga no escuro, atravessa nuvens e, mesmo cobrindo grandes áreas, ainda consegue detectar o que queremos ver. O sensor SAR é um componente-chave em todos os nossos serviços operacionais de monitoramento marítimo. Para atender à demanda crescente por informação oportuna e atualizações frequentes de clientes atuais e futuros, as constelações SAR da ICEYE são um complemento valioso ao nosso portfólio.”"
+    },
+    {
+     "t": "p",
+     "en": "The KSAT Lite ground network is an important component in the ICEYE constellation’s total ground services solution, which provides easy access to the company’s satellites through a network of KSAT ground stations. As of September 2019, ICEYE is already supported from a large number of geographical locations on the KSAT Global network, including Svalbard, Puertollano, Troll, Cordoba, Greece, South-Africa and New-Zealand.",
+     "pt": "A rede terrestre KSAT Lite é um componente importante da solução completa de serviços terrestres da constelação da ICEYE, que dá acesso fácil aos satélites da empresa por meio de uma rede de estações terrestres da KSAT. Em setembro de 2019, a ICEYE já era atendida em diversos locais da Rede Global da KSAT, incluindo Svalbard, Puertollano, Troll, Córdoba, Grécia, África do Sul e Nova Zelândia."
+    },
+    {
+     "t": "p",
+     "en": "“Working closer with KSAT is an exciting opportunity that helps us develop the full utilization of our constellation. Working with KSAT helps us deliver a capability that is only going to get better and better as our constellation evolves.” says Steve Young, Vice President of Business Development and Sales at ICEYE. “KSAT are a very supportive partner, and we’re looking forward to delivering the benefits of affordable, fast revisit, and high quality SAR data to users around the world.”",
+     "pt": "“Trabalhar mais de perto com a KSAT é uma oportunidade empolgante que nos ajuda a desenvolver o pleno uso da nossa constelação. Trabalhar com a KSAT nos ajuda a entregar uma capacidade que só vai melhorar à medida que a constelação evolui”, disse Steve Young, vice-presidente de Desenvolvimento de Negócios e Vendas da ICEYE. “A KSAT é uma parceira muito solícita, e esperamos levar a usuários de todo o mundo os benefícios de dados SAR acessíveis, de revisita rápida e alta qualidade.”"
+    }
+   ]
+  },
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-ksat-announce-ground-segment-15-minute-tasking-to-processing-sar-image-capabilities",
+   "title": {
+    "en": "Breaking the 15 Minutes Barrier from Acquisition to Delivery for SAR Imaging",
+    "pt": "Rompendo a barreira de 15 minutos da aquisição à entrega em imagens SAR"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE and KSAT announce joint offering on direct downlink capabilities for ICEYE constellation to push the boundaries of synthetic-aperture radar (SAR) image delivery timelines.",
+     "pt": "A ICEYE e a KSAT anunciam uma oferta conjunta de capacidades de downlink direto para a constelação da ICEYE, para ampliar os limites dos prazos de entrega de imagens de radar de abertura sintética (SAR)."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – June 7, 2019 – ICEYE, the leader in small synthetic-aperture radar (SAR) satellite technology, currently providing commercial imaging with the ICEYE-X2 satellite, and Kongsberg Satellite Services (KSAT), announced today their joint offering of full SAR Ground Segment services to ICEYE SAR satellite constellation customers. This collaborative service enables timelines as short as 15 minutes from image acquisition to processed SAR image delivery for government customers globally.",
+     "pt": "Helsinque, Finlândia – 7 de junho de 2019 – A ICEYE, líder em tecnologia de satélites de radar de abertura sintética (SAR) de pequeno porte, que hoje fornece imagens comerciais com o satélite ICEYE-X2, e a Kongsberg Satellite Services (KSAT) anunciaram hoje sua oferta conjunta de serviços completos de Segmento Terrestre SAR aos clientes da constelação de satélites SAR da ICEYE. O serviço colaborativo permite prazos de até apenas 15 minutos entre a aquisição da imagem e a entrega da imagem SAR processada a clientes governamentais em todo o mundo."
+    },
+    {
+     "t": "p",
+     "en": "“We are excited to be working with ICEYE to provide our customers enhanced capabilities in SAR imaging,” said Jan Petter Pedersen, Senior Vice President at KSAT. “The timelines involved in rapid imaging, downlinking and processing require new types of solutions. The combined SAR Ground Segment of ICEYE and KSAT is here to change the way customers think about the timeliness of the data they can use.”",
+     "pt": "“Estamos entusiasmados em trabalhar com a ICEYE para oferecer aos nossos clientes capacidades aprimoradas em imagens SAR”, disse Jan Petter Pedersen, vice-presidente sênior da KSAT. “Os prazos envolvidos em obter imagens rapidamente, fazer o downlink e processar exigem novos tipos de solução. O Segmento Terrestre SAR combinado da ICEYE e da KSAT está aqui para mudar a forma como os clientes pensam sobre a oportunidade dos dados que podem usar.”"
+    },
+    {
+     "t": "p",
+     "en": "The current market capabilities and timelines for gaining access to commercial SAR imagery can easily vary from several hours to several days, if not weeks, for the complete chain of delivery. For many use cases such long timelines are prohibitive, as the imagery would then be too old by the time it is received for it to be useful. There has long existed a need to shrink these timelines to be closer to instantaneous, but due to the way SAR imaging and processing is performed, it has been difficult to attain globally. ICEYE and KSAT’s joint SAR Ground Segment offering enables access to a new level of service quality for SAR users worldwide.",
+     "pt": "Hoje, as capacidades e os prazos do mercado para obter imagens SAR comerciais podem variar facilmente de várias horas a vários dias, se não semanas, ao longo de toda a cadeia de entrega. Em muitos casos de uso, prazos tão longos são proibitivos, pois a imagem já estaria velha demais para ser útil quando chegasse. Há muito existe a necessidade de reduzir esses prazos para algo próximo do instantâneo, mas, pela forma como a imagem e o processamento SAR são feitos, isso foi difícil de alcançar globalmente. A oferta conjunta de Segmento Terrestre SAR da ICEYE e da KSAT permite acessar um novo nível de qualidade de serviço para usuários de SAR em todo o mundo."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE is currently delivering SAR data to government and commercial customers using its ICEYE-X2 satellite in orbit. In addition to launching up to 5 more SAR satellites throughout 2019, the company has developed a new generation of an on-site SAR processor available for its customers. KSAT is the first ICEYE partner that has installed the newly developed ICEYE SAR processor for direct downlink capabilities, gaining the ability to offer its customers an unparalleled access to ICEYE SAR satellite constellation data. KSAT is developing new ground station capabilities and expanding their ground station network globally.",
+     "pt": "A ICEYE já fornece dados SAR a clientes governamentais e comerciais com o satélite ICEYE-X2 em órbita. Além de lançar até 5 novos satélites SAR ao longo de 2019, a empresa desenvolveu uma nova geração de processador SAR local, disponível para seus clientes. A KSAT é a primeira parceira da ICEYE a instalar o novo processador SAR para capacidade de downlink direto, ganhando a possibilidade de oferecer a seus clientes acesso inigualável aos dados da constelação de satélites SAR da ICEYE. A KSAT está desenvolvendo novas capacidades de estações terrestres e expandindo globalmente sua rede."
+    },
+    {
+     "t": "p",
+     "en": "“ICEYE is proud to continue to break the boundaries of what’s possible with its proprietary SAR technology” said Rafal Modrzewski, CEO and co-founder of ICEYE. “Working with KSAT has enabled us to provide even better services for our customers. The next step for ICEYE is to enable direct tasking of its commercially available constellation, providing users with even better capabilities.”",
+     "pt": "“A ICEYE tem orgulho de continuar rompendo os limites do possível com sua tecnologia SAR proprietária”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Trabalhar com a KSAT nos permitiu oferecer serviços ainda melhores aos nossos clientes. O próximo passo da ICEYE é permitir a programação direta de sua constelação disponível comercialmente, dando aos usuários capacidades ainda melhores.”"
+    }
+   ]
+  },
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-announces-agreement-with-ksat-for-maritime-and-ice-monitoring-data",
+   "title": {
+    "en": "ICEYE Announces Agreement with KSAT for Maritime and Ice Monitoring Data",
+    "pt": "ICEYE anuncia acordo com a KSAT para dados de monitoramento marítimo e de gelo"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "Finnish SAR satellite manufacturer to support Norwegian provider of ground station and earth observation services with access to the world’s first SAR microsatellite in orbit.",
+     "pt": "A fabricante finlandesa de satélites SAR vai fornecer à prestadora norueguesa de serviços de estações terrestres e observação da Terra acesso ao primeiro microssatélite SAR do mundo em órbita."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – March 7, 2018 – ICEYE, the leader in synthetic-aperture radar (SAR) technology for microsatellites, today announced an agreement with Kongsberg Satellite Services (KSAT) to purchase SAR satellite tasking and data from ICEYE. The maritime and ice monitoring data will be collected with ICEYE-X1, ICEYE’s first satellite in orbit, which was successfully launched in January.",
+     "pt": "Helsinque, Finlândia – 7 de março de 2018 – A ICEYE, líder em tecnologia de radar de abertura sintética (SAR) para microssatélites, anunciou hoje um acordo com a Kongsberg Satellite Services (KSAT) para a compra de programação de satélite SAR e dados da ICEYE. Os dados de monitoramento marítimo e de gelo serão coletados com o ICEYE-X1, o primeiro satélite da ICEYE em órbita, lançado com sucesso em janeiro."
+    },
+    {
+     "t": "p",
+     "en": "“ICEYE was initially started with a focus on actively monitoring changes in sea ice and maritime environments as a whole,” said Rafal Modrzewski, CEO and co-founder of ICEYE. “We’ve evolved to support many different industries with our earth observation data services. Working alongside KSAT, another fellow Nordic company, we are excited to provide the company with greater visibility into their areas of interest and together push the envelope forward for ice and maritime monitoring.”",
+     "pt": "“A ICEYE nasceu com foco em monitorar ativamente as mudanças no gelo marinho e nos ambientes marítimos como um todo”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Evoluímos para atender a muitos setores diferentes com nossos serviços de dados de observação da Terra. Trabalhando ao lado da KSAT, outra empresa nórdica, estamos entusiasmados em dar à empresa maior visibilidade das suas áreas de interesse e, juntos, levar adiante o monitoramento de gelo e marítimo.”"
+    },
+    {
+     "t": "p",
+     "en": "Norway-based KSAT is a provider of global ground station and Earth observation services. With interconnected and unique polar ground stations in the Arctic and in Antarctica, a growing mid-latitude network, the company operates more than 130 antennas in an interconnected network for access to polar orbits. KSAT currently supports more than 100 satellite missions, including ICEYE-X1, with ground station services.",
+     "pt": "A KSAT, com sede na Noruega, é uma prestadora global de serviços de estações terrestres e observação da Terra. Com estações polares interconectadas e únicas no Ártico e na Antártida e uma rede crescente em latitudes médias, a empresa opera mais de 130 antenas em uma rede interconectada com acesso a órbitas polares. A KSAT atende atualmente mais de 100 missões de satélites, incluindo o ICEYE-X1, com serviços de estações terrestres."
+    },
+    {
+     "t": "p",
+     "en": "“As a world leading provider of near real-time information services KSAT is generally interested in any new SAR mission to support the evolving user requirements. We see the ICEYE mission as an interesting contribution to complement our existing portfolio of multi-mission SAR based services”, says Jan Petter Pedersen, Senior Vice President at KSAT.",
+     "pt": "“Como líder mundial em serviços de informação quase em tempo real, a KSAT tem interesse geral em qualquer nova missão SAR que atenda às necessidades crescentes dos usuários. Vemos a missão da ICEYE como uma contribuição interessante para complementar nosso portfólio existente de serviços multimissão baseados em SAR”, diz Jan Petter Pedersen, vice-presidente sênior da KSAT."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE is planning to launch at least two additional missions throughout the remainder of 2018. The missions, ICEYE-X2 and ICEYE-X3, will help to further develop and demonstrate the company’s SAR sensor and data acquisition capabilities for select customers.",
+     "pt": "A ICEYE planeja lançar pelo menos mais duas missões ao longo do restante de 2018. As missões, ICEYE-X2 e ICEYE-X3, ajudarão a desenvolver e demonstrar ainda mais o sensor SAR e as capacidades de aquisição de dados da empresa para clientes selecionados."
+    }
+   ]
+  }
+ ]
+}

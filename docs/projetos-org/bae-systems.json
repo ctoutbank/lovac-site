@@ -1,0 +1,285 @@
+{
+ "slug": "bae-systems",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "BAE Systems",
+  "BAE Systems"
+ ],
+ "country": [
+  "Reino Unido",
+  "United Kingdom"
+ ],
+ "date": [
+  "7 de setembro de 2022",
+  "September 7, 2022"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/ICEYE_BAE_press_2.jpg?width=1800",
+ "title": [
+  "ICEYE fornecerá um satélite de imagens por radar para a nova constelação multissensor da BAE Systems",
+  "ICEYE to provide a radar imaging satellite for BAE Systems’ new multi-sensor constellation"
+ ],
+ "sub": [
+  "A tecnologia SAR da ICEYE será um dos principais coletores de dados do Azalea™, o conjunto de quatro satélites da BAE Systems com lançamento previsto para 2024. A BAE Systems também se tornou investidora estratégica na rodada Série D da ICEYE.",
+  "ICEYE’s SAR technology will be a key data collector for Azalea™, BAE Systems’ four-satellite cluster launching in 2024. BAE Systems also became a strategic investor in ICEYE’s Series D round."
+ ],
+ "secs": [
+  [
+   [
+    "O que foi acordado",
+    "What was agreed"
+   ],
+   [
+    "Em 7 de setembro de 2022, a ICEYE anunciou que fornecerá tecnologia avançada de radar de abertura sintética (SAR) para o novo conjunto de satélites multissensor da BAE Systems, chamado Azalea™, com lançamento em 2024. O comunicado descreve o acordo como fruto de uma relação em crescimento, já que a BAE Systems havia se tornado investidora estratégica da ICEYE no início do ano.",
+    "On September 7, 2022, ICEYE announced it would provide advanced Synthetic Aperture Radar (SAR) technology for BAE Systems’ new multi-sensor satellite cluster, known as Azalea™, launching in 2024. The release describes the arrangement as the result of a growing relationship, since BAE Systems had become a strategic investor in ICEYE earlier that year."
+   ]
+  ],
+  [
+   [
+    "O conjunto Azalea™",
+    "The Azalea™ cluster"
+   ],
+   [
+    "O Azalea™ terá quatro satélites que, juntos, entregam dados SAR, ópticos e de sinais de radiofrequência (RF), além de análise. Eles usarão aprendizado de máquina e processamento na borda a bordo para entregar inteligência a usuários táticos ou estratégicos diretamente da órbita baixa, com enlaces espaciais entre as naves para segurança e resiliência e um sistema totalmente reconfigurável que executa várias aplicações de clientes ao mesmo tempo.",
+    "Azalea™ will contain four satellites that together deliver SAR, optical and RF signals data plus analysis. They will use on-board machine learning and edge processing to deliver intelligence to tactical or strategic users directly from low earth orbit, with inter-craft space links for security and resilience and a fully re-configurable system that runs multiple customer applications at once."
+   ]
+  ],
+  [
+   [
+    "O que o SAR agrega",
+    "What SAR adds"
+   ],
+   [
+    "A tecnologia SAR da ICEYE gera imagens de alta resolução da superfície da Terra, de dia ou de noite e em qualquer condição de tempo. Esse monitoramento persistente facilita detectar mudanças físicas, como o deslocamento de navios ou aeronaves, de forma rápida e precisa, algo que o comunicado considera essencial para operações de defesa, que se movem e mudam em ritmo acelerado.",
+    "ICEYE’s SAR technology provides high-resolution imagery of the Earth’s surface, day or night and in any weather. This persistent monitoring makes it easier to detect physical changes, such as the movement of ships or aircraft, quickly and accurately, which the release calls essential for defense operations that move and change at a rapid pace."
+   ]
+  ],
+  [
+   [
+    "Investidora e cliente",
+    "Investor and supplier"
+   ],
+   [
+    "A BAE Systems entrou na rodada Série D de US$ 136 milhões da ICEYE, anunciada em 3 de fevereiro de 2022, como nova investidora estratégica. O CEO da ICEYE afirmou que o Azalea™ provará que a maior parte das necessidades de sensoriamento remoto para defesa pode ser atendida por capacidades comerciais, e a BAE Systems classificou o lançamento em 2024 como um grande passo para a capacidade espacial soberana do Reino Unido.",
+    "BAE Systems joined ICEYE’s USD 136M Series D round, announced on February 3, 2022, as a new strategic investor. ICEYE’s CEO said the Azalea™ cluster will prove that most defense remote sensing requirements can be satisfied by commercial capabilities, and BAE Systems called its 2024 launch a major step for the UK’s sovereign space capability."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "4",
+   "4",
+   "satélites no conjunto Azalea™",
+   "satellites in the Azalea™ cluster"
+  ],
+  [
+   "2024",
+   "2024",
+   "lançamento previsto do Azalea™",
+   "planned Azalea™ launch"
+  ],
+  [
+   "US$ 136 mi",
+   "USD 136M",
+   "rodada Série D com a BAE Systems como investidora",
+   "Series D round with BAE Systems as investor"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-to-provide-radar-imaging-satellite-for-bae-systems-new-multi-sensor-satellite-constellation",
+   [
+    "Comunicado da ICEYE (set/2022)",
+    "ICEYE press release (Sep 2022)"
+   ]
+  ],
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-raises-usd-136m-in-series-d-funding-round",
+   [
+    "Comunicado da Série D da ICEYE (fev/2022)",
+    "ICEYE Series D release (Feb 2022)"
+   ]
+  ]
+ ],
+ "topics": [
+  "defence-borders",
+  "technology"
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-to-provide-radar-imaging-satellite-for-bae-systems-new-multi-sensor-satellite-constellation",
+    "title": {
+     "en": "ICEYE To Provide Radar Imaging Satellite for BAE Systems’ New Multi-Sensor Satellite Constellation",
+     "pt": "ICEYE fornecerá satélite de imagens por radar para a nova constelação de satélites multissensor da BAE Systems"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "ICEYE’s SAR technology will be a key data collector for BAE’s multi-domain satellite cluster known as Azalea™.",
+      "pt": "A tecnologia SAR da ICEYE será um dos principais coletores de dados do conjunto de satélites multidomínio da BAE, chamado Azalea™."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – September 7, 2022 – ICEYE, the global leader in persistent monitoring with radar satellite imaging, is partnering with BAE Systems to provide advanced Synthetic Aperture Radar (SAR) technology as part of BAE Systems’ new multi-sensor satellite cluster launching in 2024.",
+      "pt": "Helsinque, FINLÂNDIA, 7 de setembro de 2022. A ICEYE, líder global em monitoramento persistente com imagens de satélites radar, firmou parceria com a BAE Systems para fornecer tecnologia avançada de radar de abertura sintética (SAR) ao novo conjunto de satélites multissensor da BAE Systems, com lançamento previsto para 2024."
+     },
+     {
+      "t": "p",
+      "en": "Known as Azalea™, this group of Earth sensing satellites will use a range of instruments to collect visual, radar and radio frequency (RF) data and use on-board machine learning and edge processing to analyze and quickly deliver the resulting intelligence to tactical or strategic users anywhere in the world --directly from low earth orbit.",
+      "pt": "Conhecido como Azalea™, esse grupo de satélites de observação da Terra usará uma série de instrumentos para coletar dados visuais, de radar e de radiofrequência (RF) e empregará aprendizado de máquina e processamento na borda a bordo para analisar e entregar rapidamente a inteligência resultante a usuários táticos ou estratégicos em qualquer lugar do mundo, diretamente da órbita baixa."
+     },
+     {
+      "t": "p",
+      "en": "The Azalea™ cluster will contain four satellites that between them deliver SAR, optical, RF signals and analysis. The cluster will provide high assurance security and resilience through inter-craft space links and allow for the simultaneous execution of multiple customer applications through a fully re-configurable system.",
+      "pt": "O conjunto Azalea™ terá quatro satélites que, entre si, entregam SAR, óptico, sinais de RF e análise. O conjunto oferecerá segurança e resiliência de alta garantia por meio de enlaces espaciais entre as naves e permitirá a execução simultânea de várias aplicações de clientes por meio de um sistema totalmente reconfigurável."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE’s SAR technology provides high resolution imagery of the Earth’s surface, day or night and in any weather conditions. This persistent monitoring makes it easier to detect any physical changes, such as the movement of ships or aircraft, quickly and accurately. Timely, clear, actionable intelligence is essential for defense operations which move and change at a rapid pace.",
+      "pt": "A tecnologia SAR da ICEYE gera imagens de alta resolução da superfície da Terra, de dia ou de noite e em qualquer condição de tempo. Esse monitoramento persistente facilita detectar qualquer mudança física, como o deslocamento de navios ou aeronaves, de forma rápida e precisa. Inteligência oportuna, clara e acionável é essencial para operações de defesa, que se movem e mudam em ritmo acelerado."
+     },
+     {
+      "t": "p",
+      "en": "“The Azalea™ satellite cluster will process data in space to provide swathes of digital intelligence wherever it’s needed,” said Dave Armstrong, Group Managing Director of BAE Systems’ Digital Intelligence business. “We understand how important space-based intelligence is to every domain, whether that’s informing strategic command, alerting an in area warship, or providing real-time intelligence to forces on the ground. The launch of Azalea™ in 2024 will be a major step forward for the UK’s sovereign space capability.”",
+      "pt": "“O conjunto de satélites Azalea™ processará dados no espaço para fornecer grandes volumes de inteligência digital onde for necessário”, disse Dave Armstrong, diretor-geral do Grupo da área de Digital Intelligence da BAE Systems. “Entendemos como a inteligência de base espacial é importante para todos os domínios, seja para informar o comando estratégico, alertar um navio de guerra na área ou fornecer inteligência em tempo real às forças em terra. O lançamento do Azalea™ em 2024 será um grande passo para a capacidade espacial soberana do Reino Unido.”"
+     },
+     {
+      "t": "p",
+      "en": "“Bringing various types of high-trust satellite imaging technologies under the operational control of one company, like BAE Systems, means better intelligence delivered quicker than ever,” said Rafal Modrzewski, CEO and Co-founder of ICEYE. “With the Earth watchable 24/7, Azalea™ will prove that most defense remote sensing requirements can be satisfied by commercial capabilities. BAE Systems became a strategic investor in ICEYE earlier this year and we are now seeing the fruits of this important and growing relationship.”",
+      "pt": "“Reunir vários tipos de tecnologias de imagens de satélite de alta confiança sob o controle operacional de uma única empresa, como a BAE Systems, significa inteligência melhor entregue mais rápido do que nunca”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Com a Terra observável 24 horas por dia, o Azalea™ provará que a maior parte das necessidades de sensoriamento remoto para defesa pode ser atendida por capacidades comerciais. A BAE Systems se tornou investidora estratégica da ICEYE no início deste ano e agora estamos vendo os frutos dessa relação importante e em crescimento.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE owns and operates the world’s largest constellation of SAR satellites and the company has successfully launched 21 satellite missions since its first spacecraft was placed into orbit only four years ago. In December 2021, ICEYE announced the company will supply a SAR satellite for MDA’s next generation commercial Earth observation mission called CHORUS.",
+      "pt": "A ICEYE possui e opera a maior constelação de satélites SAR do mundo e lançou com sucesso 21 missões de satélites desde que sua primeira espaçonave foi colocada em órbita, há apenas quatro anos. Em dezembro de 2021, a ICEYE anunciou que fornecerá um satélite SAR para a missão comercial de observação da Terra de próxima geração da MDA, chamada CHORUS."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE closed a 136M Series D funding round last February and BAE Systems was included as a new strategic investor. ICEYE has raised a total of $304M in financing since 2015.",
+      "pt": "A ICEYE concluiu uma rodada de financiamento Série D de 136 milhões em fevereiro do ano passado, e a BAE Systems foi incluída como nova investidora estratégica. A ICEYE captou um total de US$ 304 milhões em financiamento desde 2015."
+     }
+    ]
+   },
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-raises-usd-136m-in-series-d-funding-round",
+    "title": {
+     "en": "ICEYE Raises USD 136M in Series D Funding Round",
+     "pt": "ICEYE capta US$ 136 milhões em rodada de financiamento Série D"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "The financing will further accelerate the continued expansion of the world’s largest synthetic aperture radar (SAR) satellite constellation, and the growth of ICEYE’s Natural Catastrophe (NatCat) Insights and Solutions offering.",
+      "pt": "O financiamento acelerará ainda mais a expansão contínua da maior constelação de satélites de radar de abertura sintética (SAR) do mundo e o crescimento da oferta de Insights e Soluções para Catástrofes Naturais (NatCat) da ICEYE."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – February 3, 2022 – ICEYE, a world-leading SAR data provider and expert in NatCat solutions, today announced the closing of a $136M Series D funding round, led by long-standing investor Seraphim Space. New strategic investors to ICEYE also include BAE Systems and Kajima Ventures. In addition, Molten Ventures, OTB Ventures, True Ventures, C16 Ventures, Chione Ltd, Services Group of America, the UK’s National Security Strategic Investment Fund (NSSIF), Space Capital and Promus Ventures have also participated in the funding round. Morgan Stanley & Co. LLC served as placement agent for the transaction.",
+      "pt": "Helsinque, FINLÂNDIA, 3 de fevereiro de 2022. A ICEYE, provedora líder mundial de dados SAR e especialista em soluções NatCat, anunciou hoje a conclusão de uma rodada de financiamento Série D de US$ 136 milhões, liderada pela investidora de longa data Seraphim Space. Entre os novos investidores estratégicos da ICEYE estão também a BAE Systems e a Kajima Ventures. Participaram ainda da rodada a Molten Ventures, a OTB Ventures, a True Ventures, a C16 Ventures, a Chione Ltd, a Services Group of America, o National Security Strategic Investment Fund (NSSIF) do Reino Unido, a Space Capital e a Promus Ventures. O Morgan Stanley & Co. LLC atuou como agente de colocação da operação."
+     },
+     {
+      "t": "p",
+      "en": "With this latest funding round, ICEYE has raised a total of $304M in financing since 2015. ICEYE owns and operates the world’s largest constellation of SAR satellites and the company has successfully launched 16 satellite missions in total since its first-ever spacecraft was placed into orbit only four years ago.",
+      "pt": "Com essa rodada, a ICEYE captou um total de US$ 304 milhões em financiamento desde 2015. A ICEYE possui e opera a maior constelação de satélites SAR do mundo e lançou com sucesso 16 missões de satélites no total desde que sua primeira espaçonave foi colocada em órbita, há apenas quatro anos."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE will use the new capital to grow its innovative Natural Catastrophe solutions offering and to further develop its leading satellite constellation and technology, reducing time to access and increasing the visiting frequency of its satellites. The company will also make further investments towards its growth globally, particularly its analytics services, which includes artificial intelligence and machine learning.",
+      "pt": "A ICEYE usará o novo capital para ampliar sua oferta inovadora de soluções para catástrofes naturais e desenvolver ainda mais sua constelação de satélites e sua tecnologia líderes, reduzindo o tempo de acesso e aumentando a frequência de visita de seus satélites. A empresa também fará novos investimentos em seu crescimento global, em particular nos serviços de análise, que incluem inteligência artificial e aprendizado de máquina."
+     },
+     {
+      "t": "p",
+      "en": "“ICEYE has gone from strength-to-strength since we first invested in the company in 2017. We’ve watched the company prove the impossible, possible by launching the world’s first miniaturised SAR satellite capable of imaging the planet day and night, to now having grown into being the world’s largest operator of SAR imaging satellites,” said James Bruegger, Chief Investment Officer of Seraphim Space (Manager) LLP. “As the world’s leading specialist investor focused on the New Space ecosystem, we have identified ICEYE as one of the sector’s brightest stars. We anticipate that its global scale persistent monitoring of the planet will have a major impact in helping address some of our most pressing challenges.”",
+      "pt": "“A ICEYE só tem se fortalecido desde que investimos na empresa pela primeira vez, em 2017. Vimos a empresa tornar possível o impossível ao lançar o primeiro satélite SAR miniaturizado do mundo, capaz de imagear o planeta de dia e de noite, e hoje ela se tornou a maior operadora de satélites de imagens SAR do mundo”, disse James Bruegger, diretor de investimentos da Seraphim Space (Manager) LLP. “Como principal investidor especializado do mundo focado no ecossistema New Space, identificamos a ICEYE como uma das estrelas mais brilhantes do setor. Esperamos que seu monitoramento persistente do planeta em escala global tenha grande impacto para ajudar a enfrentar alguns de nossos desafios mais urgentes.”"
+     },
+     {
+      "t": "p",
+      "en": "“Our entire ICEYE team has built a solid reputation by delivering concrete results to our customers with unmatched timelines and quality of service,” said Rafal Modrzewski, CEO and Co-founder of ICEYE. “We are proud of that track record, and we intend to build and improve upon it. With this new funding round, we’ll be able to continue expanding our operations and further develop our NatCat solutions which is an important focus area to accelerate our growth.”",
+      "pt": "“Toda a nossa equipe da ICEYE construiu uma sólida reputação entregando resultados concretos a nossos clientes, com prazos e qualidade de serviço incomparáveis”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Temos orgulho desse histórico e pretendemos construir e aprimorar sobre ele. Com esta nova rodada, poderemos continuar expandindo nossas operações e desenvolvendo ainda mais nossas soluções NatCat, uma área de foco importante para acelerar nosso crescimento.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE’s constellation is designed to provide customers with reliable and frequent imagery enabling the rapid detection and tracking of changes on the Earth’s surface, regardless of time of day, or weather conditions. This capability is ideally suited for applications such as insurance loss adjustment, natural catastrophe response and recovery, national security, humanitarian relief and climate change monitoring.",
+      "pt": "A constelação da ICEYE foi projetada para oferecer aos clientes imagens confiáveis e frequentes, que permitem detectar e acompanhar rapidamente mudanças na superfície da Terra, independentemente da hora do dia ou das condições de tempo. Essa capacidade é ideal para aplicações como regulação de sinistros de seguros, resposta e recuperação em catástrofes naturais, segurança nacional, ajuda humanitária e monitoramento das mudanças climáticas."
+     },
+     {
+      "t": "p",
+      "en": "“This round of funding shows the confidence our new and returning investors have in ICEYE and ensures the company will continue on its path for growth,” said Susan Repo, Chief Financial Officer at ICEYE. “We are proud of our ability to meet our customers at their point of need, and this financing will help us continue to do exactly that.”",
+      "pt": "“Esta rodada de financiamento mostra a confiança que nossos investidores novos e recorrentes têm na ICEYE e garante que a empresa continue em sua trajetória de crescimento”, disse Susan Repo, diretora financeira da ICEYE. “Temos orgulho de nossa capacidade de atender os clientes no ponto em que precisam, e este financiamento nos ajudará a continuar fazendo exatamente isso.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE designs, manufactures, and operates its SAR satellites in-house, with manufacturing timelines brought down to a few months for its spacecraft. On January 13, 2022, ICEYE launched two SAR satellites from Cape Canaveral, Florida. The launch also marked the first satellite built, licensed, and operated by ICEYE US.",
+      "pt": "A ICEYE projeta, fabrica e opera seus satélites SAR internamente, com prazos de fabricação reduzidos a poucos meses por espaçonave. Em 13 de janeiro de 2022, a ICEYE lançou dois satélites SAR de Cabo Canaveral, na Flórida. O lançamento também marcou o primeiro satélite construído, licenciado e operado pela ICEYE US."
+     },
+     {
+      "t": "p",
+      "en": "In conjunction with OTB Ventures, the European Investment Fund (EIF) participated as an investor through the InnovFin For Equity (IFE) programme, which is backed by the European Commission.",
+      "pt": "Em conjunto com a OTB Ventures, o Fundo Europeu de Investimento (FEI) participou como investidor por meio do programa InnovFin For Equity (IFE), apoiado pela Comissão Europeia."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "BAE Systems",
+  "domain": "baesystems.com",
+  "desc": "Grupo britânico de defesa, segurança e aeroespacial.",
+  "country": "Reino Unido",
+  "sector": "Defesa",
+  "relation": "Cliente",
+  "explanation": "A ICEYE fornecerá um satélite de radar SAR para o conjunto Azalea™ de quatro satélites da BAE Systems, com lançamento previsto para 2024; a BAE Systems também investiu na rodada Série D de US$ 136 milhões da ICEYE."
+ },
+ "es": {
+  "BAE Systems": "BAE Systems",
+  "Reino Unido": "Reino Unido",
+  "7 de setembro de 2022": "7 de septiembre de 2022",
+  "ICEYE fornecerá um satélite de imagens por radar para a nova constelação multissensor da BAE Systems": "ICEYE suministrará un satélite de imágenes por radar para la nueva constelación multisensor de BAE Systems",
+  "A tecnologia SAR da ICEYE será um dos principais coletores de dados do Azalea™, o conjunto de quatro satélites da BAE Systems com lançamento previsto para 2024. A BAE Systems também se tornou investidora estratégica na rodada Série D da ICEYE.": "La tecnología SAR de ICEYE será uno de los principales recolectores de datos de Azalea™, el conjunto de cuatro satélites de BAE Systems con lanzamiento previsto para 2024. BAE Systems también se convirtió en inversionista estratégico en la ronda Serie D de ICEYE.",
+  "O que foi acordado": "Qué se acordó",
+  "Em 7 de setembro de 2022, a ICEYE anunciou que fornecerá tecnologia avançada de radar de abertura sintética (SAR) para o novo conjunto de satélites multissensor da BAE Systems, chamado Azalea™, com lançamento em 2024. O comunicado descreve o acordo como fruto de uma relação em crescimento, já que a BAE Systems havia se tornado investidora estratégica da ICEYE no início do ano.": "El 7 de septiembre de 2022, ICEYE anunció que suministrará tecnología avanzada de radar de apertura sintética (SAR) para el nuevo conjunto de satélites multisensor de BAE Systems, llamado Azalea™, con lanzamiento en 2024. El comunicado describe el acuerdo como fruto de una relación en crecimiento, ya que BAE Systems se había convertido en inversionista estratégico de ICEYE a comienzos de ese año.",
+  "O conjunto Azalea™": "El conjunto Azalea™",
+  "O Azalea™ terá quatro satélites que, juntos, entregam dados SAR, ópticos e de sinais de radiofrequência (RF), além de análise. Eles usarão aprendizado de máquina e processamento na borda a bordo para entregar inteligência a usuários táticos ou estratégicos diretamente da órbita baixa, com enlaces espaciais entre as naves para segurança e resiliência e um sistema totalmente reconfigurável que executa várias aplicações de clientes ao mesmo tempo.": "Azalea™ tendrá cuatro satélites que, en conjunto, entregan datos SAR, ópticos y de señales de radiofrecuencia (RF), además de análisis. Usarán aprendizaje automático y procesamiento en el borde a bordo para entregar inteligencia a usuarios tácticos o estratégicos directamente desde la órbita baja, con enlaces espaciales entre las naves para seguridad y resiliencia y un sistema totalmente reconfigurable que ejecuta varias aplicaciones de clientes a la vez.",
+  "O que o SAR agrega": "Qué aporta el SAR",
+  "A tecnologia SAR da ICEYE gera imagens de alta resolução da superfície da Terra, de dia ou de noite e em qualquer condição de tempo. Esse monitoramento persistente facilita detectar mudanças físicas, como o deslocamento de navios ou aeronaves, de forma rápida e precisa, algo que o comunicado considera essencial para operações de defesa, que se movem e mudam em ritmo acelerado.": "La tecnología SAR de ICEYE genera imágenes de alta resolución de la superficie terrestre, de día o de noche y con cualquier condición climática. Este monitoreo persistente facilita detectar cambios físicos, como el movimiento de buques o aeronaves, de forma rápida y precisa, algo que el comunicado considera esencial para operaciones de defensa que se mueven y cambian a un ritmo acelerado.",
+  "Investidora e cliente": "Inversionista y cliente",
+  "A BAE Systems entrou na rodada Série D de US$ 136 milhões da ICEYE, anunciada em 3 de fevereiro de 2022, como nova investidora estratégica. O CEO da ICEYE afirmou que o Azalea™ provará que a maior parte das necessidades de sensoriamento remoto para defesa pode ser atendida por capacidades comerciais, e a BAE Systems classificou o lançamento em 2024 como um grande passo para a capacidade espacial soberana do Reino Unido.": "BAE Systems se sumó a la ronda Serie D de USD 136 millones de ICEYE, anunciada el 3 de febrero de 2022, como nuevo inversionista estratégico. El CEO de ICEYE afirmó que Azalea™ demostrará que la mayoría de los requisitos de teledetección para defensa pueden satisfacerse con capacidades comerciales, y BAE Systems calificó su lanzamiento en 2024 como un gran paso para la capacidad espacial soberana del Reino Unido.",
+  "4": "4",
+  "satélites no conjunto Azalea™": "satélites en el conjunto Azalea™",
+  "2024": "2024",
+  "lançamento previsto do Azalea™": "lanzamiento previsto de Azalea™",
+  "US$ 136 mi": "USD 136 M",
+  "rodada Série D com a BAE Systems como investidora": "ronda Serie D con BAE Systems como inversionista",
+  "Comunicado da ICEYE (set/2022)": "Comunicado de ICEYE (sep/2022)",
+  "Comunicado da Série D da ICEYE (fev/2022)": "Comunicado de la Serie D de ICEYE (feb/2022)",
+  "ICEYE fornecerá satélite de imagens por radar para a nova constelação de satélites multissensor da BAE Systems": "ICEYE suministrará un satélite de imágenes por radar para la nueva constelación de satélites multisensor de BAE Systems",
+  "A tecnologia SAR da ICEYE será um dos principais coletores de dados do conjunto de satélites multidomínio da BAE, chamado Azalea™.": "La tecnología SAR de ICEYE será uno de los principales recolectores de datos del conjunto de satélites multidominio de BAE, llamado Azalea™.",
+  "Helsinque, FINLÂNDIA, 7 de setembro de 2022. A ICEYE, líder global em monitoramento persistente com imagens de satélites radar, firmou parceria com a BAE Systems para fornecer tecnologia avançada de radar de abertura sintética (SAR) ao novo conjunto de satélites multissensor da BAE Systems, com lançamento previsto para 2024.": "Helsinki, FINLANDIA, 7 de septiembre de 2022. ICEYE, líder global en monitoreo persistente con imágenes de satélites radar, se asocia con BAE Systems para suministrar tecnología avanzada de radar de apertura sintética (SAR) al nuevo conjunto de satélites multisensor de BAE Systems, con lanzamiento previsto para 2024.",
+  "Conhecido como Azalea™, esse grupo de satélites de observação da Terra usará uma série de instrumentos para coletar dados visuais, de radar e de radiofrequência (RF) e empregará aprendizado de máquina e processamento na borda a bordo para analisar e entregar rapidamente a inteligência resultante a usuários táticos ou estratégicos em qualquer lugar do mundo, diretamente da órbita baixa.": "Conocido como Azalea™, este grupo de satélites de observación de la Tierra usará una gama de instrumentos para recolectar datos visuales, de radar y de radiofrecuencia (RF), y empleará aprendizaje automático y procesamiento en el borde a bordo para analizar y entregar rápidamente la inteligencia resultante a usuarios tácticos o estratégicos en cualquier lugar del mundo, directamente desde la órbita baja.",
+  "O conjunto Azalea™ terá quatro satélites que, entre si, entregam SAR, óptico, sinais de RF e análise. O conjunto oferecerá segurança e resiliência de alta garantia por meio de enlaces espaciais entre as naves e permitirá a execução simultânea de várias aplicações de clientes por meio de um sistema totalmente reconfigurável.": "El conjunto Azalea™ tendrá cuatro satélites que, entre ellos, entregan SAR, óptico, señales de RF y análisis. El conjunto ofrecerá seguridad y resiliencia de alta garantía mediante enlaces espaciales entre las naves y permitirá la ejecución simultánea de varias aplicaciones de clientes mediante un sistema totalmente reconfigurable.",
+  "A tecnologia SAR da ICEYE gera imagens de alta resolução da superfície da Terra, de dia ou de noite e em qualquer condição de tempo. Esse monitoramento persistente facilita detectar qualquer mudança física, como o deslocamento de navios ou aeronaves, de forma rápida e precisa. Inteligência oportuna, clara e acionável é essencial para operações de defesa, que se movem e mudam em ritmo acelerado.": "La tecnología SAR de ICEYE genera imágenes de alta resolución de la superficie terrestre, de día o de noche y con cualquier condición climática. Este monitoreo persistente facilita detectar cualquier cambio físico, como el movimiento de buques o aeronaves, de forma rápida y precisa. La inteligencia oportuna, clara y accionable es esencial para las operaciones de defensa, que se mueven y cambian a un ritmo acelerado.",
+  "“O conjunto de satélites Azalea™ processará dados no espaço para fornecer grandes volumes de inteligência digital onde for necessário”, disse Dave Armstrong, diretor-geral do Grupo da área de Digital Intelligence da BAE Systems. “Entendemos como a inteligência de base espacial é importante para todos os domínios, seja para informar o comando estratégico, alertar um navio de guerra na área ou fornecer inteligência em tempo real às forças em terra. O lançamento do Azalea™ em 2024 será um grande passo para a capacidade espacial soberana do Reino Unido.”": "“El conjunto de satélites Azalea™ procesará datos en el espacio para proporcionar grandes volúmenes de inteligencia digital donde se necesite”, dijo Dave Armstrong, director general del Grupo de la unidad de Digital Intelligence de BAE Systems. “Entendemos lo importante que es la inteligencia de base espacial para todos los dominios, ya sea para informar al mando estratégico, alertar a un buque de guerra en la zona o proporcionar inteligencia en tiempo real a las fuerzas en tierra. El lanzamiento de Azalea™ en 2024 será un gran paso para la capacidad espacial soberana del Reino Unido.”",
+  "“Reunir vários tipos de tecnologias de imagens de satélite de alta confiança sob o controle operacional de uma única empresa, como a BAE Systems, significa inteligência melhor entregue mais rápido do que nunca”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Com a Terra observável 24 horas por dia, o Azalea™ provará que a maior parte das necessidades de sensoriamento remoto para defesa pode ser atendida por capacidades comerciais. A BAE Systems se tornou investidora estratégica da ICEYE no início deste ano e agora estamos vendo os frutos dessa relação importante e em crescimento.”": "“Reunir varios tipos de tecnologías de imágenes satelitales de alta confianza bajo el control operativo de una sola empresa, como BAE Systems, significa inteligencia mejor entregada con mayor rapidez que nunca”, dijo Rafal Modrzewski, CEO y cofundador de ICEYE. “Con la Tierra observable las 24 horas, Azalea™ demostrará que la mayoría de los requisitos de teledetección para defensa pueden satisfacerse con capacidades comerciales. BAE Systems se convirtió en inversionista estratégico de ICEYE a comienzos de este año y ahora estamos viendo los frutos de esta importante y creciente relación.”",
+  "A ICEYE possui e opera a maior constelação de satélites SAR do mundo e lançou com sucesso 21 missões de satélites desde que sua primeira espaçonave foi colocada em órbita, há apenas quatro anos. Em dezembro de 2021, a ICEYE anunciou que fornecerá um satélite SAR para a missão comercial de observação da Terra de próxima geração da MDA, chamada CHORUS.": "ICEYE posee y opera la mayor constelación de satélites SAR del mundo y ha lanzado con éxito 21 misiones de satélites desde que su primera nave fue puesta en órbita hace apenas cuatro años. En diciembre de 2021, ICEYE anunció que suministrará un satélite SAR para la misión comercial de observación de la Tierra de próxima generación de MDA, llamada CHORUS.",
+  "A ICEYE concluiu uma rodada de financiamento Série D de 136 milhões em fevereiro do ano passado, e a BAE Systems foi incluída como nova investidora estratégica. A ICEYE captou um total de US$ 304 milhões em financiamento desde 2015.": "ICEYE cerró una ronda de financiamiento Serie D de 136 millones en febrero del año pasado, y BAE Systems fue incluida como nuevo inversionista estratégico. ICEYE ha recaudado un total de USD 304 millones en financiamiento desde 2015.",
+  "ICEYE capta US$ 136 milhões em rodada de financiamento Série D": "ICEYE capta USD 136 millones en una ronda de financiamiento Serie D",
+  "O financiamento acelerará ainda mais a expansão contínua da maior constelação de satélites de radar de abertura sintética (SAR) do mundo e o crescimento da oferta de Insights e Soluções para Catástrofes Naturais (NatCat) da ICEYE.": "El financiamiento acelerará aún más la expansión continua de la mayor constelación de satélites de radar de apertura sintética (SAR) del mundo y el crecimiento de la oferta de Insights y Soluciones para Catástrofes Naturales (NatCat) de ICEYE.",
+  "Helsinque, FINLÂNDIA, 3 de fevereiro de 2022. A ICEYE, provedora líder mundial de dados SAR e especialista em soluções NatCat, anunciou hoje a conclusão de uma rodada de financiamento Série D de US$ 136 milhões, liderada pela investidora de longa data Seraphim Space. Entre os novos investidores estratégicos da ICEYE estão também a BAE Systems e a Kajima Ventures. Participaram ainda da rodada a Molten Ventures, a OTB Ventures, a True Ventures, a C16 Ventures, a Chione Ltd, a Services Group of America, o National Security Strategic Investment Fund (NSSIF) do Reino Unido, a Space Capital e a Promus Ventures. O Morgan Stanley & Co. LLC atuou como agente de colocação da operação.": "Helsinki, FINLANDIA, 3 de febrero de 2022. ICEYE, proveedor líder mundial de datos SAR y experto en soluciones NatCat, anunció hoy el cierre de una ronda de financiamiento Serie D de USD 136 millones, liderada por el inversionista de larga data Seraphim Space. Entre los nuevos inversionistas estratégicos de ICEYE se encuentran también BAE Systems y Kajima Ventures. Además, participaron en la ronda Molten Ventures, OTB Ventures, True Ventures, C16 Ventures, Chione Ltd, Services Group of America, el National Security Strategic Investment Fund (NSSIF) del Reino Unido, Space Capital y Promus Ventures. Morgan Stanley & Co. LLC actuó como agente colocador de la operación.",
+  "Com essa rodada, a ICEYE captou um total de US$ 304 milhões em financiamento desde 2015. A ICEYE possui e opera a maior constelação de satélites SAR do mundo e lançou com sucesso 16 missões de satélites no total desde que sua primeira espaçonave foi colocada em órbita, há apenas quatro anos.": "Con esta última ronda, ICEYE ha recaudado un total de USD 304 millones en financiamiento desde 2015. ICEYE posee y opera la mayor constelación de satélites SAR del mundo y ha lanzado con éxito 16 misiones de satélites en total desde que su primera nave fue puesta en órbita hace apenas cuatro años.",
+  "A ICEYE usará o novo capital para ampliar sua oferta inovadora de soluções para catástrofes naturais e desenvolver ainda mais sua constelação de satélites e sua tecnologia líderes, reduzindo o tempo de acesso e aumentando a frequência de visita de seus satélites. A empresa também fará novos investimentos em seu crescimento global, em particular nos serviços de análise, que incluem inteligência artificial e aprendizado de máquina.": "ICEYE usará el nuevo capital para ampliar su innovadora oferta de soluciones para catástrofes naturales y desarrollar aún más su constelación de satélites y su tecnología líderes, reduciendo el tiempo de acceso y aumentando la frecuencia de visita de sus satélites. La empresa también realizará nuevas inversiones en su crecimiento global, en particular en sus servicios de análisis, que incluyen inteligencia artificial y aprendizaje automático.",
+  "“A ICEYE só tem se fortalecido desde que investimos na empresa pela primeira vez, em 2017. Vimos a empresa tornar possível o impossível ao lançar o primeiro satélite SAR miniaturizado do mundo, capaz de imagear o planeta de dia e de noite, e hoje ela se tornou a maior operadora de satélites de imagens SAR do mundo”, disse James Bruegger, diretor de investimentos da Seraphim Space (Manager) LLP. “Como principal investidor especializado do mundo focado no ecossistema New Space, identificamos a ICEYE como uma das estrelas mais brilhantes do setor. Esperamos que seu monitoramento persistente do planeta em escala global tenha grande impacto para ajudar a enfrentar alguns de nossos desafios mais urgentes.”": "“ICEYE ha ido de menos a más desde que invertimos por primera vez en la empresa en 2017. Hemos visto cómo la empresa hizo posible lo imposible al lanzar el primer satélite SAR miniaturizado del mundo, capaz de obtener imágenes del planeta de día y de noche, y hoy se ha convertido en el mayor operador de satélites de imágenes SAR del mundo”, dijo James Bruegger, director de inversiones de Seraphim Space (Manager) LLP. “Como principal inversionista especializado del mundo enfocado en el ecosistema New Space, hemos identificado a ICEYE como una de las estrellas más brillantes del sector. Anticipamos que su monitoreo persistente del planeta a escala global tendrá un gran impacto para ayudar a abordar algunos de nuestros desafíos más urgentes.”",
+  "“Toda a nossa equipe da ICEYE construiu uma sólida reputação entregando resultados concretos a nossos clientes, com prazos e qualidade de serviço incomparáveis”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Temos orgulho desse histórico e pretendemos construir e aprimorar sobre ele. Com esta nova rodada, poderemos continuar expandindo nossas operações e desenvolvendo ainda mais nossas soluções NatCat, uma área de foco importante para acelerar nosso crescimento.”": "“Todo nuestro equipo de ICEYE ha construido una sólida reputación al entregar resultados concretos a nuestros clientes, con plazos y calidad de servicio inigualables”, dijo Rafal Modrzewski, CEO y cofundador de ICEYE. “Estamos orgullosos de ese historial y pensamos construir y mejorar sobre él. Con esta nueva ronda, podremos seguir ampliando nuestras operaciones y desarrollando aún más nuestras soluciones NatCat, un área de enfoque importante para acelerar nuestro crecimiento.”",
+  "A constelação da ICEYE foi projetada para oferecer aos clientes imagens confiáveis e frequentes, que permitem detectar e acompanhar rapidamente mudanças na superfície da Terra, independentemente da hora do dia ou das condições de tempo. Essa capacidade é ideal para aplicações como regulação de sinistros de seguros, resposta e recuperação em catástrofes naturais, segurança nacional, ajuda humanitária e monitoramento das mudanças climáticas.": "La constelación de ICEYE está diseñada para ofrecer a los clientes imágenes confiables y frecuentes que permiten detectar y seguir rápidamente los cambios en la superficie terrestre, sin importar la hora del día ni las condiciones climáticas. Esta capacidad es ideal para aplicaciones como el ajuste de siniestros de seguros, la respuesta y recuperación ante catástrofes naturales, la seguridad nacional, la ayuda humanitaria y el monitoreo del cambio climático.",
+  "“Esta rodada de financiamento mostra a confiança que nossos investidores novos e recorrentes têm na ICEYE e garante que a empresa continue em sua trajetória de crescimento”, disse Susan Repo, diretora financeira da ICEYE. “Temos orgulho de nossa capacidade de atender os clientes no ponto em que precisam, e este financiamento nos ajudará a continuar fazendo exatamente isso.”": "“Esta ronda de financiamiento muestra la confianza que nuestros inversionistas nuevos y recurrentes tienen en ICEYE y garantiza que la empresa siga su camino de crecimiento”, dijo Susan Repo, directora financiera de ICEYE. “Estamos orgullosos de nuestra capacidad para atender a los clientes en el punto en que lo necesitan, y este financiamiento nos ayudará a seguir haciendo exactamente eso.”",
+  "A ICEYE projeta, fabrica e opera seus satélites SAR internamente, com prazos de fabricação reduzidos a poucos meses por espaçonave. Em 13 de janeiro de 2022, a ICEYE lançou dois satélites SAR de Cabo Canaveral, na Flórida. O lançamento também marcou o primeiro satélite construído, licenciado e operado pela ICEYE US.": "ICEYE diseña, fabrica y opera sus satélites SAR internamente, con plazos de fabricación reducidos a unos pocos meses por nave. El 13 de enero de 2022, ICEYE lanzó dos satélites SAR desde Cabo Cañaveral, en Florida. El lanzamiento también marcó el primer satélite construido, licenciado y operado por ICEYE US.",
+  "Em conjunto com a OTB Ventures, o Fundo Europeu de Investimento (FEI) participou como investidor por meio do programa InnovFin For Equity (IFE), apoiado pela Comissão Europeia.": "Junto con OTB Ventures, el Fondo Europeo de Inversiones (FEI) participó como inversionista a través del programa InnovFin For Equity (IFE), respaldado por la Comisión Europea.",
+  "Grupo britânico de defesa, segurança e aeroespacial.": "Grupo británico de defensa, seguridad y aeroespacial.",
+  "Defesa": "Defensa",
+  "Cliente": "Cliente",
+  "A ICEYE fornecerá um satélite de radar SAR para o conjunto Azalea™ de quatro satélites da BAE Systems, com lançamento previsto para 2024; a BAE Systems também investiu na rodada Série D de US$ 136 milhões da ICEYE.": "ICEYE suministrará un satélite de radar SAR para el conjunto Azalea™ de cuatro satélites de BAE Systems, con lanzamiento previsto para 2024; BAE Systems también invirtió en la ronda Serie D de USD 136 millones de ICEYE."
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "slug": "ihi",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "IHI Corporation",
+  "IHI Corporation"
+ ],
+ "country": [
+  "Japão",
+  "Japan"
+ ],
+ "date": [
+  "22 de maio de 2025 · contrato em 16 de outubro de 2025",
+  "May 22, 2025 · contract October 16, 2025"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/IHIxICEYE.png?width=1800",
+ "title": [
+  "IHI e ICEYE firmam contrato para construir uma constelação SAR de até 24 satélites no Japão",
+  "IHI and ICEYE sign a contract to build a SAR constellation of up to 24 satellites in Japan"
+ ],
+ "sub": [
+  "Após um memorando de entendimento em maio de 2025, a IHI encomendou quatro satélites com opção de mais 20. Dois dos quatro iniciais serão montados e testados no Japão.",
+  "After a memorandum of understanding in May 2025, IHI placed an initial order for four satellites with an option for 20 more. Two of the initial four are planned to be assembled and tested in Japan."
+ ],
+ "secs": [
+  [
+   [
+    "O memorando de entendimento",
+    "The memorandum of understanding"
+   ],
+   [
+    "Em 22 de maio de 2025, na DSEI Japan, a ICEYE e a IHI Corporation assinaram um memorando de entendimento para desenvolver uma constelação SAR de até 24 satélites, com dados de observação da Terra para fins militares, civis e comerciais. As empresas planejaram uma unidade de fabricação de satélites no Japão e a operação dos satélites no próprio país, sujeitas a acordos definitivos e a aprovações oficiais.",
+    "On May 22, 2025, at DSEI Japan, ICEYE and IHI Corporation signed a memorandum of understanding to develop a SAR constellation of up to 24 satellites, providing Earth observation data for military, civilian and commercial purposes. The companies planned a satellite manufacturing facility in Japan and domestic operation of the satellites, subject to definitive agreements and official approvals."
+   ]
+  ],
+  [
+   [
+    "O contrato de aquisição",
+    "The procurement contract"
+   ],
+   [
+    "Em 16 de outubro de 2025, as duas empresas assinaram o contrato. A IHI fez uma encomenda inicial de quatro satélites e do sistema de aquisição de imagens associado, com opção de comprar mais 20 em uma etapa posterior. Os primeiros satélites devem começar o comissionamento em fases e a entrega de dados por volta de abril de 2026.",
+    "On October 16, 2025, the two companies signed the contract. IHI placed an initial order for four satellites and the associated image acquisition system, with the option to procure a further 20 satellites at a later stage. The first satellites are expected to begin phased commissioning and data delivery from around April 2026."
+   ]
+  ],
+  [
+   [
+    "Produção e calendário no Japão",
+    "Production and timeline in Japan"
+   ],
+   [
+    "Dois dos quatro satélites iniciais devem ser montados e testados no Japão. Se a demonstração for bem-sucedida, a IHI pretende exercer as opções dos 20 satélites restantes em fases a partir do ano fiscal de 2026, com meta de concluir a constelação de 24 satélites até o ano fiscal de 2029.",
+    "Two of the initial four satellites are planned to be assembled and tested in Japan. Subject to successful demonstration results, IHI plans to exercise the options for the remaining 20 satellites in phases from fiscal year 2026, targeting completion of the 24-satellite constellation by fiscal year 2029."
+   ]
+  ],
+  [
+   [
+    "Para que serve",
+    "What it is for"
+   ],
+   [
+    "Os satélites da ICEYE usam radar para gerar imagens detalhadas independentemente de nuvens ou escuridão, o que garante monitoramento contínuo para defesa, resposta a desastres e gestão ambiental. Para as duas empresas, a constelação apoia a segurança nacional e a resiliência do Japão e fortalece a base industrial e espacial do país.",
+    "ICEYE’s satellites use radar to produce detailed images regardless of clouds or darkness, ensuring uninterrupted monitoring for defense, disaster response and environmental management. For both companies, the constellation supports Japan’s national security and resilience and strengthens the country’s manufacturing and space capabilities."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Até 24",
+   "Up to 24",
+   "satélites na constelação planejada",
+   "satellites in the planned constellation"
+  ],
+  [
+   "4",
+   "4",
+   "satélites na encomenda inicial",
+   "satellites in the initial order"
+  ],
+  [
+   "Ano fiscal 2029",
+   "Fiscal year 2029",
+   "meta para concluir a constelação",
+   "target to complete the constellation"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-and-ihi-sign-agreement-to-build-an-earth-observation-satellite-constellation",
+   [
+    "Comunicado do contrato (out/2025)",
+    "ICEYE press release, contract (Oct 2025)"
+   ]
+  ],
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-and-ihi-start-cooperation-to-develop-sar-satellite-constellation-in-japan",
+   [
+    "Comunicado do memorando (mai/2025)",
+    "ICEYE press release, MoU (May 2025)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-ihi-start-cooperation-to-develop-sar-satellite-constellation-in-japan",
+    "title": {
+     "en": "ICEYE and IHI start cooperation to develop SAR satellite constellation in Japan",
+     "pt": "ICEYE e IHI começam a cooperar em uma constelação de satélites SAR no Japão"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Helsinki - May 22, 2025 - ICEYE, the global leader in Synthetic Aperture Radar (SAR) satellite operations for earth observation, and IHI Corporation (“IHI”), the Japanese heavy industries company, start cooperating on the development of a SAR constellation of up to 24 satellites, to provide earth observation data for military, civilian and commercial purposes.",
+      "pt": "Helsinque, 22 de maio de 2025. A ICEYE, líder global em operações de satélites de radar de abertura sintética (SAR) para observação da Terra, e a IHI Corporation (“IHI”), empresa japonesa de indústria pesada, começam a cooperar no desenvolvimento de uma constelação SAR de até 24 satélites, para fornecer dados de observação da Terra para fins militares, civis e comerciais."
+     },
+     {
+      "t": "p",
+      "en": "A memorandum of understanding between the two companies was signed at DSEI Japan, the biannual defense event taking place this week at Makuhari Messe, near Tokyo. As part of the planned development, IHI and ICEYE plan to establish a satellite manufacturing facility in Japan, with satellites to be operated domestically. This initiative is intended to support Japan’s space ambitions of boosting space industries while strengthening national security and resilience. The foundation is still subject to definitive agreements and official approvals.",
+      "pt": "Um memorando de entendimento entre as duas empresas foi assinado na DSEI Japan, evento bienal de defesa realizado esta semana no Makuhari Messe, perto de Tóquio. Como parte do desenvolvimento planejado, a IHI e a ICEYE pretendem instalar uma unidade de fabricação de satélites no Japão, com os satélites operados no próprio país. A iniciativa busca apoiar as ambições espaciais do Japão de impulsionar as indústrias espaciais e, ao mesmo tempo, fortalecer a segurança nacional e a resiliência. A base ainda depende de acordos definitivos e de aprovações oficiais."
+     },
+     {
+      "t": "p",
+      "en": "Rafal Modrzewski, Co-founder & CEO of ICEYE, said: “ICEYE has had a close relationship with Japan since 2018, building trust and long-term commitment. The strengthening of Finland-Japan relationship and technical alliance enhance the security of both nations. By collaborating with Japanese organizations, ICEYE improves their defense capabilities and strengthens shared security. We are dedicated to creating new connections and deepening relationships with all of Japan's industry and government organizations.\"",
+      "pt": "Rafal Modrzewski, cofundador e CEO da ICEYE, disse: “A ICEYE mantém uma relação próxima com o Japão desde 2018, construindo confiança e compromisso de longo prazo. O fortalecimento da relação entre Finlândia e Japão e da aliança técnica reforça a segurança de ambas as nações. Ao colaborar com organizações japonesas, a ICEYE melhora suas capacidades de defesa e fortalece a segurança compartilhada. Estamos dedicados a criar novas conexões e a aprofundar as relações com toda a indústria e as organizações governamentais do Japão.”"
+     },
+     {
+      "t": "p",
+      "en": "Atsushi Sato, President of IHI’s Aero Engine, Space & Defense Business Area, said: “Today’s world is increasingly insecure. Japan’s National Defense Strategy recognizes the importance of strengthening its own sovereign capability in space whilst simultaneously opening the door to cooperation and collaboration with allies / like-minded countries who share the nation’s strategic interests. This MoU is the first step in realizing the next generation of capabilities critical to Japan’s national security in the years to come.”",
+      "pt": "Atsushi Sato, presidente da área de negócios Aero Engine, Space & Defense da IHI, disse: “O mundo de hoje é cada vez mais inseguro. A Estratégia Nacional de Defesa do Japão reconhece a importância de fortalecer a capacidade soberana do próprio país no espaço, abrindo ao mesmo tempo a porta para a cooperação e a colaboração com aliados e países afins que compartilham os interesses estratégicos da nação. Este MoU é o primeiro passo para concretizar a próxima geração de capacidades críticas para a segurança nacional do Japão nos próximos anos.”"
+     }
+    ]
+   },
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-ihi-sign-agreement-to-build-an-earth-observation-satellite-constellation",
+    "title": {
+     "en": "ICEYE and IHI sign agreement to build an Earth observation satellite constellation",
+     "pt": "ICEYE e IHI assinam acordo para construir uma constelação de satélites de observação da Terra"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Helsinki, Finland – October 16th, 2025 – ICEYE, the global leader in Synthetic Aperture Radar (SAR) satellite operations for Earth observation, and IHI Corporation (“IHI”), the Japanese leader in aerospace and defense industries, have signed a procurement contract to build an Earth observation satellite constellation for security, civilian, and commercial use.",
+      "pt": "Helsinque, Finlândia, 16 de outubro de 2025. A ICEYE, líder global em operações de satélites de radar de abertura sintética (SAR) para observação da Terra, e a IHI Corporation (“IHI”), líder japonesa nos setores aeroespacial e de defesa, assinaram um contrato de aquisição para construir uma constelação de satélites de observação da Terra para uso em segurança, civil e comercial."
+     },
+     {
+      "t": "p",
+      "en": "Under the terms of the contract, IHI has placed an initial order for four satellites and associated image acquisition system, with the option to procure a further 20 satellites at a later stage. The first satellites are expected to begin phased commissioning and data delivery from around April 2026.",
+      "pt": "Segundo os termos do contrato, a IHI fez uma encomenda inicial de quatro satélites e do sistema de aquisição de imagens associado, com opção de adquirir mais 20 satélites em uma etapa posterior. Os primeiros satélites devem iniciar o comissionamento em fases e a entrega de dados por volta de abril de 2026."
+     },
+     {
+      "t": "p",
+      "en": "The agreement marks a significant step in the partnership between ICEYE and IHI. ICEYE’s satellites use radar to produce detailed images regardless of clouds or darkness, ensuring uninterrupted monitoring for defense, disaster response, and environmental management.",
+      "pt": "O acordo marca um passo significativo na parceria entre a ICEYE e a IHI. Os satélites da ICEYE usam radar para produzir imagens detalhadas independentemente de nuvens ou escuridão, garantindo monitoramento ininterrupto para defesa, resposta a desastres e gestão ambiental."
+     },
+     {
+      "t": "p",
+      "en": "Rafal Modrzewski, Co-founder and CEO of ICEYE, said: “ICEYE has built a trusted partnership with Japan since 2018, grounded in shared values and innovation. This agreement with IHI marks a new milestone in strengthening our partnership and enhancing shared security and resilience. By combining IHI’s engineering excellence with ICEYE’s SAR technology, we’re enabling sovereign access to critical Earth observation data and advancing Japan’s leadership in space-based intelligence.”",
+      "pt": "Rafal Modrzewski, cofundador e CEO da ICEYE, disse: “A ICEYE construiu uma parceria de confiança com o Japão desde 2018, baseada em valores compartilhados e inovação. Este acordo com a IHI marca um novo marco no fortalecimento da nossa parceria e no reforço da segurança e da resiliência compartilhadas. Ao combinar a excelência em engenharia da IHI com a tecnologia SAR da ICEYE, estamos viabilizando o acesso soberano a dados críticos de observação da Terra e fazendo avançar a liderança do Japão em inteligência baseada no espaço.”"
+     },
+     {
+      "t": "p",
+      "en": "Hiroshi Ide, President and CEO of IHI, commented: “At IHI, we are committed to contributing to the realization of a safe and secure society in a rapidly changing world. This initiative represents an investment in IHI's future. In collaboration with ICEYE, we are taking on the challenge of creating new value through cutting-edge satellite technology. Through the development of an Earth observation satellite constellation, we aim to address not only national and economic security but also a wide range of societal challenges. By harnessing the full strength of the IHI Group's manufacturing capabilities, we will lead the construction of essential infrastructure that will be indispensable for the society of the future.”",
+      "pt": "Hiroshi Ide, presidente e CEO da IHI, comentou: “Na IHI, estamos comprometidos em contribuir para a realização de uma sociedade segura em um mundo em rápida transformação. Esta iniciativa representa um investimento no futuro da IHI. Em colaboração com a ICEYE, assumimos o desafio de criar novo valor por meio de tecnologia de satélites de ponta. Com o desenvolvimento de uma constelação de satélites de observação da Terra, buscamos responder não apenas à segurança nacional e econômica, mas também a uma ampla gama de desafios sociais. Aproveitando toda a força da capacidade de manufatura do Grupo IHI, lideraremos a construção de infraestrutura essencial, indispensável para a sociedade do futuro.”"
+     },
+     {
+      "t": "p",
+      "en": "Two of the initial four satellites are planned to be assembled and tested in Japan, with preparations already under way between IHI and ICEYE. Subject to successful demonstration results, IHI plans to exercise options for the remaining 20 satellites in phases from fiscal year 2026, targeting completion of the 24-satellite constellation by fiscal year 2029.",
+      "pt": "Está previsto que dois dos quatro satélites iniciais sejam montados e testados no Japão, com os preparativos já em andamento entre a IHI e a ICEYE. Sujeita a resultados de demonstração bem-sucedidos, a IHI planeja exercer as opções para os outros 20 satélites em fases a partir do ano fiscal de 2026, com meta de concluir a constelação de 24 satélites até o ano fiscal de 2029."
+     },
+     {
+      "t": "p",
+      "en": "The contract follows the memorandum of understanding signed between ICEYE and IHI in May 2025 to jointly develop the constellation and establish domestic production facilities in Japan. This cooperation builds on the companies’ shared vision to combine ICEYE’s SAR technology and rapid satellite deployment capabilities with IHI’s engineering heritage to advance Japan’s manufacturing and space capabilities.",
+      "pt": "O contrato dá sequência ao memorando de entendimento assinado entre a ICEYE e a IHI em maio de 2025 para desenvolver a constelação em conjunto e estabelecer instalações de produção no Japão. A cooperação se apoia na visão compartilhada das empresas de combinar a tecnologia SAR e a capacidade de implantação rápida de satélites da ICEYE com a tradição de engenharia da IHI para avançar a manufatura e as capacidades espaciais do Japão."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "IHI Corporation",
+  "domain": "ihi.co.jp",
+  "desc": "Empresa japonesa de indústria pesada, aeroespacial e defesa.",
+  "country": "Japão",
+  "sector": "Espacial",
+  "relation": "Cliente",
+  "explanation": "Memorando de maio de 2025 e contrato de outubro de 2025 para uma constelação SAR no Japão: encomenda inicial de quatro satélites, com opção de mais 20, até 24 no total."
+ },
+ "topics": [
+  "defence-borders",
+  "technology"
+ ],
+ "es": {
+  "Helsinque, 22 de maio de 2025. A ICEYE, líder global em operações de satélites de radar de abertura sintética (SAR) para observação da Terra, e a IHI Corporation (“IHI”), empresa japonesa de indústria pesada, começam a cooperar no desenvolvimento de uma constelação SAR de até 24 satélites, para fornecer dados de observação da Terra para fins militares, civis e comerciais.": "Helsinki, 22 de mayo de 2025. ICEYE, líder global en operaciones de satélites de radar de apertura sintética (SAR) para observación de la Tierra, e IHI Corporation (“IHI”), empresa japonesa de industria pesada, comienzan a cooperar en el desarrollo de una constelación SAR de hasta 24 satélites, para ofrecer datos de observación de la Tierra con fines militares, civiles y comerciales.",
+  "Um memorando de entendimento entre as duas empresas foi assinado na DSEI Japan, evento bienal de defesa realizado esta semana no Makuhari Messe, perto de Tóquio. Como parte do desenvolvimento planejado, a IHI e a ICEYE pretendem instalar uma unidade de fabricação de satélites no Japão, com os satélites operados no próprio país. A iniciativa busca apoiar as ambições espaciais do Japão de impulsionar as indústrias espaciais e, ao mesmo tempo, fortalecer a segurança nacional e a resiliência. A base ainda depende de acordos definitivos e de aprovações oficiais.": "Un memorando de entendimiento entre las dos empresas se firmó en DSEI Japan, el evento bienal de defensa que se celebra esta semana en Makuhari Messe, cerca de Tokio. Como parte del desarrollo previsto, IHI e ICEYE planean establecer una planta de fabricación de satélites en Japón, con los satélites operados en el país. La iniciativa busca apoyar las ambiciones espaciales de Japón de impulsar las industrias espaciales y, al mismo tiempo, fortalecer la seguridad nacional y la resiliencia. La base aún está sujeta a acuerdos definitivos y aprobaciones oficiales.",
+  "Rafal Modrzewski, cofundador e CEO da ICEYE, disse: “A ICEYE mantém uma relação próxima com o Japão desde 2018, construindo confiança e compromisso de longo prazo. O fortalecimento da relação entre Finlândia e Japão e da aliança técnica reforça a segurança de ambas as nações. Ao colaborar com organizações japonesas, a ICEYE melhora suas capacidades de defesa e fortalece a segurança compartilhada. Estamos dedicados a criar novas conexões e a aprofundar as relações com toda a indústria e as organizações governamentais do Japão.”": "Rafal Modrzewski, cofundador y CEO de ICEYE, dijo: “ICEYE mantiene una relación cercana con Japón desde 2018, construyendo confianza y compromiso a largo plazo. El fortalecimiento de la relación entre Finlandia y Japón y de la alianza técnica refuerza la seguridad de ambas naciones. Al colaborar con organizaciones japonesas, ICEYE mejora sus capacidades de defensa y fortalece la seguridad compartida. Estamos dedicados a crear nuevas conexiones y a profundizar las relaciones con toda la industria y las organizaciones gubernamentales de Japón.”",
+  "Atsushi Sato, presidente da área de negócios Aero Engine, Space & Defense da IHI, disse: “O mundo de hoje é cada vez mais inseguro. A Estratégia Nacional de Defesa do Japão reconhece a importância de fortalecer a capacidade soberana do próprio país no espaço, abrindo ao mesmo tempo a porta para a cooperação e a colaboração com aliados e países afins que compartilham os interesses estratégicos da nação. Este MoU é o primeiro passo para concretizar a próxima geração de capacidades críticas para a segurança nacional do Japão nos próximos anos.”": "Atsushi Sato, presidente del área de negocio Aero Engine, Space & Defense de IHI, dijo: “El mundo actual es cada vez más inseguro. La Estrategia Nacional de Defensa de Japón reconoce la importancia de fortalecer su propia capacidad soberana en el espacio y, al mismo tiempo, abrir la puerta a la cooperación y la colaboración con aliados y países afines que comparten los intereses estratégicos de la nación. Este MoU es el primer paso para materializar la próxima generación de capacidades críticas para la seguridad nacional de Japón en los próximos años.”",
+  "Helsinque, Finlândia, 16 de outubro de 2025. A ICEYE, líder global em operações de satélites de radar de abertura sintética (SAR) para observação da Terra, e a IHI Corporation (“IHI”), líder japonesa nos setores aeroespacial e de defesa, assinaram um contrato de aquisição para construir uma constelação de satélites de observação da Terra para uso em segurança, civil e comercial.": "Helsinki, Finlandia, 16 de octubre de 2025. ICEYE, líder global en operaciones de satélites de radar de apertura sintética (SAR) para observación de la Tierra, e IHI Corporation (“IHI”), líder japonesa en las industrias aeroespacial y de defensa, firmaron un contrato de adquisición para construir una constelación de satélites de observación de la Tierra para uso en seguridad, civil y comercial.",
+  "Segundo os termos do contrato, a IHI fez uma encomenda inicial de quatro satélites e do sistema de aquisição de imagens associado, com opção de adquirir mais 20 satélites em uma etapa posterior. Os primeiros satélites devem iniciar o comissionamento em fases e a entrega de dados por volta de abril de 2026.": "Según los términos del contrato, IHI realizó un pedido inicial de cuatro satélites y del sistema de adquisición de imágenes asociado, con la opción de adquirir 20 satélites más en una etapa posterior. Se espera que los primeros satélites inicien la puesta en servicio por fases y la entrega de datos alrededor de abril de 2026.",
+  "O acordo marca um passo significativo na parceria entre a ICEYE e a IHI. Os satélites da ICEYE usam radar para produzir imagens detalhadas independentemente de nuvens ou escuridão, garantindo monitoramento ininterrupto para defesa, resposta a desastres e gestão ambiental.": "El acuerdo marca un paso significativo en la alianza entre ICEYE e IHI. Los satélites de ICEYE usan radar para producir imágenes detalladas independientemente de las nubes o la oscuridad, lo que garantiza un monitoreo ininterrumpido para defensa, respuesta a desastres y gestión ambiental.",
+  "Rafal Modrzewski, cofundador e CEO da ICEYE, disse: “A ICEYE construiu uma parceria de confiança com o Japão desde 2018, baseada em valores compartilhados e inovação. Este acordo com a IHI marca um novo marco no fortalecimento da nossa parceria e no reforço da segurança e da resiliência compartilhadas. Ao combinar a excelência em engenharia da IHI com a tecnologia SAR da ICEYE, estamos viabilizando o acesso soberano a dados críticos de observação da Terra e fazendo avançar a liderança do Japão em inteligência baseada no espaço.”": "Rafal Modrzewski, cofundador y CEO de ICEYE, dijo: “ICEYE ha construido una alianza de confianza con Japón desde 2018, basada en valores compartidos e innovación. Este acuerdo con IHI marca un nuevo hito en el fortalecimiento de nuestra alianza y en el refuerzo de la seguridad y la resiliencia compartidas. Al combinar la excelencia en ingeniería de IHI con la tecnología SAR de ICEYE, estamos habilitando el acceso soberano a datos críticos de observación de la Tierra y avanzando el liderazgo de Japón en inteligencia basada en el espacio.”",
+  "Hiroshi Ide, presidente e CEO da IHI, comentou: “Na IHI, estamos comprometidos em contribuir para a realização de uma sociedade segura em um mundo em rápida transformação. Esta iniciativa representa um investimento no futuro da IHI. Em colaboração com a ICEYE, assumimos o desafio de criar novo valor por meio de tecnologia de satélites de ponta. Com o desenvolvimento de uma constelação de satélites de observação da Terra, buscamos responder não apenas à segurança nacional e econômica, mas também a uma ampla gama de desafios sociais. Aproveitando toda a força da capacidade de manufatura do Grupo IHI, lideraremos a construção de infraestrutura essencial, indispensável para a sociedade do futuro.”": "Hiroshi Ide, presidente y CEO de IHI, comentó: “En IHI estamos comprometidos con contribuir a la realización de una sociedad segura en un mundo que cambia rápidamente. Esta iniciativa representa una inversión en el futuro de IHI. En colaboración con ICEYE, asumimos el desafío de crear nuevo valor mediante tecnología satelital de vanguardia. Con el desarrollo de una constelación de satélites de observación de la Tierra, buscamos abordar no solo la seguridad nacional y económica, sino también una amplia gama de desafíos sociales. Aprovechando toda la fuerza de la capacidad de manufactura del Grupo IHI, lideraremos la construcción de una infraestructura esencial que será indispensable para la sociedad del futuro.”",
+  "Está previsto que dois dos quatro satélites iniciais sejam montados e testados no Japão, com os preparativos já em andamento entre a IHI e a ICEYE. Sujeita a resultados de demonstração bem-sucedidos, a IHI planeja exercer as opções para os outros 20 satélites em fases a partir do ano fiscal de 2026, com meta de concluir a constelação de 24 satélites até o ano fiscal de 2029.": "Se prevé que dos de los cuatro satélites iniciales se ensamblen y prueben en Japón, con los preparativos ya en marcha entre IHI e ICEYE. Sujeto a resultados de demostración satisfactorios, IHI planea ejercer las opciones por los 20 satélites restantes por fases a partir del año fiscal 2026, con el objetivo de completar la constelación de 24 satélites en el año fiscal 2029.",
+  "O contrato dá sequência ao memorando de entendimento assinado entre a ICEYE e a IHI em maio de 2025 para desenvolver a constelação em conjunto e estabelecer instalações de produção no Japão. A cooperação se apoia na visão compartilhada das empresas de combinar a tecnologia SAR e a capacidade de implantação rápida de satélites da ICEYE com a tradição de engenharia da IHI para avançar a manufatura e as capacidades espaciais do Japão.": "El contrato da seguimiento al memorando de entendimiento firmado entre ICEYE e IHI en mayo de 2025 para desarrollar la constelación de forma conjunta y establecer instalaciones de producción en Japón. La cooperación se apoya en la visión compartida de las empresas de combinar la tecnología SAR y la capacidad de despliegue rápido de satélites de ICEYE con la trayectoria de ingeniería de IHI para impulsar la manufactura y las capacidades espaciales de Japón.",
+  "ICEYE e IHI começam a cooperar em uma constelação de satélites SAR no Japão": "ICEYE y IHI comienzan a cooperar en una constelación de satélites SAR en Japón",
+  "ICEYE e IHI assinam acordo para construir uma constelação de satélites de observação da Terra": "ICEYE e IHI firman un acuerdo para construir una constelación de satélites de observación de la Tierra",
+  "IHI Corporation": "IHI Corporation",
+  "Japão": "Japón",
+  "22 de maio de 2025 · contrato em 16 de outubro de 2025": "22 de mayo de 2025 · contrato el 16 de octubre de 2025",
+  "IHI e ICEYE firmam contrato para construir uma constelação SAR de até 24 satélites no Japão": "IHI e ICEYE firman un contrato para construir una constelación SAR de hasta 24 satélites en Japón",
+  "Após um memorando de entendimento em maio de 2025, a IHI encomendou quatro satélites com opção de mais 20. Dois dos quatro iniciais serão montados e testados no Japão.": "Tras un memorando de entendimiento en mayo de 2025, IHI hizo un pedido inicial de cuatro satélites con opción por 20 más. Dos de los cuatro iniciales se ensamblarán y probarán en Japón.",
+  "O memorando de entendimento": "El memorando de entendimiento",
+  "Em 22 de maio de 2025, na DSEI Japan, a ICEYE e a IHI Corporation assinaram um memorando de entendimento para desenvolver uma constelação SAR de até 24 satélites, com dados de observação da Terra para fins militares, civis e comerciais. As empresas planejaram uma unidade de fabricação de satélites no Japão e a operação dos satélites no próprio país, sujeitas a acordos definitivos e a aprovações oficiais.": "El 22 de mayo de 2025, en DSEI Japan, ICEYE e IHI Corporation firmaron un memorando de entendimiento para desarrollar una constelación SAR de hasta 24 satélites, con datos de observación de la Tierra para fines militares, civiles y comerciales. Las empresas planearon una planta de fabricación de satélites en Japón y la operación de los satélites en el país, sujetas a acuerdos definitivos y aprobaciones oficiales.",
+  "O contrato de aquisição": "El contrato de adquisición",
+  "Em 16 de outubro de 2025, as duas empresas assinaram o contrato. A IHI fez uma encomenda inicial de quatro satélites e do sistema de aquisição de imagens associado, com opção de comprar mais 20 em uma etapa posterior. Os primeiros satélites devem começar o comissionamento em fases e a entrega de dados por volta de abril de 2026.": "El 16 de octubre de 2025, las dos empresas firmaron el contrato. IHI hizo un pedido inicial de cuatro satélites y del sistema de adquisición de imágenes asociado, con la opción de adquirir 20 satélites más en una etapa posterior. Se espera que los primeros satélites inicien la puesta en servicio por fases y la entrega de datos alrededor de abril de 2026.",
+  "Produção e calendário no Japão": "Producción y calendario en Japón",
+  "Dois dos quatro satélites iniciais devem ser montados e testados no Japão. Se a demonstração for bem-sucedida, a IHI pretende exercer as opções dos 20 satélites restantes em fases a partir do ano fiscal de 2026, com meta de concluir a constelação de 24 satélites até o ano fiscal de 2029.": "Se prevé que dos de los cuatro satélites iniciales se ensamblen y prueben en Japón. Sujeto a resultados de demostración satisfactorios, IHI planea ejercer las opciones por los 20 satélites restantes por fases a partir del año fiscal 2026, con el objetivo de completar la constelación de 24 satélites en el año fiscal 2029.",
+  "Para que serve": "Para qué sirve",
+  "Os satélites da ICEYE usam radar para gerar imagens detalhadas independentemente de nuvens ou escuridão, o que garante monitoramento contínuo para defesa, resposta a desastres e gestão ambiental. Para as duas empresas, a constelação apoia a segurança nacional e a resiliência do Japão e fortalece a base industrial e espacial do país.": "Los satélites de ICEYE usan radar para producir imágenes detalladas independientemente de las nubes o la oscuridad, lo que garantiza un monitoreo ininterrumpido para defensa, respuesta a desastres y gestión ambiental. Para ambas empresas, la constelación apoya la seguridad nacional y la resiliencia de Japón y fortalece las capacidades industriales y espaciales del país.",
+  "Até 24": "Hasta 24",
+  "satélites na constelação planejada": "satélites en la constelación planeada",
+  "satélites na encomenda inicial": "satélites en el pedido inicial",
+  "Ano fiscal 2029": "Año fiscal 2029",
+  "meta para concluir a constelação": "meta para completar la constelación",
+  "Comunicado do contrato (out/2025)": "Comunicado del contrato (oct/2025)",
+  "Comunicado do memorando (mai/2025)": "Comunicado del memorando (may/2025)",
+  "Empresa japonesa de indústria pesada, aeroespacial e defesa.": "Empresa japonesa de industria pesada, aeroespacial y defensa.",
+  "Espacial": "Espacial",
+  "Cliente": "Cliente",
+  "Memorando de maio de 2025 e contrato de outubro de 2025 para uma constelação SAR no Japão: encomenda inicial de quatro satélites, com opção de mais 20, até 24 no total.": "Memorando de mayo de 2025 y contrato de octubre de 2025 para una constelación SAR en Japón: pedido inicial de cuatro satélites, con opción por 20 más, hasta 24 en total."
+ }
+}

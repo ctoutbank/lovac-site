@@ -1,0 +1,54 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/ecm-space-joins-iceye-launch-provider-portfolio",
+   "title": {
+    "en": "ECM Space Joins ICEYE’s Launch Provider Portfolio",
+    "pt": "ECM Space entra no portfólio de provedores de lançamento da ICEYE"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "New Space companies partner for launches as small sat industry blasts off.",
+     "pt": "Empresas New Space se unem em lançamentos enquanto a indústria de pequenos satélites decola."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – Aug 22, 2018 – ICEYE, an Earth observation company creating the world’s largest Synthetic-aperture radar (SAR) satellite constellation, today announced an agreement with ECM Space to launch two or more ICEYE SAR satellites into different target orbits over the next years. Leveraging ECM Space’s experience launching small satellites, the partnership will contribute to ICEYE creating the world’s largest SAR satellite constellation by the end of 2019, aimed to critically increase the frequency and availability of SAR satellite imagery for business and government customers.",
+     "pt": "Helsinque, Finlândia, 22 de agosto de 2018: a ICEYE, empresa de observação da Terra que cria a maior constelação de satélites de radar de abertura sintética (SAR) do mundo, anunciou hoje um acordo com a ECM Space para lançar dois ou mais satélites SAR da ICEYE em diferentes órbitas-alvo nos próximos anos. Aproveitando a experiência da ECM Space no lançamento de pequenos satélites, a parceria contribuirá para a ICEYE criar a maior constelação de satélites SAR do mundo até o fim de 2019, com o objetivo de aumentar de forma decisiva a frequência e a disponibilidade de imagens de satélite SAR para clientes empresariais e governamentais."
+    },
+    {
+     "t": "p",
+     "en": "As part of the longer-term agreement, ECM Space will provide launch arrangements to ICEYE as the company forges ahead on the development of its initial 18 SAR satellite configuration. The first two launches of the cooperation agreement will be performed starting this year through 2019.",
+     "pt": "Pelo acordo de mais longo prazo, a ECM Space providenciará os arranjos de lançamento para a ICEYE enquanto a empresa avança no desenvolvimento de sua configuração inicial de 18 satélites SAR. Os dois primeiros lançamentos do acordo de cooperação serão realizados a partir deste ano e até 2019."
+    },
+    {
+     "t": "p",
+     "en": "“We are happy to have a new European partner such as ICEYE with their ambitious launch program,” said Dmitry Bogdanov, CEO of ECM Space. “We have already arranged two new launches for ICEYE, with preparations currently underway, and look forward to pushing the boundaries forward for New Space together.”",
+     "pt": "“Ficamos felizes em ter um novo parceiro europeu como a ICEYE, com seu ambicioso programa de lançamentos”, disse Dmitry Bogdanov, CEO da ECM Space. “Já organizamos dois novos lançamentos para a ICEYE, com os preparativos em andamento, e esperamos ampliar juntos os limites do New Space.”"
+    },
+    {
+     "t": "p",
+     "en": "Tackling a global shortage of actionable land and sea data, ICEYE’s radar satellites provide SAR imagery taken every few hours of any point on Earth, regardless of the time of day or cloud cover. Using this rich data and the fastest revisit rates for reliable imaging, ICEYE helps solve problems in a wide range of sectors, such as maritime, disaster management, insurance, finance, oil and gas, security and intelligence.",
+     "pt": "Para enfrentar a escassez global de dados acionáveis sobre terra e mar, os satélites de radar da ICEYE fornecem imagens SAR de qualquer ponto da Terra a cada poucas horas, independentemente da hora do dia ou da cobertura de nuvens. Com esses dados ricos e as maiores taxas de revisita para imagens confiáveis, a ICEYE ajuda a resolver problemas em vários setores, como marítimo, gestão de desastres, seguros, finanças, petróleo e gás, segurança e inteligência."
+    },
+    {
+     "t": "p",
+     "en": "“ICEYE is quickly moving forward with the launch of our constellation of SAR satellites with a key focus on efficiency,” said Rafal Modrzewski, CEO and co-founder of ICEYE. “By partnering with ECM Space on launch arrangements, we can keep focusing on the advanced development and operation of our SAR satellites.” ICEYE aims to launch 9 upcoming satellites by the end of 2019.",
+     "pt": "“A ICEYE avança rapidamente no lançamento de sua constelação de satélites SAR, com foco central na eficiência”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Ao nos associarmos à ECM Space nos arranjos de lançamento, podemos continuar focados no desenvolvimento avançado e na operação de nossos satélites SAR.” A ICEYE pretende lançar 9 novos satélites até o fim de 2019."
+    },
+    {
+     "t": "h",
+     "en": "About ECM Space",
+     "pt": "Sobre a ECM Space"
+    },
+    {
+     "t": "p",
+     "en": "ECM Space is a leading European launch services provider and cluster integrator, offering easy, cost-effective and regular access to space for small satellites. Over the past year, ECM Space has arranged launches for more than 40 international small satellites to sun-synchronous orbits and plans to launch over 50 international small satellites in 2018-2019. With a variety of launch opportunities (SSO, HEO, GTO/GEO) and focusing on an individual approach to each satellite, ECM Space provides the most optimal launch solutions for start-ups, universities, commercial companies, space agencies and scientific institutions. Supplementary to the launch services, ECM Space designs and manufactures in-house 12U/16U CubeSat launch deployers and develops low-shock separation systems for microsatellites.",
+     "pt": "A ECM Space é uma das principais provedoras europeias de serviços de lançamento e integradora de clusters, oferecendo acesso fácil, econômico e regular ao espaço para pequenos satélites. No último ano, organizou o lançamento de mais de 40 pequenos satélites internacionais para órbitas sol-síncronas e planeja lançar mais de 50 em 2018-2019. Com variadas oportunidades de lançamento (SSO, HEO, GTO/GEO) e atenção individual a cada satélite, oferece soluções de lançamento otimizadas para startups, universidades, empresas comerciais, agências espaciais e instituições científicas. Além dos serviços de lançamento, projeta e fabrica internamente lançadores de CubeSats 12U/16U e desenvolve sistemas de separação de baixo choque para microssatélites."
+    }
+   ]
+  }
+ ]
+}

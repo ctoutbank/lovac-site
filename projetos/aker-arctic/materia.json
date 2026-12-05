@@ -1,0 +1,34 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/aker-arctic-iceye-provide-satellite-based-ice-information",
+   "title": {
+    "en": "Aker Arctic and ICEYE to Provide Satellite Based Ice Information",
+    "pt": "Aker Arctic e ICEYE vão fornecer informação de gelo baseada em satélite"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "Finnish companies aim to enable better decision making in the maritime industry affected by sea ice.",
+     "pt": "Empresas finlandesas buscam permitir melhores decisões na indústria marítima afetada pelo gelo marinho."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – March 16, 2018 – Aker Arctic Technology Inc., the leading designer of the ice class vessels and ICEYE, the leader in synthetic-aperture radar (SAR) technology for microsatellites, today announced an agreement to develop and provide ice information and related services for customers operating in icy conditions. Combining new SAR data from ICEYE's microsatellites with data from maritime environments provides opportunity for new and cost-efficient services to marine users. During a one-year pilot phase Aker Arctic aims to develop and test these services with its partners. In addition to this, ICEYE is launching two more SAR satellites to continue to increase data availability. The program's aim is to increase situational awareness in polar sea areas.",
+     "pt": "Helsinque, Finlândia – 16 de março de 2018 – A Aker Arctic Technology Inc., principal projetista de embarcações com classe de gelo, e a ICEYE, líder em tecnologia de radar de abertura sintética (SAR) para microssatélites, anunciaram hoje um acordo para desenvolver e fornecer informação de gelo e serviços relacionados a clientes que operam em condições geladas. A combinação de novos dados SAR dos microssatélites da ICEYE com dados de ambientes marítimos abre a oportunidade de serviços novos e econômicos para usuários marítimos. Durante uma fase piloto de um ano, a Aker Arctic pretende desenvolver e testar esses serviços com seus parceiros. Além disso, a ICEYE vai lançar mais dois satélites SAR para continuar aumentando a disponibilidade de dados. O objetivo do programa é aumentar a consciência situacional em áreas marítimas polares."
+    },
+    {
+     "t": "p",
+     "en": "Aker Arctic sees benefits in this new SAR data as a way to improve understanding of ice conditions in certain specific areas, thus also supporting the development on new shipping routes and maritime construction. With extensive experience in Arctic sea technology and the greater maritime industry, Aker Arctic will utilize ICEYE’s SAR data, collected with satellites such as ICEYE-X1, to extend and improve services to the customers of Aker Arctic.",
+     "pt": "A Aker Arctic vê benefícios nesses novos dados SAR como forma de melhorar o entendimento das condições de gelo em áreas específicas, apoiando também o desenvolvimento de novas rotas de navegação e construções marítimas. Com ampla experiência em tecnologia marítima do Ártico e na indústria marítima em geral, a Aker Arctic usará os dados SAR da ICEYE, coletados com satélites como o ICEYE-X1, para ampliar e melhorar os serviços aos seus clientes."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE is on track to launch its next SAR-enabled satellite, ICEYE-X2, as soon as during this summer. Providing high resolution images and extensive global data, ICEYE’s goal is to launch a constellation of up to 18 SAR satellites to allow users to accurately image any point on Earth every few hours.",
+     "pt": "A ICEYE está a caminho de lançar seu próximo satélite habilitado para SAR, o ICEYE-X2, já neste verão. Com imagens de alta resolução e dados globais extensos, a meta da ICEYE é lançar uma constelação de até 18 satélites SAR, para que os usuários possam imagear com precisão qualquer ponto da Terra a cada poucas horas."
+    }
+   ]
+  }
+ ]
+}

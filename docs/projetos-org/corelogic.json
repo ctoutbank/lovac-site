@@ -1,0 +1,235 @@
+{
+ "slug": "corelogic",
+ "kind": "company",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/CoreLogic%20Logo.jpg",
+ "name": [
+  "CoreLogic (hoje Cotality)",
+  "CoreLogic (now Cotality)"
+ ],
+ "country": [
+  "Austrália",
+  "Australia"
+ ],
+ "date": [
+  "13 de fevereiro de 2024",
+  "February 13, 2024"
+ ],
+ "img": "https://www.iceye.com/hubfs/Blog/Feature%20images/Corelogic_partnernship_blog.jpg",
+ "title": [
+  "CoreLogic e ICEYE lançam solução de resposta a desastres para bancos, com dados de imóveis e insights SAR",
+  "CoreLogic and ICEYE launch a disaster response solution for banks, from property data and SAR insights"
+ ],
+ "sub": [
+  "Quatro décadas de dados de imóveis da CoreLogic Austrália se combinam aos insights de perigo da ICEYE para apontar imóveis atingidos por enchentes e incêndios florestais, com estimativas de profundidade da água e de edificações destruídas para credores.",
+  "CoreLogic Australia’s four decades of property data combine with ICEYE hazard insights to pinpoint properties hit by floods and bushfires, with flood depth and building-damage estimates for lenders."
+ ],
+ "secs": [
+  [
+   [
+    "A parceria",
+    "The partnership"
+   ],
+   [
+    "Em 13 de fevereiro de 2024, a CoreLogic Austrália, empresa de análise de imóveis, anunciou uma parceria com a ICEYE em uma solução de resposta a desastres para o setor bancário e financeiro. Ela combina quatro décadas de dados de imóveis da CoreLogic com os insights de perigo da ICEYE, que usam dados de satélites SAR e dados auxiliares de solo.",
+    "On February 13, 2024, CoreLogic Australia, a property analytics company, announced a partnership with ICEYE on a disaster response solution for the banking and finance industry. It combines four decades of CoreLogic’s property data with ICEYE’s hazard insights, which draw on SAR satellite data and auxiliary ground data."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "A ICEYE fornece imagens diárias de satélite e insights de enchentes e incêndios florestais em tempo quase real, através de nuvens e fumaça, de dia ou de noite. Os credores escolhem regiões a monitorar com base em suas carteiras e recebem alertas regulares de áreas em risco ou afetadas, no nível de cada imóvel, incluindo profundidade mínima, máxima e média da inundação e, em incêndios florestais, o número de edificações provavelmente destruídas.",
+    "ICEYE provides daily satellite imagery and flood and bushfire insights in near real time, through clouds, smoke, day or night. Lenders choose regions to monitor based on their portfolios and receive regular alerts of at-risk or impacted areas down to the individual property, including minimum, maximum and average flood depth, and, for bushfires, the number of buildings likely destroyed."
+   ]
+  ],
+  [
+   [
+    "Como os bancos usam",
+    "How banks use it"
+   ],
+   [
+    "Segundo a CoreLogic, os bancos podem levar as informações a seus protocolos de resposta a desastres, relacionar-se de forma direcionada com clientes afetados, identificar casos de dificuldade e dar a eles acesso a financiamento para ajuda emergencial ou custos de reconstrução. Em nível granular, o conhecimento da exposição também apoia a mitigação proativa de perdas, a alocação de recursos e a detecção de possíveis pedidos fraudulentos de auxílio por dificuldade.",
+    "According to CoreLogic, banks can feed the information into their disaster response protocols, engage with affected customers in a targeted way, identify hardship cases and give them access to finance for emergency assistance or rebuild costs. At a granular level, exposure insight also supports proactive loss mitigation, resource allocation and detection of potentially fraudulent hardship claims."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "A CoreLogic afirma que hoje os bancos não têm um método para identificar com precisão, em tempo quase real, clientes atingidos por clima severo ou desastres naturais, e muitas vezes dependem de reportagens sobre bairros ou códigos postais afetados. A solução substitui isso por informação no nível do imóvel. Melhorias futuras ampliarão a cobertura de eventos de enchente para a Nova Zelândia.",
+    "CoreLogic says banks currently have no method to accurately identify, in near real time, customers hit by severe weather or natural disasters, and often rely on media reports of affected suburbs or postcodes. The solution replaces that with property-level information. Future enhancements will extend flood event coverage to New Zealand."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "4 décadas",
+   "4 decades",
+   "de dados de imóveis da CoreLogic",
+   "of CoreLogic property data"
+  ],
+  [
+   "Por imóvel",
+   "Per property",
+   "alertas de áreas em risco ou afetadas",
+   "alerts for at-risk or impacted areas"
+  ],
+  [
+   "Fev/2024",
+   "Feb 2024",
+   "parceria anunciada",
+   "partnership announced"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/corelogics-property-data-and-iceyes-natural-catastrophe-insights-power-innovative-disaster-response-solution-for-the-banking-sector",
+   [
+    "Comunicado da ICEYE (fev/2024)",
+    "ICEYE press release (Feb 2024)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/corelogics-property-data-and-iceyes-natural-catastrophe-insights-power-innovative-disaster-response-solution-for-the-banking-sector",
+    "title": {
+     "en": "CoreLogic’s property data and ICEYE’s natural catastrophe insights power innovative disaster response solutions for the banking sector",
+     "pt": "Os dados de imóveis da CoreLogic e os insights de catástrofes naturais da ICEYE impulsionam soluções inovadoras de resposta a desastres para o setor bancário"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "ICEYE and CoreLogic will work together to create a new way for banks to respond to disasters quickly.",
+      "pt": "ICEYE e CoreLogic vão trabalhar juntas para criar uma nova forma de os bancos responderem rapidamente a desastres."
+     },
+     {
+      "t": "p",
+      "en": "Sydney - February 13, 2024 - Leading property analytics company CoreLogic Australia has partnered with ICEYE, the world leader in persistent monitoring data and natural catastrophe insights, on a revolutionary disaster response solution for the banking and finance industry.",
+      "pt": "Sydney, 13 de fevereiro de 2024. A CoreLogic Australia, empresa líder em análise de imóveis, firmou parceria com a ICEYE, líder mundial em dados de monitoramento persistente e insights sobre catástrofes naturais, em uma solução revolucionária de resposta a desastres para o setor bancário e financeiro."
+     },
+     {
+      "t": "p",
+      "en": "Combining four decades of CoreLogic’s property data with ICEYE’s hazard insights, which leverage synthetic aperture radar (SAR) satellite data and auxiliary ground data, the new disaster solution can pinpoint areas and properties affected by flood and bushfire as events unfold.",
+      "pt": "Combinando quatro décadas de dados de imóveis da CoreLogic com os insights de perigo da ICEYE, que usam dados de satélites de radar de abertura sintética (SAR) e dados auxiliares de solo, a nova solução de desastres consegue apontar as áreas e os imóveis afetados por enchentes e incêndios florestais à medida que os eventos se desenrolam."
+     },
+     {
+      "t": "p",
+      "en": "CoreLogic Head of Financial Services Solutions, Eugene Vassiliev, said there is a growing need in the financial services industry to understand exposure to natural disasters for improved risk management and customer experience.",
+      "pt": "Eugene Vassiliev, chefe de Soluções para Serviços Financeiros da CoreLogic, disse que há uma necessidade crescente, no setor de serviços financeiros, de entender a exposição a desastres naturais para melhorar a gestão de risco e a experiência do cliente."
+     },
+     {
+      "t": "p",
+      "en": "“Currently, there is no method for banks to accurately identify and help clients who are being impacted by severe weather or natural disasters in near real-time. In most cases, media reports are relied on to identify suburbs or postcodes impacted,” Mr Vassiliev said.",
+      "pt": "“Hoje, não existe um método para os bancos identificarem e ajudarem com precisão, em tempo quase real, clientes afetados por clima severo ou desastres naturais. Na maioria dos casos, depende-se de reportagens da mídia para identificar os bairros ou códigos postais atingidos”, disse Vassiliev."
+     },
+     {
+      "t": "p",
+      "en": "“This solution is a significant innovation for the entire industry. It seamlessly integrates our extensive property data with daily imagery from ICEYE's satellites, enabling observation of the extent and impact of natural disasters during major weather events, even through thick smoke or cloud cover.”",
+      "pt": "“Esta solução é uma inovação significativa para todo o setor. Ela integra de forma contínua nossos extensos dados de imóveis às imagens diárias dos satélites da ICEYE, permitindo observar a extensão e o impacto de desastres naturais durante grandes eventos climáticos, mesmo através de fumaça densa ou nuvens.”"
+     },
+     {
+      "t": "p",
+      "en": "Lenders using the disaster response solution can identify regions to be monitored based on their portfolios and receive regular alerts of at-risk or impacted areas down to the individual property level. This will include the depth of floodwater inundation, including minimum, maximum, and average flood depth estimates on their customers’ properties. In the case of bushfires, the solution will identify the number of buildings likely to have been destroyed. Future enhancements will include expanding flood event coverage to New Zealand.",
+      "pt": "Os credores que usarem a solução de resposta a desastres poderão identificar regiões a monitorar com base em suas carteiras e receber alertas regulares sobre áreas em risco ou afetadas, no nível de cada imóvel. Isso inclui a profundidade da inundação, com estimativas mínima, máxima e média de profundidade da água nos imóveis de seus clientes. No caso de incêndios florestais, a solução identificará o número de edificações provavelmente destruídas. Melhorias futuras incluirão a expansão da cobertura de eventos de enchente para a Nova Zelândia."
+     },
+     {
+      "t": "p",
+      "en": "Mr Vassiliev said timely access to precise information will empower banks to make informed decisions for their internal disaster response protocols and improve speed to support customers during times of great stress.",
+      "pt": "Vassiliev disse que o acesso oportuno a informações precisas permitirá que os bancos tomem decisões informadas para seus protocolos internos de resposta a desastres e melhorem a rapidez no apoio aos clientes em momentos de grande estresse."
+     },
+     {
+      "t": "p",
+      "en": "“Monitoring disaster events as they unfold means banks can provide targeted engagement with affected customers who have a heightened need for clear communication during such events, and better identify, assess and provide hardship cases with access to finance for emergency assistance or rebuild costs.",
+      "pt": "“Monitorar os desastres à medida que acontecem significa que os bancos podem se relacionar de forma direcionada com clientes afetados, que têm maior necessidade de comunicação clara nesses eventos, e identificar melhor casos de dificuldade, avaliá-los e dar acesso a financiamento para ajuda emergencial ou custos de reconstrução."
+     },
+     {
+      "t": "p",
+      "en": "“For the lender, understanding its exposure at a granular level helps to mitigate business risk by implementing dynamic changes to business rules and policy controls, providing insights for implementing proactive loss mitigation strategies, facilitating efficient resource allocation, quantifying impacted properties, and detecting the potential for fraudulent hardship claims,” he said.",
+      "pt": "“Para o credor, entender sua exposição em nível granular ajuda a mitigar o risco do negócio, com mudanças dinâmicas nas regras de negócio e nos controles de políticas, insumos para estratégias proativas de mitigação de perdas, alocação eficiente de recursos, quantificação dos imóveis afetados e detecção de possíveis pedidos fraudulentos de auxílio por dificuldade”, disse ele."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE is uniquely positioned to enhance emergency management decision-making by delivering flood and bushfire insights in near real-time. Based in Finland, ICEYE owns and operates the world’s largest SAR satellite constellation to monitor the Earth under any conditions, day or night, through clouds or smoke. High-resolution images of the Earth’s surface are combined with ground data to provide actionable intelligence about surface features and changes over time.",
+      "pt": "A ICEYE está em posição única para aprimorar a tomada de decisão na gestão de emergências, entregando insights de enchentes e incêndios florestais em tempo quase real. Com sede na Finlândia, a ICEYE possui e opera a maior constelação de satélites SAR do mundo para monitorar a Terra em qualquer condição, de dia ou de noite, através de nuvens ou fumaça. Imagens de alta resolução da superfície terrestre são combinadas com dados de solo para gerar inteligência acionável sobre características da superfície e mudanças ao longo do tempo."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE Global Head of Partnerships, Paul Barron, said governments and businesses globally relied on ICEYE’s data to provide reliable, accurate and timely information on major flood and bushfire disasters.",
+      "pt": "Paul Barron, diretor global de Parcerias da ICEYE, disse que governos e empresas em todo o mundo contam com os dados da ICEYE para obter informações confiáveis, precisas e oportunas sobre grandes desastres de enchentes e incêndios florestais."
+     },
+     {
+      "t": "p",
+      "en": "“Through ICEYE’s expansive constellation of New Space satellites, we can provide unparalleled access to actionable, high-resolution insights into the unfolding impact of flood and bushfire events across the globe,” Mr Barron said.",
+      "pt": "“Por meio da vasta constelação de satélites New Space da ICEYE, conseguimos oferecer acesso incomparável a insights acionáveis e de alta resolução sobre o impacto de enchentes e incêndios florestais em andamento em todo o mundo”, disse Barron."
+     },
+     {
+      "t": "p",
+      "en": "“Leveraging SAR images ensures real-time, all-weather monitoring of disaster impacts, enabling businesses to make timely risk assessments, allocate appropriate resources to support customers proactively, and safeguard assets while minimizing financial exposure.”",
+      "pt": "“Usar imagens SAR garante monitoramento em tempo real e em qualquer clima dos impactos de desastres, permitindo que as empresas façam avaliações de risco oportunas, aloquem recursos adequados para apoiar clientes de forma proativa e protejam ativos, minimizando a exposição financeira.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "CoreLogic (Cotality)",
+  "domain": "cotality.com",
+  "desc": "Análise e dados de imóveis.",
+  "country": "Austrália",
+  "sector": "Tecnologia",
+  "relation": "Parceiro comercial",
+  "explanation": "Parceria anunciada em fevereiro de 2024 entre a CoreLogic Austrália e a ICEYE para uma solução de resposta a desastres para bancos, com alertas de enchentes e incêndios no nível de cada imóvel."
+ },
+ "topics": [
+  "banking",
+  "floods"
+ ],
+ "es": {
+  "ICEYE e CoreLogic vão trabalhar juntas para criar uma nova forma de os bancos responderem rapidamente a desastres.": "ICEYE y CoreLogic trabajarán juntas para crear una nueva forma de que los bancos respondan rápidamente a los desastres.",
+  "Sydney, 13 de fevereiro de 2024. A CoreLogic Australia, empresa líder em análise de imóveis, firmou parceria com a ICEYE, líder mundial em dados de monitoramento persistente e insights sobre catástrofes naturais, em uma solução revolucionária de resposta a desastres para o setor bancário e financeiro.": "Sídney, 13 de febrero de 2024. CoreLogic Australia, empresa líder en analítica de propiedades, se asoció con ICEYE, líder mundial en datos de monitoreo persistente e información sobre catástrofes naturales, en una solución revolucionaria de respuesta a desastres para el sector bancario y financiero.",
+  "Combinando quatro décadas de dados de imóveis da CoreLogic com os insights de perigo da ICEYE, que usam dados de satélites de radar de abertura sintética (SAR) e dados auxiliares de solo, a nova solução de desastres consegue apontar as áreas e os imóveis afetados por enchentes e incêndios florestais à medida que os eventos se desenrolam.": "Al combinar cuatro décadas de datos de propiedades de CoreLogic con la información de peligros de ICEYE, que usa datos de satélites de radar de apertura sintética (SAR) y datos auxiliares de terreno, la nueva solución de desastres puede señalar las áreas y propiedades afectadas por inundaciones e incendios forestales a medida que los eventos se desarrollan.",
+  "Eugene Vassiliev, chefe de Soluções para Serviços Financeiros da CoreLogic, disse que há uma necessidade crescente, no setor de serviços financeiros, de entender a exposição a desastres naturais para melhorar a gestão de risco e a experiência do cliente.": "Eugene Vassiliev, director de Soluciones de Servicios Financieros de CoreLogic, dijo que existe una necesidad creciente en la industria de servicios financieros de comprender la exposición a desastres naturales para mejorar la gestión de riesgos y la experiencia del cliente.",
+  "“Hoje, não existe um método para os bancos identificarem e ajudarem com precisão, em tempo quase real, clientes afetados por clima severo ou desastres naturais. Na maioria dos casos, depende-se de reportagens da mídia para identificar os bairros ou códigos postais atingidos”, disse Vassiliev.": "“Hoy no existe un método para que los bancos identifiquen y ayuden con precisión, en tiempo casi real, a los clientes afectados por clima severo o desastres naturales. En la mayoría de los casos, se depende de reportes de los medios para identificar los barrios o códigos postales afectados”, dijo Vassiliev.",
+  "“Esta solução é uma inovação significativa para todo o setor. Ela integra de forma contínua nossos extensos dados de imóveis às imagens diárias dos satélites da ICEYE, permitindo observar a extensão e o impacto de desastres naturais durante grandes eventos climáticos, mesmo através de fumaça densa ou nuvens.”": "“Esta solución es una innovación significativa para toda la industria. Integra sin fisuras nuestros extensos datos de propiedades con las imágenes diarias de los satélites de ICEYE, lo que permite observar la extensión y el impacto de los desastres naturales durante grandes eventos climáticos, incluso a través de humo denso o nubes.”",
+  "Os credores que usarem a solução de resposta a desastres poderão identificar regiões a monitorar com base em suas carteiras e receber alertas regulares sobre áreas em risco ou afetadas, no nível de cada imóvel. Isso inclui a profundidade da inundação, com estimativas mínima, máxima e média de profundidade da água nos imóveis de seus clientes. No caso de incêndios florestais, a solução identificará o número de edificações provavelmente destruídas. Melhorias futuras incluirão a expansão da cobertura de eventos de enchente para a Nova Zelândia.": "Los prestamistas que usen la solución de respuesta a desastres podrán identificar regiones por monitorear según sus carteras y recibir alertas periódicas sobre áreas en riesgo o afectadas, hasta el nivel de cada propiedad. Esto incluye la profundidad de la inundación, con estimaciones mínima, máxima y promedio de profundidad del agua en las propiedades de sus clientes. En el caso de incendios forestales, la solución identificará la cantidad de edificios probablemente destruidos. Las mejoras futuras incluirán la ampliación de la cobertura de eventos de inundación a Nueva Zelanda.",
+  "Vassiliev disse que o acesso oportuno a informações precisas permitirá que os bancos tomem decisões informadas para seus protocolos internos de resposta a desastres e melhorem a rapidez no apoio aos clientes em momentos de grande estresse.": "Vassiliev dijo que el acceso oportuno a información precisa permitirá a los bancos tomar decisiones informadas para sus protocolos internos de respuesta a desastres y mejorar la rapidez en el apoyo a los clientes en momentos de gran estrés.",
+  "“Monitorar os desastres à medida que acontecem significa que os bancos podem se relacionar de forma direcionada com clientes afetados, que têm maior necessidade de comunicação clara nesses eventos, e identificar melhor casos de dificuldade, avaliá-los e dar acesso a financiamento para ajuda emergencial ou custos de reconstrução.": "“Monitorear los desastres a medida que ocurren significa que los bancos pueden relacionarse de forma focalizada con los clientes afectados, que tienen una mayor necesidad de comunicación clara durante estos eventos, y mejorar la identificación y evaluación de los casos de dificultad y darles acceso a financiamiento para ayuda de emergencia o costos de reconstrucción.",
+  "“Para o credor, entender sua exposição em nível granular ajuda a mitigar o risco do negócio, com mudanças dinâmicas nas regras de negócio e nos controles de políticas, insumos para estratégias proativas de mitigação de perdas, alocação eficiente de recursos, quantificação dos imóveis afetados e detecção de possíveis pedidos fraudulentos de auxílio por dificuldade”, disse ele.": "“Para el prestamista, comprender su exposición a nivel granular ayuda a mitigar el riesgo del negocio, con cambios dinámicos en las reglas de negocio y los controles de políticas, información para estrategias proactivas de mitigación de pérdidas, asignación eficiente de recursos, cuantificación de las propiedades afectadas y detección de posibles reclamos fraudulentos de apoyo por dificultad”, dijo.",
+  "A ICEYE está em posição única para aprimorar a tomada de decisão na gestão de emergências, entregando insights de enchentes e incêndios florestais em tempo quase real. Com sede na Finlândia, a ICEYE possui e opera a maior constelação de satélites SAR do mundo para monitorar a Terra em qualquer condição, de dia ou de noite, através de nuvens ou fumaça. Imagens de alta resolução da superfície terrestre são combinadas com dados de solo para gerar inteligência acionável sobre características da superfície e mudanças ao longo do tempo.": "ICEYE está en una posición única para mejorar la toma de decisiones en la gestión de emergencias al entregar información sobre inundaciones e incendios forestales en tiempo casi real. Con sede en Finlandia, ICEYE posee y opera la mayor constelación de satélites SAR del mundo para monitorear la Tierra en cualquier condición, de día o de noche, a través de nubes o humo. Las imágenes de alta resolución de la superficie terrestre se combinan con datos de terreno para generar inteligencia accionable sobre las características de la superficie y sus cambios en el tiempo.",
+  "Paul Barron, diretor global de Parcerias da ICEYE, disse que governos e empresas em todo o mundo contam com os dados da ICEYE para obter informações confiáveis, precisas e oportunas sobre grandes desastres de enchentes e incêndios florestais.": "Paul Barron, director global de Alianzas de ICEYE, dijo que gobiernos y empresas de todo el mundo confían en los datos de ICEYE para obtener información confiable, precisa y oportuna sobre grandes desastres por inundaciones e incendios forestales.",
+  "“Por meio da vasta constelação de satélites New Space da ICEYE, conseguimos oferecer acesso incomparável a insights acionáveis e de alta resolução sobre o impacto de enchentes e incêndios florestais em andamento em todo o mundo”, disse Barron.": "“A través de la amplia constelación de satélites New Space de ICEYE, podemos ofrecer un acceso incomparable a información accionable y de alta resolución sobre el impacto de inundaciones e incendios forestales en curso en todo el mundo”, dijo Barron.",
+  "“Usar imagens SAR garante monitoramento em tempo real e em qualquer clima dos impactos de desastres, permitindo que as empresas façam avaliações de risco oportunas, aloquem recursos adequados para apoiar clientes de forma proativa e protejam ativos, minimizando a exposição financeira.”": "“El uso de imágenes SAR garantiza un monitoreo en tiempo real y con cualquier clima de los impactos de los desastres, lo que permite a las empresas hacer evaluaciones de riesgo oportunas, asignar los recursos adecuados para apoyar a los clientes de forma proactiva y proteger activos, minimizando la exposición financiera.”",
+  "Os dados de imóveis da CoreLogic e os insights de catástrofes naturais da ICEYE impulsionam soluções inovadoras de resposta a desastres para o setor bancário": "Los datos de propiedades de CoreLogic y la información sobre catástrofes naturales de ICEYE impulsan soluciones innovadoras de respuesta a desastres para el sector bancario",
+  "CoreLogic (hoje Cotality)": "CoreLogic (hoy Cotality)",
+  "Austrália": "Australia",
+  "13 de fevereiro de 2024": "13 de febrero de 2024",
+  "CoreLogic e ICEYE lançam solução de resposta a desastres para bancos, com dados de imóveis e insights SAR": "CoreLogic e ICEYE lanzan una solución de respuesta a desastres para bancos, con datos de propiedades e información SAR",
+  "Quatro décadas de dados de imóveis da CoreLogic Austrália se combinam aos insights de perigo da ICEYE para apontar imóveis atingidos por enchentes e incêndios florestais, com estimativas de profundidade da água e de edificações destruídas para credores.": "Cuatro décadas de datos de propiedades de CoreLogic Australia se combinan con la información de peligros de ICEYE para señalar las propiedades afectadas por inundaciones e incendios forestales, con estimaciones de profundidad del agua y de edificios destruidos para los prestamistas.",
+  "A parceria": "La alianza",
+  "Em 13 de fevereiro de 2024, a CoreLogic Austrália, empresa de análise de imóveis, anunciou uma parceria com a ICEYE em uma solução de resposta a desastres para o setor bancário e financeiro. Ela combina quatro décadas de dados de imóveis da CoreLogic com os insights de perigo da ICEYE, que usam dados de satélites SAR e dados auxiliares de solo.": "El 13 de febrero de 2024, CoreLogic Australia, empresa de analítica de propiedades, anunció una alianza con ICEYE en una solución de respuesta a desastres para el sector bancario y financiero. Combina cuatro décadas de datos de propiedades de CoreLogic con la información de peligros de ICEYE, que se basa en datos de satélites SAR y datos auxiliares de terreno.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "A ICEYE fornece imagens diárias de satélite e insights de enchentes e incêndios florestais em tempo quase real, através de nuvens e fumaça, de dia ou de noite. Os credores escolhem regiões a monitorar com base em suas carteiras e recebem alertas regulares de áreas em risco ou afetadas, no nível de cada imóvel, incluindo profundidade mínima, máxima e média da inundação e, em incêndios florestais, o número de edificações provavelmente destruídas.": "ICEYE proporciona imágenes satelitales diarias e información sobre inundaciones e incendios forestales en tiempo casi real, a través de nubes y humo, de día o de noche. Los prestamistas eligen las regiones por monitorear según sus carteras y reciben alertas periódicas de áreas en riesgo o afectadas, hasta el nivel de cada propiedad, con la profundidad mínima, máxima y promedio de la inundación y, en incendios forestales, la cantidad de edificios probablemente destruidos.",
+  "Como os bancos usam": "Cómo lo usan los bancos",
+  "Segundo a CoreLogic, os bancos podem levar as informações a seus protocolos de resposta a desastres, relacionar-se de forma direcionada com clientes afetados, identificar casos de dificuldade e dar a eles acesso a financiamento para ajuda emergencial ou custos de reconstrução. Em nível granular, o conhecimento da exposição também apoia a mitigação proativa de perdas, a alocação de recursos e a detecção de possíveis pedidos fraudulentos de auxílio por dificuldade.": "Según CoreLogic, los bancos pueden llevar la información a sus protocolos de respuesta a desastres, relacionarse de forma focalizada con los clientes afectados, identificar casos de dificultad y darles acceso a financiamiento para ayuda de emergencia o costos de reconstrucción. A nivel granular, el conocimiento de la exposición también apoya la mitigación proactiva de pérdidas, la asignación de recursos y la detección de posibles reclamos fraudulentos por dificultad.",
+  "Por que importa": "Por qué importa",
+  "A CoreLogic afirma que hoje os bancos não têm um método para identificar com precisão, em tempo quase real, clientes atingidos por clima severo ou desastres naturais, e muitas vezes dependem de reportagens sobre bairros ou códigos postais afetados. A solução substitui isso por informação no nível do imóvel. Melhorias futuras ampliarão a cobertura de eventos de enchente para a Nova Zelândia.": "CoreLogic afirma que hoy los bancos no tienen un método para identificar con precisión, en tiempo casi real, a los clientes afectados por clima severo o desastres naturales, y a menudo dependen de reportes de los medios sobre barrios o códigos postales afectados. La solución lo reemplaza con información a nivel de propiedad. Las mejoras futuras ampliarán la cobertura de eventos de inundación a Nueva Zelanda.",
+  "Comunicado da ICEYE (fev/2024)": "Comunicado de ICEYE (feb/2024)",
+  "Análise e dados de imóveis.": "Analítica y datos de propiedades.",
+  "Tecnologia": "Tecnología",
+  "Parceiro comercial": "Socio comercial",
+  "Parceria anunciada em fevereiro de 2024 entre a CoreLogic Austrália e a ICEYE para uma solução de resposta a desastres para bancos, com alertas de enchentes e incêndios no nível de cada imóvel.": "Alianza anunciada en febrero de 2024 entre CoreLogic Australia e ICEYE para una solución de respuesta a desastres para bancos, con alertas de inundaciones e incendios a nivel de cada propiedad.",
+  "4 décadas": "4 décadas",
+  "Por imóvel": "Por propiedad",
+  "de dados de imóveis da CoreLogic": "de datos de propiedades de CoreLogic",
+  "alertas de áreas em risco ou afetadas": "alertas de áreas en riesgo o afectadas",
+  "parceria anunciada": "alianza anunciada"
+ }
+}

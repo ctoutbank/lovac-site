@@ -1,0 +1,104 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-satim-announce-launch-of-detect-an-classify-product-for-ai-powered-analysis-of-sar-imagery",
+   "title": {
+    "en": "ICEYE and SATIM announce launch of 'Detect & Classify' product for AI-powered analysis of SAR imagery",
+    "pt": "ICEYE e SATIM anunciam o lançamento do produto Detect & Classify para análise de imagens SAR com IA"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "The new product automatically detects and classifies vessels, vehicles, and aircraft with over 90% accuracy, providing scalable insights that eliminate the bottleneck of manual analysis and enable faster, more informed decisions for defense and security.",
+     "pt": "O novo produto detecta e classifica automaticamente embarcações, veículos e aeronaves com mais de 90% de precisão, oferecendo insights escaláveis que eliminam o gargalo da análise manual e permitem decisões mais rápidas e informadas em defesa e segurança."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, Finland - September 3, 2025 - ICEYE, the global leader in Synthetic Aperture Radar (SAR) satellite operations, together with SATIM, the provider of state-of-the-art solutions for SAR data analytics, today announced the launch of Detect & Classify – an AI-powered product that accelerates the transformation of satellite imagery into actionable intelligence. The product combines ICEYE’s high-resolution SAR imagery with SATIM’s advanced artificial intelligence to automatically detect and classify vessels, aircraft, and vehicles in ICEYE imagery with better than 90% accuracy.",
+     "pt": "Helsinque, Finlândia, 3 de setembro de 2025. A ICEYE, líder global em operação de satélites de radar de abertura sintética (SAR), e a SATIM, fornecedora de soluções de ponta para análise de dados SAR, anunciaram hoje o lançamento do Detect & Classify, um produto com IA que acelera a transformação de imagens de satélite em inteligência acionável. O produto combina as imagens SAR de alta resolução da ICEYE com a inteligência artificial avançada da SATIM para detectar e classificar automaticamente embarcações, aeronaves e veículos nas imagens da ICEYE com precisão superior a 90%."
+    },
+    {
+     "t": "p",
+     "en": "The Detect & Classify product bundles ICEYE imagery with SATIM’s AI-based imagery derivatives, delivering both the SAR image and detections and classifications of objects in the image in a single, high-confidence package. This product delivers a new level of rapid situational awareness across maritime, air, and land domains, providing powerful support to SAR analysts and their missions within the armed forces and intelligence agencies. This product launch follows a successful joint development effort between ICEYE and SATIM, first announced in February 2025.",
+     "pt": "O Detect & Classify reúne as imagens da ICEYE e os derivados de imagem baseados em IA da SATIM, entregando, em um único pacote de alta confiança, a imagem SAR e as detecções e classificações dos objetos nela. O produto traz um novo nível de consciência situacional rápida nos domínios marítimo, aéreo e terrestre, com forte apoio a analistas SAR e às missões das forças armadas e agências de inteligência. O lançamento segue o desenvolvimento conjunto entre ICEYE e SATIM, anunciado pela primeira vez em fevereiro de 2025."
+    },
+    {
+     "t": "p",
+     "en": "The Detect & Classify product, brought to market by ICEYE and powered by Satim’s unique AI capabilities, responds to a long-standing challenge with manual SAR data analysis. Traditionally, defense and intelligence organizations have relied on time-consuming manual analyses of imagery by SAR experts to extract valuable intelligence. Detect & Classify empowers SAR imagery users – no longer just SAR experts – to shorten this cycle by automating the delivery of actionable insights about what the imagery captures. ICEYE routinely delivers imagery within hours or in some cases minutes, and the Detect & Classify derivatives are delivered on the same timelines.",
+     "pt": "O Detect & Classify, levado ao mercado pela ICEYE e impulsionado pela IA exclusiva da SATIM, responde a um desafio antigo da análise manual de dados SAR. Tradicionalmente, organizações de defesa e inteligência dependem de análises demoradas de imagens feitas por especialistas em SAR para extrair informações valiosas. O Detect & Classify permite que usuários de imagens SAR, e não só especialistas, encurtem esse ciclo ao automatizar a entrega de insights acionáveis sobre o que a imagem captura. A ICEYE costuma entregar imagens em horas, e em alguns casos em minutos, e os derivados do Detect & Classify chegam nos mesmos prazos."
+    },
+    {
+     "t": "p",
+     "en": "Intelligence analysts can now more quickly establish patterns of behavior in larger volumes of imagery; tactical teams can rapidly locate and classify assets for targeting, and maritime forces can more effectively identify and intercept illicit “dark vessels.”",
+     "pt": "Analistas de inteligência agora conseguem estabelecer com mais rapidez padrões de comportamento em volumes maiores de imagens; equipes táticas podem localizar e classificar ativos rapidamente para fins de engajamento; e forças marítimas podem identificar e interceptar com mais eficácia “navios fantasmas” (dark vessels) envolvidos em atividades ilícitas."
+    },
+    {
+     "t": "p",
+     "en": "“Our goal with Detect & Classify is to empower our customers to make faster, more informed decisions with less effort,” said John Cartwright, Senior VP of Data Product at ICEYE. “This is more than just an analytics tool — we’re eliminating a bottleneck between satellite imagery pixels and decision-making, giving our users near-instant situational awareness. And it’s a transformative step on the path towards ‘lights-out,’ machine-driven satellite imaging operations. That’s a fundamental shift for defense, security, and intelligence operations that use satellite imagery.”",
+     "pt": "“Nosso objetivo com o Detect & Classify é permitir que os clientes tomem decisões mais rápidas e informadas com menos esforço”, disse John Cartwright, vice-presidente sênior de Produtos de Dados da ICEYE. “É mais do que uma ferramenta de análise: estamos eliminando o gargalo entre os pixels da imagem de satélite e a tomada de decisão, dando aos usuários consciência situacional quase instantânea. E é um passo transformador rumo às operações de imageamento por satélite “lights-out”, conduzidas por máquinas. Isso é uma mudança fundamental para as operações de defesa, segurança e inteligência que usam imagens de satélite.”"
+    },
+    {
+     "t": "p",
+     "en": "Jacek Strzelczyk, CEO of SATIM, added: “Combining SATIM’s extensive object catalog with ICEYE’s high-fidelity SAR imagery creates a powerful product that eliminates manual analysis bottlenecks and provides customers with direct access to actionable intelligence, improving situational awareness and accelerating critical decisions. We’ve seen significant uptake of our products with customers around the globe, and this product will expand this benefit to a wider range of customers.”",
+     "pt": "Jacek Strzelczyk, CEO da SATIM, acrescentou: “Combinar o amplo catálogo de objetos da SATIM com as imagens SAR de alta fidelidade da ICEYE cria um produto poderoso que elimina os gargalos da análise manual e dá aos clientes acesso direto a inteligência acionável, melhorando a consciência situacional e acelerando decisões críticas. Vimos uma adoção significativa dos nossos produtos por clientes em todo o mundo, e este produto levará esse benefício a um público mais amplo.”"
+    },
+    {
+     "t": "p",
+     "en": "ICEYE owns and operates the world’s largest SAR satellite constellation, delivering global access and the highest revisit frequency on the market. ICEYE SAR satellites provide 25 cm ground resolution, enabling accurate object detection and classification and situational awareness in all weather and lighting conditions. To date, ICEYE has launched 54 SAR satellites into orbit for its own and customers’ use.",
+     "pt": "A ICEYE possui e opera a maior constelação de satélites SAR do mundo, com acesso global e a maior frequência de revisita do mercado. Os satélites SAR da ICEYE entregam resolução de 25 cm no solo, o que permite detecção e classificação precisas de objetos e consciência situacional em qualquer condição de clima e luz. Até hoje, a ICEYE lançou 54 satélites SAR em órbita, para uso próprio e de clientes."
+    },
+    {
+     "t": "p",
+     "en": "The recent introduction of ICEYE’s new Scan Wide imaging mode further strengthens this capability, allowing for coverage of up to 60,000 km² in a single scene. This broad-area surveillance mode is particularly useful for Detect & Classify in maritime and large-scale monitoring efforts, enabling users to rapidly identify areas of interest before tasking higher-resolution modes for more detailed analysis.",
+     "pt": "A recente introdução do novo modo de imageamento Scan Wide da ICEYE reforça essa capacidade, permitindo cobertura de até 60.000 km² em uma única cena. Esse modo de vigilância de grandes áreas é especialmente útil para o Detect & Classify em monitoramento marítimo e de larga escala, pois permite identificar rapidamente áreas de interesse antes de acionar modos de maior resolução para uma análise mais detalhada."
+    }
+   ]
+  },
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-satim-enter-partnership-on-joint-development-for-new-ai-powered-sar-imagery-analysis-products",
+   "title": {
+    "en": "ICEYE and SATIM enter partnership on joint development for new, AI-powered SAR imagery analysis products",
+    "pt": "ICEYE e SATIM firmam parceria para desenvolver novos produtos de análise de imagens SAR com IA"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE and SATIM will enhance the use of SAR data by combining SAR imagery and advanced analytics.",
+     "pt": "A ICEYE e a SATIM vão ampliar o uso de dados SAR combinando imagens SAR e análises avançadas."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, Finland & Krakow, Poland - February 10, 2025 - ICEYE, the global leader in Synthetic Aperture Radar (SAR) satellite operations for high-fidelity Earth Observation, and SATIM, a world-leading provider of AI-based solutions for Automatic Target Recognition (ATR) on SAR imagery, have today announced the signing of partnership agreement for joint product development.",
+     "pt": "Helsinque, Finlândia, e Cracóvia, Polônia, 10 de fevereiro de 2025. A ICEYE, líder global em operação de satélites de radar de abertura sintética (SAR) para observação da Terra de alta fidelidade, e a SATIM, fornecedora líder mundial de soluções baseadas em IA para reconhecimento automático de alvos (ATR) em imagens SAR, anunciaram hoje a assinatura de um acordo de parceria para desenvolvimento conjunto de produtos."
+    },
+    {
+     "t": "p",
+     "en": "The companies will combine ICEYE’s industry-leading satellite imagery with SATIM’s cutting-edge AI-powered imagery analytics solutions into new products enabling prompt, high-confidence detection and classification of vessels, aircraft, and land vehicles. After an initial pilot phase, the partners plan to release a series of generally-available products in 2025.",
+     "pt": "As empresas vão combinar as imagens de satélite líderes do setor da ICEYE com as soluções de análise de imagens com IA da SATIM em novos produtos que permitem detectar e classificar embarcações, aeronaves e veículos terrestres de forma rápida e com alta confiança. Após uma fase piloto inicial, as parceiras planejam lançar em 2025 uma série de produtos de disponibilidade geral."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE owns and operates the world’s largest SAR satellite constellation, providing customers unprecedented access to 25 cm high-resolution imagery of any location on Earth, regardless of the weather conditions or day/night conditions. ICEYE’s unique, innovative satellites provide imagery with the industry’s highest resolution and scene sizes up to 84,000 km2, and hourly revisit rates for points around the globe. ICEYE has launched 44 satellites for its own and its customers’ use since 2018 and plans to launch more than 20 new satellites annually in 2025, 2026, and beyond.",
+     "pt": "A ICEYE possui e opera a maior constelação de satélites SAR do mundo, oferecendo aos clientes acesso sem precedentes a imagens de alta resolução de 25 cm de qualquer ponto da Terra, com qualquer clima e de dia ou de noite. Os satélites exclusivos da ICEYE entregam imagens com a mais alta resolução do setor, cenas de até 84.000 km² e taxas de revisita de hora em hora em pontos do globo. A ICEYE lançou 44 satélites, para uso próprio e de clientes, desde 2018 e planeja lançar mais de 20 novos satélites por ano em 2025, 2026 e depois."
+    },
+    {
+     "t": "p",
+     "en": "SATIM is a world-leading AI technology company specializing in Automatic Target Recognition (ATR) using Synthetic Aperture Radar (SAR) imagery. Harnessing the power of AI and SAR imagery, SATIM offers three highly accurate AI-based solutions that enable fast, highly accurate detection, classification, and identification of targets —anywhere, anytime. These advanced solutions are data-agnostic, near real-time, and cover a wide catalog of objects.",
+     "pt": "A SATIM é uma empresa líder mundial em tecnologia de IA especializada em reconhecimento automático de alvos (ATR) por imagens de radar de abertura sintética (SAR). Com IA e imagens SAR, a SATIM oferece três soluções baseadas em IA, muito precisas, que permitem detectar, classificar e identificar alvos de forma rápida e exata, em qualquer lugar e a qualquer hora. Essas soluções são independentes de fonte de dados, funcionam em tempo quase real e cobrem um amplo catálogo de objetos."
+    },
+    {
+     "t": "p",
+     "en": "Rafal Modrzewski, CEO and Co-founder of ICEYE said: “Our partnership with SATIM is an important step on our journey towards becoming the global source of truth. By combining our world-leading SAR imagery and capabilities with SATIM’s powerful AI-driven SAR image analytics, we will be able to serve our customers with easy, direct access to actionable intelligence and insights. Improving situational awareness with satellite-based intelligence will enable informed and rapid decision-making where it is needed the most.”",
+     "pt": "Rafal Modrzewski, CEO e cofundador da ICEYE, disse: “Nossa parceria com a SATIM é um passo importante na nossa jornada para nos tornarmos a fonte global de verdade. Ao combinar nossas imagens SAR líderes mundiais com a poderosa análise de imagens SAR por IA da SATIM, poderemos oferecer aos clientes acesso fácil e direto a inteligência e insights acionáveis. Melhorar a consciência situacional com inteligência baseada em satélites permitirá decisões informadas e rápidas onde elas são mais necessárias.”"
+    },
+    {
+     "t": "p",
+     "en": "Jacek Strzelczyk, CEO and Co-founder of SATIM, said: ”At SATIM, we continue to set the standards in AI-powered SAR analytics, and our collaboration with ICEYE, a leading SAR imagery provider, is an important milestone in our pursuit of excellence. This partnership marks a significant step in our commitment to advancing space-based solutions that provide critical insights for those on Earth. As we continue to explore new ways to advance the field, this partnership represents an exciting step ahead, and we look forward to what lies ahead in this evolving landscape.”",
+     "pt": "Jacek Strzelczyk, CEO e cofundador da SATIM, disse: “Na SATIM, continuamos a definir os padrões em análise SAR com IA, e nossa colaboração com a ICEYE, fornecedora líder de imagens SAR, é um marco importante na nossa busca pela excelência. Esta parceria é um passo significativo no nosso compromisso de avançar soluções espaciais que gerem informações críticas para quem está na Terra. Ao continuarmos a explorar novas formas de evoluir o setor, esta parceria representa um passo empolgante, e aguardamos o que vem pela frente.”"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-risk-management-partners-announce-strategic-global-partnership-to-expand-access-to-natural-catastrophe-solutions",
+   "title": {
+    "en": "ICEYE and Risk Management Partners Announce Strategic Global Partnership to Expand Access to Natural Catastrophe Solutions",
+    "pt": "ICEYE e Risk Management Partners anunciam parceria global estratégica para ampliar o acesso a soluções de catástrofes naturais"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Helsinki, Finland – December 9th, 2025 – ICEYE, the global leader in synthetic aperture radar (SAR) satellite data and natural catastrophe solutions, and Risk Management Partners - a unit of Munich Re, leveraging world-class reinsurance heritage to deliver advanced climate risk insights via Location Risk Intelligence, have announced a new strategic global partnership to expand access to ICEYE’s natural catastrophe solutions.",
+     "pt": "Helsinque, Finlândia, 9 de dezembro de 2025. A ICEYE, líder global em dados de satélite de radar de abertura sintética (SAR) e soluções para catástrofes naturais, e a Risk Management Partners, unidade da Munich Re que usa a tradição de resseguro de classe mundial para oferecer análises avançadas de risco climático por meio do Location Risk Intelligence, anunciaram uma nova parceria estratégica global para ampliar o acesso às soluções de catástrofes naturais da ICEYE."
+    },
+    {
+     "t": "p",
+     "en": "Through this collaboration, ICEYE’s flood solutions will be integrated into Location Risk Intelligence Platform, which empowers companies to assess and manage risks associated with natural hazards and climate change.",
+     "pt": "Por meio dessa colaboração, as soluções de inundação da ICEYE serão integradas à plataforma Location Risk Intelligence, que permite às empresas avaliar e gerenciar riscos associados a perigos naturais e às mudanças climáticas."
+    },
+    {
+     "t": "p",
+     "en": "The integration strengthens the platform’s real-time flood risk analysis and reporting capabilities before, during, and after events. Access to ICEYE’s cutting-edge data via a market-leading risk management platform enables insurers, banks, real estate managers, and corporations worldwide to better assess and quantify flood impact, and supports faster, data-driven decision-making.",
+     "pt": "A integração reforça as capacidades de análise e de relatórios de risco de inundação em tempo real da plataforma, antes, durante e depois dos eventos. O acesso aos dados de ponta da ICEYE por uma plataforma de gestão de risco líder de mercado permite que seguradoras, bancos, gestores imobiliários e empresas de todo o mundo avaliem e quantifiquem melhor o impacto das inundações, e apoia decisões mais rápidas e baseadas em dados."
+    },
+    {
+     "t": "p",
+     "en": "From January 2026, ICEYE’s Flood Archive and Flood Early Warning solutions will be available via the Events feature of Location Risk Intelligence. The Events feature enables users to monitor historical and ongoing events, using a combination of public domain information and vendor data.",
+     "pt": "A partir de janeiro de 2026, as soluções Flood Archive e Flood Early Warning da ICEYE estarão disponíveis no recurso Events do Location Risk Intelligence. O recurso Events permite monitorar eventos históricos e em andamento, combinando informações de domínio público e dados de fornecedores."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE will be the first commercial provider to supply precise event data to the Munich Re platform, giving customers immediate access to severity forecasts and reliable, rapidly delivered measurements of flood hazard extent and depth. Additional ICEYE products — including Flood Insights, Flood Rapid Impact, Hurricane Rapid Impact, and Wildfire Insights — will be made available for resale by Munich Re to its customers globally.",
+     "pt": "A ICEYE será o primeiro provedor comercial a fornecer dados precisos de eventos à plataforma da Munich Re, dando aos clientes acesso imediato a previsões de severidade e a medições confiáveis, entregues rapidamente, da extensão e da profundidade do perigo de inundação. Outros produtos da ICEYE, incluindo Flood Insights, Flood Rapid Impact, Hurricane Rapid Impact e Wildfire Insights, ficarão disponíveis para revenda da Munich Re a seus clientes no mundo todo."
+    },
+    {
+     "t": "p",
+     "en": "This agreement marks a major milestone for ICEYE and the use of its insights for corporate resilience analysis, with data seamlessly integrated into the ecosystem where clients need it. The partnership also establishes a scalable framework for embedding data-driven hazard and damage analysis into event response services worldwide.",
+     "pt": "Este acordo marca um marco importante para a ICEYE e para o uso de suas informações em análises de resiliência corporativa, com dados integrados de forma contínua ao ecossistema em que os clientes precisam deles. A parceria também estabelece uma estrutura escalável para incorporar análises de perigo e de danos baseadas em dados aos serviços de resposta a eventos em todo o mundo."
+    },
+    {
+     "t": "p",
+     "en": "Anke Sielker, Head of Re/Insurance Practice at ICEYE, stated: \"At ICEYE, innovation is at the heart of what we do. Integrating our flood intelligence into Location Risk Intelligence, Munich Re’s powerful analytics platform, represents a major step forward in how leading-edge data and technology can be combined to enable insurers and businesses to better understand and manage the rapidly evolving flood risk landscape.”",
+     "pt": "Anke Sielker, chefe de Resseguros e Seguros da ICEYE, afirmou: “Na ICEYE, a inovação está no centro do que fazemos. Integrar nossa inteligência de inundações ao Location Risk Intelligence, a poderosa plataforma de análise da Munich Re, representa um grande passo sobre como dados e tecnologia de ponta podem ser combinados para permitir que seguradoras e empresas compreendam e gerenciem melhor o cenário de risco de inundação, em rápida evolução.”"
+    },
+    {
+     "t": "p",
+     "en": "Christof Reinert, Head of Risk Management Partners at Munich Re, stated: \"Natural catastrophes are becoming more frequent and severe. Businesses need scalable solutions to manage these risks before, during, and after disaster events strike. By integrating ICEYE into the platform, we provide even more comprehensive insights into natural risk disaster exposure. The flood event data is a substantial feature that can even improve our Location Risk Intelligence offering. This gives our customers a decisive advantage, enabling active risk management to safeguard investments and operations, while also strengthening resilience.",
+     "pt": "Christof Reinert, chefe da Risk Management Partners na Munich Re, afirmou: “As catástrofes naturais estão cada vez mais frequentes e severas. As empresas precisam de soluções escaláveis para gerenciar esses riscos antes, durante e depois dos desastres. Ao integrar a ICEYE à plataforma, oferecemos informações ainda mais completas sobre a exposição a desastres naturais. Os dados de eventos de inundação são um recurso substancial, que pode até melhorar nossa oferta de Location Risk Intelligence. Isso dá a nossos clientes uma vantagem decisiva, permitindo uma gestão ativa de riscos para proteger investimentos e operações, além de fortalecer a resiliência."
+    }
+   ]
+  }
+ ]
+}

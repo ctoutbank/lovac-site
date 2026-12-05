@@ -1,0 +1,64 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-emis-announce-partnership-to-provide-flood-data-to-slovakia",
+   "title": {
+    "en": "ICEYE and EMIS announce partnership to provide a missing flood data layer to Slovakia’s national, near real-time monitoring platform",
+    "pt": "ICEYE e EMIS anunciam parceria para fornecer a camada de dados de enchentes que faltava à plataforma nacional de monitoramento em tempo quase real da Eslováquia"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE will provide crucial real-time flood data in addition to potential fire monitoring.",
+     "pt": "A ICEYE fornecerá dados cruciais de enchentes em tempo real, além de potencial monitoramento de incêndios."
+    },
+    {
+     "t": "p",
+     "en": "Bratislava, Slovakia, – October 23rd, 2025 – ICEYE, the global leader in synthetic aperture radar (SAR) satellite data, and EMIS, a provider of geospatial information systems in Slovakia, today announced a strategic partnership to expand access to critical, near real-time hazard information for Slovak authorities.",
+     "pt": "Bratislava, Eslováquia, 23 de outubro de 2025. A ICEYE, líder global em dados de satélites de radar de abertura sintética (SAR), e a EMIS, fornecedora de sistemas de informação geoespacial na Eslováquia, anunciaram hoje uma parceria estratégica para ampliar o acesso das autoridades eslovacas a informações críticas de perigos em tempo quase real."
+    },
+    {
+     "t": "p",
+     "en": "Through this collaboration, ICEYE’s satellite-derived flood intelligence will be seamlessly integrated into EMIS’s GIS platform, the country’s trusted central geospatial hub used nationwide. This partnership represents a significant step in ICEYE’s involvement in the Eastern European marketplace, enabling Slovak authorities to access unique ICEYE Flood Insights within hours of an event, directly within their existing workflows.",
+     "pt": "Por meio dessa colaboração, a inteligência de enchentes derivada de satélite da ICEYE será integrada de forma contínua à plataforma GIS da EMIS, o centro geoespacial central e confiável do país, usado em todo o território. A parceria representa um passo significativo na atuação da ICEYE no mercado do Leste Europeu e permite que as autoridades eslovacas acessem o ICEYE Flood Insights, exclusivo, horas após um evento, diretamente em seus fluxos de trabalho atuais."
+    },
+    {
+     "t": "p",
+     "en": "Key Benefits of the ICEYE–EMIS Partnership:",
+     "pt": "Principais benefícios da parceria ICEYE–EMIS:"
+    },
+    {
+     "t": "li",
+     "en": "Faster Disaster Response: ICEYE’s SAR satellite constellation provides continuous, all-weather, day-and-night monitoring, closing a critical data gap and allowing authorities to track floods and fires within hours rather than days.",
+     "pt": "Resposta mais rápida a desastres: a constelação de satélites SAR da ICEYE oferece monitoramento contínuo, em qualquer clima, de dia e de noite, fechando uma lacuna crítica de dados e permitindo que as autoridades acompanhem enchentes e incêndios em horas, e não em dias."
+    },
+    {
+     "t": "li",
+     "en": "Seamless Integration: Authorities can access ICEYE’s insights directly through EMIS’s GIS platform, which is already compliant with national technology standards, eliminating the need for new systems or training.",
+     "pt": "Integração contínua: as autoridades podem acessar as informações da ICEYE diretamente pela plataforma GIS da EMIS, que já atende aos padrões tecnológicos nacionais, dispensando novos sistemas ou treinamentos."
+    },
+    {
+     "t": "li",
+     "en": "Direct Benefits to Ministries and Municipalities: From the Ministry of Interior’s disaster response management to the Ministry of Defence, Transport, and the National Centre of Forests, decision-makers will gain timely intelligence to protect communities, plan resilient infrastructure, and safeguard resources.",
+     "pt": "Benefícios diretos para ministérios e municípios: da gestão de resposta a desastres do Ministério do Interior aos ministérios da Defesa e dos Transportes e ao Centro Nacional de Florestas, os tomadores de decisão terão informação oportuna para proteger comunidades, planejar infraestrutura resiliente e salvaguardar recursos."
+    },
+    {
+     "t": "li",
+     "en": "Competitive Advantage for Slovakia: With this partnership, Slovakia becomes one of the first countries in Eastern Europe to leverage SAR-based hazard intelligence at national scale.",
+     "pt": "Vantagem competitiva para a Eslováquia: com essa parceria, o país passa a ser um dos primeiros do Leste Europeu a usar inteligência de perigos baseada em SAR em escala nacional."
+    },
+    {
+     "t": "p",
+     "en": "“By integrating ICEYE’s unique satellite capabilities into EMIS’s state-of-the-art user experience and customer support ecosystem, we fill a critical gap in the ability of Slovak authorities to respond rapidly and effectively to natural hazards,” said Jeffrey Apeldoorn, Head of Government Solutions, Europe at ICEYE. “This partnership ensures that decision-makers have access to always-on monitoring when they need it most, supporting stronger resilience across the country.”",
+     "pt": "“Ao integrar as capacidades de satélite exclusivas da ICEYE à experiência de usuário de ponta e ao ecossistema de suporte ao cliente da EMIS, preenchemos uma lacuna crítica na capacidade das autoridades eslovacas de responder de forma rápida e eficaz a perigos naturais”, disse Jeffrey Apeldoorn, chefe de Soluções para Governos na Europa da ICEYE. “A parceria garante que os tomadores de decisão tenham acesso a monitoramento permanente quando mais precisam, apoiando maior resiliência em todo o país.”"
+    },
+    {
+     "t": "p",
+     "en": "\"We look forward to partnering with ICEYE to deliver world-class monitoring solutions to Slovakia,\" said Miroslav Vanek, CEO at EMIS. \"Our platform already serves as the central hub for geospatial data across the country. Integrating ICEYE’s rapid hazard intelligence significantly expands the insights and value we bring to our users and partners.\"",
+     "pt": "“Esperamos fazer parceria com a ICEYE para levar soluções de monitoramento de classe mundial à Eslováquia”, disse Miroslav Vanek, CEO da EMIS. “Nossa plataforma já é o centro de dados geoespaciais de todo o país. Integrar a inteligência rápida de perigos da ICEYE amplia significativamente as informações e o valor que oferecemos a nossos usuários e parceiros.”"
+    }
+   ]
+  }
+ ]
+}

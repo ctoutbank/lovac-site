@@ -1,0 +1,74 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iberdrola-selects-iceye-to-strengthen-its-network-in-the-face-of-extreme-weather",
+   "title": {
+    "en": "Iberdrola selects ICEYE to strengthen its network in the face of extreme weather",
+    "pt": "Iberdrola seleciona a ICEYE para fortalecer sua rede diante de eventos climáticos extremos"
+   },
+   "body": [
+    {
+     "t": "li",
+     "en": "● The use of synthetic aperture radar (SAR) satellites and near real-time data will enable the company to anticipate risks such as floods, fires or strong winds, assess damage quickly and minimize its impact on the electricity supply.",
+     "pt": "O uso de satélites de radar de abertura sintética (SAR) e de dados em tempo quase real permitirá à empresa antecipar riscos como enchentes, incêndios ou ventos fortes, avaliar rapidamente os danos e minimizar o impacto no fornecimento de eletricidade."
+    },
+    {
+     "t": "li",
+     "en": "● The solution, to be piloted in Spain, provides a comprehensive end‑to‑end disaster management tool designed to enhance the resilience of the grid against major risks.",
+     "pt": "A solução, que será testada em piloto na Espanha, oferece uma ferramenta completa e de ponta a ponta de gestão de desastres, desenhada para aumentar a resiliência da rede contra grandes riscos."
+    },
+    {
+     "t": "li",
+     "en": "● The deployment also includes rapid wind damage assessment solutions specifically tailored for assets in the United States and Australia",
+     "pt": "A implantação também inclui soluções de avaliação rápida de danos por vento, desenhadas especificamente para ativos nos Estados Unidos e na Austrália."
+    },
+    {
+     "t": "li",
+     "en": "● The solution is the winner of a New-Tech Challenge within Iberdrola’s international open innovation program, PERSEO, which received over 40 proposals from ten countries",
+     "pt": "A solução é a vencedora de um New-Tech Challenge do programa internacional de inovação aberta da Iberdrola, o PERSEO, que recebeu mais de 40 propostas de dez países."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, Finland – June 29, 2026 – ICEYE, the world leader in sovereign intelligence from space, was selected by Iberdrola to develop an innovation project aimed at strengthening its electricity grid against extreme natural events.",
+     "pt": "Helsinque, Finlândia, 29 de junho de 2026. A ICEYE, líder mundial em inteligência soberana a partir do espaço, foi selecionada pela Iberdrola para desenvolver um projeto de inovação voltado a fortalecer sua rede elétrica contra eventos naturais extremos."
+    },
+    {
+     "t": "p",
+     "en": "Through a comprehensive multi-perils approach, the initiative will enable Iberdrola to anticipate risks, rapidly assess damage, and minimize supply disruptions using near-real-time geospatial data. The solution is the winner of a New-Tech Challenge organized by Iberdrola’s international open innovation program, PERSEO, which attracted more than 40 proposals from ten countries. The solution will initially be rolled out through a 12-month pilot project in Spain. ICEYE was selected for its ability to deliver rapid, actionable insights under challenging conditions, moving beyond a single-hazard focus to provide a unified overview of grid resilience.",
+     "pt": "Por meio de uma abordagem abrangente de múltiplos riscos, a iniciativa permitirá à Iberdrola antecipar riscos, avaliar danos rapidamente e minimizar interrupções no fornecimento, usando dados geoespaciais em tempo quase real. A solução é a vencedora de um New-Tech Challenge organizado pelo programa internacional de inovação aberta da Iberdrola, o PERSEO, que atraiu mais de 40 propostas de dez países. A solução será implantada inicialmente em um projeto piloto de 12 meses na Espanha. A ICEYE foi selecionada por sua capacidade de entregar informações rápidas e acionáveis em condições desafiadoras, indo além do foco em um único risco para oferecer uma visão unificada da resiliência da rede."
+    },
+    {
+     "t": "p",
+     "en": "At the core of the deployment is ICEYE’s operational Flood Solutions Suite, which will be available from day one. Flood Early Warning forecasts flood risk using predictive data so that Iberdrola’s teams can prepare in advance of disasters, while Flood Rapid Impact and Flood Insights provide consistent updates for measuring flood extent and water depth at the asset level. Together, these capabilities equip Iberdrola with key data before, during, and after an event, enabling network managers to direct repair teams to the most impacted infrastructure first.",
+     "pt": "No centro da implantação está a suíte operacional de soluções de inundação da ICEYE, disponível desde o primeiro dia. O Flood Early Warning prevê o risco de inundação com dados preditivos, para que as equipes da Iberdrola se preparem antes dos desastres, enquanto o Flood Rapid Impact e o Flood Insights fornecem atualizações consistentes para medir a extensão da inundação e a profundidade da água no nível dos ativos. Juntas, essas capacidades dão à Iberdrola dados-chave antes, durante e depois de um evento, permitindo que os gestores da rede enviem as equipes de reparo primeiro à infraestrutura mais afetada."
+    },
+    {
+     "t": "p",
+     "en": "Recognizing the diverse risks affecting the Spanish electricity grid, the pilot also includes dedicated monitoring for severe windstorms (cyclogenesis) and wildfires. Because ICEYE’s SAR technology can capture high-resolution imagery through thick smoke and severe storm clouds, the company will help Iberdrola track the impact of fires and assess structural wind damage immediately after a weather system passes.",
+     "pt": "Reconhecendo os diversos riscos que afetam a rede elétrica espanhola, o piloto também inclui monitoramento específico de tempestades severas de vento (ciclogênese) e de incêndios florestais. Como a tecnologia SAR da ICEYE capta imagens de alta resolução através de fumaça espessa e nuvens de tempestade severas, a empresa ajudará a Iberdrola a acompanhar o impacto dos incêndios e a avaliar danos estruturais por vento imediatamente após a passagem de um sistema meteorológico."
+    },
+    {
+     "t": "p",
+     "en": "Iberdrola's network consists of more than 1.4 million kilometers of transmission and distribution lines across various countries and serves millions of customers. Given its global presence, this partnership extends beyond Europe. ICEYE will deploy its Hurricane Rapid Impact (HRI) solution for Iberdrola's assets in the United States and Australia. This capability delivers heatmaps within 24 hours of a hurricane making landfall, allowing international network managers to rapidly triage affected regional assets.",
+     "pt": "A rede da Iberdrola é formada por mais de 1,4 milhão de quilômetros de linhas de transmissão e distribuição em vários países e atende milhões de clientes. Dada a sua presença global, a parceria vai além da Europa. A ICEYE implantará sua solução Hurricane Rapid Impact (HRI) para os ativos da Iberdrola nos Estados Unidos e na Austrália. Essa capacidade entrega mapas de calor em até 24 horas após a chegada de um furacão à costa, permitindo que gestores de rede internacionais façam rapidamente a triagem dos ativos regionais afetados."
+    },
+    {
+     "t": "p",
+     "en": "Gonzalo García-Muñoz, SVP of Global Operations and CEO of ICEYE Spain, highlighted that “this collaboration enables the integration of satellite intelligence into network operations, the detection of risks at an earlier stage, and the acceleration of supply restoration in affected areas.”",
+     "pt": "Gonzalo García-Muñoz, vice-presidente sênior de Operações Globais e CEO da ICEYE Espanha, destacou que “esta colaboração permite integrar a inteligência de satélite às operações da rede, detectar riscos em estágio mais precoce e acelerar a restauração do fornecimento nas áreas afetadas”."
+    },
+    {
+     "t": "p",
+     "en": "Andy Read, Vice President of Government Solutions at ICEYE, said, “Electric utilities need actionable intelligence in the first hours after an incident. ICEYE’s SAR technology gives Iberdrola a reliable view of where flooding, wildfires, or storm damage is occurring and which assets are most affected. With near real-time data, we can help reduce outage times for customers and strengthen the resilience of Spain’s energy network.”",
+     "pt": "Andy Read, vice-presidente de Soluções para Governos da ICEYE, afirmou: “As empresas de energia elétrica precisam de inteligência acionável nas primeiras horas após um incidente. A tecnologia SAR da ICEYE dá à Iberdrola uma visão confiável de onde ocorrem inundações, incêndios florestais ou danos de tempestades e de quais ativos são mais afetados. Com dados em tempo quase real, podemos ajudar a reduzir o tempo de interrupção para os clientes e a fortalecer a resiliência da rede energética da Espanha.”"
+    },
+    {
+     "t": "p",
+     "en": "Óscar Villanueva, Director of the Western Region at i-DE Redes Eléctricas Inteligentes, Iberdrola’s distribution arm in Spain, noted that “resilience is a key priority for our electricity networks, and this collaboration enables us to incorporate advanced observation and analysis capabilities to anticipate extreme events, minimize their impact on customers, and strengthen the electricity system in the long term.”",
+     "pt": "Óscar Villanueva, diretor da Região Oeste da i-DE Redes Eléctricas Inteligentes, braço de distribuição da Iberdrola na Espanha, observou que “a resiliência é uma prioridade fundamental para nossas redes elétricas, e esta colaboração nos permite incorporar capacidades avançadas de observação e análise para antecipar eventos extremos, minimizar seu impacto sobre os clientes e fortalecer o sistema elétrico a longo prazo”."
+    }
+   ]
+  }
+ ]
+}

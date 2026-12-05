@@ -1,0 +1,49 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-fermat-capital-management-enter-strategic-alliance",
+   "title": {
+    "en": "ICEYE and Fermat Capital Management Enter Strategic Alliance",
+    "pt": "ICEYE e Fermat Capital Management firmam aliança estratégica"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "New collaboration will explore how world monitoring data can help the ILS sector improve returns, enhance investor relations and increase communities' climate resilience.",
+     "pt": "A nova colaboração vai explorar como os dados de monitoramento do mundo podem ajudar o setor de ILS a melhorar retornos, reforçar o relacionamento com investidores e aumentar a resiliência climática das comunidades."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – March 15, 2022 – ICEYE, a world-leading SAR data provider and expert in NatCat solutions, and Fermat Capital Management, LLC, (Fermat), one of the largest investment managers in the insurance-linked securities (ILS) sector, have today announced a strategic collaboration in which ICEYE will provide Fermat with near real-time flood hazard data and support R&D into other natural perils.",
+     "pt": "Helsinque, Finlândia, 15 de março de 2022. A ICEYE, fornecedora líder mundial de dados SAR e especialista em soluções para catástrofes naturais (NatCat), e a Fermat Capital Management, LLC (Fermat), uma das maiores gestoras de investimentos do setor de títulos ligados a seguros (ILS), anunciaram hoje uma colaboração estratégica em que a ICEYE fornecerá à Fermat dados de perigo de inundação em tempo quase real e apoiará a pesquisa e o desenvolvimento sobre outros perigos naturais."
+    },
+    {
+     "t": "p",
+     "en": "Under the agreement, ICEYE will provide Fermat with high-resolution flood data for large-scale events. This will include information on flood extent and flood depth at the building level. ICEYE’s ability to provide granular hazard and damage data through the world’s largest SAR satellite constellation and various auxiliary sources will also support the exploration of new potential use cases, including wildfire-related events.",
+     "pt": "Pelo acordo, a ICEYE fornecerá à Fermat dados de inundação de alta resolução para eventos de grande escala. Isso incluirá informações sobre a extensão e a profundidade da inundação no nível de edificação. A capacidade da ICEYE de fornecer dados granulares de perigo e de danos, por meio da maior constelação de satélites SAR do mundo e de várias fontes auxiliares, também apoiará a exploração de novos casos de uso, inclusive eventos relacionados a incêndios florestais."
+    },
+    {
+     "t": "p",
+     "en": "“ICEYE has established a proposition that is unique in the market. Its SAR satellite constellation and AI capabilities generate critical natural catastrophe intelligence in near real-time,” said John Seo, Co-founder and Managing Director at Fermat. “We are excited about the potential of this new relationship. It enables us to provide our investor clients with additional insights. Just as importantly, it creates significant opportunities to broaden the private re/insurance and ILS market’s role in enhancing resilience to climate shocks.”",
+     "pt": "“A ICEYE construiu uma proposta única no mercado. Sua constelação de satélites SAR e suas capacidades de IA geram inteligência crítica sobre catástrofes naturais em tempo quase real”, disse John Seo, cofundador e diretor-gerente da Fermat. “Estamos entusiasmados com o potencial desta nova relação. Ela nos permite oferecer aos nossos clientes investidores informações adicionais. E, igualmente importante, cria oportunidades significativas para ampliar o papel do mercado privado de seguros, resseguros e ILS no reforço da resiliência a choques climáticos.”"
+    },
+    {
+     "t": "p",
+     "en": "“Our alliance with Fermat, a pioneer of insurance-linked securities, marks our entrance into this highly dynamic and expanding marketplace,” said Rafal Modrzewski, CEO and Co-founder of ICEYE. “Fermat has been at the center of the ILS sector since its inception, and through our collaboration, we aim to facilitate the continued evolution of this market by enabling a deeper understanding of natural catastrophes.”",
+     "pt": "“Nossa aliança com a Fermat, pioneira em títulos ligados a seguros, marca nossa entrada neste mercado altamente dinâmico e em expansão”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “A Fermat está no centro do setor de ILS desde o seu início e, por meio de nossa colaboração, pretendemos facilitar a evolução contínua desse mercado, permitindo uma compreensão mais profunda das catástrofes naturais.”"
+    },
+    {
+     "t": "p",
+     "en": "“By providing ILS fund managers and investors with high-resolution insights, ICEYE is enabling a stepchange in how the capital markets approach high-gradient perils such as flood,” said Andy Read, Global Head of Government Solutions at ICEYE. “Alternative capital plays an important role in maintaining the resilience and stability of the re/insurance market in the face of natural disasters and therefore, ultimately, of communities themselves. Understanding the impact of flooding in near-real time is essential to the ongoing evolution of this sector and for developing solutions that will help communities better manage and respond to floods and other climate shocks.”",
+     "pt": "“Ao fornecer a gestores de fundos de ILS e a investidores informações de alta resolução, a ICEYE está provocando uma mudança de patamar na forma como os mercados de capitais abordam perigos de alto gradiente, como as inundações”, disse Andy Read, chefe global de Soluções para Governos da ICEYE. “O capital alternativo desempenha um papel importante na manutenção da resiliência e da estabilidade do mercado de seguros e resseguros diante de desastres naturais e, portanto, das próprias comunidades. Entender o impacto das inundações em tempo quase real é essencial para a evolução contínua desse setor e para desenvolver soluções que ajudem as comunidades a gerenciar e responder melhor às inundações e a outros choques climáticos.”"
+    },
+    {
+     "t": "p",
+     "en": "Owning the world's largest SAR satellite constellation, ICEYE provides access to an entirely new level of persistent monitoring for any location on earth: uninterrupted visibility, day and night, in any weather conditions, that is transforming the insurance industry. By combining data from its spaceborne sensors with multiple auxiliary information sources, ICEYE delivers in near real-time easily ingestible hazard and damage data to the entire insurance value chain.",
+     "pt": "Dona da maior constelação de satélites SAR do mundo, a ICEYE oferece acesso a um nível totalmente novo de monitoramento persistente de qualquer lugar da Terra: visibilidade ininterrupta, de dia e de noite, em qualquer condição de tempo, o que está transformando o setor de seguros. Ao combinar dados de seus sensores espaciais com várias fontes de informação auxiliares, a ICEYE entrega, em tempo quase real, dados de perigo e de danos de fácil ingestão a toda a cadeia de valor de seguros."
+    }
+   ]
+  }
+ ]
+}

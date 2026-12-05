@@ -1,0 +1,69 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-esri-australia-partner-to-deliver-unprecedented-hazard-intelligence-across-australia-and-southeast-asia",
+   "title": {
+    "en": "ICEYE and Esri Australia (through Boustead Geospatial) partner to deliver unprecedented hazard intelligence across Australia and Southeast Asia",
+    "pt": "ICEYE e Esri Australia (por meio da Boustead Geospatial) se unem para levar inteligência de perigos à Austrália e ao Sudeste Asiático"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "Partnership brings real-time hazard intelligence to emergency responders, utility and energy organisations",
+     "pt": "A parceria leva inteligência de perigos em tempo real a socorristas e a organizações de serviços públicos e energia."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, Finland – November 27th, 2025 – ICEYE, the global leader in persistent monitoring through synthetic aperture radar satellite imaging and hazard data solutions, today announced a new partnership with Boustead Geospatial and Esri Australia, to bring ICEYE’s suite of near real-time hazard insights to customers across Australia.",
+     "pt": "Helsinque, Finlândia, 27 de novembro de 2025. A ICEYE, líder global em monitoramento persistente por imagens de satélite de radar de abertura sintética e em soluções de dados de perigos, anunciou hoje uma nova parceria com a Boustead Geospatial e a Esri Australia para levar sua linha de insights de perigos em tempo quase real a clientes de toda a Austrália."
+    },
+    {
+     "t": "p",
+     "en": "The collaboration, facilitated through the Boustead Geospatial Group, will deliver ICEYE’s Flood Rapid Intelligence, Flood Insights, and Bushfire Insights as ready-to-use map layers within the ArcGIS platform.",
+     "pt": "A colaboração, conduzida pelo Boustead Geospatial Group, entregará o Flood Rapid Intelligence, o Flood Insights e o Bushfire Insights da ICEYE como camadas de mapa prontas para uso na plataforma ArcGIS."
+    },
+    {
+     "t": "p",
+     "en": "For organisations already using Esri’s industry-leading GIS technology, ICEYE’s data will now be available directly through ArcGIS Online, enabling seamless integration. Utilities, councils, and other critical infrastructure operators can subscribe to ICEYE’s premium insights through bundled enterprise agreements, eliminating the need for complex integration or additional procurement steps.",
+     "pt": "Para organizações que já usam a tecnologia GIS líder do setor da Esri, os dados da ICEYE passam a estar disponíveis diretamente pelo ArcGIS Online, o que permite uma integração fluida. Concessionárias, prefeituras e outros operadores de infraestrutura crítica podem assinar os insights premium da ICEYE por meio de acordos corporativos agrupados, eliminando a necessidade de integrações complexas ou de etapas adicionais de contratação."
+    },
+    {
+     "t": "p",
+     "en": "Whether it’s a council preparing for a flood event, a utility monitoring bushfire risk near critical assets, or an emergency service coordinating response efforts, ICEYE’s insights provide the clarity needed to act quickly and confidently.",
+     "pt": "Seja uma prefeitura que se prepara para uma enchente, uma concessionária que monitora o risco de incêndio florestal perto de ativos críticos ou um serviço de emergência que coordena os esforços de resposta, os insights da ICEYE oferecem a clareza necessária para agir com rapidez e confiança."
+    },
+    {
+     "t": "p",
+     "en": "“This partnership brings together the power of location intelligence and the precision of satellite data to help organisations respond faster and more effectively to natural disasters,” said Ravi Nath, Chief Sales Officer at Boustead Geospatial. “By integrating ICEYE’s hazard insights into the organisations’ trusted ArcGIS environment, we’re enabling our clients to make smarter, data-driven decisions when it matters most.”",
+     "pt": "“Esta parceria reúne o poder da inteligência de localização e a precisão dos dados de satélite para ajudar as organizações a responder de forma mais rápida e eficaz a desastres naturais”, disse Ravi Nath, diretor comercial (Chief Sales Officer) da Boustead Geospatial. “Ao integrar os insights de perigos da ICEYE ao ambiente ArcGIS, em que as organizações confiam, permitimos que nossos clientes tomem decisões mais inteligentes e baseadas em dados quando mais importa.”"
+    },
+    {
+     "t": "p",
+     "en": "“Subscribing to ICEYE’s insights is like securing an insurance policy for critical decision-making,” said Paul Barron, Head of Partnerships at ICEYE. “Once in place, the data is already integrated, meaning customers can respond almost instantly when severe events occur. Esri is the engine and ICEYE is the fuel.”",
+     "pt": "“Assinar os insights da ICEYE é como contratar um seguro para decisões críticas”, disse Paul Barron, chefe de Parcerias da ICEYE. “Uma vez contratados, os dados já estão integrados, o que significa que os clientes podem responder quase instantaneamente quando ocorrem eventos severos. A Esri é o motor e a ICEYE é o combustível.”"
+    },
+    {
+     "t": "p",
+     "en": "The partnership gives decision-makers access to hazard-monitoring capabilities never before available in these markets. ICEYE’s satellite-powered insights deliver near real-time understanding of floods and bushfires, helping organisations prepare, respond, and recover faster.",
+     "pt": "A parceria dá aos tomadores de decisão acesso a capacidades de monitoramento de perigos nunca antes disponíveis nesses mercados. Os insights da ICEYE, alimentados por satélites, oferecem entendimento em tempo quase real de enchentes e incêndios florestais, ajudando as organizações a se preparar, responder e se recuperar mais rápido."
+    },
+    {
+     "t": "p",
+     "en": "Beyond Australia, Boustead Geospatial and ICEYE plan to expand access to these data insights across Singapore, Malaysia, Indonesia, and Bangladesh, driving multi-year agreements and enabling organisations in utilities, government, energy, mining, and non-government sectors to enhance their situational awareness and resilience.",
+     "pt": "Além da Austrália, a Boustead Geospatial e a ICEYE planejam expandir o acesso a esses insights para Singapura, Malásia, Indonésia e Bangladesh, impulsionando acordos plurianuais e permitindo que organizações de serviços públicos, governo, energia, mineração e setores não governamentais fortaleçam sua consciência situacional e sua resiliência."
+    },
+    {
+     "t": "p",
+     "en": "“This is the first time solutions of this calibre have been brought to these markets,” Barron added. “Our partnership with Boustead extends ICEYE’s footprint into new industries and geographies — and most importantly, it equips our partners with the insights they need before, during, and after disaster strikes.”",
+     "pt": "“É a primeira vez que soluções desse calibre chegam a esses mercados”, acrescentou Barron. “Nossa parceria com a Boustead amplia a presença da ICEYE em novas indústrias e geografias e, mais importante, dá a nossos parceiros os insights de que precisam antes, durante e depois de um desastre.”"
+    },
+    {
+     "t": "p",
+     "en": "“Ultimately, our goal is to help clients strengthen their resilience and protect what matters most: people, infrastructure, and communities,” Nath said. “By making these insights accessible through ArcGIS, we’re empowering organisations to act with confidence and clarity when facing natural disasters.”",
+     "pt": "“Em última análise, nosso objetivo é ajudar os clientes a fortalecer sua resiliência e proteger o que mais importa: pessoas, infraestrutura e comunidades”, disse Nath. “Ao tornar esses insights acessíveis pelo ArcGIS, estamos capacitando as organizações a agir com confiança e clareza diante de desastres naturais.”"
+    }
+   ]
+  }
+ ]
+}

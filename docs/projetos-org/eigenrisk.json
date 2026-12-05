@@ -1,0 +1,183 @@
+{
+ "slug": "eigenrisk",
+ "kind": "company",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/_Partner%20logos/EigenRisk_parner_logo.svg",
+ "name": [
+  "EigenRisk",
+  "EigenRisk"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "20 de abril de 2022",
+  "April 20, 2022"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/ICEYE_EigenRisk_press.jpg",
+ "title": [
+  "EigenRisk incorpora os dados de inundação da ICEYE à plataforma EigenPrism de gestão de risco de catástrofes",
+  "EigenRisk adds ICEYE's flood insights to its global catastrophe risk management platform"
+ ],
+ "sub": [
+  "Novo acordo leva as informações de inundação da ICEYE para grandes eventos à plataforma EigenPrism, usada por (res)seguradoras, corretoras e gestores de risco.",
+  "A new agreement incorporates ICEYE's flood insights for large-scale flood events into the EigenPrism catastrophe risk management platform used by (re)insurers, brokers and risk managers."
+ ],
+ "secs": [
+  [
+   [
+    "O que foi acordado",
+    "What was agreed"
+   ],
+   [
+    "Em 20 de abril de 2022, a ICEYE e a EigenRisk, provedora independente de plataformas de tecnologia para seguros, anunciaram um acordo para incorporar as informações de inundação da ICEYE para eventos de grande escala à plataforma EigenPrism de gestão de risco de catástrofes. A EigenRisk passa a ser uma das ICEYE Solutions Partners.",
+    "On April 20, 2022, ICEYE and EigenRisk, an independent insurance technology platform provider, announced an agreement to incorporate ICEYE's flood insights for large-scale flood events into the EigenPrism catastrophe risk management platform. EigenRisk joins ICEYE as one of its Solutions Partners."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE fornece",
+    "What ICEYE provides"
+   ],
+   [
+    "Combinando imagens de satélite de alta resolução com fontes auxiliares de informação, a ICEYE gera dados exclusivos de observação de inundações em qualquer lugar do mundo, em tempo quase real: pegadas precisas da extensão da inundação e medições detalhadas de profundidade em nível de edificação. As ferramentas funcionam em qualquer condição meteorológica, o que as torna recursos críticos para a gestão de risco de enchentes e a resposta a desastres.",
+    "By combining high-resolution satellite imagery with auxiliary information sources, ICEYE generates unique flood observation data anywhere in the world in near real-time, including accurate flood extent footprints and detailed flood depth measurements at the individual building level. The tools deliver precise assessments regardless of weather conditions, which makes them critical resources for effective flood risk management and disaster response."
+   ]
+  ],
+  [
+   [
+    "A plataforma EigenPrism",
+    "The EigenPrism platform"
+   ],
+   [
+    "A EigenPrism é uma plataforma única, baseada em nuvem, para dados, análises, modelagem e relatórios de catástrofes. Abrange os principais perigos e foi concebida para melhorar o planejamento, o monitoramento e a resposta a catástrofes globais. A EigenRisk atende (res)seguradoras, corretoras e gestores de risco em todo o mundo.",
+    "EigenPrism provides a single, cloud-based platform for catastrophe data, analytics, modeling and reporting. Spanning all major perils, the system is designed to support enhanced planning, monitoring and response capabilities for global catastrophes. EigenRisk serves (re)insurers, brokers and risk managers across the globe."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo Deepak Badoni, presidente da EigenRisk, a relação com a ICEYE dá acesso a dados valiosos para avaliar rapidamente pegadas de inundações costeiras ou interiores em qualquer lugar do mundo, o que ajuda a agilizar a resposta a eventos e a estimativa de perdas. Rafal Modrzewski, CEO e cofundador da ICEYE, destaca que as ferramentas de monitoramento por satélite entregam avaliações precisas em tempo quase real.",
+    "According to Deepak Badoni, president of EigenRisk, the relationship with ICEYE provides access to valuable data to quickly evaluate inland or coastal flood footprints anywhere in the world, which can help facilitate timely event response and loss sizing. Rafal Modrzewski, CEO and co-founder of ICEYE, highlights that the satellite-based flood monitoring tools deliver precise assessments in near real-time."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Abr 2022",
+   "Apr 2022",
+   "anúncio do acordo",
+   "agreement announced"
+  ],
+  [
+   "Nível de edificação",
+   "Building level",
+   "medições de profundidade de inundação",
+   "flood depth measurements"
+  ],
+  [
+   "Solutions Partner",
+   "Solutions Partner",
+   "categoria da EigenRisk no ecossistema ICEYE",
+   "EigenRisk's category in the ICEYE ecosystem"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/eigenrisk-adds-iceyes-flood-insights-to-its-global-catastrophe-risk-management-platform",
+   [
+    "Comunicado da ICEYE (abr/2022)",
+    "ICEYE press release (Apr 2022)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/eigenrisk-adds-iceyes-flood-insights-to-its-global-catastrophe-risk-management-platform",
+    "title": {
+     "en": "New agreement between EigenRisk® and ICEYE",
+     "pt": "Novo acordo entre a EigenRisk® e a ICEYE"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – April 20, 2022 – ICEYE, a world-leading SAR data provider and expert in environmental flood hazard data, and EigenRisk®, a leading and independent insurance technology platform provider, have today announced a new agreement to incorporate ICEYE's unique flood insights for large-scale flood events into the EigenPrism® catastrophe risk management platform.",
+      "pt": "Helsinque, FINLÂNDIA, 20 de abril de 2022. A ICEYE, provedora líder mundial de dados SAR e especialista em dados de perigo de inundação ambiental, e a EigenRisk®, provedora líder e independente de plataformas de tecnologia para seguros, anunciaram hoje um novo acordo para incorporar as informações exclusivas de inundação da ICEYE para eventos de grande escala à plataforma de gestão de risco de catástrofes EigenPrism®."
+     },
+     {
+      "t": "p",
+      "en": "EigenPrism provides a single, cloud-based platform for catastrophe data, analytics, modeling and reporting. Spanning all major perils, the system is designed to support enhanced planning, monitoring and response capabilities for global catastrophes.",
+      "pt": "A EigenPrism oferece uma plataforma única, baseada em nuvem, para dados, análises, modelagem e relatórios de catástrofes. Abrangendo todos os principais perigos, o sistema foi concebido para apoiar melhores capacidades de planejamento, monitoramento e resposta a catástrofes globais."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE owns and operates the world’s largest SAR satellite constellation. By combining high-resolution satellite imagery with auxiliary information sources, the company generates unique flood observation data anywhere in the world in near real-time, including accurate flood extent footprints and detailed flood depth measurements at the individual building level.",
+      "pt": "A ICEYE possui e opera a maior constelação de satélites SAR do mundo. Ao combinar imagens de satélite de alta resolução com fontes auxiliares de informação, a empresa gera dados exclusivos de observação de inundações em qualquer lugar do mundo, em tempo quase real, incluindo pegadas precisas da extensão da inundação e medições detalhadas de profundidade em nível de cada edificação."
+     },
+     {
+      "t": "p",
+      "en": "“With the impact of global climate change, flood exposures now pose more significant threats than ever to businesses, communities and government entities in all areas of the world, and difficult challenges for commercial and residential insurers, and reinsurance companies,” said Deepak Badoni, president, EigenRisk. “Our relationship with ICEYE provides access to valuable data to quickly evaluate inland or coastal flood footprints anywhere in the world, which can help facilitate timely event response and loss sizing exercises.”",
+      "pt": "“Com o impacto das mudanças climáticas globais, a exposição a enchentes representa hoje ameaças mais significativas do que nunca para empresas, comunidades e entidades governamentais em todas as regiões do mundo, e desafios difíceis para seguradoras comerciais e residenciais e para resseguradoras”, disse Deepak Badoni, presidente da EigenRisk. “Nossa relação com a ICEYE dá acesso a dados valiosos para avaliar rapidamente pegadas de inundações interiores ou costeiras em qualquer lugar do mundo, o que pode ajudar a viabilizar a resposta oportuna a eventos e os exercícios de estimativa de perdas.”"
+     },
+     {
+      "t": "p",
+      "en": "\"We're pleased to work with EigenRisk as one of our ICEYE Solutions Partners and to offer our market-leading flood insights to the risk management and insurance community through their EigenPrism platform,\" said Rafal Modrzewski, chief executive officer and co-founder, ICEYE. “Our satellite-based flood monitoring tools deliver precise assessments in near real-time regardless of weather conditions, which make them critical resources for effective flood risk management and disaster response.”",
+      "pt": "“Temos satisfação em trabalhar com a EigenRisk como uma das nossas ICEYE Solutions Partners e em oferecer nossas informações de inundação, líderes de mercado, à comunidade de gestão de riscos e de seguros por meio da plataforma EigenPrism”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Nossas ferramentas de monitoramento de inundações por satélite entregam avaliações precisas em tempo quase real, independentemente das condições meteorológicas, o que as torna recursos críticos para a gestão eficaz do risco de enchentes e a resposta a desastres.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "EigenRisk",
+  "domain": "eigenrisk.com",
+  "desc": "Plataforma independente de tecnologia para seguros e gestão de catástrofes.",
+  "country": "EUA",
+  "sector": "Seguros",
+  "relation": "Parceiro tecnológico",
+  "explanation": "Acordo de abril de 2022 que integra as informações de inundação da ICEYE, com extensão e profundidade por edificação, à plataforma EigenPrism."
+ },
+ "topics": [
+  "floods",
+  "insurance"
+ ],
+ "es": {
+  "EigenRisk": "EigenRisk",
+  "Estados Unidos": "Estados Unidos",
+  "20 de abril de 2022": "20 de abril de 2022",
+  "EigenRisk incorpora os dados de inundação da ICEYE à plataforma EigenPrism de gestão de risco de catástrofes": "EigenRisk incorpora los datos de inundación de ICEYE a la plataforma EigenPrism de gestión de riesgo de catástrofes",
+  "Novo acordo leva as informações de inundação da ICEYE para grandes eventos à plataforma EigenPrism, usada por (res)seguradoras, corretoras e gestores de risco.": "Un nuevo acuerdo incorpora la información de inundación de ICEYE para grandes eventos a la plataforma EigenPrism, usada por (re)aseguradoras, corredores y gestores de riesgo.",
+  "O que foi acordado": "Qué se acordó",
+  "Em 20 de abril de 2022, a ICEYE e a EigenRisk, provedora independente de plataformas de tecnologia para seguros, anunciaram um acordo para incorporar as informações de inundação da ICEYE para eventos de grande escala à plataforma EigenPrism de gestão de risco de catástrofes. A EigenRisk passa a ser uma das ICEYE Solutions Partners.": "El 20 de abril de 2022, ICEYE y EigenRisk, proveedora independiente de plataformas tecnológicas para seguros, anunciaron un acuerdo para incorporar la información de inundación de ICEYE para eventos de gran escala a la plataforma EigenPrism de gestión de riesgo de catástrofes. EigenRisk pasa a ser una de las ICEYE Solutions Partners.",
+  "O que a ICEYE fornece": "Qué aporta ICEYE",
+  "Combinando imagens de satélite de alta resolução com fontes auxiliares de informação, a ICEYE gera dados exclusivos de observação de inundações em qualquer lugar do mundo, em tempo quase real: pegadas precisas da extensão da inundação e medições detalhadas de profundidade em nível de edificação. As ferramentas funcionam em qualquer condição meteorológica, o que as torna recursos críticos para a gestão de risco de enchentes e a resposta a desastres.": "Al combinar imágenes satelitales de alta resolución con fuentes auxiliares de información, ICEYE genera datos exclusivos de observación de inundaciones en cualquier lugar del mundo, en tiempo casi real: huellas precisas de la extensión de la inundación y mediciones detalladas de profundidad a nivel de edificio. Las herramientas ofrecen evaluaciones precisas sin importar las condiciones meteorológicas, lo que las convierte en recursos críticos para la gestión eficaz del riesgo de inundación y la respuesta a desastres.",
+  "A plataforma EigenPrism": "La plataforma EigenPrism",
+  "A EigenPrism é uma plataforma única, baseada em nuvem, para dados, análises, modelagem e relatórios de catástrofes. Abrange os principais perigos e foi concebida para melhorar o planejamento, o monitoramento e a resposta a catástrofes globais. A EigenRisk atende (res)seguradoras, corretoras e gestores de risco em todo o mundo.": "EigenPrism ofrece una plataforma única, basada en la nube, para datos, analítica, modelado e informes de catástrofes. Abarca todos los peligros principales y está diseñada para mejorar la planificación, el monitoreo y la respuesta ante catástrofes globales. EigenRisk atiende a (re)aseguradoras, corredores y gestores de riesgo en todo el mundo.",
+  "Por que importa": "Por qué importa",
+  "Segundo Deepak Badoni, presidente da EigenRisk, a relação com a ICEYE dá acesso a dados valiosos para avaliar rapidamente pegadas de inundações costeiras ou interiores em qualquer lugar do mundo, o que ajuda a agilizar a resposta a eventos e a estimativa de perdas. Rafal Modrzewski, CEO e cofundador da ICEYE, destaca que as ferramentas de monitoramento por satélite entregam avaliações precisas em tempo quase real.": "Según Deepak Badoni, presidente de EigenRisk, la relación con ICEYE da acceso a datos valiosos para evaluar rápidamente huellas de inundaciones costeras o interiores en cualquier lugar del mundo, lo que ayuda a agilizar la respuesta a eventos y la estimación de pérdidas. Rafal Modrzewski, CEO y cofundador de ICEYE, destaca que las herramientas de monitoreo satelital entregan evaluaciones precisas en tiempo casi real.",
+  "Abr 2022": "Abr 2022",
+  "anúncio do acordo": "anuncio del acuerdo",
+  "Nível de edificação": "Nivel de edificio",
+  "medições de profundidade de inundação": "mediciones de profundidad de inundación",
+  "Solutions Partner": "Solutions Partner",
+  "categoria da EigenRisk no ecossistema ICEYE": "categoría de EigenRisk en el ecosistema de ICEYE",
+  "Comunicado da ICEYE (abr/2022)": "Comunicado de ICEYE (abr/2022)",
+  "Novo acordo entre a EigenRisk® e a ICEYE": "Nuevo acuerdo entre EigenRisk® e ICEYE",
+  "Helsinque, FINLÂNDIA, 20 de abril de 2022. A ICEYE, provedora líder mundial de dados SAR e especialista em dados de perigo de inundação ambiental, e a EigenRisk®, provedora líder e independente de plataformas de tecnologia para seguros, anunciaram hoje um novo acordo para incorporar as informações exclusivas de inundação da ICEYE para eventos de grande escala à plataforma de gestão de risco de catástrofes EigenPrism®.": "Helsinki, FINLANDIA, 20 de abril de 2022. ICEYE, proveedora líder mundial de datos SAR y experta en datos de peligro de inundación ambiental, y EigenRisk®, proveedora líder e independiente de plataformas tecnológicas para seguros, anunciaron hoy un nuevo acuerdo para incorporar la información exclusiva de inundación de ICEYE para eventos de gran escala a la plataforma de gestión de riesgo de catástrofes EigenPrism®.",
+  "A EigenPrism oferece uma plataforma única, baseada em nuvem, para dados, análises, modelagem e relatórios de catástrofes. Abrangendo todos os principais perigos, o sistema foi concebido para apoiar melhores capacidades de planejamento, monitoramento e resposta a catástrofes globais.": "EigenPrism ofrece una plataforma única, basada en la nube, para datos, analítica, modelado e informes de catástrofes. Al abarcar todos los peligros principales, el sistema está diseñado para apoyar mejores capacidades de planificación, monitoreo y respuesta ante catástrofes globales.",
+  "A ICEYE possui e opera a maior constelação de satélites SAR do mundo. Ao combinar imagens de satélite de alta resolução com fontes auxiliares de informação, a empresa gera dados exclusivos de observação de inundações em qualquer lugar do mundo, em tempo quase real, incluindo pegadas precisas da extensão da inundação e medições detalhadas de profundidade em nível de cada edificação.": "ICEYE posee y opera la mayor constelación de satélites SAR del mundo. Al combinar imágenes satelitales de alta resolución con fuentes auxiliares de información, la empresa genera datos exclusivos de observación de inundaciones en cualquier lugar del mundo, en tiempo casi real, incluidas huellas precisas de la extensión de la inundación y mediciones detalladas de profundidad a nivel de cada edificio.",
+  "“Com o impacto das mudanças climáticas globais, a exposição a enchentes representa hoje ameaças mais significativas do que nunca para empresas, comunidades e entidades governamentais em todas as regiões do mundo, e desafios difíceis para seguradoras comerciais e residenciais e para resseguradoras”, disse Deepak Badoni, presidente da EigenRisk. “Nossa relação com a ICEYE dá acesso a dados valiosos para avaliar rapidamente pegadas de inundações interiores ou costeiras em qualquer lugar do mundo, o que pode ajudar a viabilizar a resposta oportuna a eventos e os exercícios de estimativa de perdas.”": "“Con el impacto del cambio climático global, la exposición a inundaciones representa hoy amenazas más significativas que nunca para empresas, comunidades y entidades gubernamentales en todas las regiones del mundo, y desafíos difíciles para aseguradoras comerciales y residenciales y para reaseguradoras”, dijo Deepak Badoni, presidente de EigenRisk. “Nuestra relación con ICEYE da acceso a datos valiosos para evaluar rápidamente huellas de inundaciones interiores o costeras en cualquier lugar del mundo, lo que puede ayudar a facilitar la respuesta oportuna a eventos y los ejercicios de estimación de pérdidas.”",
+  "“Temos satisfação em trabalhar com a EigenRisk como uma das nossas ICEYE Solutions Partners e em oferecer nossas informações de inundação, líderes de mercado, à comunidade de gestão de riscos e de seguros por meio da plataforma EigenPrism”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Nossas ferramentas de monitoramento de inundações por satélite entregam avaliações precisas em tempo quase real, independentemente das condições meteorológicas, o que as torna recursos críticos para a gestão eficaz do risco de enchentes e a resposta a desastres.”": "“Nos complace trabajar con EigenRisk como una de nuestras ICEYE Solutions Partners y ofrecer nuestra información de inundación, líder del mercado, a la comunidad de gestión de riesgos y de seguros a través de su plataforma EigenPrism”, dijo Rafal Modrzewski, CEO y cofundador de ICEYE. “Nuestras herramientas de monitoreo de inundaciones por satélite entregan evaluaciones precisas en tiempo casi real, sin importar las condiciones meteorológicas, lo que las convierte en recursos críticos para la gestión eficaz del riesgo de inundación y la respuesta a desastres.”",
+  "Plataforma independente de tecnologia para seguros e gestão de catástrofes.": "Plataforma independiente de tecnología para seguros y gestión de catástrofes.",
+  "Acordo de abril de 2022 que integra as informações de inundação da ICEYE, com extensão e profundidade por edificação, à plataforma EigenPrism.": "Acuerdo de abril de 2022 que integra la información de inundación de ICEYE, con extensión y profundidad por edificio, a la plataforma EigenPrism.",
+  "EUA": "EE. UU.",
+  "Seguros": "Seguros",
+  "Parceiro tecnológico": "Socio tecnológico"
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "slug": "estados-unidos-cdc",
+ "kind": "government",
+ "coa": "us",
+ "logo_url": null,
+ "img": "https://www.iceye.com/hubfs/ICEYE-CDC-Flood-PR-042024.png",
+ "name": [
+  "Centros de Controle e Prevenção de Doenças dos EUA (CDC)",
+  "Centers for Disease Control and Prevention (CDC)"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "3 de abril de 2024",
+  "April 3, 2024"
+ ],
+ "title": [
+  "ICEYE fecha contrato com o CDC para estudar o impacto das enchentes na saúde e na segurança públicas",
+  "ICEYE signs deal with CDC to explore flood impacts on public health and safety"
+ ],
+ "sub": [
+  "O CDC passa a ter acesso ao ICEYE Flood Insights para eventos nos EUA e territórios, com dados entregues ao programa de geoespacial GRASP.",
+  "The CDC gains access to ICEYE Flood Insights for events across the US and its territories, with data delivered to its geospatial program GRASP."
+ ],
+ "secs": [
+  [
+   [
+    "O contrato",
+    "The contract"
+   ],
+   [
+    "Em abril de 2024, a ICEYE anunciou um novo contrato com os Centros de Controle e Prevenção de Doenças (CDC) dos Estados Unidos. O acordo dá à agência federal acesso ao ICEYE Flood Insights para eventos em todo o país e em seus territórios.",
+    "In April 2024, ICEYE announced a new contract with the US Centers for Disease Control and Prevention (CDC). The agreement gives the federal agency access to ICEYE Flood Insights for events across the United States and its territories."
+   ]
+  ],
+  [
+   [
+    "Quem recebe os dados",
+    "Who receives the data"
+   ],
+   [
+    "A ICEYE entrega dados e análises de impacto de enchentes às equipes do Programa de Pesquisa, Análise e Serviços Geoespaciais (GRASP) do CDC, a principal unidade geoespacial da agência, que analisa, visualiza e mapeia conjuntos de dados complexos para explorar a ligação entre localização e saúde pública.",
+    "ICEYE delivers flood impact data and analysis to teams at the CDC’s Geospatial Research, Analysis, and Services Program (GRASP), the agency’s leading geospatial unit, which analyzes, visualizes and maps complex data sets to explore the link between location and public health."
+   ]
+  ],
+  [
+   [
+    "O que o Flood Insights entrega",
+    "What Flood Insights delivers"
+   ],
+   [
+    "O Flood Insights sintetiza dados de capturas SAR, observações de campo e fontes de terceiros para gerar inteligência geoespacial quase em tempo real. Isso inclui camadas prontas para GIS de profundidade, extensão e impacto por edificação, em horas após o pico da enchente. A constelação da ICEYE, com mais de 30 satélites SAR, monitora a Terra de dia ou de noite, através de nuvens e fumaça.",
+    "Flood Insights synthesizes data from SAR captures, observational ground truth and third-party sources to deliver near real-time geospatial intelligence. This includes GIS-ready flood depth, extent and building-level impact layers within hours of a flood’s peak. ICEYE’s constellation of more than 30 SAR satellites monitors Earth day or night, through clouds and smoke."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo o comunicado, os dados reforçam a capacidade de resposta a desastres do CDC e apoiam a pesquisa e as iniciativas centrais de saúde pública da agência. À medida que as enchentes ficam mais frequentes, custosas e graves, a população fica mais vulnerável, e o acordo chega quando agências federais e estaduais dos EUA priorizam programas de resiliência a enchentes.",
+    "According to the release, the data will enhance the CDC’s disaster response capabilities and support the agency’s core public health research and initiatives. As floods become more frequent, costly and severe, citizens are increasingly vulnerable, and the agreement comes as many US federal and state agencies prioritize community flood resilience programs."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Flood Insights",
+   "Flood Insights",
+   "solução contratada",
+   "solution contracted"
+  ],
+  [
+   "EUA e territórios",
+   "US and territories",
+   "abrangência dos eventos",
+   "event coverage"
+  ],
+  [
+   "30+",
+   "30+",
+   "satélites SAR na constelação",
+   "SAR satellites in the constellation"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-signs-deal-with-cdc-to-explore-flood-impacts-on-public-health-safety",
+   [
+    "Comunicado da ICEYE (abr/2024)",
+    "ICEYE press release (Apr 2024)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-signs-deal-with-cdc-to-explore-flood-impacts-on-public-health-safety",
+    "title": {
+     "en": "ICEYE signs deal with CDC to explore flood impacts on public health & safety",
+     "pt": "ICEYE fecha contrato com o CDC para explorar os impactos das enchentes na saúde e segurança públicas"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Helsinki, Finland – April 3, 2024 – ICEYE, a global leader in satellite-powered disaster management solutions, has announced a new contract with the Centers for Disease Control and Prevention (CDC), which provides the federal agency with access to ICEYE Flood Insights for events across the United States and its territories.",
+      "pt": "Helsinque, Finlândia, 3 de abril de 2024. A ICEYE, líder global em soluções de gestão de desastres movidas por satélites, anunciou um novo contrato com os Centros de Controle e Prevenção de Doenças (CDC), que dá à agência federal acesso ao ICEYE Flood Insights para eventos em todos os Estados Unidos e em seus territórios."
+     },
+     {
+      "t": "p",
+      "en": "As part of the agreement, ICEYE will deliver flood impact data and analysis to teams at CDC’s Geospatial Research, Analysis, and Services Program (GRASP). GRASP is CDC’s leading geospatial unit, partnering with groups across the agency to analyze, visualize, and map complex data sets — leveraging GIS expertise to explore the link between location and public health.",
+      "pt": "Como parte do acordo, a ICEYE entregará dados e análises de impacto de enchentes às equipes do Programa de Pesquisa, Análise e Serviços Geoespaciais (GRASP) do CDC. O GRASP é a principal unidade geoespacial do CDC e trabalha com grupos de toda a agência para analisar, visualizar e mapear conjuntos de dados complexos, usando a experiência em GIS para explorar a ligação entre localização e saúde pública."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE will provide GRASP researchers with near real-time geospatial data for all significant U.S. flood events. These insights will enhance CDC’s disaster response capabilities as well as support the agency’s core public health research and initiatives. As floods become more frequent, costly, and severe, citizens nationwide are increasingly vulnerable to impacts from these events.",
+      "pt": "A ICEYE fornecerá aos pesquisadores do GRASP dados geoespaciais quase em tempo real de todos os eventos significativos de enchente nos EUA. Essas informações vão reforçar a capacidade de resposta a desastres do CDC e apoiar a pesquisa e as iniciativas centrais de saúde pública da agência. À medida que as enchentes se tornam mais frequentes, custosas e graves, os cidadãos de todo o país ficam mais vulneráveis aos seus impactos."
+     },
+     {
+      "t": "p",
+      "en": "Andy Read, ICEYE’s VP of Government Solutions, said: “Floods can devastate local communities and affect health and wellness outcomes long after the waters have receded. ICEYE is proud to support CDC and our other global agency clients as they work to better understand and mitigate the impacts of flooding on public health.”",
+      "pt": "Andy Read, vice-presidente de Soluções para Governos da ICEYE, disse: “As enchentes podem devastar comunidades locais e afetar a saúde e o bem-estar muito tempo depois de a água baixar. A ICEYE tem orgulho de apoiar o CDC e nossas outras agências clientes no mundo todo em seus esforços para entender melhor e mitigar os impactos das enchentes na saúde pública.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE’s Government Solutions are uniquely positioned to support disaster response, recovery, and resilience efforts. By leveraging its world-leading constellation of more than 30 Synthetic Aperture Radar (SAR) satellites, ICEYE can monitor Earth in any conditions — including day or night, through clouds and smoke.",
+      "pt": "As Soluções para Governos da ICEYE estão em posição única para apoiar esforços de resposta, recuperação e resiliência a desastres. Com sua constelação líder mundial de mais de 30 satélites de radar de abertura sintética (SAR), a ICEYE monitora a Terra em qualquer condição, de dia ou de noite, através de nuvens e fumaça."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE’s Flood Insights solution synthesizes data from SAR captures, observational ground truth, and third-party sources to deliver geospatial intelligence in near real-time. This includes GIS-ready flood depth, extent, and building-level impact layers within hours of a flood’s peak.",
+      "pt": "A solução Flood Insights da ICEYE sintetiza dados de capturas SAR, observações de campo e fontes de terceiros para entregar inteligência geoespacial quase em tempo real. Isso inclui camadas prontas para GIS de profundidade, extensão e impacto por edificação da enchente, em poucas horas após o pico."
+     },
+     {
+      "t": "p",
+      "en": "The CDC agreement comes at a time when many U.S. federal and state agencies are prioritizing community flood resilience programs, including new investments in technology and resources to combat rising flood risks nationwide.",
+      "pt": "O acordo com o CDC chega em um momento em que muitas agências federais e estaduais dos EUA priorizam programas de resiliência comunitária a enchentes, incluindo novos investimentos em tecnologia e recursos para combater o aumento do risco de enchentes em todo o país."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "CDC",
+  "domain": "cdc.gov",
+  "desc": "Agência federal de saúde pública dos EUA.",
+  "country": "EUA",
+  "sector": "Governo",
+  "relation": "Cliente público",
+  "explanation": "Contrato (abr/2024) para acesso ao ICEYE Flood Insights em eventos nos EUA e territórios, com dados entregues ao programa geoespacial GRASP."
+ },
+ "topics": [
+  "floods",
+  "government"
+ ],
+ "es": {
+  "Centros de Controle e Prevenção de Doenças dos EUA (CDC)": "Centros para el Control y la Prevención de Enfermedades de EE. UU. (CDC)",
+  "Estados Unidos": "Estados Unidos",
+  "3 de abril de 2024": "3 de abril de 2024",
+  "ICEYE fecha contrato com o CDC para estudar o impacto das enchentes na saúde e na segurança públicas": "ICEYE firma contrato con el CDC para estudiar el impacto de las inundaciones en la salud y la seguridad públicas",
+  "O CDC passa a ter acesso ao ICEYE Flood Insights para eventos nos EUA e territórios, com dados entregues ao programa de geoespacial GRASP.": "El CDC obtiene acceso a ICEYE Flood Insights para eventos en EE. UU. y sus territorios, con datos entregados a su programa geoespacial GRASP.",
+  "O contrato": "El contrato",
+  "Em abril de 2024, a ICEYE anunciou um novo contrato com os Centros de Controle e Prevenção de Doenças (CDC) dos Estados Unidos. O acordo dá à agência federal acesso ao ICEYE Flood Insights para eventos em todo o país e em seus territórios.": "En abril de 2024, ICEYE anunció un nuevo contrato con los Centros para el Control y la Prevención de Enfermedades (CDC) de Estados Unidos. El acuerdo da a la agencia federal acceso a ICEYE Flood Insights para eventos en todo el país y sus territorios.",
+  "Quem recebe os dados": "Quién recibe los datos",
+  "A ICEYE entrega dados e análises de impacto de enchentes às equipes do Programa de Pesquisa, Análise e Serviços Geoespaciais (GRASP) do CDC, a principal unidade geoespacial da agência, que analisa, visualiza e mapeia conjuntos de dados complexos para explorar a ligação entre localização e saúde pública.": "ICEYE entrega datos y análisis de impacto de inundaciones a los equipos del Programa de Investigación, Análisis y Servicios Geoespaciales (GRASP) del CDC, la principal unidad geoespacial de la agencia, que analiza, visualiza y mapea conjuntos de datos complejos para explorar el vínculo entre ubicación y salud pública.",
+  "O que o Flood Insights entrega": "Qué entrega Flood Insights",
+  "O Flood Insights sintetiza dados de capturas SAR, observações de campo e fontes de terceiros para gerar inteligência geoespacial quase em tempo real. Isso inclui camadas prontas para GIS de profundidade, extensão e impacto por edificação, em horas após o pico da enchente. A constelação da ICEYE, com mais de 30 satélites SAR, monitora a Terra de dia ou de noite, através de nuvens e fumaça.": "Flood Insights sintetiza datos de capturas SAR, observaciones de campo y fuentes de terceros para generar inteligencia geoespacial casi en tiempo real. Incluye capas listas para GIS de profundidad, extensión e impacto por edificio, en horas tras el pico de la inundación. La constelación de ICEYE, con más de 30 satélites SAR, monitorea la Tierra de día o de noche, a través de nubes y humo.",
+  "Por que importa": "Por qué importa",
+  "Segundo o comunicado, os dados reforçam a capacidade de resposta a desastres do CDC e apoiam a pesquisa e as iniciativas centrais de saúde pública da agência. À medida que as enchentes ficam mais frequentes, custosas e graves, a população fica mais vulnerável, e o acordo chega quando agências federais e estaduais dos EUA priorizam programas de resiliência a enchentes.": "Según el comunicado, los datos refuerzan la capacidad de respuesta a desastres del CDC y apoyan la investigación y las iniciativas centrales de salud pública de la agencia. A medida que las inundaciones se vuelven más frecuentes, costosas y graves, la población es más vulnerable, y el acuerdo llega cuando agencias federales y estatales de EE. UU. priorizan programas de resiliencia ante inundaciones.",
+  "Flood Insights": "Flood Insights",
+  "solução contratada": "solución contratada",
+  "EUA e territórios": "EE. UU. y territorios",
+  "abrangência dos eventos": "cobertura de eventos",
+  "30+": "30+",
+  "satélites SAR na constelação": "satélites SAR en la constelación",
+  "Comunicado da ICEYE (abr/2024)": "Comunicado de ICEYE (abr/2024)",
+  "ICEYE fecha contrato com o CDC para explorar os impactos das enchentes na saúde e segurança públicas": "ICEYE firma contrato con el CDC para explorar los impactos de las inundaciones en la salud y la seguridad públicas",
+  "Helsinque, Finlândia, 3 de abril de 2024. A ICEYE, líder global em soluções de gestão de desastres movidas por satélites, anunciou um novo contrato com os Centros de Controle e Prevenção de Doenças (CDC), que dá à agência federal acesso ao ICEYE Flood Insights para eventos em todos os Estados Unidos e em seus territórios.": "Helsinki, Finlandia, 3 de abril de 2024. ICEYE, líder global en soluciones de gestión de desastres impulsadas por satélites, anunció un nuevo contrato con los Centros para el Control y la Prevención de Enfermedades (CDC), que da a la agencia federal acceso a ICEYE Flood Insights para eventos en todo Estados Unidos y sus territorios.",
+  "Como parte do acordo, a ICEYE entregará dados e análises de impacto de enchentes às equipes do Programa de Pesquisa, Análise e Serviços Geoespaciais (GRASP) do CDC. O GRASP é a principal unidade geoespacial do CDC e trabalha com grupos de toda a agência para analisar, visualizar e mapear conjuntos de dados complexos, usando a experiência em GIS para explorar a ligação entre localização e saúde pública.": "Como parte del acuerdo, ICEYE entregará datos y análisis de impacto de inundaciones a los equipos del Programa de Investigación, Análisis y Servicios Geoespaciales (GRASP) del CDC. GRASP es la principal unidad geoespacial del CDC y trabaja con grupos de toda la agencia para analizar, visualizar y mapear conjuntos de datos complejos, aprovechando la experiencia en GIS para explorar el vínculo entre ubicación y salud pública.",
+  "A ICEYE fornecerá aos pesquisadores do GRASP dados geoespaciais quase em tempo real de todos os eventos significativos de enchente nos EUA. Essas informações vão reforçar a capacidade de resposta a desastres do CDC e apoiar a pesquisa e as iniciativas centrais de saúde pública da agência. À medida que as enchentes se tornam mais frequentes, custosas e graves, os cidadãos de todo o país ficam mais vulneráveis aos seus impactos.": "ICEYE proporcionará a los investigadores de GRASP datos geoespaciales casi en tiempo real de todos los eventos significativos de inundación en EE. UU. Esta información reforzará la capacidad de respuesta a desastres del CDC y apoyará la investigación y las iniciativas centrales de salud pública de la agencia. A medida que las inundaciones se vuelven más frecuentes, costosas y graves, los ciudadanos de todo el país son cada vez más vulnerables a sus impactos.",
+  "Andy Read, vice-presidente de Soluções para Governos da ICEYE, disse: “As enchentes podem devastar comunidades locais e afetar a saúde e o bem-estar muito tempo depois de a água baixar. A ICEYE tem orgulho de apoiar o CDC e nossas outras agências clientes no mundo todo em seus esforços para entender melhor e mitigar os impactos das enchentes na saúde pública.”": "Andy Read, vicepresidente de Soluciones para Gobiernos de ICEYE, dijo: “Las inundaciones pueden devastar comunidades locales y afectar la salud y el bienestar mucho después de que el agua baje. ICEYE se enorgullece de apoyar al CDC y a nuestras otras agencias clientes en el mundo en su esfuerzo por comprender mejor y mitigar los impactos de las inundaciones en la salud pública.”",
+  "As Soluções para Governos da ICEYE estão em posição única para apoiar esforços de resposta, recuperação e resiliência a desastres. Com sua constelação líder mundial de mais de 30 satélites de radar de abertura sintética (SAR), a ICEYE monitora a Terra em qualquer condição, de dia ou de noite, através de nuvens e fumaça.": "Las Soluciones para Gobiernos de ICEYE están en una posición única para apoyar los esfuerzos de respuesta, recuperación y resiliencia ante desastres. Con su constelación líder mundial de más de 30 satélites de radar de apertura sintética (SAR), ICEYE puede monitorear la Tierra en cualquier condición, de día o de noche, a través de nubes y humo.",
+  "A solução Flood Insights da ICEYE sintetiza dados de capturas SAR, observações de campo e fontes de terceiros para entregar inteligência geoespacial quase em tempo real. Isso inclui camadas prontas para GIS de profundidade, extensão e impacto por edificação da enchente, em poucas horas após o pico.": "La solución Flood Insights de ICEYE sintetiza datos de capturas SAR, observaciones de campo y fuentes de terceros para entregar inteligencia geoespacial casi en tiempo real. Incluye capas listas para GIS de profundidad, extensión e impacto por edificio de la inundación, en pocas horas tras el pico.",
+  "O acordo com o CDC chega em um momento em que muitas agências federais e estaduais dos EUA priorizam programas de resiliência comunitária a enchentes, incluindo novos investimentos em tecnologia e recursos para combater o aumento do risco de enchentes em todo o país.": "El acuerdo con el CDC llega en un momento en que muchas agencias federales y estatales de EE. UU. priorizan programas de resiliencia comunitaria ante inundaciones, incluidas nuevas inversiones en tecnología y recursos para combatir el creciente riesgo de inundaciones en todo el país.",
+  "Agência federal de saúde pública dos EUA.": "Agencia federal de salud pública de EE. UU.",
+  "EUA": "EE. UU.",
+  "Governo": "Gobierno",
+  "Cliente público": "Cliente público",
+  "Contrato (abr/2024) para acesso ao ICEYE Flood Insights em eventos nos EUA e territórios, com dados entregues ao programa geoespacial GRASP.": "Contrato (abr/2024) para acceso a ICEYE Flood Insights en eventos en EE. UU. y territorios, con datos entregados al programa geoespacial GRASP."
+ }
+}

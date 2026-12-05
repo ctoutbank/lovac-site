@@ -1,0 +1,151 @@
+{
+ "slug": "c4ads",
+ "kind": "ngo",
+ "coa": null,
+ "logo_url": null,
+ "img": "https://www.iceye.com/hubfs/_Content%20images/one%20third%20width/Dark-vessel_onethird-1.webp",
+ "name": [
+  "C4ADS",
+  "C4ADS"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "",
+  ""
+ ],
+ "title": [
+  "Embarcações sem rastreio: dados SAR da ICEYE ajudam a C4ADS a detectar tráfico de petróleo a partir do espaço",
+  "Dark vessels brought to light: ICEYE SAR data helps C4ADS detect oil trafficking from space"
+ ],
+ "sub": [
+  "Dados SAR da ICEYE e a IA marítima da Windward permitiram à C4ADS detectar uma provável transferência de petróleo entre navios, à noite.",
+  "ICEYE SAR satellite data and Windward’s maritime AI enabled C4ADS to detect a likely ship-to-ship oil transfer under the cover of night."
+ ],
+ "secs": [
+  [
+   [
+    "O estudo de caso",
+    "The case study"
+   ],
+   [
+    "A ICEYE publicou o estudo de caso “Dark vessels brought to light: Detecting oil trafficking from space” (Embarcações sem rastreio trazidas à luz: detectando o tráfico de petróleo a partir do espaço). O material mostra como dados de satélites SAR da ICEYE e a inteligência artificial marítima da Windward foram usados pela C4ADS.",
+    "ICEYE published the case study “Dark vessels brought to light: Detecting oil trafficking from space”. The material shows how ICEYE SAR satellite data and Windward’s maritime artificial intelligence were used by C4ADS."
+   ]
+  ],
+  [
+   [
+    "O que foi detectado",
+    "What was detected"
+   ],
+   [
+    "Segundo a ICEYE, a combinação dos dois recursos permitiu à C4ADS detectar uma provável transferência de petróleo de navio para navio sob a cobertura da noite.",
+    "According to ICEYE, combining the two resources enabled C4ADS to detect a likely ship-to-ship oil transfer under the cover of night."
+   ]
+  ],
+  [
+   [
+    "Por que o radar",
+    "Why radar"
+   ],
+   [
+    "Por usar radar, os satélites SAR da ICEYE captam imagens de dia ou de noite e em qualquer condição de tempo, o que é adequado ao monitoramento marítimo, inclusive à noite. O estudo está classificado pela ICEYE em consciência do domínio marítimo.",
+    "Because they use radar, ICEYE’s SAR satellites capture imagery day or night and in any weather, which suits maritime monitoring, including at night. ICEYE classifies the study under maritime domain awareness."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "SAR + IA",
+   "SAR + AI",
+   "dados da ICEYE e IA marítima da Windward",
+   "ICEYE data and Windward maritime AI"
+  ],
+  [
+   "Noite",
+   "Night",
+   "transferência de petróleo detectada",
+   "oil transfer detected"
+  ],
+  [
+   "Marítimo",
+   "Maritime",
+   "consciência do domínio marítimo",
+   "maritime domain awareness"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/lp/case-study-detecting-oil-trafficking-from-space",
+   [
+    "Estudo de caso da ICEYE (C4ADS)",
+    "ICEYE case study (C4ADS)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/lp/case-study-detecting-oil-trafficking-from-space",
+    "title": {
+     "en": "C4ADS Case Study: Dark vessels brought to light",
+     "pt": "Estudo de caso da C4ADS: embarcações sem rastreio trazidas à luz"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "Dark vessels brought to light: Detecting oil trafficking from space",
+      "pt": "Embarcações sem rastreio trazidas à luz: detectando o tráfico de petróleo a partir do espaço"
+     },
+     {
+      "t": "p",
+      "en": "Discover how ICEYE SAR satellite data and Windward’s maritime AI enabled C4ADS to detect a likely ship-to-ship oil transfer under the cover of night.",
+      "pt": "Descubra como os dados de satélites SAR da ICEYE e a IA marítima da Windward permitiram à C4ADS detectar uma provável transferência de petróleo de navio para navio sob a cobertura da noite."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "C4ADS",
+  "domain": "c4ads.org",
+  "desc": "Organização sem fins lucrativos dos EUA.",
+  "country": "EUA",
+  "sector": "Marítimo",
+  "relation": "Estudo aplicado",
+  "explanation": "Estudo de caso em que dados SAR da ICEYE e a IA marítima da Windward permitiram detectar uma provável transferência noturna de petróleo entre navios."
+ },
+ "topics": [
+  "maritime",
+  "defence-borders"
+ ],
+ "es": {
+  "C4ADS": "C4ADS",
+  "Estados Unidos": "Estados Unidos",
+  "Embarcações sem rastreio: dados SAR da ICEYE ajudam a C4ADS a detectar tráfico de petróleo a partir do espaço": "Embarcaciones sin rastreo: los datos SAR de ICEYE ayudan a C4ADS a detectar tráfico de petróleo desde el espacio",
+  "Dados SAR da ICEYE e a IA marítima da Windward permitiram à C4ADS detectar uma provável transferência de petróleo entre navios, à noite.": "Los datos SAR de ICEYE y la IA marítima de Windward permitieron a C4ADS detectar una probable transferencia de petróleo entre buques, de noche.",
+  "O estudo de caso": "El estudio de caso",
+  "A ICEYE publicou o estudo de caso “Dark vessels brought to light: Detecting oil trafficking from space” (Embarcações sem rastreio trazidas à luz: detectando o tráfico de petróleo a partir do espaço). O material mostra como dados de satélites SAR da ICEYE e a inteligência artificial marítima da Windward foram usados pela C4ADS.": "ICEYE publicó el estudio de caso “Dark vessels brought to light: Detecting oil trafficking from space” (Embarcaciones sin rastreo sacadas a la luz: detectando el tráfico de petróleo desde el espacio). El material muestra cómo los datos de satélites SAR de ICEYE y la inteligencia artificial marítima de Windward fueron usados por C4ADS.",
+  "O que foi detectado": "Qué se detectó",
+  "Segundo a ICEYE, a combinação dos dois recursos permitiu à C4ADS detectar uma provável transferência de petróleo de navio para navio sob a cobertura da noite.": "Según ICEYE, la combinación de ambos recursos permitió a C4ADS detectar una probable transferencia de petróleo de buque a buque bajo el amparo de la noche.",
+  "Por que o radar": "Por qué radar",
+  "Por usar radar, os satélites SAR da ICEYE captam imagens de dia ou de noite e em qualquer condição de tempo, o que é adequado ao monitoramento marítimo, inclusive à noite. O estudo está classificado pela ICEYE em consciência do domínio marítimo.": "Al usar radar, los satélites SAR de ICEYE capturan imágenes de día o de noche y con cualquier condición climática, lo que resulta adecuado para el monitoreo marítimo, incluso de noche. ICEYE clasifica el estudio en conciencia del dominio marítimo.",
+  "SAR + IA": "SAR + IA",
+  "dados da ICEYE e IA marítima da Windward": "datos de ICEYE e IA marítima de Windward",
+  "Noite": "Noche",
+  "transferência de petróleo detectada": "transferencia de petróleo detectada",
+  "Marítimo": "Marítimo",
+  "consciência do domínio marítimo": "conciencia del dominio marítimo",
+  "Estudo de caso da ICEYE (C4ADS)": "Estudio de caso de ICEYE (C4ADS)",
+  "Estudo de caso da C4ADS: embarcações sem rastreio trazidas à luz": "Estudio de caso de C4ADS: embarcaciones sin rastreo sacadas a la luz",
+  "Embarcações sem rastreio trazidas à luz: detectando o tráfico de petróleo a partir do espaço": "Embarcaciones sin rastreo sacadas a la luz: detectando el tráfico de petróleo desde el espacio",
+  "Descubra como os dados de satélites SAR da ICEYE e a IA marítima da Windward permitiram à C4ADS detectar uma provável transferência de petróleo de navio para navio sob a cobertura da noite.": "Descubra cómo los datos de satélites SAR de ICEYE y la IA marítima de Windward permitieron a C4ADS detectar una probable transferencia de petróleo de buque a buque bajo el amparo de la noche.",
+  "Organização sem fins lucrativos dos EUA.": "Organización sin fines de lucro de EE. UU.",
+  "EUA": "EE. UU.",
+  "Estudo aplicado": "Estudio aplicado",
+  "Estudo de caso em que dados SAR da ICEYE e a IA marítima da Windward permitiram detectar uma provável transferência noturna de petróleo entre navios.": "Estudio de caso en que datos SAR de ICEYE y la IA marítima de Windward permitieron detectar una probable transferencia nocturna de petróleo entre buques."
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "slug": "descartes-underwriting",
+ "kind": "company",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/Descartes_recolored.png",
+ "name": [
+  "Descartes Underwriting",
+  "Descartes Underwriting"
+ ],
+ "country": [
+  "França",
+  "France"
+ ],
+ "date": [
+  "20 de outubro de 2021",
+  "October 20, 2021"
+ ],
+ "img": "https://www.iceye.com/hubfs/Descartes_Underwriting_ICEYE_partnership.png",
+ "title": [
+  "Descartes Underwriting e ICEYE firmam parceria para o desenho de produtos de seguro paramétrico contra enchentes",
+  "Descartes Underwriting and ICEYE partner on parametric flood insurance product design"
+ ],
+ "sub": [
+  "A maior seguradora independente especializada em seguro paramétrico vai usar os dados e o monitoramento de enchentes por SAR da ICEYE para definir gatilhos paramétricos precisos e pagar sinistros rapidamente, na localização exata dos clientes dentro de uma enchente.",
+  "The largest independent parametric-specialised insurer will use ICEYE’s SAR flood data and monitoring to set precise parametric triggers and pay claims quickly, at exact client locations within a flood."
+ ],
+ "secs": [
+  [
+   [
+    "A parceria",
+    "The partnership"
+   ],
+   [
+    "Em 20 de outubro de 2021, a ICEYE anunciou uma parceria com a Descartes Underwriting, descrita como a maior empresa independente especializada em seguro paramétrico. Ela combina a capacidade da Descartes de incorporar tecnologia de ponta ao desenho de seus produtos de seguro paramétrico com os dados e a capacidade de monitoramento de enchentes por SAR da ICEYE.",
+    "On October 20, 2021, ICEYE announced a partnership with Descartes Underwriting, described as the largest independent parametric-specialised firm. It combines Descartes’ ability to build state-of-the-art technology into its parametric insurance product design with ICEYE’s SAR flood data and monitoring capabilities."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "A ICEYE oferece um método verificável de medir a profundidade de enchentes globalmente, em tempo quase real, combinando dados SAR com medições de fontes auxiliares. Seu monitoramento informa se um determinado parâmetro foi atingido ou superado em qualquer local do mundo, o que dá à Descartes uma fonte de dados independente, de terceiro, para seus contratos paramétricos.",
+    "ICEYE provides a verifiable method of measuring flood depth globally in near real time, combining SAR data with measurements from auxiliary sources. Its monitoring reports whether a given parameter has been met or exceeded at any location worldwide, which gives Descartes an independent third-party data source for its parametric contracts."
+   ]
+  ],
+  [
+   [
+    "Como é usado",
+    "How it is used"
+   ],
+   [
+    "Com os insights de enchentes de múltiplas fontes da ICEYE, a Descartes pode definir gatilhos paramétricos precisos para uma base de clientes global maior e pagar sinistros rapidamente com base na localização exata dos clientes dentro de um evento de enchente. A cobertura global de imagens também permite estender apólices paramétricas a regiões em que limitações de dados impediam a cobertura.",
+    "With ICEYE’s multi-source flood insights, Descartes can set precise parametric triggers for a larger global client base and make swift claims payments based on exact client locations within a flood event. Global imagery coverage also allows parametric policies to extend to regions where data limitations had prevented coverage."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "As enchentes estão entre os perigos naturais mais custosos e recorrentes e são cada vez mais difíceis de modelar e segurar, sobretudo onde há mudanças graduais de elevação ou superfícies impermeáveis em expansão. Medidores e sensores físicos de enchente também podem perder dados durante os eventos. A parceria busca resolver esses pontos críticos para a precificação de seguros e o processamento de sinistros.",
+    "Floods rank among the most costly and recurrent natural hazards, and are increasingly hard to model and insure, especially where elevation changes are granular or impervious surfaces are expanding. Physical flood gauges and sensors can also lose data during events. The partnership seeks to address these pain points for insurance pricing and claims processing."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Maior",
+   "Largest",
+   "seguradora independente especializada em seguro paramétrico",
+   "independent parametric-specialised insurer"
+  ],
+  [
+   "Global",
+   "Global",
+   "cobertura de dados de enchentes por SAR",
+   "SAR flood data coverage"
+  ],
+  [
+   "Out/2021",
+   "Oct 2021",
+   "parceria anunciada",
+   "partnership announced"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/descartes-underwriting-and-iceye-announce-partnership-to-propel-parametric-insurance-product-design-with-advanced-flood-observation-technology",
+   [
+    "Comunicado da ICEYE (out/2021)",
+    "ICEYE press release (Oct 2021)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/descartes-underwriting-and-iceye-announce-partnership-to-propel-parametric-insurance-product-design-with-advanced-flood-observation-technology",
+    "title": {
+     "en": "Descartes Underwriting and ICEYE Announce Partnership to Propel Parametric Insurance Product Design with Advanced Flood Observation Technology",
+     "pt": "Descartes Underwriting e ICEYE anunciam parceria para impulsionar o desenho de produtos de seguro paramétrico com tecnologia avançada de observação de enchentes"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "The collaboration combines Descartes’ understanding and ability to incorporate state-of-the-art technology into parametric insurance product design with flood data from leading commercial radar satellite operator.",
+      "pt": "A colaboração combina a compreensão da Descartes e sua capacidade de incorporar tecnologia de ponta ao desenho de produtos de seguro paramétrico com dados de enchentes de uma operadora comercial líder de satélites de radar."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – October 20, 2021 – ICEYE, a leader in persistent monitoring and provider of flood hazard data today announced a partnership with Descartes Underwriting, the largest independent parametric-specialized firm. The collaboration will push the frontier of flood risk modelling and parametric insurance by combining Descartes’ ability to incorporate state-of-the-art technology into its parametric insurance product design with ICEYE’s innovative synthetic-aperture radar (SAR) flood data and monitoring capabilities. Leveraging ICEYE’s multi-source flood insights, Descartes will be able to establish precise parametric triggers for a larger global client-base and make swift claims payment based on exact client locations within a flood event.",
+      "pt": "Helsinque, Finlândia, 20 de outubro de 2021. A ICEYE, líder em monitoramento persistente e provedora de dados de perigo de enchentes, anunciou hoje uma parceria com a Descartes Underwriting, a maior empresa independente especializada em seguro paramétrico. A colaboração vai levar mais longe a fronteira da modelagem de risco de enchentes e do seguro paramétrico, combinando a capacidade da Descartes de incorporar tecnologia de ponta ao desenho de seus produtos paramétricos com os dados e a capacidade de monitoramento de enchentes por radar de abertura sintética (SAR) da ICEYE. Com os insights de enchentes de múltiplas fontes da ICEYE, a Descartes poderá estabelecer gatilhos paramétricos precisos para uma base de clientes global maior e pagar sinistros rapidamente com base na localização exata de cada cliente dentro de um evento de enchente."
+     },
+     {
+      "t": "p",
+      "en": "Floods rank among the most costly and recurrent natural hazards across all regions of the world. Compounded by climate change, flood risk has also proven increasingly challenging to model and insure. Accurate assessment and data coverage for areas with granular elevation changes, or rapidly expanding impervious surfaces, pose technical hurdles for insurers. Data loss and inaccuracies during flood events, due to the inherent vulnerabilities of physical flood gauges and sensors, can also prove especially challenging for insurance pricing and claims processing. The partnership between Descartes Underwriting and ICEYE seeks to address these pain points.",
+      "pt": "As enchentes estão entre os perigos naturais mais custosos e recorrentes em todas as regiões do mundo. Agravado pela mudança climática, o risco de enchentes também se mostra cada vez mais difícil de modelar e segurar. A avaliação precisa e a cobertura de dados em áreas com mudanças graduais de elevação, ou com superfícies impermeáveis em rápida expansão, impõem obstáculos técnicos às seguradoras. A perda e as imprecisões de dados durante enchentes, por causa das vulnerabilidades inerentes de medidores e sensores físicos, também podem ser especialmente difíceis para a precificação e o processamento de sinistros. A parceria entre Descartes Underwriting e ICEYE busca resolver esses pontos críticos."
+     },
+     {
+      "t": "p",
+      "en": "With a growing fleet of SAR satellites in orbit, ICEYE can provide insurance companies with a verifiable method of measuring flood depth globally in near real-time. The solution, which combines ICEYE’s SAR data with measurements from auxiliary sources, can enable insurance companies to provide parametric coverage for flood events at any location in the world. The global coverage of ICEYE imagery also allows the expansion of parametric insurance policies into regions and geographies where data limitations impeded previous coverage.",
+      "pt": "Com uma frota crescente de satélites SAR em órbita, a ICEYE pode oferecer às seguradoras um método verificável de medir a profundidade de enchentes globalmente, em tempo quase real. A solução, que combina os dados SAR da ICEYE com medições de fontes auxiliares, pode permitir que as seguradoras ofereçam cobertura paramétrica para eventos de enchente em qualquer lugar do mundo. A cobertura global das imagens da ICEYE também permite expandir apólices de seguro paramétrico para regiões e geografias em que limitações de dados impediam a cobertura até então."
+     },
+     {
+      "t": "p",
+      "en": "Sébastien Piguet, Co-founder & Head of Underwriting at Descartes Underwriting: “We consider access to accurate data, provided by an independent third party, to be a prerequisite for all parametric insurance contracts. We are thus delighted to partner with ICEYE to advance the frontier of parametric flood insurance and expand our offering to a wider geographic client-base based on ICEYE’s data.”",
+      "pt": "Sébastien Piguet, cofundador e chefe de Subscrição da Descartes Underwriting: “Consideramos o acesso a dados precisos, fornecidos por um terceiro independente, um pré-requisito para todos os contratos de seguro paramétrico. Por isso, temos grande satisfação em nos associar à ICEYE para avançar a fronteira do seguro paramétrico contra enchentes e ampliar nossa oferta a uma base de clientes geográfica mais ampla, com base nos dados da ICEYE.”"
+     },
+     {
+      "t": "p",
+      "en": "Lisa Wardlaw, Global Head of Insurance Solutions at ICEYE: “The climate crisis calls for a revolutionary approach to insurance that fuses science, data and finance. We are proud to partner with Descartes, a company that shares our commitment to innovation. Our unique global flood monitoring solutions consistently provide data on whether a given parameter has been met or exceeded at any location worldwide. By reporting on such activity quickly and effectively, ICEYE is enabling flood monitoring that has been impossible until now.”",
+      "pt": "Lisa Wardlaw, diretora global de Soluções para Seguros da ICEYE: “A crise climática exige uma abordagem revolucionária de seguros, que una ciência, dados e finanças. Temos orgulho de nos associar à Descartes, uma empresa que compartilha nosso compromisso com a inovação. Nossas soluções globais exclusivas de monitoramento de enchentes informam de forma consistente se um determinado parâmetro foi atingido ou superado em qualquer local do mundo. Ao relatar essa atividade de modo rápido e eficaz, a ICEYE viabiliza um monitoramento de enchentes que até agora era impossível.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Descartes Underwriting",
+  "domain": "descartesunderwriting.com",
+  "desc": "Seguradora especializada em seguro paramétrico.",
+  "country": "França",
+  "sector": "Seguros",
+  "relation": "Parceiro",
+  "explanation": "Parceria anunciada em outubro de 2021 para usar os dados de enchentes por SAR da ICEYE no desenho de produtos de seguro paramétrico e no pagamento rápido de sinistros."
+ },
+ "topics": [
+  "floods",
+  "insurance"
+ ],
+ "es": {
+  "A colaboração combina a compreensão da Descartes e sua capacidade de incorporar tecnologia de ponta ao desenho de produtos de seguro paramétrico com dados de enchentes de uma operadora comercial líder de satélites de radar.": "La colaboración combina la comprensión de Descartes y su capacidad de incorporar tecnología de vanguardia al diseño de productos de seguro paramétrico con datos de inundaciones de un operador comercial líder de satélites de radar.",
+  "Helsinque, Finlândia, 20 de outubro de 2021. A ICEYE, líder em monitoramento persistente e provedora de dados de perigo de enchentes, anunciou hoje uma parceria com a Descartes Underwriting, a maior empresa independente especializada em seguro paramétrico. A colaboração vai levar mais longe a fronteira da modelagem de risco de enchentes e do seguro paramétrico, combinando a capacidade da Descartes de incorporar tecnologia de ponta ao desenho de seus produtos paramétricos com os dados e a capacidade de monitoramento de enchentes por radar de abertura sintética (SAR) da ICEYE. Com os insights de enchentes de múltiplas fontes da ICEYE, a Descartes poderá estabelecer gatilhos paramétricos precisos para uma base de clientes global maior e pagar sinistros rapidamente com base na localização exata de cada cliente dentro de um evento de enchente.": "Helsinki, Finlandia, 20 de octubre de 2021. ICEYE, líder en monitoreo persistente y proveedor de datos de peligro de inundaciones, anunció hoy una alianza con Descartes Underwriting, la mayor firma independiente especializada en seguros paramétricos. La colaboración llevará más lejos la frontera de la modelación del riesgo de inundaciones y del seguro paramétrico, al combinar la capacidad de Descartes de incorporar tecnología de vanguardia al diseño de sus productos paramétricos con los datos y la capacidad de monitoreo de inundaciones por radar de apertura sintética (SAR) de ICEYE. Con la información de inundaciones de múltiples fuentes de ICEYE, Descartes podrá establecer detonantes paramétricos precisos para una base de clientes global más amplia y pagar siniestros con rapidez según la ubicación exacta de cada cliente dentro de un evento de inundación.",
+  "As enchentes estão entre os perigos naturais mais custosos e recorrentes em todas as regiões do mundo. Agravado pela mudança climática, o risco de enchentes também se mostra cada vez mais difícil de modelar e segurar. A avaliação precisa e a cobertura de dados em áreas com mudanças graduais de elevação, ou com superfícies impermeáveis em rápida expansão, impõem obstáculos técnicos às seguradoras. A perda e as imprecisões de dados durante enchentes, por causa das vulnerabilidades inerentes de medidores e sensores físicos, também podem ser especialmente difíceis para a precificação e o processamento de sinistros. A parceria entre Descartes Underwriting e ICEYE busca resolver esses pontos críticos.": "Las inundaciones se cuentan entre los peligros naturales más costosos y recurrentes en todas las regiones del mundo. Agravado por el cambio climático, el riesgo de inundación también ha resultado cada vez más difícil de modelar y asegurar. La evaluación precisa y la cobertura de datos en áreas con cambios graduales de elevación, o con superficies impermeables en rápida expansión, plantean obstáculos técnicos para las aseguradoras. La pérdida y las imprecisiones de datos durante las inundaciones, debido a las vulnerabilidades inherentes de los medidores y sensores físicos, también pueden resultar especialmente difíciles para la tarificación y el procesamiento de siniestros. La alianza entre Descartes Underwriting e ICEYE busca resolver estos puntos críticos.",
+  "Com uma frota crescente de satélites SAR em órbita, a ICEYE pode oferecer às seguradoras um método verificável de medir a profundidade de enchentes globalmente, em tempo quase real. A solução, que combina os dados SAR da ICEYE com medições de fontes auxiliares, pode permitir que as seguradoras ofereçam cobertura paramétrica para eventos de enchente em qualquer lugar do mundo. A cobertura global das imagens da ICEYE também permite expandir apólices de seguro paramétrico para regiões e geografias em que limitações de dados impediam a cobertura até então.": "Con una flota creciente de satélites SAR en órbita, ICEYE puede ofrecer a las compañías de seguros un método verificable para medir la profundidad de las inundaciones a nivel global, en tiempo casi real. La solución, que combina los datos SAR de ICEYE con mediciones de fuentes auxiliares, puede permitir que las aseguradoras ofrezcan cobertura paramétrica para eventos de inundación en cualquier lugar del mundo. La cobertura global de las imágenes de ICEYE también permite extender las pólizas de seguro paramétrico a regiones y geografías donde las limitaciones de datos impedían la cobertura hasta ahora.",
+  "Sébastien Piguet, cofundador e chefe de Subscrição da Descartes Underwriting: “Consideramos o acesso a dados precisos, fornecidos por um terceiro independente, um pré-requisito para todos os contratos de seguro paramétrico. Por isso, temos grande satisfação em nos associar à ICEYE para avançar a fronteira do seguro paramétrico contra enchentes e ampliar nossa oferta a uma base de clientes geográfica mais ampla, com base nos dados da ICEYE.”": "Sébastien Piguet, cofundador y director de Suscripción de Descartes Underwriting: “Consideramos que el acceso a datos precisos, proporcionados por un tercero independiente, es un requisito previo para todos los contratos de seguro paramétrico. Por eso nos complace asociarnos con ICEYE para avanzar la frontera del seguro paramétrico contra inundaciones y ampliar nuestra oferta a una base de clientes geográficamente más amplia, con base en los datos de ICEYE.”",
+  "Lisa Wardlaw, diretora global de Soluções para Seguros da ICEYE: “A crise climática exige uma abordagem revolucionária de seguros, que una ciência, dados e finanças. Temos orgulho de nos associar à Descartes, uma empresa que compartilha nosso compromisso com a inovação. Nossas soluções globais exclusivas de monitoramento de enchentes informam de forma consistente se um determinado parâmetro foi atingido ou superado em qualquer local do mundo. Ao relatar essa atividade de modo rápido e eficaz, a ICEYE viabiliza um monitoramento de enchentes que até agora era impossível.”": "Lisa Wardlaw, directora global de Soluciones para Seguros de ICEYE: “La crisis climática exige un enfoque revolucionario de los seguros, que fusione ciencia, datos y finanzas. Estamos orgullosos de asociarnos con Descartes, una empresa que comparte nuestro compromiso con la innovación. Nuestras soluciones globales exclusivas de monitoreo de inundaciones informan de forma constante si un parámetro determinado se alcanzó o se superó en cualquier lugar del mundo. Al reportar esta actividad de manera rápida y eficaz, ICEYE habilita un monitoreo de inundaciones que hasta ahora era imposible.”",
+  "Descartes Underwriting e ICEYE anunciam parceria para impulsionar o desenho de produtos de seguro paramétrico com tecnologia avançada de observação de enchentes": "Descartes Underwriting e ICEYE anuncian una alianza para impulsionar el diseño de productos de seguro paramétrico con tecnología avanzada de observación de inundaciones",
+  "Descartes Underwriting": "Descartes Underwriting",
+  "França": "Francia",
+  "20 de outubro de 2021": "20 de octubre de 2021",
+  "Descartes Underwriting e ICEYE firmam parceria para o desenho de produtos de seguro paramétrico contra enchentes": "Descartes Underwriting e ICEYE se asocian para el diseño de productos de seguro paramétrico contra inundaciones",
+  "A maior seguradora independente especializada em seguro paramétrico vai usar os dados e o monitoramento de enchentes por SAR da ICEYE para definir gatilhos paramétricos precisos e pagar sinistros rapidamente, na localização exata dos clientes dentro de uma enchente.": "La mayor aseguradora independiente especializada en seguros paramétricos usará los datos y el monitoreo de inundaciones por SAR de ICEYE para fijar detonantes paramétricos precisos y pagar siniestros con rapidez, en la ubicación exacta de los clientes dentro de una inundación.",
+  "A parceria": "La alianza",
+  "Em 20 de outubro de 2021, a ICEYE anunciou uma parceria com a Descartes Underwriting, descrita como a maior empresa independente especializada em seguro paramétrico. Ela combina a capacidade da Descartes de incorporar tecnologia de ponta ao desenho de seus produtos de seguro paramétrico com os dados e a capacidade de monitoramento de enchentes por SAR da ICEYE.": "El 20 de octubre de 2021, ICEYE anunció una alianza con Descartes Underwriting, descrita como la mayor firma independiente especializada en seguros paramétricos. Combina la capacidad de Descartes de incorporar tecnología de vanguardia al diseño de sus productos de seguro paramétrico con los datos y la capacidad de monitoreo de inundaciones por SAR de ICEYE.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "A ICEYE oferece um método verificável de medir a profundidade de enchentes globalmente, em tempo quase real, combinando dados SAR com medições de fontes auxiliares. Seu monitoramento informa se um determinado parâmetro foi atingido ou superado em qualquer local do mundo, o que dá à Descartes uma fonte de dados independente, de terceiro, para seus contratos paramétricos.": "ICEYE ofrece un método verificable para medir la profundidad de las inundaciones a nivel global, en tiempo casi real, que combina datos SAR con mediciones de fuentes auxiliares. Su monitoreo informa si un parámetro determinado se alcanzó o se superó en cualquier lugar del mundo, lo que da a Descartes una fuente de datos independiente, de un tercero, para sus contratos paramétricos.",
+  "Como é usado": "Cómo se usa",
+  "Com os insights de enchentes de múltiplas fontes da ICEYE, a Descartes pode definir gatilhos paramétricos precisos para uma base de clientes global maior e pagar sinistros rapidamente com base na localização exata dos clientes dentro de um evento de enchente. A cobertura global de imagens também permite estender apólices paramétricas a regiões em que limitações de dados impediam a cobertura.": "Con la información de inundaciones de múltiples fuentes de ICEYE, Descartes puede fijar detonantes paramétricos precisos para una base de clientes global más amplia y pagar siniestros con rapidez según la ubicación exacta de los clientes dentro de un evento de inundación. La cobertura global de imágenes también permite extender las pólizas paramétricas a regiones donde las limitaciones de datos impedían la cobertura.",
+  "Por que importa": "Por qué importa",
+  "As enchentes estão entre os perigos naturais mais custosos e recorrentes e são cada vez mais difíceis de modelar e segurar, sobretudo onde há mudanças graduais de elevação ou superfícies impermeáveis em expansão. Medidores e sensores físicos de enchente também podem perder dados durante os eventos. A parceria busca resolver esses pontos críticos para a precificação de seguros e o processamento de sinistros.": "Las inundaciones se cuentan entre los peligros naturales más costosos y recurrentes, y son cada vez más difíciles de modelar y asegurar, sobre todo donde hay cambios graduales de elevación o superficies impermeables en expansión. Los medidores y sensores físicos de inundación también pueden perder datos durante los eventos. La alianza busca resolver estos puntos críticos para la tarificación de seguros y el procesamiento de siniestros.",
+  "Comunicado da ICEYE (out/2021)": "Comunicado de ICEYE (oct/2021)",
+  "Seguradora especializada em seguro paramétrico.": "Aseguradora especializada en seguros paramétricos.",
+  "Seguros": "Seguros",
+  "Parceiro": "Socio",
+  "Parceria anunciada em outubro de 2021 para usar os dados de enchentes por SAR da ICEYE no desenho de produtos de seguro paramétrico e no pagamento rápido de sinistros.": "Alianza anunciada en octubre de 2021 para usar los datos de inundaciones por SAR de ICEYE en el diseño de productos de seguro paramétrico y en el pago rápido de siniestros.",
+  "Maior": "Mayor",
+  "Global": "Global",
+  "seguradora independente especializada em seguro paramétrico": "aseguradora independiente especializada en seguros paramétricos",
+  "cobertura de dados de enchentes por SAR": "cobertura de datos de inundaciones por SAR",
+  "parceria anunciada": "alianza anunciada"
+ }
+}

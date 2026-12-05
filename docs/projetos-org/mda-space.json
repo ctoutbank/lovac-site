@@ -1,0 +1,292 @@
+{
+ "slug": "mda-space",
+ "kind": "company",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/Press_Releases/MDA_PrimaryLogo_Black_RGB.png",
+ "name": [
+  "MDA Space",
+  "MDA Space"
+ ],
+ "country": [
+  "Canadá",
+  "Canada"
+ ],
+ "date": [
+  "15 de dezembro de 2021 · satélite lançado em 4 de dezembro de 2026",
+  "December 15, 2021 · satellite launched December 4, 2026"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/ICEYE_MDA.jpg",
+ "title": [
+  "MDA Space integra um satélite SAR em banda X da ICEYE à constelação CHORUS",
+  "MDA Space integrates an ICEYE X-band SAR satellite into its CHORUS constellation"
+ ],
+ "sub": [
+  "A ICEYE fornece à MDA um satélite SAR em banda X para o CHORUS, que voa na mesma órbita e trilha de um satélite em banda C da MDA. O satélite foi lançado em 4 de dezembro de 2026.",
+  "ICEYE supplies MDA with an X-band SAR satellite for CHORUS, flying the same orbit and ground track as MDA’s C-band satellite. It was launched on December 4, 2026."
+ ],
+ "secs": [
+  [
+   [
+    "O acordo",
+    "The agreement"
+   ],
+   [
+    "Em 15 de dezembro de 2021, durante a World Satellite Business Week, em Paris, a MDA e a ICEYE anunciaram um acordo para que a ICEYE fornecesse uma espaçonave SAR em banda X ao CHORUS, a missão comercial de observação da Terra de nova geração da MDA. As empresas assinaram também um acordo de distribuição separado: a MDA pode vender dados em banda X da ICEYE, atuais e futuros, a clientes selecionados do RADARSAT-2.",
+    "On December 15, 2021, at World Satellite Business Week in Paris, MDA and ICEYE announced an agreement for ICEYE to supply an X-band SAR spacecraft for CHORUS, MDA’s next generation commercial Earth observation mission. The companies also signed a separate distribution agreement: MDA can sell ICEYE’s existing and future X-band data to select RADARSAT-2 customers."
+   ]
+  ],
+  [
+   [
+    "Como o par de satélites funciona",
+    "How the satellite pair works"
+   ],
+   [
+    "O satélite em banda X voa na mesma órbita de média inclinação e na mesma trilha no solo do satélite SAR em banda C construído pela MDA. O sensor em banda C monitora grandes áreas e detecta objetos de interesse, como uma embarcação no mar (o “tip”); em seguida, o sensor em banda X, de alta resolução, aproxima a imagem para identificá-lo (o “cue”).",
+    "The X-band satellite flies the same mid-inclination orbit and ground track as the MDA-built C-band SAR satellite. The C-band sensor monitors broad areas to detect objects of interest, such as a vessel at sea (the “tip”). Following on the same track, the high-resolution X-band sensor then zooms in on that object to identify it (the “cue”)."
+   ]
+  ],
+  [
+   [
+    "O que o CHORUS oferece",
+    "What CHORUS delivers"
+   ],
+   [
+    "O CHORUS foi desenhado com foco em vigilância marítima, com modos dedicados de detecção de embarcações. Com o modo de 25 m, pode imageá-las numa área equivalente a 40% das zonas econômicas exclusivas do planeta, mais de 55 milhões de km², por dia. A constelação captura imagens de faixas de 700 km de largura até detalhes em modo spotlight de 25 cm, de dia ou de noite e em qualquer clima.",
+    "CHORUS is designed with a focus on maritime surveillance, with dedicated vessel detection imaging modes. Using the 25 m Vessel Detection Mode, it can collect an area equal to 40% of the global Exclusive Economic Zones, over 55 million square kilometres, every day. The constellation captures imagery from 700 km-wide swaths down to 25 cm spotlight detail, day or night and in any weather."
+   ]
+  ],
+  [
+   [
+    "Lançamento e aplicações",
+    "Launch and uses"
+   ],
+   [
+    "Em 4 de dezembro de 2026, o satélite da ICEYE para o CHORUS foi lançado de Cabo Canaveral, na Flórida, junto com dois outros satélites da ICEYE, a bordo de um foguete da SpaceX. Segundo a ICEYE, cada nave estabeleceu comunicação e as operações de comissionamento estão em andamento. A missão apoia vigilância marítima, resposta a desastres, monitoramento ambiental e análise geoespacial.",
+    "On December 4, 2026, ICEYE’s satellite for CHORUS lifted off from Cape Canaveral, Florida, together with two other ICEYE satellites, aboard a SpaceX rocket. According to ICEYE, each spacecraft has established communication and commissioning operations are underway. The mission supports maritime surveillance, disaster response, environmental monitoring and geospatial analytics."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "55 mi km²",
+   "55 million km²",
+   "por dia em zonas econômicas exclusivas (modo de 25 m)",
+   "per day over Exclusive Economic Zones (25 m mode)"
+  ],
+  [
+   "700 km",
+   "700 km",
+   "largura das faixas imageadas, até 25 cm em spotlight",
+   "swath width, down to 25 cm spotlight"
+  ],
+  [
+   "4 dez. 2026",
+   "Dec 4, 2026",
+   "lançamento do satélite da ICEYE para o CHORUS",
+   "launch of ICEYE’s CHORUS satellite"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/mda-and-iceye-sign-agreement-to-integrate-x-band-sar-satellite-into-mda-chorus-constellation",
+   [
+    "Comunicado do acordo (dez/2021)",
+    "Agreement release (Dec 2021)"
+   ]
+  ],
+  [
+   "https://www.iceye.com/newsroom/press-releases/three-new-iceye-satellites-including-one-for-mda-chorus-successfully-launched",
+   [
+    "Comunicado do lançamento (dez/2026)",
+    "Launch release (Dec 2026)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/mda-and-iceye-sign-agreement-to-integrate-x-band-sar-satellite-into-mda-chorus-constellation",
+    "title": {
+     "en": "MDA and ICEYE Sign Agreement to Integrate X-band SAR Satellite Into MDA’s CHORUS™ Constellation",
+     "pt": "MDA e ICEYE assinam acordo para integrar um satélite SAR em banda X à constelação CHORUS™ da MDA"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "Following extensive analysis, MDA selects the best of New Space X-band providers to combine with its world-leading C-band radar capability.",
+      "pt": "Após uma análise extensa, a MDA seleciona o melhor dos fornecedores New Space de banda X para combinar com sua capacidade de radar em banda C, líder mundial."
+     },
+     {
+      "t": "p",
+      "en": "Paris, FRANCE – December 15, 2021 – MDA Ltd. (TSX:MDA) and ICEYE today announced at the World Satellite Business Week event that they have entered into an agreement for ICEYE to supply an X-band Synthetic Aperture Radar (SAR) spacecraft for CHORUS, MDA’s next generation commercial Earth observation mission. A collaborative multi-sensor constellation, CHORUS brings together diverse and unique imagery and data sources, changing how and when we see the world by providing a new level of real-time insight and innovative Earth observation services.",
+      "pt": "Paris, FRANÇA, 15 de dezembro de 2021. A MDA Ltd. (TSX:MDA) e a ICEYE anunciaram hoje, durante a World Satellite Business Week, um acordo para que a ICEYE forneça uma espaçonave de radar de abertura sintética (SAR) em banda X ao CHORUS, a missão comercial de observação da Terra de nova geração da MDA. Constelação colaborativa e multissensor, o CHORUS reúne fontes de imagens e dados diversas e singulares, mudando como e quando vemos o mundo ao oferecer um novo nível de percepção em tempo real e serviços inovadores de observação da Terra."
+     },
+     {
+      "t": "p",
+      "en": "Building on the legendary RADARSAT program, CHORUS will include C-band and X-band SAR satellites operating in a unique mid-inclination orbit with day or night imaging in all weather conditions. An essential element of the CHORUS constellation, the X-band spacecraft will fly in the same mid-inclination orbit with the identical ground track as the MDA-built C-band SAR satellite.",
+      "pt": "Com base no lendário programa RADARSAT, o CHORUS incluirá satélites SAR em banda C e em banda X operando em uma órbita única de média inclinação, com imagens de dia ou de noite e em todas as condições meteorológicas. Elemento essencial da constelação, a espaçonave em banda X voará na mesma órbita de média inclinação e na mesma trilha no solo do satélite SAR em banda C construído pela MDA."
+     },
+     {
+      "t": "p",
+      "en": "This revolutionary approach will provide the most extensive radar imaging capacity available on the market, with higher imaging performance, higher frequency imaging, variable imaging times, more imaging time per orbit, fast tasking, faster delivery timelines and Near Real-Time (NRT) data exploitation aided by machine-learning and artificial intelligence.",
+      "pt": "Essa abordagem revolucionária oferecerá a maior capacidade de imageamento por radar disponível no mercado, com maior desempenho de imagem, imagens de maior frequência, tempos de imageamento variáveis, mais tempo de imageamento por órbita, programação rápida, prazos de entrega menores e exploração de dados em tempo quase real (NRT) com apoio de aprendizado de máquina e inteligência artificial."
+     },
+     {
+      "t": "p",
+      "en": "Adding a trailing high-resolution X-band SAR satellite to a powerful C-band SAR satellite will also unlock new use cases, including tipping and cueing techniques that allow MDA’s leading broad area sensor to monitor an area of interest (the “tip”) and to zoom in on objects of interest (the “cue”) using the trailing high resolution sensor.",
+      "pt": "Acrescentar um satélite SAR em banda X de alta resolução, na retaguarda, a um poderoso satélite SAR em banda C também abrirá novos usos, incluindo técnicas de tip and cue, em que o sensor de grandes áreas da MDA monitora uma área de interesse (o “tip”) e o sensor de alta resolução que o segue aproxima objetos de interesse (o “cue”)."
+     },
+     {
+      "t": "p",
+      "en": "Combining C-band and X-band capabilities, CHORUS will significantly enhance existing services and enable new applications not feasible with existing SAR satellites. Features include:",
+      "pt": "Ao combinar as capacidades das bandas C e X, o CHORUS aprimorará de forma significativa os serviços existentes e viabilizará novas aplicações impossíveis com os satélites SAR atuais. Entre os recursos:"
+     },
+     {
+      "t": "li",
+      "en": "Designed with a focus on maritime surveillance applications, CHORUS will have dedicated vessel detection imaging modes with an imaging capacity to collect an area equal to 40% of the global Exclusive Economic Zones (EEZ) – or over 55 million square kilometres – every day using the 25m Vessel Detection Mode.",
+      "pt": "Projetado com foco em aplicações de vigilância marítima, o CHORUS terá modos de imageamento dedicados à detecção de embarcações, com capacidade de coletar uma área equivalente a 40% das zonas econômicas exclusivas (ZEE) do planeta, ou mais de 55 milhões de quilômetros quadrados, por dia, usando o Modo de Detecção de Embarcações de 25 m."
+     },
+     {
+      "t": "li",
+      "en": "CHORUS will enable a new level of precision all-weather satellite monitoring of icebergs in the North Atlantic. This is currently achieved by crewed aircraft observations supplemented with Earth observation satellite imagery.",
+      "pt": "O CHORUS permitirá um novo nível de precisão no monitoramento por satélite, em qualquer clima, de icebergs no Atlântico Norte. Hoje isso é feito com observações de aeronaves tripuladas, complementadas por imagens de satélites de observação da Terra."
+     },
+     {
+      "t": "li",
+      "en": "The mission will enable tipping and cueing operations between wide area surveillance to high-resolution point target monitoring. This unique capability is especially useful, when fused with space-based Automatic Identification System (AIS) data, for use cases such as broad area ship detection and vessel classification to support dark vessel detection activities.",
+      "pt": "A missão permitirá operações de tip and cue, da vigilância de grandes áreas ao monitoramento de alvos pontuais em alta resolução. Essa capacidade única é especialmente útil, quando combinada com dados do Sistema de Identificação Automática (AIS) obtidos do espaço, em usos como detecção de navios em grandes áreas e classificação de embarcações, para apoiar a detecção de embarcações “escuras”."
+     },
+     {
+      "t": "li",
+      "en": "The X-band satellite will operate in a trailing orbit which will enhance image correlation, allowing for more effective image fusion, measurements, exploitation and event or object characterization.",
+      "pt": "O satélite em banda X operará em órbita de retaguarda, o que melhora a correlação das imagens e permite fusão de imagens, medições, exploração e caracterização de eventos ou objetos mais eficazes."
+     },
+     {
+      "t": "p",
+      "en": "The companies also announced that they have signed a separate distribution agreement that will allow MDA to sell ICEYE’s existing and future X-band data to select RADARSAT-2 customers as well as to develop value-added products to immediately take advantage of advanced information data integration and analytics from these two types of SAR sensors.",
+      "pt": "As empresas anunciaram ainda a assinatura de um acordo de distribuição separado, que permitirá à MDA vender dados em banda X da ICEYE, atuais e futuros, a clientes selecionados do RADARSAT-2, além de desenvolver produtos de valor agregado para aproveitar de imediato a integração avançada de dados e as análises desses dois tipos de sensores SAR."
+     },
+     {
+      "t": "p",
+      "en": "MDA owns and operates RADARSAT-2, one of the world’s most capable commercial broad-area imaging satellites. With over 20 imaging modes, and established customers in over 45 countries, RADARSAT-2 delivers operationally reliable products and services supporting a number of use cases, including marine surveillance, ice monitoring, disaster management, environmental monitoring, resource management and mapping.",
+      "pt": "A MDA possui e opera o RADARSAT-2, um dos satélites comerciais de imageamento de grandes áreas mais capazes do mundo. Com mais de 20 modos de imageamento e clientes estabelecidos em mais de 45 países, o RADARSAT-2 entrega produtos e serviços operacionalmente confiáveis para diversos usos, como vigilância marítima, monitoramento de gelo, gestão de desastres, monitoramento ambiental, gestão de recursos e mapeamento."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE operates the world’s largest commercial constellation of SAR satellites and has launched 14 spacecraft to date. The company is planning to further expand its constellation with at least four additional satellites by mid-2022, with the objective of reaching an average access time of three hours anywhere on the globe.",
+      "pt": "A ICEYE opera a maior constelação comercial de satélites SAR do mundo e já lançou 14 espaçonaves. A empresa planeja ampliar a constelação com pelo menos mais quatro satélites até meados de 2022, com o objetivo de atingir um tempo médio de acesso de três horas em qualquer ponto do globo."
+     },
+     {
+      "t": "p",
+      "en": "“We are thrilled to be working with ICEYE to add the X-band satellite for our ground-breaking CHORUS constellation. We now have two best-in-class technologies working together in harmony to bring new insights and actionable data for our customers’ demanding requirements. The agreement to distribute ICEYE data starting now to our RADARSAT-2 customers enables immediate action on the expansion of our information services roadmap.” Mike Greenley, Chief Executive Officer, MDA.",
+      "pt": "“Estamos entusiasmados em trabalhar com a ICEYE para acrescentar o satélite em banda X à nossa inovadora constelação CHORUS. Agora temos duas tecnologias de primeira linha trabalhando em harmonia para trazer novas percepções e dados acionáveis para os requisitos exigentes de nossos clientes. O acordo para distribuir dados da ICEYE, a partir de agora, aos nossos clientes do RADARSAT-2 permite agir de imediato na expansão do nosso roteiro de serviços de informação.” Mike Greenley, diretor-presidente da MDA."
+     },
+     {
+      "t": "p",
+      "en": "“With these pivotal agreements, we recognize an excellent opportunity to showcase the very best of ICEYE’s capabilities and expertise with MDA. ICEYE will ensure the latest high-performance X-band SAR satellite technology and data are seamlessly integrated and always available as part of MDA's CHORUS constellation. We are very proud to strengthen our relationship with MDA and we look forward to delivering them with best-in-class SAR capability for many years to come.” Rafal Modrzewski, Chief Executive Officer and Co-founder, ICEYE.",
+      "pt": "“Com esses acordos decisivos, vemos uma excelente oportunidade de mostrar o melhor das capacidades e da experiência da ICEYE junto à MDA. A ICEYE vai garantir que a mais recente tecnologia e os dados de satélite SAR em banda X de alto desempenho sejam integrados de forma contínua e estejam sempre disponíveis como parte da constelação CHORUS da MDA. Temos muito orgulho de fortalecer nossa relação com a MDA e esperamos entregar a ela capacidade SAR de primeira linha por muitos anos.” Rafal Modrzewski, diretor-presidente e cofundador da ICEYE."
+     }
+    ]
+   },
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/three-new-iceye-satellites-including-one-for-mda-chorus-successfully-launched",
+    "title": {
+     "en": "Three new ICEYE satellites, including one for MDA CHORUS™, successfully launched",
+     "pt": "Três novos satélites da ICEYE, incluindo um para o MDA CHORUS™, são lançados com sucesso"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Helsinki, Finland – December 4, 2026 – ICEYE, the world leader in sovereign intelligence from space, has announced the successful launch and deployment of three new SAR satellites into orbit: one satellite for MDA CHORUS™, the MDA Space next-generation Earth observation constellation, and two additional ICEYE satellites.",
+      "pt": "Helsinque, Finlândia, 4 de dezembro de 2026. A ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciou o lançamento e a implantação bem-sucedidos de três novos satélites SAR em órbita: um para o MDA CHORUS™, a constelação de observação da Terra de nova geração da MDA Space, e dois outros satélites da própria ICEYE."
+     },
+     {
+      "t": "p",
+      "en": "The satellites lifted off on December 4, 2026, aboard the MDA Space - MDA CHORUS mission with SpaceX from Cape Canaveral, Florida, USA. Each spacecraft has established communication, and routine commissioning operations are underway.",
+      "pt": "Os satélites decolaram em 4 de dezembro de 2026, na missão MDA Space - MDA CHORUS, com a SpaceX, de Cabo Canaveral, Flórida, EUA. Cada espaçonave estabeleceu comunicação, e as operações de rotina de comissionamento estão em andamento."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE's contribution to MDA CHORUS™ is an X-band SAR satellite, supplied under its service agreement with MDA Space. It flies the same mid-inclination orbit and ground track as MDA Space's new C-band SAR satellite. Working as a pair, the C-band and ICEYE-built X-band satellites enable tipping and cueing between the two satellites. The C-band sensor monitors broad areas to detect objects of interest, such as a vessel at sea (the \"tip\"). Following on the same track, the high-resolution X-band sensor then zooms in on that object to identify it (the \"cue\").",
+      "pt": "A contribuição da ICEYE ao MDA CHORUS™ é um satélite SAR em banda X, fornecido no âmbito do contrato de serviço com a MDA Space. Ele voa na mesma órbita de média inclinação e na mesma trilha no solo do novo satélite SAR em banda C da MDA Space. Trabalhando em par, o satélite em banda C e o satélite em banda X construído pela ICEYE permitem o tip and cue entre os dois. O sensor em banda C monitora grandes áreas para detectar objetos de interesse, como uma embarcação no mar (o “tip”). Seguindo a mesma trilha, o sensor em banda X, de alta resolução, aproxima a imagem desse objeto para identificá-lo (o “cue”)."
+     },
+     {
+      "t": "p",
+      "en": "The MDA CHORUS™ constellation will capture imagery from 700 km-wide swaths down to 25 cm spotlight detail, day or night and in any weather, supporting maritime surveillance, disaster response, environmental monitoring and geospatial analytics.",
+      "pt": "A constelação MDA CHORUS™ capturará imagens de faixas de 700 km de largura até detalhes de 25 cm em modo spotlight, de dia ou de noite e em qualquer clima, apoiando vigilância marítima, resposta a desastres, monitoramento ambiental e análise geoespacial."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE has successfully launched 87 SAR satellites for the company and its customers to date. The company's production rate is scaling from 50 satellites per year today to 100 annually in 2027.",
+      "pt": "A ICEYE já lançou com sucesso 87 satélites SAR para a empresa e seus clientes. O ritmo de produção está passando de 50 satélites por ano hoje para 100 por ano em 2027."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "MDA Space",
+  "domain": "mda.space",
+  "desc": "Empresa espacial canadense de satélites, robótica e geointeligência.",
+  "country": "Canadá",
+  "sector": "Espacial",
+  "relation": "Parceiro",
+  "explanation": "Desde 2021, a ICEYE fornece um satélite SAR em banda X à constelação CHORUS da MDA, lançado em 4 de dezembro de 2026, e a MDA pode distribuir dados em banda X da ICEYE a clientes do RADARSAT-2."
+ },
+ "topics": [
+  "maritime",
+  "defence-borders",
+  "technology"
+ ],
+ "es": {
+  "MDA Space": "MDA Space",
+  "Canadá": "Canadá",
+  "15 de dezembro de 2021 · satélite lançado em 4 de dezembro de 2026": "15 de diciembre de 2021 · satélite lanzado el 4 de diciembre de 2026",
+  "MDA Space integra um satélite SAR em banda X da ICEYE à constelação CHORUS": "MDA Space integra un satélite SAR en banda X de ICEYE a su constelación CHORUS",
+  "A ICEYE fornece à MDA um satélite SAR em banda X para o CHORUS, que voa na mesma órbita e trilha de um satélite em banda C da MDA. O satélite foi lançado em 4 de dezembro de 2026.": "ICEYE suministra a MDA un satélite SAR en banda X para CHORUS, que vuela en la misma órbita y traza que un satélite en banda C de MDA. Fue lanzado el 4 de diciembre de 2026.",
+  "O acordo": "El acuerdo",
+  "Em 15 de dezembro de 2021, durante a World Satellite Business Week, em Paris, a MDA e a ICEYE anunciaram um acordo para que a ICEYE fornecesse uma espaçonave SAR em banda X ao CHORUS, a missão comercial de observação da Terra de nova geração da MDA. As empresas assinaram também um acordo de distribuição separado: a MDA pode vender dados em banda X da ICEYE, atuais e futuros, a clientes selecionados do RADARSAT-2.": "El 15 de diciembre de 2021, durante la World Satellite Business Week, en París, MDA e ICEYE anunciaron un acuerdo para que ICEYE suministrara una nave SAR en banda X a CHORUS, la misión comercial de observación de la Tierra de nueva generación de MDA. Las empresas firmaron además un acuerdo de distribución separado: MDA puede vender datos en banda X de ICEYE, actuales y futuros, a clientes seleccionados de RADARSAT-2.",
+  "Como o par de satélites funciona": "Cómo funciona el par de satélites",
+  "O satélite em banda X voa na mesma órbita de média inclinação e na mesma trilha no solo do satélite SAR em banda C construído pela MDA. O sensor em banda C monitora grandes áreas e detecta objetos de interesse, como uma embarcação no mar (o “tip”); em seguida, o sensor em banda X, de alta resolução, aproxima a imagem para identificá-lo (o “cue”).": "El satélite en banda X vuela en la misma órbita de inclinación media y en la misma traza en tierra que el satélite SAR en banda C construido por MDA. El sensor en banda C monitorea grandes áreas y detecta objetos de interés, como una embarcación en el mar (el “tip”); luego, el sensor en banda X, de alta resolución, se acerca para identificarlo (el “cue”).",
+  "O que o CHORUS oferece": "Qué ofrece CHORUS",
+  "O CHORUS foi desenhado com foco em vigilância marítima, com modos dedicados de detecção de embarcações. Com o modo de 25 m, pode imageá-las numa área equivalente a 40% das zonas econômicas exclusivas do planeta, mais de 55 milhões de km², por dia. A constelação captura imagens de faixas de 700 km de largura até detalhes em modo spotlight de 25 cm, de dia ou de noite e em qualquer clima.": "CHORUS está diseñado con foco en la vigilancia marítima, con modos dedicados de detección de embarcaciones. Con el modo de 25 m, puede captar un área equivalente al 40% de las zonas económicas exclusivas del planeta, más de 55 millones de km², cada día. La constelación captura imágenes de franjas de 700 km de ancho hasta detalles en modo spotlight de 25 cm, de día o de noche y con cualquier clima.",
+  "Lançamento e aplicações": "Lanzamiento y aplicaciones",
+  "Em 4 de dezembro de 2026, o satélite da ICEYE para o CHORUS foi lançado de Cabo Canaveral, na Flórida, junto com dois outros satélites da ICEYE, a bordo de um foguete da SpaceX. Segundo a ICEYE, cada nave estabeleceu comunicação e as operações de comissionamento estão em andamento. A missão apoia vigilância marítima, resposta a desastres, monitoramento ambiental e análise geoespacial.": "El 4 de diciembre de 2026, el satélite de ICEYE para CHORUS despegó desde Cabo Cañaveral, en Florida, junto con otros dos satélites de ICEYE, a bordo de un cohete de SpaceX. Según ICEYE, cada nave estableció comunicación y las operaciones de puesta en servicio están en curso. La misión apoya la vigilancia marítima, la respuesta a desastres, el monitoreo ambiental y el análisis geoespacial.",
+  "55 mi km²": "55 millones de km²",
+  "por dia em zonas econômicas exclusivas (modo de 25 m)": "por día en zonas económicas exclusivas (modo de 25 m)",
+  "700 km": "700 km",
+  "largura das faixas imageadas, até 25 cm em spotlight": "ancho de las franjas captadas, hasta 25 cm en spotlight",
+  "4 dez. 2026": "4 dic. 2026",
+  "lançamento do satélite da ICEYE para o CHORUS": "lanzamiento del satélite de ICEYE para CHORUS",
+  "Comunicado do acordo (dez/2021)": "Comunicado del acuerdo (dic/2021)",
+  "Comunicado do lançamento (dez/2026)": "Comunicado del lanzamiento (dic/2026)",
+  "MDA e ICEYE assinam acordo para integrar um satélite SAR em banda X à constelação CHORUS™ da MDA": "MDA e ICEYE firman un acuerdo para integrar un satélite SAR en banda X a la constelación CHORUS™ de MDA",
+  "Após uma análise extensa, a MDA seleciona o melhor dos fornecedores New Space de banda X para combinar com sua capacidade de radar em banda C, líder mundial.": "Tras un análisis exhaustivo, MDA selecciona al mejor de los proveedores New Space de banda X para combinarlo con su capacidad de radar en banda C, líder mundial.",
+  "Paris, FRANÇA, 15 de dezembro de 2021. A MDA Ltd. (TSX:MDA) e a ICEYE anunciaram hoje, durante a World Satellite Business Week, um acordo para que a ICEYE forneça uma espaçonave de radar de abertura sintética (SAR) em banda X ao CHORUS, a missão comercial de observação da Terra de nova geração da MDA. Constelação colaborativa e multissensor, o CHORUS reúne fontes de imagens e dados diversas e singulares, mudando como e quando vemos o mundo ao oferecer um novo nível de percepção em tempo real e serviços inovadores de observação da Terra.": "París, FRANCIA, 15 de diciembre de 2021. MDA Ltd. (TSX:MDA) e ICEYE anunciaron hoy, durante la World Satellite Business Week, un acuerdo para que ICEYE suministre una nave de radar de apertura sintética (SAR) en banda X a CHORUS, la misión comercial de observación de la Tierra de nueva generación de MDA. Constelación colaborativa y multisensor, CHORUS reúne fuentes de imágenes y datos diversas y singulares, cambiando cómo y cuándo vemos el mundo al ofrecer un nuevo nivel de percepción en tiempo real y servicios innovadores de observación de la Tierra.",
+  "Com base no lendário programa RADARSAT, o CHORUS incluirá satélites SAR em banda C e em banda X operando em uma órbita única de média inclinação, com imagens de dia ou de noite e em todas as condições meteorológicas. Elemento essencial da constelação, a espaçonave em banda X voará na mesma órbita de média inclinação e na mesma trilha no solo do satélite SAR em banda C construído pela MDA.": "Sobre la base del legendario programa RADARSAT, CHORUS incluirá satélites SAR en banda C y en banda X que operarán en una órbita única de inclinación media, con imágenes de día o de noche y en todas las condiciones meteorológicas. Elemento esencial de la constelación, la nave en banda X volará en la misma órbita de inclinación media y en la misma traza en tierra que el satélite SAR en banda C construido por MDA.",
+  "Essa abordagem revolucionária oferecerá a maior capacidade de imageamento por radar disponível no mercado, com maior desempenho de imagem, imagens de maior frequência, tempos de imageamento variáveis, mais tempo de imageamento por órbita, programação rápida, prazos de entrega menores e exploração de dados em tempo quase real (NRT) com apoio de aprendizado de máquina e inteligência artificial.": "Este enfoque revolucionario ofrecerá la mayor capacidad de captura de imágenes por radar disponible en el mercado, con mayor desempeño de imagen, imágenes de mayor frecuencia, tiempos de captura variables, más tiempo de captura por órbita, programación rápida, plazos de entrega más cortos y explotación de datos en tiempo casi real (NRT) con apoyo de aprendizaje automático e inteligencia artificial.",
+  "Acrescentar um satélite SAR em banda X de alta resolução, na retaguarda, a um poderoso satélite SAR em banda C também abrirá novos usos, incluindo técnicas de tip and cue, em que o sensor de grandes áreas da MDA monitora uma área de interesse (o “tip”) e o sensor de alta resolução que o segue aproxima objetos de interesse (o “cue”).": "Añadir un satélite SAR en banda X de alta resolución, en trayectoria posterior, a un potente satélite SAR en banda C también abrirá nuevos usos, incluidas técnicas de tip and cue, en las que el sensor de grandes áreas de MDA monitorea un área de interés (el “tip”) y el sensor de alta resolución que lo sigue se acerca a los objetos de interés (el “cue”).",
+  "Ao combinar as capacidades das bandas C e X, o CHORUS aprimorará de forma significativa os serviços existentes e viabilizará novas aplicações impossíveis com os satélites SAR atuais. Entre os recursos:": "Al combinar las capacidades de las bandas C y X, CHORUS mejorará de forma significativa los servicios existentes y permitirá nuevas aplicaciones inviables con los satélites SAR actuales. Entre sus características:",
+  "Projetado com foco em aplicações de vigilância marítima, o CHORUS terá modos de imageamento dedicados à detecção de embarcações, com capacidade de coletar uma área equivalente a 40% das zonas econômicas exclusivas (ZEE) do planeta, ou mais de 55 milhões de quilômetros quadrados, por dia, usando o Modo de Detecção de Embarcações de 25 m.": "Diseñado con foco en aplicaciones de vigilancia marítima, CHORUS tendrá modos de captura dedicados a la detección de embarcaciones, con capacidad para cubrir un área equivalente al 40% de las zonas económicas exclusivas (ZEE) del planeta, o más de 55 millones de kilómetros cuadrados, por día, usando el Modo de Detección de Embarcaciones de 25 m.",
+  "O CHORUS permitirá um novo nível de precisão no monitoramento por satélite, em qualquer clima, de icebergs no Atlântico Norte. Hoje isso é feito com observações de aeronaves tripuladas, complementadas por imagens de satélites de observação da Terra.": "CHORUS permitirá un nuevo nivel de precisión en el monitoreo satelital, con cualquier clima, de icebergs en el Atlántico Norte. Hoy esto se logra con observaciones de aeronaves tripuladas, complementadas con imágenes de satélites de observación de la Tierra.",
+  "A missão permitirá operações de tip and cue, da vigilância de grandes áreas ao monitoramento de alvos pontuais em alta resolução. Essa capacidade única é especialmente útil, quando combinada com dados do Sistema de Identificação Automática (AIS) obtidos do espaço, em usos como detecção de navios em grandes áreas e classificação de embarcações, para apoiar a detecção de embarcações “escuras”.": "La misión permitirá operaciones de tip and cue, desde la vigilancia de grandes áreas hasta el monitoreo de objetivos puntuales en alta resolución. Esta capacidad única es especialmente útil, combinada con datos del Sistema de Identificación Automática (AIS) obtenidos desde el espacio, en usos como la detección de buques en grandes áreas y la clasificación de embarcaciones, para apoyar la detección de embarcaciones “oscuras”.",
+  "O satélite em banda X operará em órbita de retaguarda, o que melhora a correlação das imagens e permite fusão de imagens, medições, exploração e caracterização de eventos ou objetos mais eficazes.": "El satélite en banda X operará en una órbita posterior, lo que mejora la correlación de las imágenes y permite una fusión de imágenes, mediciones, explotación y caracterización de eventos u objetos más eficaces.",
+  "As empresas anunciaram ainda a assinatura de um acordo de distribuição separado, que permitirá à MDA vender dados em banda X da ICEYE, atuais e futuros, a clientes selecionados do RADARSAT-2, além de desenvolver produtos de valor agregado para aproveitar de imediato a integração avançada de dados e as análises desses dois tipos de sensores SAR.": "Las empresas anunciaron además la firma de un acuerdo de distribución separado, que permitirá a MDA vender datos en banda X de ICEYE, actuales y futuros, a clientes seleccionados de RADARSAT-2, así como desarrollar productos de valor agregado para aprovechar de inmediato la integración avanzada de datos y los análisis de estos dos tipos de sensores SAR.",
+  "A MDA possui e opera o RADARSAT-2, um dos satélites comerciais de imageamento de grandes áreas mais capazes do mundo. Com mais de 20 modos de imageamento e clientes estabelecidos em mais de 45 países, o RADARSAT-2 entrega produtos e serviços operacionalmente confiáveis para diversos usos, como vigilância marítima, monitoramento de gelo, gestão de desastres, monitoramento ambiental, gestão de recursos e mapeamento.": "MDA posee y opera RADARSAT-2, uno de los satélites comerciales de captura de grandes áreas más capaces del mundo. Con más de 20 modos de captura y clientes establecidos en más de 45 países, RADARSAT-2 entrega productos y servicios operativamente confiables para diversos usos, como vigilancia marítima, monitoreo de hielo, gestión de desastres, monitoreo ambiental, gestión de recursos y cartografía.",
+  "A ICEYE opera a maior constelação comercial de satélites SAR do mundo e já lançou 14 espaçonaves. A empresa planeja ampliar a constelação com pelo menos mais quatro satélites até meados de 2022, com o objetivo de atingir um tempo médio de acesso de três horas em qualquer ponto do globo.": "ICEYE opera la mayor constelación comercial de satélites SAR del mundo y ha lanzado 14 naves hasta la fecha. La empresa planea ampliar su constelación con al menos cuatro satélites adicionales para mediados de 2022, con el objetivo de alcanzar un tiempo medio de acceso de tres horas en cualquier punto del planeta.",
+  "“Estamos entusiasmados em trabalhar com a ICEYE para acrescentar o satélite em banda X à nossa inovadora constelação CHORUS. Agora temos duas tecnologias de primeira linha trabalhando em harmonia para trazer novas percepções e dados acionáveis para os requisitos exigentes de nossos clientes. O acordo para distribuir dados da ICEYE, a partir de agora, aos nossos clientes do RADARSAT-2 permite agir de imediato na expansão do nosso roteiro de serviços de informação.” Mike Greenley, diretor-presidente da MDA.": "“Estamos entusiasmados de trabajar con ICEYE para añadir el satélite en banda X a nuestra innovadora constelación CHORUS. Ahora tenemos dos tecnologías de primer nivel trabajando en armonía para aportar nuevas perspectivas y datos accionables para los exigentes requisitos de nuestros clientes. El acuerdo para distribuir datos de ICEYE, desde ahora, a nuestros clientes de RADARSAT-2 permite actuar de inmediato en la expansión de nuestra hoja de ruta de servicios de información.” Mike Greenley, director ejecutivo de MDA.",
+  "“Com esses acordos decisivos, vemos uma excelente oportunidade de mostrar o melhor das capacidades e da experiência da ICEYE junto à MDA. A ICEYE vai garantir que a mais recente tecnologia e os dados de satélite SAR em banda X de alto desempenho sejam integrados de forma contínua e estejam sempre disponíveis como parte da constelação CHORUS da MDA. Temos muito orgulho de fortalecer nossa relação com a MDA e esperamos entregar a ela capacidade SAR de primeira linha por muitos anos.” Rafal Modrzewski, diretor-presidente e cofundador da ICEYE.": "“Con estos acuerdos decisivos, vemos una excelente oportunidad para mostrar lo mejor de las capacidades y la experiencia de ICEYE junto a MDA. ICEYE garantizará que la más reciente tecnología y los datos de satélite SAR en banda X de alto desempeño se integren sin fisuras y estén siempre disponibles como parte de la constelación CHORUS de MDA. Estamos muy orgullosos de fortalecer nuestra relación con MDA y esperamos entregarle capacidad SAR de primer nivel durante muchos años.” Rafal Modrzewski, director ejecutivo y cofundador de ICEYE.",
+  "Três novos satélites da ICEYE, incluindo um para o MDA CHORUS™, são lançados com sucesso": "Tres nuevos satélites de ICEYE, incluido uno para MDA CHORUS™, son lanzados con éxito",
+  "Helsinque, Finlândia, 4 de dezembro de 2026. A ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciou o lançamento e a implantação bem-sucedidos de três novos satélites SAR em órbita: um para o MDA CHORUS™, a constelação de observação da Terra de nova geração da MDA Space, e dois outros satélites da própria ICEYE.": "Helsinki, Finlandia, 4 de diciembre de 2026. ICEYE, líder mundial en inteligencia soberana desde el espacio, anunció el lanzamiento y el despliegue exitosos de tres nuevos satélites SAR en órbita: uno para MDA CHORUS™, la constelación de observación de la Tierra de nueva generación de MDA Space, y otros dos satélites de ICEYE.",
+  "Os satélites decolaram em 4 de dezembro de 2026, na missão MDA Space - MDA CHORUS, com a SpaceX, de Cabo Canaveral, Flórida, EUA. Cada espaçonave estabeleceu comunicação, e as operações de rotina de comissionamento estão em andamento.": "Los satélites despegaron el 4 de diciembre de 2026, en la misión MDA Space - MDA CHORUS, con SpaceX, desde Cabo Cañaveral, Florida, EE. UU. Cada nave estableció comunicación y las operaciones rutinarias de puesta en servicio están en curso.",
+  "A contribuição da ICEYE ao MDA CHORUS™ é um satélite SAR em banda X, fornecido no âmbito do contrato de serviço com a MDA Space. Ele voa na mesma órbita de média inclinação e na mesma trilha no solo do novo satélite SAR em banda C da MDA Space. Trabalhando em par, o satélite em banda C e o satélite em banda X construído pela ICEYE permitem o tip and cue entre os dois. O sensor em banda C monitora grandes áreas para detectar objetos de interesse, como uma embarcação no mar (o “tip”). Seguindo a mesma trilha, o sensor em banda X, de alta resolução, aproxima a imagem desse objeto para identificá-lo (o “cue”).": "La contribución de ICEYE a MDA CHORUS™ es un satélite SAR en banda X, suministrado en el marco de su acuerdo de servicio con MDA Space. Vuela en la misma órbita de inclinación media y en la misma traza en tierra que el nuevo satélite SAR en banda C de MDA Space. Trabajando en pareja, el satélite en banda C y el satélite en banda X construido por ICEYE permiten el tip and cue entre ambos. El sensor en banda C monitorea grandes áreas para detectar objetos de interés, como una embarcación en el mar (el “tip”). Siguiendo la misma traza, el sensor en banda X, de alta resolución, se acerca a ese objeto para identificarlo (el “cue”).",
+  "A constelação MDA CHORUS™ capturará imagens de faixas de 700 km de largura até detalhes de 25 cm em modo spotlight, de dia ou de noite e em qualquer clima, apoiando vigilância marítima, resposta a desastres, monitoramento ambiental e análise geoespacial.": "La constelación MDA CHORUS™ capturará imágenes de franjas de 700 km de ancho hasta detalles de 25 cm en modo spotlight, de día o de noche y con cualquier clima, apoyando la vigilancia marítima, la respuesta a desastres, el monitoreo ambiental y el análisis geoespacial.",
+  "A ICEYE já lançou com sucesso 87 satélites SAR para a empresa e seus clientes. O ritmo de produção está passando de 50 satélites por ano hoje para 100 por ano em 2027.": "ICEYE ha lanzado con éxito 87 satélites SAR para la empresa y sus clientes hasta la fecha. El ritmo de producción pasa de 50 satélites por año hoy a 100 anuales en 2027.",
+  "Empresa espacial canadense de satélites, robótica e geointeligência.": "Empresa espacial canadiense de satélites, robótica y geointeligencia.",
+  "Espacial": "Espacial",
+  "Parceiro": "Socio",
+  "Desde 2021, a ICEYE fornece um satélite SAR em banda X à constelação CHORUS da MDA, lançado em 4 de dezembro de 2026, e a MDA pode distribuir dados em banda X da ICEYE a clientes do RADARSAT-2.": "Desde 2021, ICEYE suministra un satélite SAR en banda X a la constelación CHORUS de MDA, lanzado el 4 de diciembre de 2026, y MDA puede distribuir datos en banda X de ICEYE a clientes de RADARSAT-2."
+ }
+}

@@ -190,10 +190,24 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 
 ### Páginas de apoio (fora do menu, ligadas a partir das páginas do mapa)
 
-- `/projetos/<slug>/` — páginas de projeto: `nasa`, `nokia` (Ucrânia), e os governos
+- `/projetos/<slug>/` — páginas de projeto: `nasa`, `nokia`, `ucrania`, `otan`, e os governos
   `alemanha`, `polonia`, `finlandia`, `suecia`, `paises-baixos`, `portugal`, `grecia`,
   `australia`, `noruega`, `emirados-arabes` (dados em `GOV_PROJECTS`, função `govProjectPage`).
   São abertas pelos brasões da página Governos e defesa civil.
+- **Páginas de relação com empresas, órgãos e parceiros (dez/2026):** cada cliente ou parceiro da ICEYE tem
+  `/projetos/<slug>/` (mesmo modelo `govProjectPage` dos países: topo, matéria na íntegra em `materia.json`,
+  números, fontes e faixa de contato; empresas levam `corp:1`, eyebrow LOVAC CORPORATE e contato corporativo;
+  sem brasão, o topo usa o logo em branco). Os dados ficam em `docs/projetos-org/<slug>.json` e
+  `python3 docs/tools/projetos/build.py` gera tudo: `projetos/<slug>/index.html` e `materia.json`, os logos em
+  `logos/<slug>.*` (baixados do site da ICEYE), o bloco `/*ORG:START*/…/*ORG:END*/` do `site.js`
+  (`GOV_PROJECTS`, `ORG_LINK`, `ORG_TABLE`, `ORG_STRIPS`) e as traduções em `textos-extra-es.json`
+  (depois, gere o `lang-es.js` e pré-renderize `clientes-parceiros`). `ORG_TABLE` acrescenta linhas à tabela de
+  Clientes e parceiros sem mudar o layout; `ORG_LINK` faz cada logo das faixas levar à página da relação.
+- **Faixas brancas por tema:** `ORG_STRIPS[caminho]` (gerado pelo `build.py` a partir dos `topics` de cada
+  relação e das listas `BASE_GOV`/`BASE_ORG`) é aplicado por `lvWho()` depois de cada `render()`: acrescenta quem
+  falta na faixa `.uc-nat` da página ou cria a faixa logo abaixo do topo. Relação nova entra pelo JSON + build.
+- **Logos:** nas faixas brancas e fundos claros, logo **na cor original**; versão monocromática (branca) só
+  sobre fundo escuro (topo das páginas, `cu-cli`, citações em fundo escuro).
 - `/setores/<segmento>/<slug>/` — páginas de aplicação com o conteúdo completo da página
   correspondente da ICEYE, na mesma ordem, em EN e PT (dados em `DEF_USE` no `site.js`; mídias
   copiadas em `midia/<segmento>/<slug>/`). Modelos: `useCasePage` (casos de uso ISR),
@@ -271,8 +285,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Quem já usa (regra fixa):** toda página de solução ou setor traz os governos, parceiros e
   clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
   (Empresas e instituições), como em Seguros. Essas faixas são **sempre brancas** (fundo branco, brasões e logos com os nomes em texto escuro fixo, também no hover), idênticas à faixa de nações da página Defesa: classes `uc-nat`, `uc-nat-cap` (legenda) e `uc-nat-row` (brasões com nome), logos em `uc-nat-row lv-nat-logos`; nada de título grande, divisórias ou fundo escuro. Só entra quem tem relação publicada com o tema
-  (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Nas páginas de Solução, o brasão leva à página do país no nosso site (`/projetos/<pais>/`, com a matéria da relação); só vai para `clientes-parceiros` quem não tem página própria (hoje EUA e Japão). O link para o site da ICEYE fica só em Clientes e parceiros. Logo que não fica legível em branco
-  (ex.: NASA, ESA) fica de fora até haver versão monocromática.
+  (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Nas páginas de Solução, o brasão leva à página do país no nosso site (`/projetos/<pais>/`, com a matéria da relação); só vai para `clientes-parceiros` quem não tem página própria (hoje EUA e Japão). O link para o site da ICEYE fica só em Clientes e parceiros. Os logos aparecem na cor original (NASA e ESA incluídas).
 - **Alinhamento das logos (regra fixa):** nas faixas de logos (`.lv-nat-logos`, `.cu-logos`, `.cu-cli`), o `fitLogoRows()` do `site.js` mede no navegador a área real do desenho de cada logo e dá a todas o mesmo peso visual, centralizadas na linha; a altura escrita no item é só referência.
 - **Depoimentos com marca (regra fixa):** todo depoimento ou citação de empresa, governo, seguradora ou instituição leva a logomarca de quem fala (governo = brasão nacional). Corporate: 5º item do array em `quotes` (`{src,h}` ou o nome em texto, se não houver logo); páginas `DEF_USE`: campo `logo` no bloco `quote`, ou automático por `qLogo` (pessoas da ICEYE → logo ICEYE; `QLOGO_COA` → brasão). Sem logo disponível, o nome aparece escrito (hoje: Juniper Re).
 - **Textos com conteúdo estratégico:** páginas comerciais trazem dados publicados (com link da

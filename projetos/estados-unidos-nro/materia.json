@@ -1,0 +1,44 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-us-wins-contract-to-participate-in-national-reconnaissance-offices-broad-agency-announcement-for-commercial-radar",
+   "title": {
+    "en": "ICEYE US Wins Contract to Participate in National Reconnaissance Office’s Broad Agency Announcement for Commercial Radar",
+    "pt": "ICEYE US vence contrato para participar do Broad Agency Announcement do National Reconnaissance Office para radar comercial"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Irvine, CALIFORNIA – January 20, 2022 – ICEYE US, a subsidiary of ICEYE, the global leader in persistent Earth monitoring with radar satellite imaging, announced today that it has received a contract from the National Reconnaissance Office (NRO). This contract enables ICEYE US to participate in the NRO’s evaluation of commercial remote sensing companies operating synthetic aperture radar (SAR) satellites.",
+     "pt": "Irvine, CALIFÓRNIA, 20 de janeiro de 2022. A ICEYE US, subsidiária da ICEYE, líder global em monitoramento persistente da Terra com imagens de satélites de radar, anunciou hoje que recebeu um contrato do National Reconnaissance Office (NRO). O contrato permite que a ICEYE US participe da avaliação, feita pelo NRO, de empresas comerciais de sensoriamento remoto que operam satélites de radar de abertura sintética (SAR)."
+    },
+    {
+     "t": "p",
+     "en": "With a focus on modeling and simulation, ICEYE US will support NRO’s detailed assessment of imaging modes, image quality, geolocation accuracy and coverage among other important technical parameters. The contract represents a critical step in NRO’s plan to leverage next generation commercial radar providers to deliver innovative, resilient, and responsive satellite imagery for intelligence, defense, and humanitarian efforts.",
+     "pt": "Com foco em modelagem e simulação, a ICEYE US apoiará a avaliação detalhada do NRO sobre modos de imageamento, qualidade de imagem, precisão de geolocalização e cobertura, entre outros parâmetros técnicos importantes. O contrato representa um passo crítico no plano do NRO de recorrer a provedores comerciais de radar de nova geração para entregar imagens de satélite inovadoras, resilientes e ágeis para inteligência, defesa e ações humanitárias."
+    },
+    {
+     "t": "p",
+     "en": "“ICEYE US is privileged to be recognized as a NRO mission partner,” said Jerry Welsh, CEO of ICEYE US. “We are committed to advancing state-of-the-art commercial remote sensing capabilities for the U.S. Government and dramatically improving NRO’s access to flight-proven satellites that collect high resolution radar imagery anywhere on Earth.”",
+     "pt": "“A ICEYE US tem o privilégio de ser reconhecida como parceira de missão do NRO”, disse Jerry Welsh, CEO da ICEYE US. “Estamos empenhados em avançar capacidades comerciais de sensoriamento remoto de ponta para o governo dos EUA e em ampliar de forma expressiva o acesso do NRO a satélites já testados em voo que coletam imagens de radar de alta resolução em qualquer lugar da Terra.”"
+    },
+    {
+     "t": "p",
+     "en": "ICEYE US builds and operates U.S.-licensed SAR spacecraft from its facility in Irvine, California. The company successfully launched its first-ever satellite earlier this month with SpaceX and Exolaunch. ICEYE’s satellites are small, each weighing about 220 pounds, but provide customers with detailed images and measurements of activities on the surface of the Earth. Such satellites can be continually improved on ground and in space with new technologies and in response to specific customer requirements.",
+     "pt": "A ICEYE US constrói e opera espaçonaves SAR licenciadas nos EUA a partir de sua unidade em Irvine, Califórnia. A empresa lançou com sucesso, no início deste mês, seu primeiro satélite, com a SpaceX e a Exolaunch. Os satélites da ICEYE são pequenos, com cerca de 220 libras (100 kg) cada um, mas oferecem aos clientes imagens e medições detalhadas das atividades na superfície da Terra. Esses satélites podem ser continuamente aprimorados em solo e em órbita, com novas tecnologias e conforme requisitos específicos de cada cliente."
+    },
+    {
+     "t": "p",
+     "en": "“Our objective with this NRO effort is to demonstrate how ICEYE spacecraft provide global situational awareness and complement existing government systems so that NRO can best satisfy future U.S. Government GEOINT requirements,” said Eric Jensen, President of ICEYE US. “We are delighted to partner with NRO to equip end users with the most relevant, high-quality data needed to support critical decision-making.”",
+     "pt": "“Nosso objetivo com este trabalho junto ao NRO é demonstrar como as espaçonaves da ICEYE oferecem consciência situacional global e complementam os sistemas existentes do governo, para que o NRO possa atender da melhor forma aos futuros requisitos de GEOINT do governo dos EUA”, disse Eric Jensen, presidente da ICEYE US. “Temos grande satisfação em ser parceiros do NRO para dar aos usuários finais os dados mais relevantes e de alta qualidade necessários para apoiar decisões críticas.”"
+    },
+    {
+     "t": "p",
+     "en": "At any given time, most of the Earth is covered in clouds or darkness. Unlike traditional Earth observation satellites, ICEYE’s small radar imaging satellites can form high-resolution images of areas of the Earth in daylight, at night, and through cloud cover. In other words, they can “see” any part of the Earth multiple times a day. ICEYE’s satellites can collect images over wide areas and even more detailed images over smaller points of interest. This provides customers with persistent coverage of fast breaking events on the ground in all weather conditions.",
+     "pt": "A cada momento, a maior parte da Terra está coberta por nuvens ou escuridão. Diferentemente dos satélites tradicionais de observação da Terra, os pequenos satélites de imagens por radar da ICEYE formam imagens de alta resolução de áreas da Terra à luz do dia, à noite e através das nuvens. Em outras palavras, podem “ver” qualquer parte da Terra várias vezes por dia. Os satélites da ICEYE podem coletar imagens de grandes áreas e imagens ainda mais detalhadas de pontos de interesse menores. Isso dá aos clientes cobertura persistente de eventos de evolução rápida em solo, em todas as condições meteorológicas."
+    }
+   ]
+  }
+ ]
+}

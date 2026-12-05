@@ -1,0 +1,193 @@
+{
+ "slug": "ursa-space",
+ "kind": "company",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/img/media/releases/Ursa-Space-Systems-Logo.jpeg",
+ "name": [
+  "Ursa Space Systems",
+  "Ursa Space Systems"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "25 de abril de 2018",
+  "April 25, 2018"
+ ],
+ "img": "https://www.iceye.com/hubfs/img/media/releases/oil-fill-rate-iceye-sar-data-analysis.jpg",
+ "title": [
+  "A Ursa vai extrair informações sobre a demanda de petróleo a partir dos dados de satélite da ICEYE",
+  "Ursa to extract oil demand information from ICEYE’s satellite data"
+ ],
+ "sub": [
+  "A ICEYE fornece dados SAR à Ursa Space Systems, que os usa para monitorar poços e medir o armazenamento global de petróleo e gerar informações acionáveis para o setor.",
+  "ICEYE supplies SAR data to Ursa Space Systems, which uses it to monitor oil wells and measure global oil storage and derive actionable insights for the industry."
+ ],
+ "secs": [
+  [
+   [
+    "O acordo",
+    "The agreement"
+   ],
+   [
+    "Em 25 de abril de 2018, durante o GEOINT Symposium, a ICEYE e a Ursa Space Systems anunciaram um acordo pelo qual a ICEYE fornece dados de satélite à Ursa. Na época, a ICEYE era uma empresa de observação da Terra que fornecia dados de radar de abertura sintética (SAR), e a Ursa, uma empresa de análise de dados espaciais.",
+    "On April 25, 2018, at the GEOINT Symposium, ICEYE and Ursa Space Systems announced an agreement under which ICEYE provides satellite data to Ursa. At the time, ICEYE was an Earth observation company providing synthetic aperture radar (SAR) data, and Ursa a space data analytics company."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "Os dados dos satélites SAR da ICEYE são usados para monitorar poços de petróleo e medir o armazenamento global de petróleo. Com eles, a Ursa pode extrair informações acionáveis sobre a demanda por petróleo para seus clientes. A ICEYE destaca que a parceria mostra como gera dados de detecção de mudanças para setores específicos, como o de energia.",
+    "Data from ICEYE’s SAR satellites, used to monitor oil wells and measure global oil storage, enables Ursa to derive actionable oil demand insights for its customers. ICEYE highlights that the partnership shows how it can generate valuable change detection data for specific industries, such as the energy sector."
+   ]
+  ],
+  [
+   [
+    "Quem é a Ursa",
+    "Who Ursa is"
+   ],
+   [
+    "Sediada em Ithaca, Nova York, a Ursa traz transparência aos mercados globais, ajudando operadores e analistas do setor financeiro e do setor de energia a decidir com mais informação. A empresa usa dados espaciais obtidos por satélites como fonte de relatórios oportunos sobre esses setores. Segundo seu diretor-presidente, os dados de imagem SAR da ICEYE são o tipo de dado de que ela precisa para entregar inteligência econômica global confiável.",
+    "Based in Ithaca, New York, Ursa brings transparency to global markets, helping traders and analysts in the financial industry, as well as the energy industry, make more informed decisions. It uses space-based data from satellites as the source of its timely reports on these industries. According to its CEO, ICEYE’s SAR imagery is exactly the kind of data it needs to deliver reliable global economic intelligence."
+   ]
+  ],
+  [
+   [
+    "Contexto da constelação",
+    "Constellation context"
+   ],
+   [
+    "Na data do anúncio, a ICEYE seguia no cronograma para lançar seus dois próximos satélites SAR, ICEYE-X2 e ICEYE-X3, ainda em 2018. O objetivo declarado era construir uma constelação SAR abrangente, que desse aos usuários de dados visibilidade confiável de qualquer ponto da Terra a cada poucas horas.",
+    "At the time of the announcement, ICEYE remained on track to launch its next two SAR satellites, ICEYE-X2 and ICEYE-X3, later in 2018. The stated goal was to launch a comprehensive SAR satellite constellation giving data users reliable visibility to any point on Earth every few hours."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "25 abr. 2018",
+   "Apr 25, 2018",
+   "acordo anunciado no GEOINT Symposium",
+   "agreement announced at GEOINT Symposium"
+  ],
+  [
+   "2014",
+   "2014",
+   "ano de fundação da Ursa Space Systems",
+   "year Ursa Space Systems was founded"
+  ],
+  [
+   "Petróleo",
+   "Oil",
+   "monitoramento de poços e do armazenamento global",
+   "monitoring of wells and global storage"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/ursa-to-extract-oil-demand-information-from-iceye-satellite-data",
+   [
+    "Comunicado da ICEYE (abr/2018)",
+    "ICEYE press release (Apr 2018)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/ursa-to-extract-oil-demand-information-from-iceye-satellite-data",
+    "title": {
+     "en": "Ursa to Extract Oil Demand Information from ICEYE’s Satellite Data",
+     "pt": "A Ursa vai extrair informações sobre a demanda de petróleo a partir dos dados de satélite da ICEYE"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "Leading New Space companies leverage synthetic-aperture radar capabilities to help decision makers across the oil industry.",
+      "pt": "Empresas líderes do New Space aproveitam as capacidades do radar de abertura sintética para ajudar os tomadores de decisão em toda a indústria do petróleo."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – April 25, 2018 – ICEYE, an Earth observation company providing synthetic-aperture radar (SAR) data, and Ursa Space Systems (Ursa), a Space data analytics company, announced at GEOINT Symposium an agreement where ICEYE will provide satellite data to Ursa. The data from ICEYE’s SAR satellites, used to monitor oil wells and measure global oil storage, will enable Ursa to derive actionable oil demand insights for their customers.",
+      "pt": "Helsinque, FINLÂNDIA, 25 de abril de 2018. A ICEYE, empresa de observação da Terra que fornece dados de radar de abertura sintética (SAR), e a Ursa Space Systems (Ursa), empresa de análise de dados espaciais, anunciaram no GEOINT Symposium um acordo pelo qual a ICEYE fornecerá dados de satélite à Ursa. Os dados dos satélites SAR da ICEYE, usados para monitorar poços de petróleo e medir o armazenamento global de petróleo, permitirão à Ursa extrair informações acionáveis sobre a demanda por petróleo para seus clientes."
+     },
+     {
+      "t": "p",
+      "en": "“Ursa’s mission to help their customers make more informed decisions is a vision that ICEYE has been aligned with since our founding,” said Rafal Modrzewski, CEO and co-founder of ICEYE. “This partnership is a marvelous example of how ICEYE is able to generate valuable change detection data for specific industries, such as the energy sector.”",
+      "pt": "“A missão da Ursa de ajudar seus clientes a tomar decisões mais bem informadas é uma visão com a qual a ICEYE está alinhada desde a sua fundação”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Esta parceria é um ótimo exemplo de como a ICEYE consegue gerar dados valiosos de detecção de mudanças para setores específicos, como o de energia.”"
+     },
+     {
+      "t": "p",
+      "en": "Based in Ithaca, New York, Ursa brings transparency to global markets, helping traders and analysts in the financial industry, as well as the energy industry, make more informed decisions. Ursa uses space-based data from satellites as the source of their timely reports on these industries.",
+      "pt": "Com sede em Ithaca, Nova York, a Ursa traz transparência aos mercados globais, ajudando operadores e analistas do setor financeiro, assim como do setor de energia, a tomar decisões mais bem informadas. A Ursa usa dados espaciais obtidos por satélites como fonte de seus relatórios oportunos sobre esses setores."
+     },
+     {
+      "t": "p",
+      "en": "“Actionable insights around the oil industry are very valuable for traders and analysts,” said Adam Maher, CEO at Ursa. “ICEYE’s SAR imagery is exactly the kind of data we need to deliver reliable global economic intelligence for those decision makers.”",
+      "pt": "“Informações acionáveis sobre a indústria do petróleo são muito valiosas para operadores e analistas”, disse Adam Maher, CEO da Ursa. “As imagens SAR da ICEYE são exatamente o tipo de dado de que precisamos para entregar inteligência econômica global confiável a esses tomadores de decisão.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE remains on track to launch its next two SAR satellites, ICEYE-X2 and ICEYE-X3, later this year. ICEYE’s goal is to launch a comprehensive SAR satellite constellation, which empowers data users with reliable visibility to any point on Earth every few hours.",
+      "pt": "A ICEYE segue no cronograma para lançar seus próximos dois satélites SAR, ICEYE-X2 e ICEYE-X3, ainda este ano. O objetivo da ICEYE é lançar uma constelação SAR abrangente, que dê aos usuários de dados visibilidade confiável de qualquer ponto da Terra a cada poucas horas."
+     },
+     {
+      "t": "p",
+      "en": "Imaged, ICEYE CEO Rafal Modrzewski and Ursa CEO Adam Maher at GEOINT Symposium 2018.",
+      "pt": "Na imagem, o CEO da ICEYE, Rafal Modrzewski, e o CEO da Ursa, Adam Maher, no GEOINT Symposium 2018."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Ursa Space Systems",
+  "domain": "ursaspace.com",
+  "desc": "Empresa de análise de dados espaciais e inteligência geoespacial.",
+  "country": "EUA",
+  "sector": "Energia",
+  "relation": "Parceiro comercial",
+  "explanation": "Em acordo de 2018, a ICEYE fornece dados SAR à Ursa, que os usa para monitorar poços e medir o armazenamento global de petróleo e gerar informações sobre a demanda do setor para clientes financeiros e de energia."
+ },
+ "topics": [
+  "energy",
+  "assets"
+ ],
+ "es": {
+  "Ursa Space Systems": "Ursa Space Systems",
+  "Estados Unidos": "Estados Unidos",
+  "25 de abril de 2018": "25 de abril de 2018",
+  "A Ursa vai extrair informações sobre a demanda de petróleo a partir dos dados de satélite da ICEYE": "Ursa extraerá información sobre la demanda de petróleo a partir de los datos satelitales de ICEYE",
+  "A ICEYE fornece dados SAR à Ursa Space Systems, que os usa para monitorar poços e medir o armazenamento global de petróleo e gerar informações acionáveis para o setor.": "ICEYE suministra datos SAR a Ursa Space Systems, que los usa para monitorear pozos y medir el almacenamiento global de petróleo y obtener información accionable para el sector.",
+  "O acordo": "El acuerdo",
+  "Em 25 de abril de 2018, durante o GEOINT Symposium, a ICEYE e a Ursa Space Systems anunciaram um acordo pelo qual a ICEYE fornece dados de satélite à Ursa. Na época, a ICEYE era uma empresa de observação da Terra que fornecia dados de radar de abertura sintética (SAR), e a Ursa, uma empresa de análise de dados espaciais.": "El 25 de abril de 2018, durante el GEOINT Symposium, ICEYE y Ursa Space Systems anunciaron un acuerdo por el cual ICEYE suministra datos satelitales a Ursa. En ese momento, ICEYE era una empresa de observación de la Tierra que proveía datos de radar de apertura sintética (SAR), y Ursa, una empresa de análisis de datos espaciales.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "Os dados dos satélites SAR da ICEYE são usados para monitorar poços de petróleo e medir o armazenamento global de petróleo. Com eles, a Ursa pode extrair informações acionáveis sobre a demanda por petróleo para seus clientes. A ICEYE destaca que a parceria mostra como gera dados de detecção de mudanças para setores específicos, como o de energia.": "Los datos de los satélites SAR de ICEYE, usados para monitorear pozos de petróleo y medir el almacenamiento global de petróleo, permiten a Ursa obtener información accionable sobre la demanda de petróleo para sus clientes. ICEYE destaca que la alianza muestra cómo genera datos de detección de cambios para industrias específicas, como la del sector energético.",
+  "Quem é a Ursa": "Quién es Ursa",
+  "Sediada em Ithaca, Nova York, a Ursa traz transparência aos mercados globais, ajudando operadores e analistas do setor financeiro e do setor de energia a decidir com mais informação. A empresa usa dados espaciais obtidos por satélites como fonte de relatórios oportunos sobre esses setores. Segundo seu diretor-presidente, os dados de imagem SAR da ICEYE são o tipo de dado de que ela precisa para entregar inteligência econômica global confiável.": "Con sede en Ithaca, Nueva York, Ursa aporta transparencia a los mercados globales, ayudando a operadores y analistas del sector financiero y del sector energético a decidir con más información. La empresa usa datos espaciales obtenidos por satélites como fuente de informes oportunos sobre estos sectores. Según su director ejecutivo, las imágenes SAR de ICEYE son exactamente el tipo de dato que necesita para entregar inteligencia económica global confiable.",
+  "Contexto da constelação": "Contexto de la constelación",
+  "Na data do anúncio, a ICEYE seguia no cronograma para lançar seus dois próximos satélites SAR, ICEYE-X2 e ICEYE-X3, ainda em 2018. O objetivo declarado era construir uma constelação SAR abrangente, que desse aos usuários de dados visibilidade confiável de qualquer ponto da Terra a cada poucas horas.": "En la fecha del anuncio, ICEYE seguía en camino de lanzar sus dos próximos satélites SAR, ICEYE-X2 e ICEYE-X3, durante 2018. El objetivo declarado era desplegar una constelación SAR integral que diera a los usuarios de datos visibilidad confiable de cualquier punto de la Tierra cada pocas horas.",
+  "25 abr. 2018": "25 abr. 2018",
+  "acordo anunciado no GEOINT Symposium": "acuerdo anunciado en el GEOINT Symposium",
+  "ano de fundação da Ursa Space Systems": "año de fundación de Ursa Space Systems",
+  "Petróleo": "Petróleo",
+  "monitoramento de poços e do armazenamento global": "monitoreo de pozos y del almacenamiento global",
+  "Comunicado da ICEYE (abr/2018)": "Comunicado de ICEYE (abr/2018)",
+  "Empresas líderes do New Space aproveitam as capacidades do radar de abertura sintética para ajudar os tomadores de decisão em toda a indústria do petróleo.": "Empresas líderes del New Space aprovechan las capacidades del radar de apertura sintética para ayudar a los tomadores de decisiones en toda la industria del petróleo.",
+  "Helsinque, FINLÂNDIA, 25 de abril de 2018. A ICEYE, empresa de observação da Terra que fornece dados de radar de abertura sintética (SAR), e a Ursa Space Systems (Ursa), empresa de análise de dados espaciais, anunciaram no GEOINT Symposium um acordo pelo qual a ICEYE fornecerá dados de satélite à Ursa. Os dados dos satélites SAR da ICEYE, usados para monitorar poços de petróleo e medir o armazenamento global de petróleo, permitirão à Ursa extrair informações acionáveis sobre a demanda por petróleo para seus clientes.": "Helsinki, FINLANDIA, 25 de abril de 2018. ICEYE, empresa de observación de la Tierra que provee datos de radar de apertura sintética (SAR), y Ursa Space Systems (Ursa), empresa de análisis de datos espaciales, anunciaron en el GEOINT Symposium un acuerdo por el cual ICEYE proporcionará datos satelitales a Ursa. Los datos de los satélites SAR de ICEYE, usados para monitorear pozos de petróleo y medir el almacenamiento global de petróleo, permitirán a Ursa obtener información accionable sobre la demanda de petróleo para sus clientes.",
+  "“A missão da Ursa de ajudar seus clientes a tomar decisões mais bem informadas é uma visão com a qual a ICEYE está alinhada desde a sua fundação”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Esta parceria é um ótimo exemplo de como a ICEYE consegue gerar dados valiosos de detecção de mudanças para setores específicos, como o de energia.”": "“La misión de Ursa de ayudar a sus clientes a tomar decisiones mejor informadas es una visión con la que ICEYE está alineada desde su fundación”, dijo Rafal Modrzewski, CEO y cofundador de ICEYE. “Esta alianza es un magnífico ejemplo de cómo ICEYE puede generar datos valiosos de detección de cambios para industrias específicas, como el sector energético.”",
+  "Com sede em Ithaca, Nova York, a Ursa traz transparência aos mercados globais, ajudando operadores e analistas do setor financeiro, assim como do setor de energia, a tomar decisões mais bem informadas. A Ursa usa dados espaciais obtidos por satélites como fonte de seus relatórios oportunos sobre esses setores.": "Con sede en Ithaca, Nueva York, Ursa aporta transparencia a los mercados globales, ayudando a operadores y analistas del sector financiero, así como del sector energético, a tomar decisiones mejor informadas. Ursa usa datos espaciales obtenidos por satélites como fuente de sus informes oportunos sobre estos sectores.",
+  "“Informações acionáveis sobre a indústria do petróleo são muito valiosas para operadores e analistas”, disse Adam Maher, CEO da Ursa. “As imagens SAR da ICEYE são exatamente o tipo de dado de que precisamos para entregar inteligência econômica global confiável a esses tomadores de decisão.”": "“La información accionable sobre la industria del petróleo es muy valiosa para operadores y analistas”, dijo Adam Maher, CEO de Ursa. “Las imágenes SAR de ICEYE son exactamente el tipo de dato que necesitamos para entregar inteligencia económica global confiable a esos tomadores de decisiones.”",
+  "A ICEYE segue no cronograma para lançar seus próximos dois satélites SAR, ICEYE-X2 e ICEYE-X3, ainda este ano. O objetivo da ICEYE é lançar uma constelação SAR abrangente, que dê aos usuários de dados visibilidade confiável de qualquer ponto da Terra a cada poucas horas.": "ICEYE sigue en camino de lanzar sus próximos dos satélites SAR, ICEYE-X2 e ICEYE-X3, este mismo año. El objetivo de ICEYE es lanzar una constelación SAR integral, que dé a los usuarios de datos visibilidad confiable de cualquier punto de la Tierra cada pocas horas.",
+  "Na imagem, o CEO da ICEYE, Rafal Modrzewski, e o CEO da Ursa, Adam Maher, no GEOINT Symposium 2018.": "En la imagen, el CEO de ICEYE, Rafal Modrzewski, y el CEO de Ursa, Adam Maher, en el GEOINT Symposium 2018.",
+  "Empresa de análise de dados espaciais e inteligência geoespacial.": "Empresa de análisis de datos espaciales e inteligencia geoespacial.",
+  "EUA": "EE. UU.",
+  "Energia": "Energía",
+  "Parceiro comercial": "Socio comercial",
+  "Em acordo de 2018, a ICEYE fornece dados SAR à Ursa, que os usa para monitorar poços e medir o armazenamento global de petróleo e gerar informações sobre a demanda do setor para clientes financeiros e de energia.": "En un acuerdo de 2018, ICEYE suministra datos SAR a Ursa, que los usa para monitorear pozos y medir el almacenamiento global de petróleo y generar información sobre la demanda del sector para clientes financieros y de energía."
+ }
+}

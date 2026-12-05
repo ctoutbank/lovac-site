@@ -1,0 +1,49 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-announces-contract-with-noaa-to-tackle-environmental-hazards-often-linked-to-climate-change",
+   "title": {
+    "en": "ICEYE Announces Contract with NOAA to Tackle Environmental Hazards Often Linked to Climate Change",
+    "pt": "ICEYE anuncia contrato com a NOAA para enfrentar riscos ambientais muitas vezes ligados às mudanças climáticas"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "The collaboration will expand on NOAA’s recent use of ICEYE data in response to Hurricane Ida and the Southern California oil spill.",
+     "pt": "A colaboração amplia o uso recente de dados da ICEYE pela NOAA na resposta ao furacão Ida e ao derramamento de óleo no sul da Califórnia."
+    },
+    {
+     "t": "p",
+     "en": "Irvine, CALIFORNIA – November 4, 2021 – ICEYE, the largest commercial synthetic-aperture radar (SAR) satellite operator and an expert in environmental hazard data, today announced a contract with the National Oceanic and Atmospheric Administration (NOAA) to support the monitoring and response to environmental hazards in the maritime sector.",
+     "pt": "Irvine, Califórnia, 4 de novembro de 2021. A ICEYE, a maior operadora comercial de satélites de radar de abertura sintética (SAR) e especialista em dados de riscos ambientais, anunciou hoje um contrato com a Administração Nacional Oceânica e Atmosférica (NOAA) para apoiar o monitoramento e a resposta a riscos ambientais no setor marítimo."
+    },
+    {
+     "t": "p",
+     "en": "With this partnership, ICEYE will provide NOAA with radar satellite imagery to evaluate the impact of different environmental hazards in near-real time including oil spills, large-scale illegal fishing operations and ocean conditions related to the accumulation of marine debris. In addition, NOAA is looking into using ICEYE to identify already burned areas within active fires to help fire responders. The need for NOAA to monitor these hazards twenty-four hours a day, seven days a week, is supported by ICEYE’s around the clock tasking capabilities.",
+     "pt": "Com essa parceria, a ICEYE fornecerá à NOAA imagens de satélite radar para avaliar o impacto de diferentes riscos ambientais em tempo quase real, incluindo derramamentos de óleo, operações de pesca ilegal em larga escala e condições oceânicas relacionadas ao acúmulo de detritos marinhos. Além disso, a NOAA estuda usar a ICEYE para identificar áreas já queimadas dentro de incêndios ativos, ajudando as equipes de combate. A necessidade de a NOAA monitorar esses riscos 24 horas por dia, sete dias por semana, é sustentada pela capacidade de tarefamento contínuo da ICEYE."
+    },
+    {
+     "t": "p",
+     "en": "The collaboration will expand on NOAA’s recent use of ICEYE imagery that was used in combination with other sources to respond to environmental hazards. Both parties collaborated closely after Hurricane Ida to verify the condition of oil rigs and infrastructure along the Gulf Coast, resulting in NOAA identifying over a dozen oil spills.",
+     "pt": "A colaboração amplia o uso recente, pela NOAA, de imagens da ICEYE combinadas com outras fontes para responder a riscos ambientais. As duas partes trabalharam em conjunto após o furacão Ida para verificar a condição de plataformas de petróleo e da infraestrutura ao longo da Costa do Golfo, o que levou a NOAA a identificar mais de uma dúzia de derramamentos de óleo."
+    },
+    {
+     "t": "p",
+     "en": "NOAA also leveraged ICEYE’s satellite imagery off the coast of southern California in response to the recent oil leak from a submerged pipeline. The imagery and data provided by ICEYE offered situational awareness to oil spill response crews by identifying the migration of the oil on the water and its movement over time caused by tides, currents and winds.",
+     "pt": "A NOAA também usou imagens de satélite da ICEYE na costa do sul da Califórnia, em resposta ao recente vazamento de óleo de um duto submerso. As imagens e os dados fornecidos pela ICEYE deram consciência situacional às equipes de resposta, ao identificar a migração do óleo na água e seu movimento ao longo do tempo causado por marés, correntes e ventos."
+    },
+    {
+     "t": "p",
+     "en": "“At ICEYE, we often say that you can’t respond to what you can’t see,” says Eric Jensen, President of ICEYE US. “With the world's largest constellation of SAR satellites, we are able to offer unmatched monitoring capabilities for our clients, providing them with the ability to persistently monitor any location on earth, at any time of day and in any type of weather. We are very pleased to be able to collaborate with NOAA in their response efforts and we look forward to assisting them on future events.”",
+     "pt": "“Na ICEYE, costumamos dizer que não se pode responder ao que não se vê”, diz Eric Jensen, presidente da ICEYE US. “Com a maior constelação de satélites SAR do mundo, oferecemos capacidades de monitoramento incomparáveis a nossos clientes, que podem monitorar de forma persistente qualquer lugar da Terra, a qualquer hora do dia e em qualquer condição de tempo. Estamos muito satisfeitos em colaborar com a NOAA em seus esforços de resposta e esperamos apoiá-la em eventos futuros.”"
+    },
+    {
+     "t": "p",
+     "en": "Unlike a traditional Earth imaging satellite, ICEYE’s constellation of SAR satellites bounce a powerful radar beam off the surface of the earth from approximately 550 kilometers in space, thereby painting a picture of what is happening on the ground below. The technology can see through clouds, smoke and even image the ground at night. This provides customers with persistent coverage of fast breaking events on the ground and in all weather conditions.",
+     "pt": "Diferentemente de um satélite tradicional de imageamento da Terra, a constelação de satélites SAR da ICEYE emite um feixe de radar potente que rebate na superfície da Terra a cerca de 550 quilômetros de altitude, formando uma imagem do que acontece no solo. A tecnologia enxerga através de nuvens e fumaça e até produz imagens do solo à noite. Isso dá aos clientes cobertura persistente de eventos de rápida evolução em qualquer condição de tempo."
+    }
+   ]
+  }
+ ]
+}

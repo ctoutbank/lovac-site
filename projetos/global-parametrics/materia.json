@@ -1,0 +1,44 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-enters-data-agreement-with-global-parametrics",
+   "title": {
+    "en": "ICEYE Enters Data Agreement with Global Parametrics to Drive Disaster Risk Management & Risk Transfer Innovation",
+    "pt": "ICEYE firma acordo de dados com a Global Parametrics para impulsionar a gestão de riscos de desastres e a inovação em transferência de risco"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – May 11, 2023 – ICEYE, a world-leading provider of natural catastrophe solutions and insights, has announced it has entered an agreement with Global Parametrics, experts in developing innovative solutions to climate and natural disaster risks, to provide flood data to support the development of innovative parametric risk transfer solutions.",
+     "pt": "Helsinque, Finlândia, 11 de maio de 2023. A ICEYE, fornecedora líder mundial de soluções e informações sobre catástrofes naturais, anunciou um acordo com a Global Parametrics, especialista em desenvolver soluções inovadoras para riscos climáticos e de desastres naturais, para fornecer dados de enchentes que apoiem o desenvolvimento de soluções inovadoras de transferência paramétrica de risco."
+    },
+    {
+     "t": "p",
+     "en": "As part of the agreement, ICEYE’s global Flood Insights data will be used by Global Parametrics to design, structure and execute parametric risk transfer structures. Furthermore, in the event of a flood, Global Parametrics will use ICEYE’s Flood Insights data to determine if a specified threshold has been met and the cover is triggered.",
+     "pt": "Como parte do acordo, os dados globais do ICEYE Flood Insights serão usados pela Global Parametrics para projetar, estruturar e executar estruturas de transferência paramétrica de risco. Além disso, em caso de enchente, a Global Parametrics usará os dados do ICEYE Flood Insights para determinar se um limite especificado foi atingido e se a cobertura foi acionada."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE owns and operates the largest constellation of synthetic aperture radar (SAR) satellites. By combining satellite imagery with auxiliary ground-level information, the company delivers reliable, consistent, and accurate insight into the extent and depth of major flood events around the world, in near real-time.",
+     "pt": "A ICEYE possui e opera a maior constelação de satélites de radar de abertura sintética (SAR). Ao combinar imagens de satélite com informações auxiliares de nível do solo, a empresa entrega uma visão confiável, consistente e precisa da extensão e da profundidade das grandes enchentes em todo o mundo, em tempo quase real."
+    },
+    {
+     "t": "p",
+     "en": "Parametric products provide a highly responsive and effective structure for enhancing the resilience of communities vulnerable to the growing risk of flood. Offering speedy payments to those impacted when a specific trigger threshold in the contract is reached or exceeded, such risk transfer solutions serve to minimise disruption and facilitate faster recovery.",
+     "pt": "Os produtos paramétricos oferecem uma estrutura muito ágil e eficaz para reforçar a resiliência de comunidades vulneráveis ao crescente risco de enchentes. Ao oferecer pagamentos rápidos aos afetados quando um limite de gatilho específico do contrato é atingido ou superado, essas soluções de transferência de risco ajudam a minimizar a interrupção e a facilitar uma recuperação mais rápida."
+    },
+    {
+     "t": "p",
+     "en": "Commenting on the announcement, Angus Kirk, CEO, Global Parametrics, said: “Our mission is to build economic resilience by extending protection to vulnerable and underserved markets and communities. Advancements in parametric risk transfer mechanisms are critical to that mission. Integrating ICEYE’s flood hazard data into our risk transfer structures supports the development of more responsive solutions to mitigate the financial effects of extreme climate and natural disasters.”",
+     "pt": "Comentando o anúncio, Angus Kirk, CEO da Global Parametrics, disse: “Nossa missão é construir resiliência econômica ao estender proteção a mercados e comunidades vulneráveis e mal atendidos. Os avanços nos mecanismos de transferência paramétrica de risco são essenciais para essa missão. Integrar os dados de perigo de enchentes da ICEYE às nossas estruturas de transferência de risco apoia o desenvolvimento de soluções mais ágeis para mitigar os efeitos financeiros de eventos climáticos extremos e desastres naturais.”"
+    },
+    {
+     "t": "p",
+     "en": "Stephen Lathrope, Global Head of Insurance, ICEYE, added: “By providing our high-resolution data to Global Parametrics in near real-time for floods around the world, we aim to help significantly reduce the time from impact to payment for communities affected. As a shifting climate escalates the flood threat, the ability to deliver such timely financial support and bolster resilience at the community level is becoming ever more critical.”",
+     "pt": "Stephen Lathrope, chefe global de Seguros da ICEYE, acrescentou: “Ao fornecer nossos dados de alta resolução à Global Parametrics em tempo quase real para enchentes em todo o mundo, buscamos ajudar a reduzir significativamente o tempo entre o impacto e o pagamento para as comunidades afetadas. À medida que a mudança do clima agrava a ameaça de enchentes, a capacidade de entregar esse apoio financeiro oportuno e reforçar a resiliência em nível comunitário se torna cada vez mais crítica.”"
+    }
+   ]
+  }
+ ]
+}

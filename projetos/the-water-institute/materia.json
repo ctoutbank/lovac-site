@@ -1,0 +1,84 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-the-water-institute-partner-to-advance-the-next-generation-of-predictive-flood-intelligence",
+   "title": {
+    "en": "ICEYE and The Water Institute partner to advance the next generation of predictive flood intelligence",
+    "pt": "ICEYE e The Water Institute firmam parceria para a próxima geração de inteligência preditiva de enchentes"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "Strategic partnership expands ICEYE's end-to-end flood intelligence capabilities by combining world-leading Earth observation with advanced predictive flood modeling",
+     "pt": "A parceria estratégica amplia a inteligência de enchentes de ponta a ponta da ICEYE ao combinar observação da Terra líder mundial com modelagem preditiva avançada de enchentes"
+    },
+    {
+     "t": "p",
+     "en": "Baton Rouge, La. – 27 August, 2026 – ICEYE, the world leader in sovereign intelligence from space, today announced a strategic partnership with The Water Institute. The partnership will bring FloodID, the Institute’s predictive flood intelligence platform, and its core development team to ICEYE, expanding the company’s end-to-end flood intelligence capabilities for governments, re/insurers, and emergency management organizations in the US.",
+     "pt": "Baton Rouge, Louisiana, 27 de agosto de 2026. A ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciou hoje uma parceria estratégica com o The Water Institute. A parceria levará à ICEYE o FloodID, a plataforma de inteligência preditiva de enchentes do instituto, e sua equipe principal de desenvolvimento, ampliando as capacidades de inteligência de enchentes de ponta a ponta da empresa para governos, (res)seguradoras e organizações de gestão de emergências nos EUA."
+    },
+    {
+     "t": "p",
+     "en": "Developed at The Water Institute, FloodID combines physics-based hydrologic modeling, physics-guided artificial intelligence, Earth observation data and cloud computing to help organizations anticipate how flood events are likely to evolve from onset through recession. Through this partnership, FloodID will complement ICEYE's existing portfolio of flood intelligence solutions, adding new predictive modeling capabilities while building on ICEYE's established leadership in satellite-based flood observation and early warning.",
+     "pt": "Desenvolvido no The Water Institute, o FloodID combina modelagem hidrológica baseada em física, inteligência artificial guiada pela física, dados de observação da Terra e computação em nuvem para ajudar as organizações a antecipar como as enchentes devem evoluir, do início à recessão. Com a parceria, o FloodID vai complementar o portfólio atual de soluções de inteligência de enchentes da ICEYE, acrescentando novas capacidades de modelagem preditiva sobre a liderança já consolidada da ICEYE em observação de enchentes por satélite e alerta antecipado."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE today supports decision-makers throughout the flood lifecycle. Its Flood Early Warning solution provides up to 96 hours of advance notice by combining global weather forecasts, basin susceptibility data and historical Earth observation insights to help agencies and re/insurers prepare before flooding begins. During active flood events, ICEYE's SAR satellite constellation delivers near real-time intelligence through cloud cover, heavy rain and darkness, enabling Flood Rapid Impact and Flood Insights products that provide observed flood extent, water depth and building-level damage intelligence within hours of an event.",
+     "pt": "Hoje a ICEYE apoia os tomadores de decisão em todo o ciclo da enchente. A solução Flood Early Warning dá até 96 horas de antecedência ao combinar previsões meteorológicas globais, dados de suscetibilidade de bacias e informações históricas de observação da Terra, para ajudar órgãos públicos e (res)seguradoras a se prepararem antes de a inundação começar. Durante os eventos ativos, a constelação de satélites SAR da ICEYE entrega inteligência em tempo quase real através de nuvens, chuva forte e escuridão, viabilizando os produtos Flood Rapid Impact e Flood Insights, que informam a extensão observada da enchente, a profundidade da água e os danos em edifícios em poucas horas após o evento."
+    },
+    {
+     "t": "p",
+     "en": "Built on Amazon Web Services and supported through an Amazon grant, the pairing of FloodID extends these capabilities by adding place-specific predictive modeling that helps organizations better understand how flooding is expected to develop over time. Together, ICEYE's persistent Earth observation and FloodID's predictive intelligence create a more comprehensive approach to flood intelligence, supporting preparedness before an event, operational decision-making during an event, and recovery efforts afterward.",
+     "pt": "Construída sobre a Amazon Web Services e apoiada por uma bolsa da Amazon, a união com o FloodID amplia essas capacidades ao acrescentar modelagem preditiva específica para cada local, que ajuda as organizações a entender melhor como a enchente deve se desenvolver ao longo do tempo. Juntas, a observação persistente da Terra pela ICEYE e a inteligência preditiva do FloodID formam uma abordagem mais completa de inteligência de enchentes, que apoia a preparação antes do evento, a tomada de decisão operacional durante o evento e a recuperação depois dele."
+    },
+    {
+     "t": "p",
+     "en": "Pairing FloodID's predictive modeling with ICEYE's satellite observations creates an observation-informed forecast: a prediction that updates continually as new satellite data comes in over the course of an event. This feedback loop lets the combined system track flooding as it evolves, rather than relying on a single forecast set at the outset. Decision-makers see an updated picture of how an event is developing and where it is likely to go next, refined throughout the event as new observations arrive.",
+     "pt": "Unir a modelagem preditiva do FloodID às observações por satélite da ICEYE cria uma previsão informada por observação: uma projeção que se atualiza continuamente à medida que novos dados de satélite chegam ao longo do evento. Esse ciclo de retroalimentação permite que o sistema combinado acompanhe a enchente enquanto ela evolui, em vez de depender de uma única previsão definida no início. Os tomadores de decisão veem um quadro atualizado de como o evento se desenvolve e para onde deve seguir, refinado ao longo do evento com a chegada de novas observações."
+    },
+    {
+     "t": "p",
+     "en": "\"ICEYE has built its flood intelligence platform around delivering trusted information throughout every stage of a flood event, from early warning through active response and post-event assessment,\" said Will Panchaud, ICEYE’s Senior Director of Product, Solutions. \"FloodID adds another important dimension to that capability by strengthening our predictive intelligence. Together, we're giving customers an even richer understanding of what may happen next while continuing to deliver the observed flood intelligence they've come to rely on.\"",
+     "pt": "“A ICEYE construiu sua plataforma de inteligência de enchentes para entregar informação confiável em todas as etapas de um evento, do alerta antecipado à resposta ativa e à avaliação posterior”, disse Will Panchaud, diretor sênior de Produto, Soluções, da ICEYE. “O FloodID acrescenta mais uma dimensão importante a essa capacidade, ao fortalecer nossa inteligência preditiva. Juntos, damos aos clientes uma compreensão ainda mais rica do que pode acontecer a seguir, sem deixar de entregar a inteligência de enchentes observada em que eles já passaram a confiar.”"
+    },
+    {
+     "t": "p",
+     "en": "The partnership builds on a powerful track record of collaboration between ICEYE, The Water Institute, and Amazon. While using ICEYE's Flood Rapid Impact and Flood Insights products in operational deployments, researchers at The Water Institute recognized how combining satellite-based flood observations with FloodID's predictive models could provide emergency managers with a more complete understanding of evolving flood conditions. The complementary technologies created an opportunity to bring together observed and predictive intelligence within a single operational workflow.",
+     "pt": "A parceria se apoia em um sólido histórico de colaboração entre ICEYE, The Water Institute e Amazon. Ao usar os produtos Flood Rapid Impact e Flood Insights da ICEYE em implantações operacionais, pesquisadores do The Water Institute perceberam como combinar observações de enchentes por satélite com os modelos preditivos do FloodID poderia dar aos gestores de emergência uma compreensão mais completa da evolução das condições. As tecnologias complementares criaram a oportunidade de reunir inteligência observada e preditiva em um único fluxo operacional."
+    },
+    {
+     "t": "p",
+     "en": "Originally developed to support emergency managers in Louisiana, FloodID has evolved into an operational platform that combines hydrologic forecasting, artificial intelligence and cloud computing to help decision-makers anticipate flood impacts before they occur and better understand how events are expected to progress. Today, the technology supports operational deployments and pilot programs with government agencies and emergency management organizations across multiple geographies.",
+     "pt": "Desenvolvido originalmente para apoiar gestores de emergência na Louisiana, o FloodID evoluiu para uma plataforma operacional que combina previsão hidrológica, inteligência artificial e computação em nuvem para ajudar os tomadores de decisão a antecipar os impactos das enchentes antes que ocorram e a entender melhor como os eventos devem progredir. Hoje, a tecnologia apoia implantações operacionais e programas-piloto com órgãos públicos e organizações de gestão de emergências em várias regiões."
+    },
+    {
+     "t": "p",
+     "en": "\"This partnership represents the next chapter for FloodID and the communities it serves,\" said Beaux Jones, President and Chief Executive Officer of The Water Institute. \"FloodID was born out of Louisiana’s flood challenges with a clear purpose: to put better, faster, more localized flood information into the hands of the people making decisions when lives and property are at risk. Through our partnership with ICEYE, that innovation now has the opportunity to reach more communities at the critical moments when better information can make all the difference.”",
+     "pt": "“Esta parceria representa o próximo capítulo do FloodID e das comunidades que ele atende”, disse Beaux Jones, presidente e diretor-presidente do The Water Institute. “O FloodID nasceu dos desafios de enchentes da Louisiana com um propósito claro: colocar informação de enchentes melhor, mais rápida e mais localizada nas mãos de quem decide quando vidas e bens estão em risco. Com a parceria com a ICEYE, essa inovação passa a ter a oportunidade de chegar a mais comunidades nos momentos críticos em que uma informação melhor faz toda a diferença.”"
+    },
+    {
+     "t": "p",
+     "en": "\"For the last several years, we've focused on developing predictive flood intelligence that helps decision-makers act earlier and with greater confidence,\" said Hugh J. Roberts, incoming Head of Predictive Intelligence at ICEYE. \"FloodID was designed to complement Earth observation. By combining predictive hydrologic intelligence with ICEYE's unparalleled SAR intelligence and global operational platform, we can deliver more comprehensive decision support that helps organizations prepare earlier, respond faster and recover more effectively.\"",
+     "pt": "“Nos últimos anos, nos dedicamos a desenvolver inteligência preditiva de enchentes que ajuda os tomadores de decisão a agir mais cedo e com mais confiança”, disse Hugh J. Roberts, futuro chefe de Inteligência Preditiva da ICEYE. “O FloodID foi concebido para complementar a observação da Terra. Ao combinar a inteligência hidrológica preditiva com a inteligência SAR inigualável da ICEYE e sua plataforma operacional global, podemos oferecer um apoio à decisão mais completo, que ajuda as organizações a se prepararem mais cedo, responderem mais rápido e se recuperarem com mais eficácia.”"
+    },
+    {
+     "t": "p",
+     "en": "Hugh Roberts joins ICEYE as Head of Predictive Intelligence, bringing deep expertise in predictive flood modeling from his time leading FloodID at The Water Institute. He will lead go-to-market efforts for predictive intelligence as part of ICEYE's Solutions organization.",
+     "pt": "Hugh Roberts entra na ICEYE como chefe de Inteligência Preditiva, trazendo ampla experiência em modelagem preditiva de enchentes adquirida na liderança do FloodID no The Water Institute. Ele conduzirá a estratégia de entrada no mercado da inteligência preditiva dentro da organização de Soluções da ICEYE."
+    },
+    {
+     "t": "p",
+     "en": "The partnership reflects ICEYE's continued investment in advancing disaster intelligence through complementary technologies that support preparedness, response and long-term resilience. By integrating predictive modeling with persistent satellite observations and operational flood intelligence, ICEYE is further strengthening its ability to help customers make better decisions before, during and after flood events.",
+     "pt": "A parceria reflete o investimento contínuo da ICEYE em avançar a inteligência para desastres por meio de tecnologias complementares que apoiam a preparação, a resposta e a resiliência de longo prazo. Ao integrar modelagem preditiva, observações persistentes por satélite e inteligência operacional de enchentes, a ICEYE fortalece ainda mais sua capacidade de ajudar os clientes a decidir melhor antes, durante e depois das enchentes."
+    },
+    {
+     "t": "p",
+     "en": "\"From Louisiana to Texas and beyond, we've watched flooding become harder to predict: atmospheric rivers dropping 30 inches of rain, storm surge colliding with inland flooding, and thousand-year floods arriving with unsettling frequency,\" said Jeffrey Schweitzer, Amazon's disaster relief technology and innovation lead. \"This collaboration can help communities across many states prepare in advance. Better information means communities are ready before the water rises.\"",
+     "pt": "“Da Louisiana ao Texas e além, vimos as enchentes ficarem mais difíceis de prever: rios atmosféricos despejando 30 polegadas de chuva, ondas de tempestade encontrando enchentes no interior e inundações de mil anos chegando com uma frequência inquietante”, disse Jeffrey Schweitzer, responsável por tecnologia e inovação em socorro a desastres da Amazon. “Esta colaboração pode ajudar comunidades de muitos estados a se prepararem com antecedência. Informação melhor significa comunidades prontas antes de a água subir.”"
+    }
+   ]
+  }
+ ]
+}

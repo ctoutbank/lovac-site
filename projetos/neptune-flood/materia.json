@@ -1,0 +1,44 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/neptune-flood-and-iceye-enter-strategic-collaboration-on-flood-insights",
+   "title": {
+    "en": "Neptune Flood and ICEYE Enter Strategic Collaboration on Flood Insights",
+    "pt": "Neptune Flood e ICEYE firmam colaboração estratégica em dados de enchentes"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – May 9, 2022 – ICEYE, a world-leading SAR data provider and expert in environmental flood hazard, has entered a strategic collaboration with Neptune Flood, the first AI-driven flood insurance company to provide fast, easy, and superior flood insurance.",
+     "pt": "Helsinque, Finlândia, 9 de maio de 2022: a ICEYE, líder mundial em dados SAR e especialista em perigo ambiental de enchentes, firmou uma colaboração estratégica com a Neptune Flood, a primeira seguradora de enchentes orientada por inteligência artificial a oferecer um seguro de enchentes rápido, simples e superior."
+    },
+    {
+     "t": "p",
+     "en": "As part of the collaboration, ICEYE will provide Neptune Flood with high-resolution flood hazard data in the immediate aftermath of a flood event to enable monitoring of Neptune’s insured geolocations for micro changes in water depths around properties. The agreement also allows for exploration of future initiatives including triggers for parametric insurance products offered through Neptune’s Jumpstart brand.",
+     "pt": "Como parte da colaboração, a ICEYE fornecerá à Neptune Flood dados de perigo de enchente em alta resolução logo após um evento, para monitorar as geolocalizações seguradas pela Neptune quanto a micro variações na profundidade da água ao redor dos imóveis. O acordo também permite explorar iniciativas futuras, incluindo gatilhos para os produtos de seguro paramétrico oferecidos pela marca Jumpstart da Neptune."
+    },
+    {
+     "t": "p",
+     "en": "“At Neptune we have long been following the work done by ICEYE to drive the satellite imagery industry forward,” said Neptune CEO, Trevor Burgess. “We believe the ability to monitor our client’s properties in real-time for indications of flooding activity provides our stakeholders with unparalleled assurance and benefits. We are also excited to explore the possibility of broader coverage options for our clients made possible through the synchronization of ICEYE’s data with our Jumpstart parametric technology.”",
+     "pt": "“Na Neptune, acompanhamos há muito tempo o trabalho da ICEYE para impulsionar o setor de imagens de satélite”, disse o CEO da Neptune, Trevor Burgess. “Acreditamos que a capacidade de monitorar em tempo real os imóveis de nossos clientes em busca de sinais de enchente oferece às nossas partes interessadas segurança e benefícios incomparáveis. Também temos entusiasmo em explorar opções de cobertura mais amplas para nossos clientes, possíveis com a sincronização dos dados da ICEYE com nossa tecnologia paramétrica Jumpstart.”"
+    },
+    {
+     "t": "p",
+     "en": "“ICEYE is committed to supporting the ongoing advancement of flood insurance solutions,” said Rafal Modrzewski, CEO & Co-Founder of ICEYE. “Through our collaboration with Neptune, the largest and most technology enabled flood insurance company in the United States, we will be able to provide near real-time clarity around not only the extent of a flood event, but also the level of flood impact at the individual building level. We believe this hazard insight not only enhances loss sizing and claims response capabilities, but also helps further accelerate flood insurance innovation.”",
+     "pt": "“A ICEYE está comprometida em apoiar o avanço contínuo das soluções de seguro de enchentes”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Com a nossa colaboração com a Neptune, a maior e mais tecnológica seguradora de enchentes dos Estados Unidos, poderemos dar clareza em tempo quase real não só sobre a extensão de uma enchente, mas também sobre o nível do impacto em cada edificação. Acreditamos que esse conhecimento do perigo não só melhora o dimensionamento de perdas e a resposta a sinistros, como também ajuda a acelerar a inovação em seguros de enchentes.”"
+    },
+    {
+     "t": "p",
+     "en": "Owning the world's largest SAR satellite constellation, ICEYE provides access to an entirely new level of persistent monitoring for any location on earth: uninterrupted visibility, day and night, in any weather conditions, that is transforming the insurance industry. By combining data from its spaceborne sensors with multiple auxiliary information sources, ICEYE delivers in near real-time easily ingestible hazard and damage data to the entire insurance value chain.",
+     "pt": "Proprietária da maior constelação de satélites SAR do mundo, a ICEYE dá acesso a um nível totalmente novo de monitoramento persistente de qualquer local da Terra: visibilidade ininterrupta, de dia e de noite, em qualquer condição climática, que está transformando o setor de seguros. Ao combinar dados de seus sensores espaciais com várias fontes auxiliares de informação, a ICEYE entrega em tempo quase real dados de perigo e de danos fáceis de ingerir a toda a cadeia de valor dos seguros."
+    },
+    {
+     "t": "p",
+     "en": "Triton, Neptune’s patent pending artificial intelligence engine, processes tens of thousands of insurance quotes daily utilizing machine learning to influence risk selection, pricing and disaggregation. Quotes are available in seconds through both a vast network of geographically distributed agencies and directly to consumers through the www.neptuneflood.com website.",
+     "pt": "O Triton, mecanismo de inteligência artificial da Neptune com patente pendente, processa dezenas de milhares de cotações de seguros por dia, usando aprendizado de máquina para influenciar a seleção de riscos, a precificação e a desagregação. As cotações ficam disponíveis em segundos, tanto por uma ampla rede de agências distribuídas geograficamente quanto diretamente aos consumidores pelo site www.neptuneflood.com."
+    }
+   ]
+  }
+ ]
+}

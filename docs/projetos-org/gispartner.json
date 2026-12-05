@@ -1,0 +1,201 @@
+{
+ "slug": "gispartner",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "GISPartner",
+  "GISPartner"
+ ],
+ "country": [
+  "Polônia",
+  "Poland"
+ ],
+ "date": [
+  "28 de maio de 2026",
+  "May 28, 2026"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/Gispartner-PRPR-Webpage-image.png",
+ "title": [
+  "GISPartner e ICEYE firmam parceria para inteligência de infraestrutura quase em tempo real na Polônia",
+  "GISPartner and ICEYE partner to deliver near real-time commercial infrastructure intelligence across Poland"
+ ],
+ "sub": [
+  "A fornecedora polonesa de GIS assinou um acordo de cooperação para integrar as soluções da ICEYE à plataforma iMapCLOUD e apoiar o monitoramento de infraestrutura e a gestão de riscos, com qualquer clima e a qualquer hora.",
+  "The Polish GIS provider signed a cooperation agreement to integrate ICEYE solutions into its iMapCLOUD platform, supporting infrastructure monitoring and risk management regardless of weather or time of day."
+ ],
+ "secs": [
+  [
+   [
+    "O acordo",
+    "The agreement"
+   ],
+   [
+    "Em 28 de maio de 2026, em Wrocław, a GISPartner, fornecedora polonesa de sistemas de informação geográfica (GIS), assinou um acordo de cooperação com a ICEYE. As soluções da ICEYE serão integradas às da GISPartner, incluindo a plataforma iMapCLOUD, para que operadores de infraestrutura e organizações comerciais monitorem ativos, avaliem riscos e apoiem decisões operacionais, independentemente do clima ou do horário.",
+    "On May 28, 2026, in Wrocław, GISPartner, a Polish provider of Geographic Information Systems (GIS), signed a cooperation agreement with ICEYE. ICEYE’s solutions will be integrated into GISPartner’s solutions, including the iMapCLOUD platform, so infrastructure operators and commercial organizations can monitor assets, assess risk and support operational decisions regardless of weather or time of day."
+   ]
+  ],
+  [
+   [
+    "Quem entrega o quê",
+    "Who delivers what"
+   ],
+   [
+    "A ICEYE opera a maior constelação de satélites SAR do mundo, com mais de 70 satélites lançados até maio de 2026, entre frota própria e sistemas de clientes. A GISPartner é especializada em transformar grandes conjuntos de dados geoespaciais e de satélite em ferramentas operacionais, inclusive em seu trabalho de apoio ao Sistema Nacional de Informação por Satélite da Agência Espacial Polonesa (POLSA).",
+    "ICEYE operates the world’s largest SAR satellite constellation, with more than 70 satellites launched as of May 2026, both for its own fleet and customer systems. GISPartner specializes in transforming large-scale geospatial and satellite datasets into operational tools, including through its work supporting the National Satellite Information System for the Polish Space Agency (POLSA)."
+   ]
+  ],
+  [
+   [
+    "Como será usado",
+    "How it will be used"
+   ],
+   [
+    "Operadores de infraestrutura, concessionárias e organizações de gestão de riscos enfrentam pressão crescente de eventos climáticos e da infraestrutura envelhecida. A colaboração apoiará decisões mais rápidas em energia, água, transporte, telecomunicações e seguros. Um foco da parceria é a gestão digital da água e o monitoramento relacionado a enchentes. A GISPartner integra os dados e os entrega como ferramentas práticas, a chamada \"última milha\".",
+    "Infrastructure operators, utilities and risk management organizations face growing pressure from climate-related disruptions and aging infrastructure. The collaboration will help organizations across energy, water, transportation, telecommunications and insurance operations make faster, more informed decisions. A key focus is digital water management and flood-related monitoring. GISPartner integrates the data and delivers it as practical tools, the “last mile”."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo o comunicado, a parceria reflete a demanda crescente na Europa por tecnologias operacionais de observação da Terra que apoiem a resiliência da infraestrutura, a gestão de riscos e a tomada de decisão na resposta a desastres.",
+    "According to the release, the partnership reflects growing demand across Europe for operational Earth observation technologies that support infrastructure resilience, risk management and disaster response decision-making."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "70+",
+   "70+",
+   "satélites lançados pela ICEYE (maio de 2026)",
+   "satellites launched by ICEYE (May 2026)"
+  ],
+  [
+   "iMapCLOUD",
+   "iMapCLOUD",
+   "plataforma que recebe as soluções da ICEYE",
+   "platform receiving ICEYE solutions"
+  ],
+  [
+   "Água e infraestrutura",
+   "Water and infrastructure",
+   "foco da parceria",
+   "partnership focus"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/gispartner-and-iceye-partner-to-deliver-near-real-time-commercial-infrastructure-intelligence-across-poland",
+   [
+    "Comunicado da ICEYE (mai/2026)",
+    "ICEYE press release (May 2026)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/gispartner-and-iceye-partner-to-deliver-near-real-time-commercial-infrastructure-intelligence-across-poland",
+    "title": {
+     "en": "GISPartner and ICEYE partner to deliver near real-time commercial infrastructure intelligence across Poland",
+     "pt": "GISPartner e ICEYE firmam parceria para entregar inteligência comercial de infraestrutura quase em tempo real em toda a Polônia"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "ICEYE SAR satellite data will power monitoring and risk management for infrastructure and utilities through GISPartner's iMapCLOUD platform",
+      "pt": "Os dados SAR da ICEYE alimentarão o monitoramento e a gestão de riscos de infraestrutura e serviços públicos por meio da plataforma iMapCLOUD da GISPartner"
+     },
+     {
+      "t": "p",
+      "en": "Wrocław, Poland – May 28, 2026 – GISPartner, a leading Polish provider of Geographic Information Systems (GIS), has signed a cooperation agreement with ICEYE, the world leader in sovereign intelligence from space, to deliver near-real-time infrastructure intelligence and operational monitoring capabilities for infrastructure operators and commercial organizations. Through the partnership, ICEYE’s solutions will be integrated into GISPartner’s solutions, including the iMapCLOUD platform, enabling customers to monitor infrastructure, assess risk, and support operational decision-making regardless of weather or time of day.",
+      "pt": "Wrocław, Polônia – 28 de maio de 2026 – A GISPartner, uma das principais fornecedoras polonesas de Sistemas de Informação Geográfica (GIS), assinou um acordo de cooperação com a ICEYE, líder mundial em inteligência soberana a partir do espaço, para entregar inteligência de infraestrutura quase em tempo real e capacidades de monitoramento operacional a operadores de infraestrutura e organizações comerciais. Com a parceria, as soluções da ICEYE serão integradas às soluções da GISPartner, incluindo a plataforma iMapCLOUD, permitindo que os clientes monitorem infraestrutura, avaliem riscos e apoiem a tomada de decisão operacional, independentemente do clima ou do horário."
+     },
+     {
+      "t": "p",
+      "en": "As infrastructure operators, utilities, and risk management organizations face growing pressure from climate-related disruptions and aging infrastructure, demand for persistent, near-real-time situational awareness is increasing. The collaboration between GISPartner and ICEYE will help organizations across energy, water, transportation, telecommunications, and insurance operations make faster, more informed decisions using satellite-derived intelligence. A key focus of the partnership will be digital water management and flood-related monitoring capabilities.",
+      "pt": "Como operadores de infraestrutura, concessionárias e organizações de gestão de riscos enfrentam pressão crescente de interrupções ligadas ao clima e do envelhecimento da infraestrutura, aumenta a demanda por consciência situacional persistente e quase em tempo real. A colaboração entre a GISPartner e a ICEYE ajudará organizações de energia, água, transporte, telecomunicações e seguros a tomar decisões mais rápidas e mais bem informadas com inteligência derivada de satélites. Um foco central da parceria serão a gestão digital da água e as capacidades de monitoramento relacionadas a enchentes."
+     },
+     {
+      "t": "p",
+      "en": "“Our partnership with ICEYE is not only an expansion of our technological offering, but also a strong example of how Polish companies can jointly build solutions of global relevance,” said Andrzej Szostek, President of the Management Board of GISPartner Sp. z o.o. “By combining access to the most advanced satellite data with our implementation and integration capabilities, we deliver tools that directly support decision-making in infrastructure-driven organizations.”",
+      "pt": "“Nossa parceria com a ICEYE não é apenas uma ampliação da nossa oferta tecnológica, mas um forte exemplo de como empresas polonesas podem construir em conjunto soluções de relevância global”, afirmou Andrzej Szostek, presidente do Conselho de Administração da GISPartner Sp. z o.o. “Ao combinar o acesso aos dados de satélite mais avançados com a nossa capacidade de implementação e integração, entregamos ferramentas que apoiam diretamente a tomada de decisão em organizações orientadas por infraestrutura.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE operates the world's largest SAR satellite constellation, with more than 70 satellites launched as of May 2026, both for its own fleet and customer systems. The ICEYE constellation enables persistent Earth observation in any weather, day or night. The technology supports disaster response, infrastructure resilience, and risk monitoring for governments and commercial organizations worldwide. GISPartner specializes in transforming large-scale geospatial and satellite datasets into operational tools, including through its work supporting the National Satellite Information System for the Polish Space Agency (POLSA).",
+      "pt": "A ICEYE opera a maior constelação de satélites SAR do mundo, com mais de 70 satélites lançados até maio de 2026, tanto para a própria frota quanto para sistemas de clientes. A constelação da ICEYE permite observação da Terra persistente, com qualquer clima, de dia ou de noite. A tecnologia apoia a resposta a desastres, a resiliência de infraestrutura e o monitoramento de riscos para governos e organizações comerciais em todo o mundo. A GISPartner é especializada em transformar grandes conjuntos de dados geoespaciais e de satélite em ferramentas operacionais, inclusive em seu trabalho de apoio ao Sistema Nacional de Informação por Satélite da Agência Espacial Polonesa (POLSA)."
+     },
+     {
+      "t": "p",
+      "en": "“Operators responsible for critical infrastructure increasingly need timely, reliable intelligence to support operational decision-making,” said Andy Read, Vice President of Government Solutions at ICEYE. “By integrating ICEYE’s capabilities into GISPartner’s platform, this partnership helps transform satellite data into operational tools that support infrastructure resilience, water management, and risk monitoring.”",
+      "pt": "“Operadores responsáveis por infraestrutura crítica precisam cada vez mais de inteligência oportuna e confiável para apoiar a tomada de decisão operacional”, afirmou Andy Read, vice-presidente de Soluções para Governos da ICEYE. “Ao integrar as capacidades da ICEYE à plataforma da GISPartner, esta parceria ajuda a transformar dados de satélite em ferramentas operacionais que apoiam a resiliência da infraestrutura, a gestão da água e o monitoramento de riscos.”"
+     },
+     {
+      "t": "p",
+      "en": "“ICEYE solutions data offers significant value in operational use cases, from infrastructure monitoring and risk management, to supporting near real-time decision-making,” emphasized Jan Żołnierz, Key Account Manager, Earth Observation at GISPartner. “Our role is to integrate this data and deliver it as practical tools tailored to specific customer needs. This ‘last mile’ ultimately determines the real value of data.”",
+      "pt": "“Os dados das soluções da ICEYE têm grande valor em casos de uso operacionais, do monitoramento de infraestrutura e da gestão de riscos ao apoio à tomada de decisão quase em tempo real”, destacou Jan Żołnierz, Key Account Manager de Observação da Terra da GISPartner. “Nosso papel é integrar esses dados e entregá-los como ferramentas práticas, adaptadas às necessidades de cada cliente. Essa ‘última milha’ define, no fim, o valor real dos dados.”"
+     },
+     {
+      "t": "p",
+      "en": "The partnership reflects growing demand across Europe for operational Earth observation technologies that support infrastructure resilience, risk management and disaster response decision-making.",
+      "pt": "A parceria reflete a demanda crescente na Europa por tecnologias operacionais de observação da Terra que apoiem a resiliência da infraestrutura, a gestão de riscos e a tomada de decisão na resposta a desastres."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "GISPartner",
+  "domain": "gispartner.pl",
+  "desc": "Fornecedora polonesa de sistemas de informação geográfica (GIS).",
+  "country": "Polônia",
+  "sector": "Tecnologia",
+  "relation": "Parceiro tecnológico",
+  "explanation": "Acordo de cooperação de 28/05/2026 para integrar as soluções da ICEYE à plataforma iMapCLOUD, com foco em monitoramento de infraestrutura, gestão de riscos e gestão digital da água."
+ },
+ "topics": [
+  "assets",
+  "energy",
+  "technology"
+ ],
+ "es": {
+  "GISPartner": "GISPartner",
+  "Polônia": "Polonia",
+  "28 de maio de 2026": "28 de mayo de 2026",
+  "GISPartner e ICEYE firmam parceria para inteligência de infraestrutura quase em tempo real na Polônia": "GISPartner e ICEYE firman una alianza para inteligencia de infraestructura casi en tiempo real en Polonia",
+  "A fornecedora polonesa de GIS assinou um acordo de cooperação para integrar as soluções da ICEYE à plataforma iMapCLOUD e apoiar o monitoramento de infraestrutura e a gestão de riscos, com qualquer clima e a qualquer hora.": "La proveedora polaca de GIS firmó un acuerdo de cooperación para integrar las soluciones de ICEYE en su plataforma iMapCLOUD y apoyar el monitoreo de infraestructura y la gestión de riesgos, con cualquier clima y a cualquier hora.",
+  "O acordo": "El acuerdo",
+  "Em 28 de maio de 2026, em Wrocław, a GISPartner, fornecedora polonesa de sistemas de informação geográfica (GIS), assinou um acordo de cooperação com a ICEYE. As soluções da ICEYE serão integradas às da GISPartner, incluindo a plataforma iMapCLOUD, para que operadores de infraestrutura e organizações comerciais monitorem ativos, avaliem riscos e apoiem decisões operacionais, independentemente do clima ou do horário.": "El 28 de mayo de 2026, en Wrocław, GISPartner, proveedora polaca de sistemas de información geográfica (GIS), firmó un acuerdo de cooperación con ICEYE. Las soluciones de ICEYE se integrarán a las de GISPartner, incluida la plataforma iMapCLOUD, para que operadores de infraestructura y organizaciones comerciales monitoreen activos, evalúen riesgos y apoyen decisiones operativas, sin importar el clima ni la hora del día.",
+  "Quem entrega o quê": "Quién entrega qué",
+  "A ICEYE opera a maior constelação de satélites SAR do mundo, com mais de 70 satélites lançados até maio de 2026, entre frota própria e sistemas de clientes. A GISPartner é especializada em transformar grandes conjuntos de dados geoespaciais e de satélite em ferramentas operacionais, inclusive em seu trabalho de apoio ao Sistema Nacional de Informação por Satélite da Agência Espacial Polonesa (POLSA).": "ICEYE opera la mayor constelación de satélites SAR del mundo, con más de 70 satélites lanzados hasta mayo de 2026, entre flota propia y sistemas de clientes. GISPartner se especializa en transformar grandes conjuntos de datos geoespaciales y satelitales en herramientas operativas, incluso en su trabajo de apoyo al Sistema Nacional de Información Satelital de la Agencia Espacial Polaca (POLSA).",
+  "Como será usado": "Cómo se usará",
+  "Operadores de infraestrutura, concessionárias e organizações de gestão de riscos enfrentam pressão crescente de eventos climáticos e da infraestrutura envelhecida. A colaboração apoiará decisões mais rápidas em energia, água, transporte, telecomunicações e seguros. Um foco da parceria é a gestão digital da água e o monitoramento relacionado a enchentes. A GISPartner integra os dados e os entrega como ferramentas práticas, a chamada \"última milha\".": "Los operadores de infraestructura, las empresas de servicios públicos y las organizaciones de gestión de riesgos enfrentan una presión creciente por eventos climáticos y por infraestructura envejecida. La colaboración ayudará a tomar decisiones más rápidas en energía, agua, transporte, telecomunicaciones y seguros. Un foco de la alianza es la gestión digital del agua y el monitoreo relacionado con inundaciones. GISPartner integra los datos y los entrega como herramientas prácticas, la llamada «última milla».",
+  "Por que importa": "Por qué importa",
+  "Segundo o comunicado, a parceria reflete a demanda crescente na Europa por tecnologias operacionais de observação da Terra que apoiem a resiliência da infraestrutura, a gestão de riscos e a tomada de decisão na resposta a desastres.": "Según el comunicado, la alianza refleja la creciente demanda en Europa de tecnologías operativas de observación de la Tierra que apoyen la resiliencia de la infraestructura, la gestión de riesgos y la toma de decisiones en la respuesta a desastres.",
+  "70+": "70+",
+  "satélites lançados pela ICEYE (maio de 2026)": "satélites lanzados por ICEYE (mayo de 2026)",
+  "iMapCLOUD": "iMapCLOUD",
+  "plataforma que recebe as soluções da ICEYE": "plataforma que recibe las soluciones de ICEYE",
+  "Água e infraestrutura": "Agua e infraestructura",
+  "foco da parceria": "foco de la alianza",
+  "Comunicado da ICEYE (mai/2026)": "Comunicado de ICEYE (may/2026)",
+  "GISPartner e ICEYE firmam parceria para entregar inteligência comercial de infraestrutura quase em tempo real em toda a Polônia": "GISPartner e ICEYE firman una alianza para ofrecer inteligencia comercial de infraestructura casi en tiempo real en toda Polonia",
+  "Os dados SAR da ICEYE alimentarão o monitoramento e a gestão de riscos de infraestrutura e serviços públicos por meio da plataforma iMapCLOUD da GISPartner": "Los datos SAR de ICEYE alimentarán el monitoreo y la gestión de riesgos de infraestructura y servicios públicos mediante la plataforma iMapCLOUD de GISPartner",
+  "Wrocław, Polônia – 28 de maio de 2026 – A GISPartner, uma das principais fornecedoras polonesas de Sistemas de Informação Geográfica (GIS), assinou um acordo de cooperação com a ICEYE, líder mundial em inteligência soberana a partir do espaço, para entregar inteligência de infraestrutura quase em tempo real e capacidades de monitoramento operacional a operadores de infraestrutura e organizações comerciais. Com a parceria, as soluções da ICEYE serão integradas às soluções da GISPartner, incluindo a plataforma iMapCLOUD, permitindo que os clientes monitorem infraestrutura, avaliem riscos e apoiem a tomada de decisão operacional, independentemente do clima ou do horário.": "Wrocław, Polonia – 28 de mayo de 2026 – GISPartner, uno de los principales proveedores polacos de Sistemas de Información Geográfica (GIS), ha firmado un acuerdo de cooperación con ICEYE, líder mundial en inteligencia soberana desde el espacio, para ofrecer inteligencia de infraestructura casi en tiempo real y capacidades de monitoreo operativo a operadores de infraestructura y organizaciones comerciales. Mediante la alianza, las soluciones de ICEYE se integrarán en las soluciones de GISPartner, incluida la plataforma iMapCLOUD, lo que permitirá a los clientes monitorear infraestructura, evaluar riesgos y apoyar la toma de decisiones operativas, sin importar el clima ni la hora del día.",
+  "Como operadores de infraestrutura, concessionárias e organizações de gestão de riscos enfrentam pressão crescente de interrupções ligadas ao clima e do envelhecimento da infraestrutura, aumenta a demanda por consciência situacional persistente e quase em tempo real. A colaboração entre a GISPartner e a ICEYE ajudará organizações de energia, água, transporte, telecomunicações e seguros a tomar decisões mais rápidas e mais bem informadas com inteligência derivada de satélites. Um foco central da parceria serão a gestão digital da água e as capacidades de monitoramento relacionadas a enchentes.": "Dado que los operadores de infraestructura, las empresas de servicios públicos y las organizaciones de gestión de riesgos enfrentan una presión creciente por interrupciones relacionadas con el clima y por infraestructura envejecida, aumenta la demanda de conciencia situacional persistente y casi en tiempo real. La colaboración entre GISPartner e ICEYE ayudará a organizaciones de energía, agua, transporte, telecomunicaciones y seguros a tomar decisiones más rápidas y mejor informadas con inteligencia derivada de satélites. Un foco central de la alianza serán la gestión digital del agua y las capacidades de monitoreo relacionadas con inundaciones.",
+  "“Nossa parceria com a ICEYE não é apenas uma ampliação da nossa oferta tecnológica, mas um forte exemplo de como empresas polonesas podem construir em conjunto soluções de relevância global”, afirmou Andrzej Szostek, presidente do Conselho de Administração da GISPartner Sp. z o.o. “Ao combinar o acesso aos dados de satélite mais avançados com a nossa capacidade de implementação e integração, entregamos ferramentas que apoiam diretamente a tomada de decisão em organizações orientadas por infraestrutura.”": "«Nuestra alianza con ICEYE no es solo una ampliación de nuestra oferta tecnológica, sino un sólido ejemplo de cómo las empresas polacas pueden construir juntas soluciones de relevancia global», afirmó Andrzej Szostek, presidente del Consejo de Administración de GISPartner Sp. z o.o. «Al combinar el acceso a los datos satelitales más avanzados con nuestra capacidad de implementación e integración, entregamos herramientas que apoyan directamente la toma de decisiones en organizaciones impulsadas por infraestructura».",
+  "A ICEYE opera a maior constelação de satélites SAR do mundo, com mais de 70 satélites lançados até maio de 2026, tanto para a própria frota quanto para sistemas de clientes. A constelação da ICEYE permite observação da Terra persistente, com qualquer clima, de dia ou de noite. A tecnologia apoia a resposta a desastres, a resiliência de infraestrutura e o monitoramento de riscos para governos e organizações comerciais em todo o mundo. A GISPartner é especializada em transformar grandes conjuntos de dados geoespaciais e de satélite em ferramentas operacionais, inclusive em seu trabalho de apoio ao Sistema Nacional de Informação por Satélite da Agência Espacial Polonesa (POLSA).": "ICEYE opera la mayor constelación de satélites SAR del mundo, con más de 70 satélites lanzados hasta mayo de 2026, tanto para su propia flota como para sistemas de clientes. La constelación de ICEYE permite una observación de la Tierra persistente, con cualquier clima, de día o de noche. La tecnología apoya la respuesta a desastres, la resiliencia de la infraestructura y el monitoreo de riesgos para gobiernos y organizaciones comerciales de todo el mundo. GISPartner se especializa en transformar grandes conjuntos de datos geoespaciales y satelitales en herramientas operativas, incluso en su trabajo de apoyo al Sistema Nacional de Información Satelital de la Agencia Espacial Polaca (POLSA).",
+  "“Operadores responsáveis por infraestrutura crítica precisam cada vez mais de inteligência oportuna e confiável para apoiar a tomada de decisão operacional”, afirmou Andy Read, vice-presidente de Soluções para Governos da ICEYE. “Ao integrar as capacidades da ICEYE à plataforma da GISPartner, esta parceria ajuda a transformar dados de satélite em ferramentas operacionais que apoiam a resiliência da infraestrutura, a gestão da água e o monitoramento de riscos.”": "«Los operadores responsables de infraestructura crítica necesitan cada vez más inteligencia oportuna y confiable para apoyar la toma de decisiones operativas», afirmó Andy Read, vicepresidente de Soluciones para Gobiernos de ICEYE. «Al integrar las capacidades de ICEYE en la plataforma de GISPartner, esta alianza ayuda a transformar los datos satelitales en herramientas operativas que apoyan la resiliencia de la infraestructura, la gestión del agua y el monitoreo de riesgos».",
+  "“Os dados das soluções da ICEYE têm grande valor em casos de uso operacionais, do monitoramento de infraestrutura e da gestão de riscos ao apoio à tomada de decisão quase em tempo real”, destacou Jan Żołnierz, Key Account Manager de Observação da Terra da GISPartner. “Nosso papel é integrar esses dados e entregá-los como ferramentas práticas, adaptadas às necessidades de cada cliente. Essa ‘última milha’ define, no fim, o valor real dos dados.”": "«Los datos de las soluciones de ICEYE tienen un gran valor en casos de uso operativos, desde el monitoreo de infraestructura y la gestión de riesgos hasta el apoyo a la toma de decisiones casi en tiempo real», destacó Jan Żołnierz, Key Account Manager de Observación de la Tierra de GISPartner. «Nuestro papel es integrar estos datos y entregarlos como herramientas prácticas, adaptadas a las necesidades de cada cliente. Esa “última milla” define, en última instancia, el valor real de los datos».",
+  "A parceria reflete a demanda crescente na Europa por tecnologias operacionais de observação da Terra que apoiem a resiliência da infraestrutura, a gestão de riscos e a tomada de decisão na resposta a desastres.": "La alianza refleja la creciente demanda en Europa de tecnologías operativas de observación de la Tierra que apoyen la resiliencia de la infraestructura, la gestión de riesgos y la toma de decisiones en la respuesta a desastres.",
+  "Fornecedora polonesa de sistemas de informação geográfica (GIS).": "Proveedora polaca de sistemas de información geográfica (GIS).",
+  "Tecnologia": "Tecnología",
+  "Parceiro tecnológico": "Socio tecnológico",
+  "Acordo de cooperação de 28/05/2026 para integrar as soluções da ICEYE à plataforma iMapCLOUD, com foco em monitoramento de infraestrutura, gestão de riscos e gestão digital da água.": "Acuerdo de cooperación del 28/05/2026 para integrar las soluciones de ICEYE en la plataforma iMapCLOUD, con foco en monitoreo de infraestructura, gestión de riesgos y gestión digital del agua."
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "slug": "neptune-flood",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "Neptune Flood",
+  "Neptune Flood"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "9 de maio de 2022",
+  "May 9, 2022"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/Neptune%20ICEYE%20image.png",
+ "title": [
+  "Neptune Flood e ICEYE firmam colaboração estratégica em dados de enchentes",
+  "Neptune Flood and ICEYE enter strategic collaboration on flood insights"
+ ],
+ "sub": [
+  "A ICEYE fornece à seguradora de enchentes dados de perigo em alta resolução logo após cada evento. O acordo também permite explorar gatilhos para produtos de seguro paramétrico da marca Jumpstart.",
+  "ICEYE provides the flood insurer with high-resolution hazard data right after each event. The agreement also allows exploration of triggers for parametric insurance products under the Jumpstart brand."
+ ],
+ "secs": [
+  [
+   [
+    "O que foi acordado",
+    "What was agreed"
+   ],
+   [
+    "Em 9 de maio de 2022, a ICEYE firmou uma colaboração estratégica com a Neptune Flood, apresentada como a primeira seguradora de enchentes orientada por inteligência artificial. A ICEYE descreve a Neptune como a maior e mais tecnológica seguradora de enchentes dos Estados Unidos. O acordo prevê o fornecimento de dados de perigo de enchente e permite explorar iniciativas futuras, incluindo gatilhos para produtos de seguro paramétrico.",
+    "On May 9, 2022, ICEYE entered a strategic collaboration with Neptune Flood, presented as the first AI-driven flood insurance company. ICEYE describes Neptune as the largest and most technology-enabled flood insurance company in the United States. The agreement provides for flood hazard data and allows exploration of future initiatives, including triggers for parametric insurance products."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "A ICEYE fornece à Neptune dados de perigo de enchente em alta resolução logo após o evento. Isso permite monitorar as geolocalizações seguradas quanto a micro variações na profundidade da água ao redor dos imóveis. Segundo a ICEYE, a clareza em tempo quase real vale tanto para a extensão da enchente quanto para o nível de impacto em cada edificação. Os dados vêm da constelação SAR, que observa de dia e de noite em qualquer clima.",
+    "ICEYE provides Neptune with high-resolution flood hazard data in the immediate aftermath of an event. This makes it possible to monitor insured geolocations for micro changes in water depths around properties. According to ICEYE, near real-time clarity covers both the extent of the flood and the level of impact at the individual building level. The data comes from the SAR constellation, which observes day and night in any weather."
+   ]
+  ],
+  [
+   [
+    "Como é usado",
+    "How it is used"
+   ],
+   [
+    "Para a Neptune, monitorar em tempo real os imóveis dos clientes em busca de sinais de enchente dá segurança e benefícios às partes interessadas, segundo o CEO Trevor Burgess. A ICEYE afirma que esse conhecimento do perigo melhora o dimensionamento de perdas e a resposta a sinistros. A Neptune também quer explorar opções de cobertura mais amplas, sincronizando os dados da ICEYE com a tecnologia paramétrica de sua marca Jumpstart.",
+    "For Neptune, monitoring clients' properties in real time for indications of flooding provides assurance and benefits to stakeholders, according to CEO Trevor Burgess. ICEYE states that this hazard insight enhances loss sizing and claims response capabilities. Neptune also wants to explore broader coverage options by synchronizing ICEYE's data with the parametric technology of its Jumpstart brand."
+   ]
+  ],
+  [
+   [
+    "Sobre a Neptune",
+    "About Neptune"
+   ],
+   [
+    "A Neptune usa o Triton, seu mecanismo de inteligência artificial com patente pendente, que processa dezenas de milhares de cotações de seguro por dia com aprendizado de máquina para influenciar a seleção de riscos, a precificação e a desagregação. As cotações ficam disponíveis em segundos, por uma ampla rede de agências distribuídas geograficamente e diretamente aos consumidores pelo site da empresa. A ICEYE entrega dados de perigo e de danos a toda a cadeia de valor dos seguros.",
+    "Neptune uses Triton, its patent-pending artificial intelligence engine, which processes tens of thousands of insurance quotes daily with machine learning to influence risk selection, pricing and disaggregation. Quotes are available in seconds through a vast network of geographically distributed agencies and directly to consumers through the company's website. ICEYE delivers hazard and damage data to the entire insurance value chain."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Maio de 2022",
+   "May 2022",
+   "colaboração estratégica anunciada",
+   "strategic collaboration announced"
+  ],
+  [
+   "Por edificação",
+   "Building level",
+   "nível de detalhe do impacto de enchentes",
+   "level of detail of flood impact"
+  ],
+  [
+   "Paramétrico",
+   "Parametric",
+   "gatilhos explorados com a marca Jumpstart",
+   "triggers to be explored with the Jumpstart brand"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/neptune-flood-and-iceye-enter-strategic-collaboration-on-flood-insights",
+   [
+    "Comunicado da ICEYE (maio/2022)",
+    "ICEYE press release (May 2022)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/neptune-flood-and-iceye-enter-strategic-collaboration-on-flood-insights",
+    "title": {
+     "en": "Neptune Flood and ICEYE Enter Strategic Collaboration on Flood Insights",
+     "pt": "Neptune Flood e ICEYE firmam colaboração estratégica em dados de enchentes"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – May 9, 2022 – ICEYE, a world-leading SAR data provider and expert in environmental flood hazard, has entered a strategic collaboration with Neptune Flood, the first AI-driven flood insurance company to provide fast, easy, and superior flood insurance.",
+      "pt": "Helsinque, Finlândia, 9 de maio de 2022: a ICEYE, líder mundial em dados SAR e especialista em perigo ambiental de enchentes, firmou uma colaboração estratégica com a Neptune Flood, a primeira seguradora de enchentes orientada por inteligência artificial a oferecer um seguro de enchentes rápido, simples e superior."
+     },
+     {
+      "t": "p",
+      "en": "As part of the collaboration, ICEYE will provide Neptune Flood with high-resolution flood hazard data in the immediate aftermath of a flood event to enable monitoring of Neptune’s insured geolocations for micro changes in water depths around properties. The agreement also allows for exploration of future initiatives including triggers for parametric insurance products offered through Neptune’s Jumpstart brand.",
+      "pt": "Como parte da colaboração, a ICEYE fornecerá à Neptune Flood dados de perigo de enchente em alta resolução logo após um evento, para monitorar as geolocalizações seguradas pela Neptune quanto a micro variações na profundidade da água ao redor dos imóveis. O acordo também permite explorar iniciativas futuras, incluindo gatilhos para os produtos de seguro paramétrico oferecidos pela marca Jumpstart da Neptune."
+     },
+     {
+      "t": "p",
+      "en": "“At Neptune we have long been following the work done by ICEYE to drive the satellite imagery industry forward,” said Neptune CEO, Trevor Burgess. “We believe the ability to monitor our client’s properties in real-time for indications of flooding activity provides our stakeholders with unparalleled assurance and benefits. We are also excited to explore the possibility of broader coverage options for our clients made possible through the synchronization of ICEYE’s data with our Jumpstart parametric technology.”",
+      "pt": "“Na Neptune, acompanhamos há muito tempo o trabalho da ICEYE para impulsionar o setor de imagens de satélite”, disse o CEO da Neptune, Trevor Burgess. “Acreditamos que a capacidade de monitorar em tempo real os imóveis de nossos clientes em busca de sinais de enchente oferece às nossas partes interessadas segurança e benefícios incomparáveis. Também temos entusiasmo em explorar opções de cobertura mais amplas para nossos clientes, possíveis com a sincronização dos dados da ICEYE com nossa tecnologia paramétrica Jumpstart.”"
+     },
+     {
+      "t": "p",
+      "en": "“ICEYE is committed to supporting the ongoing advancement of flood insurance solutions,” said Rafal Modrzewski, CEO & Co-Founder of ICEYE. “Through our collaboration with Neptune, the largest and most technology enabled flood insurance company in the United States, we will be able to provide near real-time clarity around not only the extent of a flood event, but also the level of flood impact at the individual building level. We believe this hazard insight not only enhances loss sizing and claims response capabilities, but also helps further accelerate flood insurance innovation.”",
+      "pt": "“A ICEYE está comprometida em apoiar o avanço contínuo das soluções de seguro de enchentes”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Com a nossa colaboração com a Neptune, a maior e mais tecnológica seguradora de enchentes dos Estados Unidos, poderemos dar clareza em tempo quase real não só sobre a extensão de uma enchente, mas também sobre o nível do impacto em cada edificação. Acreditamos que esse conhecimento do perigo não só melhora o dimensionamento de perdas e a resposta a sinistros, como também ajuda a acelerar a inovação em seguros de enchentes.”"
+     },
+     {
+      "t": "p",
+      "en": "Owning the world's largest SAR satellite constellation, ICEYE provides access to an entirely new level of persistent monitoring for any location on earth: uninterrupted visibility, day and night, in any weather conditions, that is transforming the insurance industry. By combining data from its spaceborne sensors with multiple auxiliary information sources, ICEYE delivers in near real-time easily ingestible hazard and damage data to the entire insurance value chain.",
+      "pt": "Proprietária da maior constelação de satélites SAR do mundo, a ICEYE dá acesso a um nível totalmente novo de monitoramento persistente de qualquer local da Terra: visibilidade ininterrupta, de dia e de noite, em qualquer condição climática, que está transformando o setor de seguros. Ao combinar dados de seus sensores espaciais com várias fontes auxiliares de informação, a ICEYE entrega em tempo quase real dados de perigo e de danos fáceis de ingerir a toda a cadeia de valor dos seguros."
+     },
+     {
+      "t": "p",
+      "en": "Triton, Neptune’s patent pending artificial intelligence engine, processes tens of thousands of insurance quotes daily utilizing machine learning to influence risk selection, pricing and disaggregation. Quotes are available in seconds through both a vast network of geographically distributed agencies and directly to consumers through the www.neptuneflood.com website.",
+      "pt": "O Triton, mecanismo de inteligência artificial da Neptune com patente pendente, processa dezenas de milhares de cotações de seguros por dia, usando aprendizado de máquina para influenciar a seleção de riscos, a precificação e a desagregação. As cotações ficam disponíveis em segundos, tanto por uma ampla rede de agências distribuídas geograficamente quanto diretamente aos consumidores pelo site www.neptuneflood.com."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Neptune Flood",
+  "domain": "neptuneflood.com",
+  "desc": "Seguradora de enchentes orientada por inteligência artificial.",
+  "country": "EUA",
+  "sector": "Seguros",
+  "relation": "Parceiro",
+  "explanation": "Colaboração estratégica de maio de 2022 em que a ICEYE fornece dados de perigo de enchente em alta resolução após cada evento, com possível exploração de gatilhos paramétricos."
+ },
+ "topics": [
+  "floods",
+  "insurance"
+ ],
+ "es": {
+  "Neptune Flood": "Neptune Flood",
+  "Estados Unidos": "Estados Unidos",
+  "9 de maio de 2022": "9 de mayo de 2022",
+  "Neptune Flood e ICEYE firmam colaboração estratégica em dados de enchentes": "Neptune Flood e ICEYE firman una colaboración estratégica en datos de inundaciones",
+  "A ICEYE fornece à seguradora de enchentes dados de perigo em alta resolução logo após cada evento. O acordo também permite explorar gatilhos para produtos de seguro paramétrico da marca Jumpstart.": "ICEYE proporciona a la aseguradora de inundaciones datos de peligro en alta resolución inmediatamente después de cada evento. El acuerdo también permite explorar disparadores para productos de seguro paramétrico de la marca Jumpstart.",
+  "O que foi acordado": "Qué se acordó",
+  "Em 9 de maio de 2022, a ICEYE firmou uma colaboração estratégica com a Neptune Flood, apresentada como a primeira seguradora de enchentes orientada por inteligência artificial. A ICEYE descreve a Neptune como a maior e mais tecnológica seguradora de enchentes dos Estados Unidos. O acordo prevê o fornecimento de dados de perigo de enchente e permite explorar iniciativas futuras, incluindo gatilhos para produtos de seguro paramétrico.": "El 9 de mayo de 2022, ICEYE firmó una colaboración estratégica con Neptune Flood, presentada como la primera aseguradora de inundaciones impulsada por inteligencia artificial. ICEYE describe a Neptune como la mayor y más tecnológica aseguradora de inundaciones de Estados Unidos. El acuerdo contempla el suministro de datos de peligro de inundación y permite explorar iniciativas futuras, incluidos disparadores para productos de seguro paramétrico.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "A ICEYE fornece à Neptune dados de perigo de enchente em alta resolução logo após o evento. Isso permite monitorar as geolocalizações seguradas quanto a micro variações na profundidade da água ao redor dos imóveis. Segundo a ICEYE, a clareza em tempo quase real vale tanto para a extensão da enchente quanto para o nível de impacto em cada edificação. Os dados vêm da constelação SAR, que observa de dia e de noite em qualquer clima.": "ICEYE proporciona a Neptune datos de peligro de inundación en alta resolución inmediatamente después del evento. Esto permite monitorear las geolocalizaciones aseguradas en busca de microvariaciones en la profundidad del agua alrededor de las propiedades. Según ICEYE, la claridad en tiempo casi real abarca tanto la extensión de la inundación como el nivel de impacto en cada edificio. Los datos provienen de la constelación SAR, que observa de día y de noche con cualquier clima.",
+  "Como é usado": "Cómo se usa",
+  "Para a Neptune, monitorar em tempo real os imóveis dos clientes em busca de sinais de enchente dá segurança e benefícios às partes interessadas, segundo o CEO Trevor Burgess. A ICEYE afirma que esse conhecimento do perigo melhora o dimensionamento de perdas e a resposta a sinistros. A Neptune também quer explorar opções de cobertura mais amplas, sincronizando os dados da ICEYE com a tecnologia paramétrica de sua marca Jumpstart.": "Para Neptune, monitorear en tiempo real las propiedades de los clientes en busca de indicios de inundación ofrece seguridad y beneficios a las partes interesadas, según el CEO Trevor Burgess. ICEYE afirma que este conocimiento del peligro mejora el dimensionamiento de pérdidas y la respuesta a siniestros. Neptune también quiere explorar opciones de cobertura más amplias sincronizando los datos de ICEYE con la tecnología paramétrica de su marca Jumpstart.",
+  "Sobre a Neptune": "Sobre Neptune",
+  "A Neptune usa o Triton, seu mecanismo de inteligência artificial com patente pendente, que processa dezenas de milhares de cotações de seguro por dia com aprendizado de máquina para influenciar a seleção de riscos, a precificação e a desagregação. As cotações ficam disponíveis em segundos, por uma ampla rede de agências distribuídas geograficamente e diretamente aos consumidores pelo site da empresa. A ICEYE entrega dados de perigo e de danos a toda a cadeia de valor dos seguros.": "Neptune usa Triton, su motor de inteligencia artificial con patente en trámite, que procesa decenas de miles de cotizaciones de seguros al día con aprendizaje automático para influir en la selección de riesgos, la fijación de precios y la desagregación. Las cotizaciones están disponibles en segundos, a través de una amplia red de agencias distribuidas geográficamente y directamente a los consumidores en el sitio web de la empresa. ICEYE entrega datos de peligro y de daños a toda la cadena de valor de los seguros.",
+  "Comunicado da ICEYE (maio/2022)": "Comunicado de ICEYE (may/2022)",
+  "Maio de 2022": "Mayo de 2022",
+  "colaboração estratégica anunciada": "colaboración estratégica anunciada",
+  "Por edificação": "Por edificio",
+  "nível de detalhe do impacto de enchentes": "nivel de detalle del impacto de inundaciones",
+  "Paramétrico": "Paramétrico",
+  "gatilhos explorados com a marca Jumpstart": "disparadores por explorar con la marca Jumpstart",
+  "Helsinque, Finlândia, 9 de maio de 2022: a ICEYE, líder mundial em dados SAR e especialista em perigo ambiental de enchentes, firmou uma colaboração estratégica com a Neptune Flood, a primeira seguradora de enchentes orientada por inteligência artificial a oferecer um seguro de enchentes rápido, simples e superior.": "Helsinki, Finlandia, 9 de mayo de 2022: ICEYE, líder mundial en datos SAR y experta en peligro ambiental de inundaciones, firmó una colaboración estratégica con Neptune Flood, la primera aseguradora de inundaciones impulsada por inteligencia artificial que ofrece un seguro de inundaciones rápido, sencillo y superior.",
+  "Como parte da colaboração, a ICEYE fornecerá à Neptune Flood dados de perigo de enchente em alta resolução logo após um evento, para monitorar as geolocalizações seguradas pela Neptune quanto a micro variações na profundidade da água ao redor dos imóveis. O acordo também permite explorar iniciativas futuras, incluindo gatilhos para os produtos de seguro paramétrico oferecidos pela marca Jumpstart da Neptune.": "Como parte de la colaboración, ICEYE proporcionará a Neptune Flood datos de peligro de inundación en alta resolución inmediatamente después de un evento, para monitorear las geolocalizaciones aseguradas por Neptune en busca de microvariaciones en la profundidad del agua alrededor de las propiedades. El acuerdo también permite explorar iniciativas futuras, incluidos disparadores para los productos de seguro paramétrico ofrecidos a través de la marca Jumpstart de Neptune.",
+  "“Na Neptune, acompanhamos há muito tempo o trabalho da ICEYE para impulsionar o setor de imagens de satélite”, disse o CEO da Neptune, Trevor Burgess. “Acreditamos que a capacidade de monitorar em tempo real os imóveis de nossos clientes em busca de sinais de enchente oferece às nossas partes interessadas segurança e benefícios incomparáveis. Também temos entusiasmo em explorar opções de cobertura mais amplas para nossos clientes, possíveis com a sincronização dos dados da ICEYE com nossa tecnologia paramétrica Jumpstart.”": "“En Neptune hemos seguido durante mucho tiempo el trabajo de ICEYE para impulsar la industria de imágenes satelitales”, dijo el CEO de Neptune, Trevor Burgess. “Creemos que la capacidad de monitorear en tiempo real las propiedades de nuestros clientes en busca de indicios de inundación ofrece a nuestras partes interesadas una seguridad y unos beneficios incomparables. También nos entusiasma explorar opciones de cobertura más amplias para nuestros clientes, posibles mediante la sincronización de los datos de ICEYE con nuestra tecnología paramétrica Jumpstart.”",
+  "“A ICEYE está comprometida em apoiar o avanço contínuo das soluções de seguro de enchentes”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Com a nossa colaboração com a Neptune, a maior e mais tecnológica seguradora de enchentes dos Estados Unidos, poderemos dar clareza em tempo quase real não só sobre a extensão de uma enchente, mas também sobre o nível do impacto em cada edificação. Acreditamos que esse conhecimento do perigo não só melhora o dimensionamento de perdas e a resposta a sinistros, como também ajuda a acelerar a inovação em seguros de enchentes.”": "“ICEYE está comprometida con apoyar el avance continuo de las soluciones de seguros de inundaciones”, dijo Rafal Modrzewski, CEO y cofundador de ICEYE. “Con nuestra colaboración con Neptune, la mayor y más tecnológica aseguradora de inundaciones de Estados Unidos, podremos dar claridad en tiempo casi real no solo sobre la extensión de una inundación, sino también sobre el nivel de impacto en cada edificio. Creemos que este conocimiento del peligro no solo mejora el dimensionamiento de pérdidas y la respuesta a siniestros, sino que también ayuda a acelerar la innovación en seguros de inundaciones.”",
+  "Proprietária da maior constelação de satélites SAR do mundo, a ICEYE dá acesso a um nível totalmente novo de monitoramento persistente de qualquer local da Terra: visibilidade ininterrupta, de dia e de noite, em qualquer condição climática, que está transformando o setor de seguros. Ao combinar dados de seus sensores espaciais com várias fontes auxiliares de informação, a ICEYE entrega em tempo quase real dados de perigo e de danos fáceis de ingerir a toda a cadeia de valor dos seguros.": "Propietaria de la mayor constelación de satélites SAR del mundo, ICEYE da acceso a un nivel completamente nuevo de monitoreo persistente de cualquier lugar de la Tierra: visibilidad ininterrumpida, de día y de noche, con cualquier condición climática, que está transformando la industria de seguros. Al combinar datos de sus sensores espaciales con múltiples fuentes auxiliares de información, ICEYE entrega en tiempo casi real datos de peligro y de daños fáciles de ingerir a toda la cadena de valor de los seguros.",
+  "O Triton, mecanismo de inteligência artificial da Neptune com patente pendente, processa dezenas de milhares de cotações de seguros por dia, usando aprendizado de máquina para influenciar a seleção de riscos, a precificação e a desagregação. As cotações ficam disponíveis em segundos, tanto por uma ampla rede de agências distribuídas geograficamente quanto diretamente aos consumidores pelo site www.neptuneflood.com.": "Triton, el motor de inteligencia artificial de Neptune con patente en trámite, procesa decenas de miles de cotizaciones de seguros al día mediante aprendizaje automático para influir en la selección de riesgos, la fijación de precios y la desagregación. Las cotizaciones están disponibles en segundos, tanto a través de una amplia red de agencias distribuidas geográficamente como directamente a los consumidores en el sitio www.neptuneflood.com.",
+  "Seguradora de enchentes orientada por inteligência artificial.": "Aseguradora de inundaciones impulsada por inteligencia artificial.",
+  "EUA": "EE. UU.",
+  "Colaboração estratégica de maio de 2022 em que a ICEYE fornece dados de perigo de enchente em alta resolução após cada evento, com possível exploração de gatilhos paramétricos.": "Colaboración estratégica de mayo de 2022 en la que ICEYE proporciona datos de peligro de inundación en alta resolución tras cada evento, con posible exploración de disparadores paramétricos.",
+  "Seguros": "Seguros",
+  "Parceiro": "Socio"
+ }
+}

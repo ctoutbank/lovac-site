@@ -1,0 +1,213 @@
+{
+ "slug": "axa",
+ "kind": "company",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/Axa-Logo.svg",
+ "img": "https://www.iceye.com/hubfs/Press_Releases/AXA%20DCP-ICEYE-PR-web.png",
+ "name": [
+  "AXA (AXA Digital Commercial Platform)",
+  "AXA (AXA Digital Commercial Platform)"
+ ],
+ "country": [
+  "França",
+  "France"
+ ],
+ "date": [
+  "21 de janeiro de 2026",
+  "January 21, 2026"
+ ],
+ "title": [
+  "AXA e ICEYE fecham acordo para usar dados SAR de altíssima qualidade no acompanhamento de eventos climáticos extremos",
+  "AXA and ICEYE strike ‘landmark’ deal to use ultra-high-quality SAR data to track extreme weather events"
+ ],
+ "sub": [
+  "A AXA Digital Commercial Platform passa a acompanhar enchentes, incêndios, furacões e outros eventos extremos com dados SAR da ICEYE, com resolução de cerca de 25 cm.",
+  "AXA Digital Commercial Platform will track floods, wildfires, hurricanes and other extreme weather events with ICEYE SAR data, at resolutions down to around 25 cm."
+ ],
+ "secs": [
+  [
+   [
+    "O acordo",
+    "The deal"
+   ],
+   [
+    "Em 21 de janeiro de 2026, em Paris, a AXA Digital Commercial Platform (AXA DCP) anunciou um acordo com a ICEYE. A AXA DCP é um sistema de gestão de riscos integrado, movido por inteligência artificial, que reúne tecnologia e especialistas para ameaças como desastres naturais, crimes cibernéticos e mudanças geopolíticas.",
+    "On January 21, 2026, in Paris, AXA Digital Commercial Platform (AXA DCP) announced a deal with ICEYE. AXA DCP is a first-of-its-kind AI-powered, all-in-one risk management system that combines technology with human expertise for threats such as natural disasters, cybercrime and geopolitical shifts."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "Com a parceria, a AXA DCP poderá acompanhar enchentes, incêndios florestais, furacões e outros eventos climáticos extremos com precisão sem precedentes. Os satélites SAR da ICEYE oferecem cobertura global, revisitas frequentes e imagens de alta resolução, de até cerca de 25 cm, e a ICEYE combina o SAR com outras formas de inteligência para análises de enchente de altíssima precisão.",
+    "Through the partnership, AXA DCP will be able to track floods, wildfires, hurricanes and other extreme weather events with an unprecedented level of precision. ICEYE’s SAR satellites offer global coverage, frequent revisits and high-resolution imaging down to around 25 cm, and ICEYE combines SAR data with other forms of intelligence for extremely precise flood analytics."
+   ]
+  ],
+  [
+   [
+    "Da resposta à prevenção",
+    "From response to prevention"
+   ],
+   [
+    "A AXA DCP adota uma abordagem que prioriza a previsão e a prevenção em vez da resposta, para que os clientes antecipem crises e evitem danos custosos. Segundo Pierre du Rostu, CEO da AXA DCP, a ICEYE fornece os dados em tempo real que os clientes precisam mesmo no escuro, com nuvens, poeira, fumaça ou cinzas vulcânicas.",
+    "AXA DCP takes an approach that emphasises prediction and prevention over response, so its clients can anticipate crises and act to avoid costly harm. According to Pierre du Rostu, CEO of AXA DCP, ICEYE provides the real-time insights clients require even when it is dark, or when there are clouds, dust, smoke or volcanic ash."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Para Stephen Lathrope, SVP de Soluções da ICEYE, ampliar o acesso à tecnologia SAR por meio da AXA DCP é um passo transformador para o setor de seguros e gestão de riscos, ao permitir que as organizações se preparem, respondam e se recuperem melhor de eventos catastróficos.",
+    "For Stephen Lathrope, SVP Solutions at ICEYE, scaling access to ICEYE’s SAR technology through AXA DCP is a transformative step for the insurance and risk management sector, helping organisations prepare for, respond to and recover from catastrophic events."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "~25 cm",
+   "~25 cm",
+   "resolução máxima das imagens SAR",
+   "maximum SAR imaging resolution"
+  ],
+  [
+   "21 jan 2026",
+   "Jan 21, 2026",
+   "acordo anunciado",
+   "deal announced"
+  ],
+  [
+   "Enchentes, incêndios, furacões",
+   "Floods, wildfires, hurricanes",
+   "eventos acompanhados",
+   "events tracked"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/axa-and-iceye-strike-landmark-deal-to-use-ultra-high-quality-sar-data-to-track-extreme-weather-events",
+   [
+    "Comunicado da ICEYE (jan/2026)",
+    "ICEYE press release (Jan 2026)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/axa-and-iceye-strike-landmark-deal-to-use-ultra-high-quality-sar-data-to-track-extreme-weather-events",
+    "title": {
+     "en": "AXA and ICEYE strike ‘landmark’ deal to use ultra-high-quality SAR data to track extreme weather events",
+     "pt": "AXA e ICEYE fecham acordo histórico para usar dados SAR de altíssima qualidade no acompanhamento de eventos climáticos extremos"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Paris, France – January 21, 2026 - AXA Digital Commercial Platform, a first-of-its-kind AI-powered all-in-one risk management system, has struck a landmark deal with ICEYE, the manufacturer and operator of the world's largest synthetic aperture radar (SAR) microsatellite constellation.",
+      "pt": "Paris, França, 21 de janeiro de 2026. A AXA Digital Commercial Platform, um sistema de gestão de riscos integrado e movido por inteligência artificial, pioneiro em seu tipo, fechou um acordo histórico com a ICEYE, fabricante e operadora da maior constelação de microssatélites de radar de abertura sintética (SAR) do mundo."
+     },
+     {
+      "t": "p",
+      "en": "AXA DCP, which combines bleeding-edge technology solutions with human expertise, is a ‘one-stop shop’ for solutions to a range of rising threats, including natural disasters, cybercrime, geopolitical shifts, and more. Thanks to its partnership with ICEYE – the global leader in Synthetic Aperture Radar (SAR) satellite operations and a key data supplier to a number of NATO members – it will be able to track floods, wildfires, hurricanes, and other extreme weather events with an unprecedented level of precision.",
+      "pt": "A AXA DCP, que combina soluções de tecnologia de ponta com especialistas, é um “balcão único” de soluções para uma série de ameaças crescentes, incluindo desastres naturais, crimes cibernéticos, mudanças geopolíticas e mais. Graças à parceria com a ICEYE, líder global em operações de satélites de radar de abertura sintética (SAR) e fornecedora-chave de dados a vários membros da OTAN, poderá acompanhar enchentes, incêndios florestais, furacões e outros eventos climáticos extremos com precisão sem precedentes."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE's SAR technology provides objective, near real-time insights day or night, even in challenging environmental conditions, for governments, defence forces, intelligence agencies, and commercial industries. These capabilities have established ICEYE as a key defence-intelligence partner to a number of NATO members, including Finland, Poland, and The Netherlands.",
+      "pt": "A tecnologia SAR da ICEYE fornece informações objetivas, quase em tempo real, de dia ou de noite, mesmo em condições ambientais difíceis, para governos, forças de defesa, agências de inteligência e indústrias comerciais. Essas capacidades fizeram da ICEYE uma parceira-chave de defesa e inteligência de vários membros da OTAN, incluindo Finlândia, Polônia e Países Baixos."
+     },
+     {
+      "t": "p",
+      "en": "Its SAR satellites offer global coverage, frequent revisits, and high-resolution imaging down to around 25 cm. ICEYE also boasts expertise in combining SAR data with other forms of intelligence to provide flood analytics with extremely high precision.",
+      "pt": "Seus satélites SAR oferecem cobertura global, revisitas frequentes e imagens de alta resolução, de até cerca de 25 cm. A ICEYE também tem experiência em combinar dados SAR com outras formas de inteligência para entregar análises de enchente com precisão extremamente alta."
+     },
+     {
+      "t": "p",
+      "en": "The announcement comes at a crucial time. The world is in the grip of a ‘polycrisis’, where risks are interconnected, making them impossible to tackle in isolation and more difficult to manage overall. AXA DCP takes a holistic approach that emphasises prediction and prevention over response. Its suite of solutions allows its clients to anticipate crises and take action to avoid costly harm.",
+      "pt": "O anúncio chega em um momento crucial. O mundo vive uma “policrise”, em que os riscos estão interligados, o que impossibilita enfrentá-los isoladamente e dificulta sua gestão como um todo. A AXA DCP adota uma abordagem holística que prioriza a previsão e a prevenção em vez da resposta. Seu conjunto de soluções permite aos clientes antecipar crises e agir para evitar danos custosos."
+     },
+     {
+      "t": "p",
+      "en": "Pierre du Rostu, CEO of AXA DCP, said the agreement with ICEYE was a ‘landmark deal’.",
+      "pt": "Pierre du Rostu, CEO da AXA DCP, disse que o acordo com a ICEYE foi um “acordo histórico”."
+     },
+     {
+      "t": "p",
+      "en": "‘We are responding to the challenge of the polycrisis by evolving. Our goal is to make use of the very best solutions available to move beyond response to prediction and prevention.",
+      "pt": "“Estamos respondendo ao desafio da policrise evoluindo. Nosso objetivo é usar as melhores soluções disponíveis para ir além da resposta, rumo à previsão e à prevenção."
+     },
+     {
+      "t": "p",
+      "en": "‘ICEYE is a world leader in monitoring natural catastrophes and provides the real-time insights our clients require even when it is dark, when there are clouds, when there is dust, smoke, or volcanic ash.",
+      "pt": "“A ICEYE é líder mundial no monitoramento de catástrofes naturais e fornece as informações em tempo real de que nossos clientes precisam, mesmo no escuro, com nuvens, poeira, fumaça ou cinzas vulcânicas."
+     },
+     {
+      "t": "p",
+      "en": "‘We are pleased to be able to combine our expertise with their proprietary data to support our clients and wider society. This is a clear reflection of our ongoing commitment to using state-of-the-art technology to transform insurance.’",
+      "pt": "Temos satisfação em combinar nossa experiência com seus dados proprietários para apoiar nossos clientes e a sociedade em geral. É um reflexo claro de nosso compromisso contínuo de usar tecnologia de ponta para transformar o seguro.”"
+     },
+     {
+      "t": "p",
+      "en": "Stephen Lathrope, SVP Solutions at ICEYE, said: ‘Scaling access to ICEYE’s advanced SAR technology through AXA DCP is a transformative step for the insurance and risk management sector. It enables organisations to harness cutting-edge innovation at scale, unlock new insights, and fundamentally change how they prepare for, respond to, and recover from catastrophic events. Together, we are helping unlock new insights and strengthen catastrophe response strategies.’",
+      "pt": "Stephen Lathrope, SVP de Soluções da ICEYE, disse: “Ampliar o acesso à tecnologia SAR avançada da ICEYE por meio da AXA DCP é um passo transformador para o setor de seguros e gestão de riscos. Ele permite que as organizações usem inovação de ponta em escala, obtenham novas informações e mudem fundamentalmente a forma como se preparam, respondem e se recuperam de eventos catastróficos. Juntas, estamos ajudando a gerar novas informações e a fortalecer as estratégias de resposta a catástrofes.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "AXA Digital Commercial Platform",
+  "domain": "axaxl.com",
+  "desc": "Plataforma de gestão de riscos do grupo AXA, movida por IA.",
+  "country": "França",
+  "sector": "Seguros",
+  "relation": "Cliente",
+  "explanation": "Acordo (jan/2026) para a AXA DCP acompanhar enchentes, incêndios, furacões e outros eventos extremos com dados SAR da ICEYE, com resolução de cerca de 25 cm."
+ },
+ "topics": [
+  "insurance",
+  "floods",
+  "climate-risk"
+ ],
+ "es": {
+  "AXA (AXA Digital Commercial Platform)": "AXA (AXA Digital Commercial Platform)",
+  "França": "Francia",
+  "21 de janeiro de 2026": "21 de enero de 2026",
+  "AXA e ICEYE fecham acordo para usar dados SAR de altíssima qualidade no acompanhamento de eventos climáticos extremos": "AXA e ICEYE cierran un acuerdo para usar datos SAR de altísima calidad en el seguimiento de eventos climáticos extremos",
+  "A AXA Digital Commercial Platform passa a acompanhar enchentes, incêndios, furacões e outros eventos extremos com dados SAR da ICEYE, com resolução de cerca de 25 cm.": "AXA Digital Commercial Platform pasará a seguir inundaciones, incendios, huracanes y otros eventos extremos con datos SAR de ICEYE, con resolución de cerca de 25 cm.",
+  "O acordo": "El acuerdo",
+  "Em 21 de janeiro de 2026, em Paris, a AXA Digital Commercial Platform (AXA DCP) anunciou um acordo com a ICEYE. A AXA DCP é um sistema de gestão de riscos integrado, movido por inteligência artificial, que reúne tecnologia e especialistas para ameaças como desastres naturais, crimes cibernéticos e mudanças geopolíticas.": "El 21 de enero de 2026, en París, AXA Digital Commercial Platform (AXA DCP) anunció un acuerdo con ICEYE. AXA DCP es un sistema de gestión de riesgos integral, impulsado por inteligencia artificial, que reúne tecnología y especialistas para amenazas como desastres naturales, delitos cibernéticos y cambios geopolíticos.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "Com a parceria, a AXA DCP poderá acompanhar enchentes, incêndios florestais, furacões e outros eventos climáticos extremos com precisão sem precedentes. Os satélites SAR da ICEYE oferecem cobertura global, revisitas frequentes e imagens de alta resolução, de até cerca de 25 cm, e a ICEYE combina o SAR com outras formas de inteligência para análises de enchente de altíssima precisão.": "Con la alianza, AXA DCP podrá seguir inundaciones, incendios forestales, huracanes y otros eventos climáticos extremos con precisión sin precedentes. Los satélites SAR de ICEYE ofrecen cobertura global, revisitas frecuentes e imágenes de alta resolución, de hasta cerca de 25 cm, y ICEYE combina el SAR con otras formas de inteligencia para análisis de inundaciones de altísima precisión.",
+  "Da resposta à prevenção": "De la respuesta a la prevención",
+  "A AXA DCP adota uma abordagem que prioriza a previsão e a prevenção em vez da resposta, para que os clientes antecipem crises e evitem danos custosos. Segundo Pierre du Rostu, CEO da AXA DCP, a ICEYE fornece os dados em tempo real que os clientes precisam mesmo no escuro, com nuvens, poeira, fumaça ou cinzas vulcânicas.": "AXA DCP adopta un enfoque que prioriza la predicción y la prevención sobre la respuesta, para que los clientes anticipen crisis y eviten daños costosos. Según Pierre du Rostu, CEO de AXA DCP, ICEYE entrega los datos en tiempo real que los clientes necesitan incluso en la oscuridad, con nubes, polvo, humo o cenizas volcánicas.",
+  "Por que importa": "Por qué importa",
+  "Para Stephen Lathrope, SVP de Soluções da ICEYE, ampliar o acesso à tecnologia SAR por meio da AXA DCP é um passo transformador para o setor de seguros e gestão de riscos, ao permitir que as organizações se preparem, respondam e se recuperem melhor de eventos catastróficos.": "Para Stephen Lathrope, SVP de Soluciones de ICEYE, ampliar el acceso a la tecnología SAR mediante AXA DCP es un paso transformador para el sector de seguros y gestión de riesgos, al permitir que las organizaciones se preparen, respondan y se recuperen mejor de eventos catastróficos.",
+  "~25 cm": "~25 cm",
+  "resolução máxima das imagens SAR": "resolución máxima de las imágenes SAR",
+  "21 jan 2026": "21 ene 2026",
+  "acordo anunciado": "acuerdo anunciado",
+  "Enchentes, incêndios, furacões": "Inundaciones, incendios, huracanes",
+  "eventos acompanhados": "eventos monitoreados",
+  "Comunicado da ICEYE (jan/2026)": "Comunicado de ICEYE (ene/2026)",
+  "AXA e ICEYE fecham acordo histórico para usar dados SAR de altíssima qualidade no acompanhamento de eventos climáticos extremos": "AXA e ICEYE cierran un acuerdo histórico para usar datos SAR de altísima calidad en el seguimiento de eventos climáticos extremos",
+  "Paris, França, 21 de janeiro de 2026. A AXA Digital Commercial Platform, um sistema de gestão de riscos integrado e movido por inteligência artificial, pioneiro em seu tipo, fechou um acordo histórico com a ICEYE, fabricante e operadora da maior constelação de microssatélites de radar de abertura sintética (SAR) do mundo.": "París, Francia, 21 de enero de 2026. AXA Digital Commercial Platform, un sistema de gestión de riesgos integral e impulsado por inteligencia artificial, el primero de su tipo, cerró un acuerdo histórico con ICEYE, fabricante y operadora de la mayor constelación de microsatélites de radar de apertura sintética (SAR) del mundo.",
+  "A AXA DCP, que combina soluções de tecnologia de ponta com especialistas, é um “balcão único” de soluções para uma série de ameaças crescentes, incluindo desastres naturais, crimes cibernéticos, mudanças geopolíticas e mais. Graças à parceria com a ICEYE, líder global em operações de satélites de radar de abertura sintética (SAR) e fornecedora-chave de dados a vários membros da OTAN, poderá acompanhar enchentes, incêndios florestais, furacões e outros eventos climáticos extremos com precisão sem precedentes.": "AXA DCP, que combina soluciones de tecnología de vanguardia con especialistas, es una “ventanilla única” de soluciones para una serie de amenazas crecientes, entre ellas desastres naturales, delitos cibernéticos, cambios geopolíticos y más. Gracias a su alianza con ICEYE, líder global en operaciones de satélites de radar de apertura sintética (SAR) y proveedor clave de datos para varios miembros de la OTAN, podrá seguir inundaciones, incendios forestales, huracanes y otros eventos climáticos extremos con una precisión sin precedentes.",
+  "A tecnologia SAR da ICEYE fornece informações objetivas, quase em tempo real, de dia ou de noite, mesmo em condições ambientais difíceis, para governos, forças de defesa, agências de inteligência e indústrias comerciais. Essas capacidades fizeram da ICEYE uma parceira-chave de defesa e inteligência de vários membros da OTAN, incluindo Finlândia, Polônia e Países Baixos.": "La tecnología SAR de ICEYE proporciona información objetiva, casi en tiempo real, de día o de noche, incluso en condiciones ambientales difíciles, para gobiernos, fuerzas de defensa, agencias de inteligencia e industrias comerciales. Estas capacidades han consolidado a ICEYE como socio clave de defensa e inteligencia de varios miembros de la OTAN, entre ellos Finlandia, Polonia y los Países Bajos.",
+  "Seus satélites SAR oferecem cobertura global, revisitas frequentes e imagens de alta resolução, de até cerca de 25 cm. A ICEYE também tem experiência em combinar dados SAR com outras formas de inteligência para entregar análises de enchente com precisão extremamente alta.": "Sus satélites SAR ofrecen cobertura global, revisitas frecuentes e imágenes de alta resolución, de hasta cerca de 25 cm. ICEYE también cuenta con experiencia en combinar datos SAR con otras formas de inteligencia para entregar análisis de inundaciones con una precisión extremadamente alta.",
+  "O anúncio chega em um momento crucial. O mundo vive uma “policrise”, em que os riscos estão interligados, o que impossibilita enfrentá-los isoladamente e dificulta sua gestão como um todo. A AXA DCP adota uma abordagem holística que prioriza a previsão e a prevenção em vez da resposta. Seu conjunto de soluções permite aos clientes antecipar crises e agir para evitar danos custosos.": "El anuncio llega en un momento crucial. El mundo vive una “policrisis”, en la que los riesgos están interconectados, lo que impide enfrentarlos de forma aislada y dificulta su gestión en conjunto. AXA DCP adopta un enfoque holístico que prioriza la predicción y la prevención sobre la respuesta. Su conjunto de soluciones permite a los clientes anticipar crisis y actuar para evitar daños costosos.",
+  "Pierre du Rostu, CEO da AXA DCP, disse que o acordo com a ICEYE foi um “acordo histórico”.": "Pierre du Rostu, CEO de AXA DCP, dijo que el acuerdo con ICEYE fue un “acuerdo histórico”.",
+  "“Estamos respondendo ao desafio da policrise evoluindo. Nosso objetivo é usar as melhores soluções disponíveis para ir além da resposta, rumo à previsão e à prevenção.": "“Estamos respondiendo al desafío de la policrisis evolucionando. Nuestro objetivo es usar las mejores soluciones disponibles para ir más allá de la respuesta, hacia la predicción y la prevención.",
+  "“A ICEYE é líder mundial no monitoramento de catástrofes naturais e fornece as informações em tempo real de que nossos clientes precisam, mesmo no escuro, com nuvens, poeira, fumaça ou cinzas vulcânicas.": "“ICEYE es líder mundial en el monitoreo de catástrofes naturales y entrega la información en tiempo real que nuestros clientes necesitan, incluso en la oscuridad, con nubes, polvo, humo o cenizas volcánicas.",
+  "Temos satisfação em combinar nossa experiência com seus dados proprietários para apoiar nossos clientes e a sociedade em geral. É um reflexo claro de nosso compromisso contínuo de usar tecnologia de ponta para transformar o seguro.”": "Nos complace poder combinar nuestra experiencia con sus datos propietarios para apoyar a nuestros clientes y a la sociedad en general. Es un reflejo claro de nuestro compromiso continuo de usar tecnología de punta para transformar el seguro.”",
+  "Stephen Lathrope, SVP de Soluções da ICEYE, disse: “Ampliar o acesso à tecnologia SAR avançada da ICEYE por meio da AXA DCP é um passo transformador para o setor de seguros e gestão de riscos. Ele permite que as organizações usem inovação de ponta em escala, obtenham novas informações e mudem fundamentalmente a forma como se preparam, respondem e se recuperam de eventos catastróficos. Juntas, estamos ajudando a gerar novas informações e a fortalecer as estratégias de resposta a catástrofes.”": "Stephen Lathrope, SVP de Soluciones de ICEYE, dijo: “Ampliar el acceso a la tecnología SAR avanzada de ICEYE mediante AXA DCP es un paso transformador para el sector de seguros y gestión de riesgos. Permite a las organizaciones aprovechar la innovación de vanguardia a escala, obtener nuevos conocimientos y cambiar de forma fundamental cómo se preparan, responden y se recuperan de eventos catastróficos. Juntas, estamos ayudando a generar nuevos conocimientos y a fortalecer las estrategias de respuesta a catástrofes.”",
+  "Plataforma de gestão de riscos do grupo AXA, movida por IA.": "Plataforma de gestión de riesgos del grupo AXA, impulsada por IA.",
+  "Seguros": "Seguros",
+  "Cliente": "Cliente",
+  "Acordo (jan/2026) para a AXA DCP acompanhar enchentes, incêndios, furacões e outros eventos extremos com dados SAR da ICEYE, com resolução de cerca de 25 cm.": "Acuerdo (ene/2026) para que AXA DCP siga inundaciones, incendios, huracanes y otros eventos extremos con datos SAR de ICEYE, con resolución de cerca de 25 cm."
+ }
+}

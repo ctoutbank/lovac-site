@@ -1,0 +1,212 @@
+{
+ "slug": "idt-taiwan",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "IDT (Interactive Digital Technologies)",
+  "IDT (Interactive Digital Technologies)"
+ ],
+ "country": [
+  "Taiwan",
+  "Taiwan"
+ ],
+ "date": [
+  "15 de outubro de 2024",
+  "October 15, 2024"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/Press%20Release_IDT-ICEYE.jpg?width=1800",
+ "title": [
+  "ICEYE anuncia o Flood Insights em Taiwan por meio de parceria de revenda com a IDT",
+  "ICEYE announces Flood Insights in Taiwan through a reseller partnership with IDT"
+ ],
+ "sub": [
+  "A IDT, distribuidora do ArcGIS da Esri em Taiwan, revende o Flood Insights da ICEYE para a plataforma ArcGIS, atendendo seguradoras e órgãos de gestão de emergências.",
+  "IDT, the Esri ArcGIS distributor in Taiwan, resells ICEYE Flood Insights for the ArcGIS platform, serving insurers and emergency management agencies."
+ ],
+ "secs": [
+  [
+   [
+    "A parceria",
+    "The partnership"
+   ],
+   [
+    "Em 15 de outubro de 2024, a ICEYE anunciou a disponibilidade de seu produto Flood Insights em Taiwan por meio de uma parceria de revenda de dados analíticos com a Interactive Digital Technologies Inc. (IDT), distribuidora do ArcGIS da Esri em Taiwan. O comunicado descreve a IDT como a única distribuidora da plataforma ArcGIS da Esri no país.",
+    "On October 15, 2024, ICEYE announced the availability of its Flood Insights product in Taiwan through an analytics data reselling partnership with Interactive Digital Technologies Inc. (IDT), the Esri ArcGIS distributor in Taiwan. The release describes IDT as the sole distributor of Esri’s ArcGIS platform in the country."
+   ]
+  ],
+  [
+   [
+    "O que os clientes recebem",
+    "What customers get"
+   ],
+   [
+    "Os clientes em Taiwan podem comprar o Flood Insights para a plataforma ArcGIS. A solução é descrita como a primeira ferramenta de monitoramento de enchentes sempre ativa do mundo: combina sensoriamento remoto por satélite com verificação observacional em campo para entregar, em horas, informações de enchentes prontas para GIS, com a constelação de satélites SAR da ICEYE, que atravessam as nuvens.",
+    "Customers in Taiwan can purchase Flood Insights for the ArcGIS platform. The solution is described as the world’s first always-on flood monitoring tool: it combines satellite remote sensing with observational ground truth to deliver GIS-ready flood insights within hours, powered by ICEYE’s constellation of cloud-penetrating SAR satellites."
+   ]
+  ],
+  [
+   [
+    "A quem atende",
+    "Who it serves"
+   ],
+   [
+    "O Flood Insights estará disponível para empresas, inclusive seguradoras, e para órgãos de gestão de emergências em Taiwan. Permite avaliar rapidamente os impactos locais e coordenar recursos. A IDT oferece vendas e consultoria locais de software e hardware de informação geográfica e também atua como integradora de sistemas no mercado taiwanês.",
+    "Flood Insights will be available to commercial entities, including insurance companies, and to emergency management agencies in Taiwan. It lets customers quickly assess local impacts and coordinate resources. IDT offers in-country sales and consulting for geographic information software and hardware, and is also a systems integrator in the Taiwanese market."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "O comunicado associa a disponibilidade aos tufões recentes: Krathon, que atingiu o sul de Taiwan no início de outubro de 2024, e Gaemi, em julho de 2024, ambos com chuvas torrenciais, deslizamentos, inundações e quedas de energia. A ICEYE afirmou que os dados podem ajudar a se preparar para riscos previstos, adaptar-se a condições em mudança e recuperar-se de interrupções.",
+    "The release links the availability to recent typhoons: Krathon, which made landfall in southern Taiwan in early October 2024, and Gaemi in July 2024, both bringing torrential rain, landslides, floods and power outages. ICEYE said the data can help prepare for anticipated hazards, adapt to changing conditions and recover from disruptions."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Out/2024",
+   "Oct 2024",
+   "disponibilidade anunciada em Taiwan",
+   "availability announced in Taiwan"
+  ],
+  [
+   "Em horas",
+   "Within hours",
+   "informações de enchentes prontas para GIS",
+   "GIS-ready flood insights"
+  ],
+  [
+   "ArcGIS",
+   "ArcGIS",
+   "plataforma pela qual o Flood Insights é vendido",
+   "platform through which Flood Insights is sold"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-announces-availability-of-flood-insights-in-taiwan-through-a-partnership-with-idt",
+   [
+    "Comunicado da ICEYE (out/2024)",
+    "ICEYE press release (Oct 2024)"
+   ]
+  ]
+ ],
+ "topics": [
+  "floods",
+  "civil-protection"
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-announces-availability-of-flood-insights-in-taiwan-through-a-partnership-with-idt",
+    "title": {
+     "en": "ICEYE announces availability of Flood Insights in Taiwan through a partnership with IDT",
+     "pt": "ICEYE anuncia a disponibilidade do Flood Insights em Taiwan por meio de parceria com a IDT"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "IDT to resell ICEYE Flood Insights in Taiwan for improved disaster response",
+      "pt": "A IDT revenderá o Flood Insights da ICEYE em Taiwan para melhorar a resposta a desastres"
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, October 15, 2024 - ICEYE, a world-leading provider of satellite & earth observation based natural catastrophe solutions and insights, has announced the availability of its Flood Insights product in Taiwan, through an analytics data reselling partnership with Interactive Digital Technologies Inc. (IDT), the Esri ArcGIS Distributor in Taiwan.",
+      "pt": "Helsinque, 15 de outubro de 2024. A ICEYE, provedora líder mundial de soluções e informações sobre catástrofes naturais baseadas em satélites e observação da Terra, anunciou a disponibilidade de seu produto Flood Insights em Taiwan, por meio de uma parceria de revenda de dados analíticos com a Interactive Digital Technologies Inc. (IDT), distribuidora do ArcGIS da Esri em Taiwan."
+     },
+     {
+      "t": "p",
+      "en": "IDT is the sole distributor for Esri’s ArcGIS platform in Taiwan, the global leader in GIS technology, mapping, and spatial analytics software. ICEYE’s Flood Insights will be available for customers in Taiwan to purchase for the ArcGIS platform, benefiting commercial entities, including insurance companies, and emergency management agencies in Taiwan.",
+      "pt": "A IDT é a única distribuidora da plataforma ArcGIS da Esri em Taiwan; a Esri é líder global em tecnologia GIS, mapeamento e software de análise espacial. O Flood Insights da ICEYE estará disponível para compra pelos clientes em Taiwan para a plataforma ArcGIS, beneficiando empresas, inclusive seguradoras, e órgãos de gestão de emergências em Taiwan."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE’s Flood Insights solution is the world’s first always-on flood monitoring tool. It combines satellite remote sensing with observational ground truth to deliver GIS-ready flood insights within hours. Powered by the world’s largest constellation of cloud-penetrating SAR satellites, owned and operated by ICEYE, it enables customers to quickly assess local impacts and coordinate resources.",
+      "pt": "A solução Flood Insights da ICEYE é a primeira ferramenta de monitoramento de enchentes sempre ativa do mundo. Combina sensoriamento remoto por satélite com verificação observacional em campo para entregar, em horas, informações de enchentes prontas para GIS. Com a maior constelação do mundo de satélites SAR que atravessam as nuvens, de propriedade e operação da ICEYE, permite que os clientes avaliem rapidamente os impactos locais e coordenem recursos."
+     },
+     {
+      "t": "p",
+      "en": "The market availability is timely given the recent impacts of Typhoon Krathon which made landfall in Southern Taiwan in early October 2024, and Typhoon Gaemi, in July 2024. The typhoons brought torrential rain and heavy winds that caused landslides, floods and power outages.",
+      "pt": "A disponibilidade no mercado é oportuna diante dos impactos recentes do tufão Krathon, que atingiu o sul de Taiwan no início de outubro de 2024, e do tufão Gaemi, em julho de 2024. Os tufões trouxeram chuvas torrenciais e ventos fortes que causaram deslizamentos, inundações e quedas de energia."
+     },
+     {
+      "t": "p",
+      "en": "\"Our alliance with ICEYE marks a pivotal moment in Taiwan's technological advancement. By fusing ICEYE's innovative satellite capabilities with IDT's market insights, we're not just improving disaster response – we're pioneering a new era of environmental intelligence for Taiwan and beyond,\" said Tim Kuo, Vice President of IDT.",
+      "pt": "“Nossa aliança com a ICEYE marca um momento decisivo no avanço tecnológico de Taiwan. Ao fundir as capacidades inovadoras de satélite da ICEYE com o conhecimento de mercado da IDT, não estamos apenas melhorando a resposta a desastres: estamos inaugurando uma nova era de inteligência ambiental para Taiwan e além”, disse Tim Kuo, vice-presidente da IDT."
+     },
+     {
+      "t": "p",
+      "en": "“The partnership with ICEYE is a match made in heaven,” says Walk Chang, Director of Technical Services Department and Application Development Department, IDT. The partnership with IDT offers in-country sales and consulting services for geographic information-related software and hardware. The dynamic nature of flood events in Taiwan can make these events particularly difficult to manage. IDT is a leading Esri distributor and systems integrator in the Taiwanese market, managing geospatial systems and datasets, and enhancing product offerings to serve new and existing Esri ArcGIS customers in Taiwan.",
+      "pt": "“A parceria com a ICEYE é uma combinação perfeita”, afirma Walk Chang, diretor dos departamentos de Serviços Técnicos e de Desenvolvimento de Aplicações da IDT. A parceria com a IDT oferece vendas e serviços de consultoria locais para software e hardware de informação geográfica. A natureza dinâmica dos eventos de enchente em Taiwan pode torná-los particularmente difíceis de gerir. A IDT é uma das principais distribuidoras da Esri e integradora de sistemas no mercado taiwanês, gerenciando sistemas e conjuntos de dados geoespaciais e aprimorando ofertas de produtos para atender clientes novos e atuais do ArcGIS da Esri em Taiwan."
+     },
+     {
+      "t": "p",
+      "en": "Commenting on the announcement, Paul Barron, Global Head of Partnerships at ICEYE, said: “ICEYE’s Flood Insights offers unique information to power local response and recovery in Taiwan as well as support Insurance and other Commercial customers to better manage their risk. The dataset can help prepare for anticipated natural hazards, adapt to changing conditions, and aid with recovering from disruptions. ICEYE is looking forward to supporting these important Commercial and Governmental customers across Taiwan together with IDT.”",
+      "pt": "Ao comentar o anúncio, Paul Barron, responsável global por parcerias da ICEYE, disse: “O Flood Insights da ICEYE oferece informações únicas para impulsionar a resposta e a recuperação locais em Taiwan, além de apoiar seguradoras e outros clientes comerciais a gerir melhor seus riscos. O conjunto de dados pode ajudar a se preparar para riscos naturais previstos, adaptar-se a condições em mudança e auxiliar na recuperação de interrupções. A ICEYE espera apoiar esses importantes clientes comerciais e governamentais em todo Taiwan, junto com a IDT.”"
+     },
+     {
+      "t": "h",
+      "en": "About IDT",
+      "pt": "Sobre a IDT"
+     },
+     {
+      "t": "p",
+      "en": "Interactive Digital Technologies Inc (IDT) was established in 2003 with an initial focus on the Media industry. The Company expanded into the systems integration business in 2012 with the purchase of Hitron Technologies SI business unit. The Company has over 350 employees and now focuses on the core businesses of Telecom, IT & Cloud, Media, as well as Geographical Information Systems (GIS).",
+      "pt": "A Interactive Digital Technologies Inc (IDT) foi fundada em 2003, com foco inicial no setor de mídia. A empresa expandiu-se para integração de sistemas em 2012, com a compra da unidade de negócios SI da Hitron Technologies. Tem mais de 350 funcionários e hoje concentra-se nos negócios principais de telecomunicações, TI e nuvem, mídia e sistemas de informação geográfica (GIS)."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "IDT (Interactive Digital Technologies)",
+  "domain": "idt.com.tw",
+  "desc": "Distribuidora do ArcGIS da Esri e integradora de sistemas em Taiwan.",
+  "country": "Taiwan",
+  "sector": "Tecnologia",
+  "relation": "Revendedor",
+  "explanation": "Desde outubro de 2024, a IDT revende o Flood Insights da ICEYE em Taiwan, para a plataforma ArcGIS, a seguradoras e órgãos de gestão de emergências."
+ },
+ "es": {
+  "IDT (Interactive Digital Technologies)": "IDT (Interactive Digital Technologies)",
+  "Taiwan": "Taiwán",
+  "15 de outubro de 2024": "15 de octubre de 2024",
+  "ICEYE anuncia o Flood Insights em Taiwan por meio de parceria de revenda com a IDT": "ICEYE anuncia Flood Insights en Taiwán mediante una alianza de reventa con IDT",
+  "A IDT, distribuidora do ArcGIS da Esri em Taiwan, revende o Flood Insights da ICEYE para a plataforma ArcGIS, atendendo seguradoras e órgãos de gestão de emergências.": "IDT, distribuidor de ArcGIS de Esri en Taiwán, revende Flood Insights de ICEYE para la plataforma ArcGIS, atendiendo a aseguradoras y organismos de gestión de emergencias.",
+  "A parceria": "La alianza",
+  "Em 15 de outubro de 2024, a ICEYE anunciou a disponibilidade de seu produto Flood Insights em Taiwan por meio de uma parceria de revenda de dados analíticos com a Interactive Digital Technologies Inc. (IDT), distribuidora do ArcGIS da Esri em Taiwan. O comunicado descreve a IDT como a única distribuidora da plataforma ArcGIS da Esri no país.": "El 15 de octubre de 2024, ICEYE anunció la disponibilidad de su producto Flood Insights en Taiwán mediante una alianza de reventa de datos analíticos con Interactive Digital Technologies Inc. (IDT), distribuidor de ArcGIS de Esri en Taiwán. El comunicado describe a IDT como el único distribuidor de la plataforma ArcGIS de Esri en el país.",
+  "O que os clientes recebem": "Qué reciben los clientes",
+  "Os clientes em Taiwan podem comprar o Flood Insights para a plataforma ArcGIS. A solução é descrita como a primeira ferramenta de monitoramento de enchentes sempre ativa do mundo: combina sensoriamento remoto por satélite com verificação observacional em campo para entregar, em horas, informações de enchentes prontas para GIS, com a constelação de satélites SAR da ICEYE, que atravessam as nuvens.": "Los clientes en Taiwán pueden adquirir Flood Insights para la plataforma ArcGIS. La solución se describe como la primera herramienta de monitoreo de inundaciones siempre activa del mundo: combina teledetección satelital con verificación observacional en terreno para entregar, en horas, información de inundaciones lista para GIS, con la constelación de satélites SAR de ICEYE, que atraviesan las nubes.",
+  "A quem atende": "A quién sirve",
+  "O Flood Insights estará disponível para empresas, inclusive seguradoras, e para órgãos de gestão de emergências em Taiwan. Permite avaliar rapidamente os impactos locais e coordenar recursos. A IDT oferece vendas e consultoria locais de software e hardware de informação geográfica e também atua como integradora de sistemas no mercado taiwanês.": "Flood Insights estará disponible para empresas, incluidas aseguradoras, y para organismos de gestión de emergencias en Taiwán. Permite evaluar rápidamente los impactos locales y coordinar recursos. IDT ofrece ventas y consultoría locales de software y hardware de información geográfica y también actúa como integrador de sistemas en el mercado taiwanés.",
+  "Por que importa": "Por qué importa",
+  "O comunicado associa a disponibilidade aos tufões recentes: Krathon, que atingiu o sul de Taiwan no início de outubro de 2024, e Gaemi, em julho de 2024, ambos com chuvas torrenciais, deslizamentos, inundações e quedas de energia. A ICEYE afirmou que os dados podem ajudar a se preparar para riscos previstos, adaptar-se a condições em mudança e recuperar-se de interrupções.": "El comunicado vincula la disponibilidad con los tifones recientes: Krathon, que tocó tierra en el sur de Taiwán a principios de octubre de 2024, y Gaemi, en julio de 2024, ambos con lluvias torrenciales, deslizamientos de tierra, inundaciones y cortes de energía. ICEYE afirmó que los datos pueden ayudar a prepararse para peligros anticipados, adaptarse a condiciones cambiantes y recuperarse de interrupciones.",
+  "Out/2024": "Oct/2024",
+  "disponibilidade anunciada em Taiwan": "disponibilidad anunciada en Taiwán",
+  "Em horas": "En horas",
+  "informações de enchentes prontas para GIS": "información de inundaciones lista para GIS",
+  "ArcGIS": "ArcGIS",
+  "plataforma pela qual o Flood Insights é vendido": "plataforma a través de la cual se vende Flood Insights",
+  "Comunicado da ICEYE (out/2024)": "Comunicado de ICEYE (oct/2024)",
+  "ICEYE anuncia a disponibilidade do Flood Insights em Taiwan por meio de parceria com a IDT": "ICEYE anuncia la disponibilidad de Flood Insights en Taiwán mediante una alianza con IDT",
+  "A IDT revenderá o Flood Insights da ICEYE em Taiwan para melhorar a resposta a desastres": "IDT revenderá Flood Insights de ICEYE en Taiwán para mejorar la respuesta a desastres",
+  "Helsinque, 15 de outubro de 2024. A ICEYE, provedora líder mundial de soluções e informações sobre catástrofes naturais baseadas em satélites e observação da Terra, anunciou a disponibilidade de seu produto Flood Insights em Taiwan, por meio de uma parceria de revenda de dados analíticos com a Interactive Digital Technologies Inc. (IDT), distribuidora do ArcGIS da Esri em Taiwan.": "Helsinki, 15 de octubre de 2024. ICEYE, proveedor líder mundial de soluciones e información sobre catástrofes naturales basadas en satélites y observación de la Tierra, anunció la disponibilidad de su producto Flood Insights en Taiwán, mediante una alianza de reventa de datos analíticos con Interactive Digital Technologies Inc. (IDT), distribuidor de ArcGIS de Esri en Taiwán.",
+  "A IDT é a única distribuidora da plataforma ArcGIS da Esri em Taiwan; a Esri é líder global em tecnologia GIS, mapeamento e software de análise espacial. O Flood Insights da ICEYE estará disponível para compra pelos clientes em Taiwan para a plataforma ArcGIS, beneficiando empresas, inclusive seguradoras, e órgãos de gestão de emergências em Taiwan.": "IDT es el único distribuidor de la plataforma ArcGIS de Esri en Taiwán; Esri es líder global en tecnología GIS, cartografía y software de análisis espacial. Flood Insights de ICEYE estará disponible para su compra por parte de los clientes en Taiwán para la plataforma ArcGIS, en beneficio de empresas, incluidas aseguradoras, y de organismos de gestión de emergencias en Taiwán.",
+  "A solução Flood Insights da ICEYE é a primeira ferramenta de monitoramento de enchentes sempre ativa do mundo. Combina sensoriamento remoto por satélite com verificação observacional em campo para entregar, em horas, informações de enchentes prontas para GIS. Com a maior constelação do mundo de satélites SAR que atravessam as nuvens, de propriedade e operação da ICEYE, permite que os clientes avaliem rapidamente os impactos locais e coordenem recursos.": "La solución Flood Insights de ICEYE es la primera herramienta de monitoreo de inundaciones siempre activa del mundo. Combina teledetección satelital con verificación observacional en terreno para entregar, en horas, información de inundaciones lista para GIS. Con la mayor constelación del mundo de satélites SAR que atraviesan las nubes, de propiedad y operación de ICEYE, permite a los clientes evaluar rápidamente los impactos locales y coordinar recursos.",
+  "A disponibilidade no mercado é oportuna diante dos impactos recentes do tufão Krathon, que atingiu o sul de Taiwan no início de outubro de 2024, e do tufão Gaemi, em julho de 2024. Os tufões trouxeram chuvas torrenciais e ventos fortes que causaram deslizamentos, inundações e quedas de energia.": "La disponibilidad en el mercado llega en un momento oportuno, dados los impactos recientes del tifón Krathon, que tocó tierra en el sur de Taiwán a principios de octubre de 2024, y del tifón Gaemi, en julio de 2024. Los tifones trajeron lluvias torrenciales y fuertes vientos que causaron deslizamientos de tierra, inundaciones y cortes de energía.",
+  "“Nossa aliança com a ICEYE marca um momento decisivo no avanço tecnológico de Taiwan. Ao fundir as capacidades inovadoras de satélite da ICEYE com o conhecimento de mercado da IDT, não estamos apenas melhorando a resposta a desastres: estamos inaugurando uma nova era de inteligência ambiental para Taiwan e além”, disse Tim Kuo, vice-presidente da IDT.": "“Nuestra alianza con ICEYE marca un momento decisivo en el avance tecnológico de Taiwán. Al fusionar las innovadoras capacidades satelitales de ICEYE con el conocimiento de mercado de IDT, no solo estamos mejorando la respuesta a desastres: estamos inaugurando una nueva era de inteligencia ambiental para Taiwán y más allá”, dijo Tim Kuo, vicepresidente de IDT.",
+  "“A parceria com a ICEYE é uma combinação perfeita”, afirma Walk Chang, diretor dos departamentos de Serviços Técnicos e de Desenvolvimento de Aplicações da IDT. A parceria com a IDT oferece vendas e serviços de consultoria locais para software e hardware de informação geográfica. A natureza dinâmica dos eventos de enchente em Taiwan pode torná-los particularmente difíceis de gerir. A IDT é uma das principais distribuidoras da Esri e integradora de sistemas no mercado taiwanês, gerenciando sistemas e conjuntos de dados geoespaciais e aprimorando ofertas de produtos para atender clientes novos e atuais do ArcGIS da Esri em Taiwan.": "“La alianza con ICEYE es una combinación perfecta”, afirma Walk Chang, director de los departamentos de Servicios Técnicos y de Desarrollo de Aplicaciones de IDT. La alianza con IDT ofrece ventas y servicios de consultoría locales para software y hardware de información geográfica. La naturaleza dinámica de los eventos de inundación en Taiwán puede hacerlos particularmente difíciles de gestionar. IDT es un importante distribuidor de Esri e integrador de sistemas en el mercado taiwanés, que gestiona sistemas y conjuntos de datos geoespaciales y mejora las ofertas de productos para atender a clientes nuevos y existentes de Esri ArcGIS en Taiwán.",
+  "Ao comentar o anúncio, Paul Barron, responsável global por parcerias da ICEYE, disse: “O Flood Insights da ICEYE oferece informações únicas para impulsionar a resposta e a recuperação locais em Taiwan, além de apoiar seguradoras e outros clientes comerciais a gerir melhor seus riscos. O conjunto de dados pode ajudar a se preparar para riscos naturais previstos, adaptar-se a condições em mudança e auxiliar na recuperação de interrupções. A ICEYE espera apoiar esses importantes clientes comerciais e governamentais em todo Taiwan, junto com a IDT.”": "Al comentar el anuncio, Paul Barron, responsable global de alianzas de ICEYE, dijo: “Flood Insights de ICEYE ofrece información única para impulsar la respuesta y la recuperación locales en Taiwán, además de apoyar a aseguradoras y otros clientes comerciales para gestionar mejor sus riesgos. El conjunto de datos puede ayudar a prepararse para peligros naturales anticipados, adaptarse a condiciones cambiantes y ayudar en la recuperación de interrupciones. ICEYE espera apoyar a estos importantes clientes comerciales y gubernamentales en todo Taiwán, junto con IDT.”",
+  "Sobre a IDT": "Acerca de IDT",
+  "A Interactive Digital Technologies Inc (IDT) foi fundada em 2003, com foco inicial no setor de mídia. A empresa expandiu-se para integração de sistemas em 2012, com a compra da unidade de negócios SI da Hitron Technologies. Tem mais de 350 funcionários e hoje concentra-se nos negócios principais de telecomunicações, TI e nuvem, mídia e sistemas de informação geográfica (GIS).": "Interactive Digital Technologies Inc (IDT) se fundó en 2003 con un enfoque inicial en el sector de medios. La empresa se expandió a la integración de sistemas en 2012 con la compra de la unidad de negocios SI de Hitron Technologies. Cuenta con más de 350 empleados y hoy se centra en los negocios principales de telecomunicaciones, TI y nube, medios, así como sistemas de información geográfica (GIS).",
+  "Distribuidora do ArcGIS da Esri e integradora de sistemas em Taiwan.": "Distribuidor de ArcGIS de Esri e integrador de sistemas en Taiwán.",
+  "Tecnologia": "Tecnología",
+  "Revendedor": "Revendedor",
+  "Desde outubro de 2024, a IDT revende o Flood Insights da ICEYE em Taiwan, para a plataforma ArcGIS, a seguradoras e órgãos de gestão de emergências.": "Desde octubre de 2024, IDT revende Flood Insights de ICEYE en Taiwán, para la plataforma ArcGIS, a aseguradoras y organismos de gestión de emergencias."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/betterview-announces-partnership-with-iceye",
+   "title": {
+    "en": "Betterview Announces Partnership with ICEYE",
+    "pt": "Betterview anuncia parceria com a ICEYE"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "San Francisco, CA – November 21, 2022 – Betterview, the insurtech company insurers rely on to identify and manage real property risk, today announced a new partnership with ICEYE, the leading provider of reliable, timely, and accessible geospatial data. Data from ICEYE will now be available to all Betterview users within PartnerHub, the third-party marketplace within the company’s Property Intelligence & Risk Management Platform.",
+     "pt": "San Francisco, Califórnia – 21 de novembro de 2022 – A Betterview, insurtech em que as seguradoras confiam para identificar e gerenciar o risco de imóveis, anunciou hoje uma nova parceria com a ICEYE, líder em dados geoespaciais confiáveis, oportunos e acessíveis. Os dados da ICEYE passam a estar disponíveis a todos os usuários da Betterview no PartnerHub, o marketplace de terceiros dentro de sua plataforma de Property Intelligence & Risk Management."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE was conceptualized and founded in 2012 by a group of researchers exploring how Synthetic Aperture Radar (SAR) technology could solve problems related to geospatial imagery. SAR sensors can even “see through” clouds and smoke, allowing them to capture data before aircraft are able to fly over an area. Thanks to SAR, the ICEYE team was able to build a product that provided information about every square meter of the globe updated every hour, regardless of weather. ICEYE’s high-quality, reliable SAR imagery is perfectly suited for geospatial use cases across multiple industries and is particularly useful for obtaining imagery following a catastrophic weather event.",
+     "pt": "A ICEYE foi concebida e fundada em 2012 por um grupo de pesquisadores que exploravam como a tecnologia de radar de abertura sintética (SAR) poderia resolver problemas ligados a imagens geoespaciais. Os sensores SAR conseguem “enxergar através” de nuvens e fumaça, captando dados antes que aeronaves possam sobrevoar uma área. Graças ao SAR, a equipe da ICEYE conseguiu construir um produto que fornece informação sobre cada metro quadrado do planeta atualizada a cada hora, independentemente do clima. As imagens SAR confiáveis e de alta qualidade da ICEYE são perfeitas para casos de uso geoespaciais em vários setores e especialmente úteis para obter imagens após um evento climático catastrófico."
+    },
+    {
+     "t": "p",
+     "en": "“The partnership between our two companies is going to dramatically expand how insurers can respond to catastrophic events, particularly floods,” says Armin Monajemi, vice president of strategic partnerships at Betterview. “By combining ICEYE SAR imagery with additional insights on the Betterview platform – such as first-floor elevation – insurers can identify properties with flood damage well before a physical inspection team. Insurers can respond more rapidly to claims, better protecting homeowners, businesses, and communities in their hour of need.”",
+     "pt": "“A parceria entre nossas duas empresas vai ampliar de forma dramática a maneira como as seguradoras respondem a eventos catastróficos, em particular enchentes”, diz Armin Monajemi, vice-presidente de parcerias estratégicas da Betterview. “Ao combinar as imagens SAR da ICEYE com outros insights da plataforma Betterview, como a elevação do primeiro piso, as seguradoras podem identificar imóveis com danos de enchente bem antes de uma equipe de inspeção física. As seguradoras podem responder mais rapidamente aos sinistros, protegendo melhor residências, empresas e comunidades em sua hora de necessidade.”"
+    },
+    {
+     "t": "p",
+     "en": "Working together, the two companies aim to remove the guesswork from how insurers respond to catastrophic events. “The technologies we are dealing with have the capacity to solve some of the most challenging problems in the world,” says Paul Barron, global head of partnerships, at ICEYE. “When you synthesize our post-flood SAR imagery with the computer vision detections and workflow management tools on the Betterview Catastrophic Response System, you have all the tools you need to respond immediately and strategically after a catastrophic event.”",
+     "pt": "Trabalhando juntas, as duas empresas pretendem eliminar o improviso na forma como as seguradoras respondem a eventos catastróficos. “As tecnologias com que lidamos têm capacidade de resolver alguns dos problemas mais desafiadores do mundo”, diz Paul Barron, chefe global de parcerias da ICEYE. “Ao sintetizar nossas imagens SAR pós-enchente com as detecções por visão computacional e as ferramentas de gestão de fluxo de trabalho do Betterview Catastrophic Response System, você tem todas as ferramentas para responder de imediato e de forma estratégica após um evento catastrófico.”"
+    }
+   ]
+  }
+ ]
+}

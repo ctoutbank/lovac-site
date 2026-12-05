@@ -1,0 +1,189 @@
+{
+ "slug": "estados-unidos-nro",
+ "kind": "government",
+ "coa": "us",
+ "logo_url": null,
+ "name": [
+  "Escritório Nacional de Reconhecimento dos EUA (NRO)",
+  "US National Reconnaissance Office (NRO)"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "20 de janeiro de 2022",
+  "January 20, 2022"
+ ],
+ "img": "https://www.iceye.com/hubfs/ICEYE_NRO_press_v8.jpg",
+ "title": [
+  "ICEYE US vence contrato para participar do anúncio de agência ampla do NRO para radar comercial",
+  "ICEYE US wins contract to participate in the NRO’s Broad Agency Announcement for commercial radar"
+ ],
+ "sub": [
+  "O contrato permite que a ICEYE US participe da avaliação, pelo National Reconnaissance Office, de empresas comerciais de sensoriamento remoto que operam satélites SAR.",
+  "The contract enables ICEYE US to participate in the National Reconnaissance Office’s evaluation of commercial remote sensing companies operating SAR satellites."
+ ],
+ "secs": [
+  [
+   [
+    "O contrato",
+    "The contract"
+   ],
+   [
+    "Em 20 de janeiro de 2022, a ICEYE US, subsidiária da ICEYE, anunciou ter recebido um contrato do National Reconnaissance Office (NRO). O contrato permite que a empresa participe da avaliação, conduzida pelo NRO, de companhias comerciais de sensoriamento remoto que operam satélites de radar de abertura sintética (SAR), no âmbito de um Broad Agency Announcement.",
+    "On January 20, 2022, ICEYE US, a subsidiary of ICEYE, announced that it had received a contract from the National Reconnaissance Office (NRO). The contract enables the company to participate in the NRO’s evaluation of commercial remote sensing companies operating synthetic aperture radar (SAR) satellites, under a Broad Agency Announcement."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE US faz",
+    "What ICEYE US does"
+   ],
+   [
+    "Com foco em modelagem e simulação, a ICEYE US apoia a avaliação detalhada do NRO sobre modos de imageamento, qualidade de imagem, precisão de geolocalização e cobertura, entre outros parâmetros técnicos. O objetivo declarado é demonstrar como as espaçonaves da ICEYE oferecem consciência situacional global e complementam os sistemas existentes do governo.",
+    "With a focus on modeling and simulation, ICEYE US supports the NRO’s detailed assessment of imaging modes, image quality, geolocation accuracy and coverage, among other technical parameters. The stated aim is to demonstrate how ICEYE spacecraft provide global situational awareness and complement existing government systems."
+   ]
+  ],
+  [
+   [
+    "Satélites licenciados nos EUA",
+    "U.S.-licensed satellites"
+   ],
+   [
+    "A ICEYE US constrói e opera espaçonaves SAR licenciadas nos Estados Unidos a partir de sua unidade em Irvine, na Califórnia. A empresa lançou seu primeiro satélite no início de janeiro de 2022, com a SpaceX e a Exolaunch. Os satélites são pequenos, com cerca de 100 kg (220 libras), e podem ser aprimorados continuamente em solo e em órbita.",
+    "ICEYE US builds and operates U.S.-licensed SAR spacecraft from its facility in Irvine, California. The company launched its first satellite in early January 2022 with SpaceX and Exolaunch. The satellites are small, each weighing about 220 pounds, and can be continually improved on ground and in space."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo o comunicado, o contrato é um passo crítico do plano do NRO de recorrer a provedores comerciais de radar de nova geração para obter imagens inovadoras, resilientes e ágeis para inteligência, defesa e ações humanitárias. Os satélites de radar formam imagens de dia, de noite e através das nuvens, o que dá cobertura persistente de eventos em todas as condições de tempo.",
+    "According to the release, the contract is a critical step in the NRO’s plan to leverage next generation commercial radar providers to deliver innovative, resilient and responsive satellite imagery for intelligence, defense and humanitarian efforts. The radar satellites form images in daylight, at night and through cloud cover, providing persistent coverage of fast-breaking events in all weather conditions."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "20 jan. 2022",
+   "Jan 20, 2022",
+   "contrato anunciado pela ICEYE US",
+   "contract announced by ICEYE US"
+  ],
+  [
+   "Irvine, CA",
+   "Irvine, CA",
+   "base da ICEYE US, que opera satélites licenciados nos EUA",
+   "home of ICEYE US, operating U.S.-licensed satellites"
+  ],
+  [
+   "~100 kg",
+   "~220 lb",
+   "peso de cada satélite ICEYE",
+   "weight of each ICEYE satellite"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-us-wins-contract-to-participate-in-national-reconnaissance-offices-broad-agency-announcement-for-commercial-radar",
+   [
+    "Comunicado da ICEYE (jan/2022)",
+    "ICEYE press release (Jan 2022)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-us-wins-contract-to-participate-in-national-reconnaissance-offices-broad-agency-announcement-for-commercial-radar",
+    "title": {
+     "en": "ICEYE US Wins Contract to Participate in National Reconnaissance Office’s Broad Agency Announcement for Commercial Radar",
+     "pt": "ICEYE US vence contrato para participar do Broad Agency Announcement do National Reconnaissance Office para radar comercial"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Irvine, CALIFORNIA – January 20, 2022 – ICEYE US, a subsidiary of ICEYE, the global leader in persistent Earth monitoring with radar satellite imaging, announced today that it has received a contract from the National Reconnaissance Office (NRO). This contract enables ICEYE US to participate in the NRO’s evaluation of commercial remote sensing companies operating synthetic aperture radar (SAR) satellites.",
+      "pt": "Irvine, CALIFÓRNIA, 20 de janeiro de 2022. A ICEYE US, subsidiária da ICEYE, líder global em monitoramento persistente da Terra com imagens de satélites de radar, anunciou hoje que recebeu um contrato do National Reconnaissance Office (NRO). O contrato permite que a ICEYE US participe da avaliação, feita pelo NRO, de empresas comerciais de sensoriamento remoto que operam satélites de radar de abertura sintética (SAR)."
+     },
+     {
+      "t": "p",
+      "en": "With a focus on modeling and simulation, ICEYE US will support NRO’s detailed assessment of imaging modes, image quality, geolocation accuracy and coverage among other important technical parameters. The contract represents a critical step in NRO’s plan to leverage next generation commercial radar providers to deliver innovative, resilient, and responsive satellite imagery for intelligence, defense, and humanitarian efforts.",
+      "pt": "Com foco em modelagem e simulação, a ICEYE US apoiará a avaliação detalhada do NRO sobre modos de imageamento, qualidade de imagem, precisão de geolocalização e cobertura, entre outros parâmetros técnicos importantes. O contrato representa um passo crítico no plano do NRO de recorrer a provedores comerciais de radar de nova geração para entregar imagens de satélite inovadoras, resilientes e ágeis para inteligência, defesa e ações humanitárias."
+     },
+     {
+      "t": "p",
+      "en": "“ICEYE US is privileged to be recognized as a NRO mission partner,” said Jerry Welsh, CEO of ICEYE US. “We are committed to advancing state-of-the-art commercial remote sensing capabilities for the U.S. Government and dramatically improving NRO’s access to flight-proven satellites that collect high resolution radar imagery anywhere on Earth.”",
+      "pt": "“A ICEYE US tem o privilégio de ser reconhecida como parceira de missão do NRO”, disse Jerry Welsh, CEO da ICEYE US. “Estamos empenhados em avançar capacidades comerciais de sensoriamento remoto de ponta para o governo dos EUA e em ampliar de forma expressiva o acesso do NRO a satélites já testados em voo que coletam imagens de radar de alta resolução em qualquer lugar da Terra.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE US builds and operates U.S.-licensed SAR spacecraft from its facility in Irvine, California. The company successfully launched its first-ever satellite earlier this month with SpaceX and Exolaunch. ICEYE’s satellites are small, each weighing about 220 pounds, but provide customers with detailed images and measurements of activities on the surface of the Earth. Such satellites can be continually improved on ground and in space with new technologies and in response to specific customer requirements.",
+      "pt": "A ICEYE US constrói e opera espaçonaves SAR licenciadas nos EUA a partir de sua unidade em Irvine, Califórnia. A empresa lançou com sucesso, no início deste mês, seu primeiro satélite, com a SpaceX e a Exolaunch. Os satélites da ICEYE são pequenos, com cerca de 220 libras (100 kg) cada um, mas oferecem aos clientes imagens e medições detalhadas das atividades na superfície da Terra. Esses satélites podem ser continuamente aprimorados em solo e em órbita, com novas tecnologias e conforme requisitos específicos de cada cliente."
+     },
+     {
+      "t": "p",
+      "en": "“Our objective with this NRO effort is to demonstrate how ICEYE spacecraft provide global situational awareness and complement existing government systems so that NRO can best satisfy future U.S. Government GEOINT requirements,” said Eric Jensen, President of ICEYE US. “We are delighted to partner with NRO to equip end users with the most relevant, high-quality data needed to support critical decision-making.”",
+      "pt": "“Nosso objetivo com este trabalho junto ao NRO é demonstrar como as espaçonaves da ICEYE oferecem consciência situacional global e complementam os sistemas existentes do governo, para que o NRO possa atender da melhor forma aos futuros requisitos de GEOINT do governo dos EUA”, disse Eric Jensen, presidente da ICEYE US. “Temos grande satisfação em ser parceiros do NRO para dar aos usuários finais os dados mais relevantes e de alta qualidade necessários para apoiar decisões críticas.”"
+     },
+     {
+      "t": "p",
+      "en": "At any given time, most of the Earth is covered in clouds or darkness. Unlike traditional Earth observation satellites, ICEYE’s small radar imaging satellites can form high-resolution images of areas of the Earth in daylight, at night, and through cloud cover. In other words, they can “see” any part of the Earth multiple times a day. ICEYE’s satellites can collect images over wide areas and even more detailed images over smaller points of interest. This provides customers with persistent coverage of fast breaking events on the ground in all weather conditions.",
+      "pt": "A cada momento, a maior parte da Terra está coberta por nuvens ou escuridão. Diferentemente dos satélites tradicionais de observação da Terra, os pequenos satélites de imagens por radar da ICEYE formam imagens de alta resolução de áreas da Terra à luz do dia, à noite e através das nuvens. Em outras palavras, podem “ver” qualquer parte da Terra várias vezes por dia. Os satélites da ICEYE podem coletar imagens de grandes áreas e imagens ainda mais detalhadas de pontos de interesse menores. Isso dá aos clientes cobertura persistente de eventos de evolução rápida em solo, em todas as condições meteorológicas."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "National Reconnaissance Office (NRO)",
+  "domain": "nro.gov",
+  "desc": "Agência de reconhecimento por satélite do governo dos EUA.",
+  "country": "EUA",
+  "sector": "Defesa",
+  "relation": "Contrato público",
+  "explanation": "Em janeiro de 2022, a ICEYE US recebeu um contrato do NRO para participar da avaliação de provedores comerciais de radar SAR, com foco em modelagem e simulação de modos de imageamento, qualidade, geolocalização e cobertura."
+ },
+ "topics": [
+  "defence-borders",
+  "government"
+ ],
+ "es": {
+  "Escritório Nacional de Reconhecimento dos EUA (NRO)": "Oficina Nacional de Reconocimiento de EE. UU. (NRO)",
+  "Estados Unidos": "Estados Unidos",
+  "20 de janeiro de 2022": "20 de enero de 2022",
+  "ICEYE US vence contrato para participar do anúncio de agência ampla do NRO para radar comercial": "ICEYE US gana un contrato para participar en el anuncio de agencia amplia del NRO para radar comercial",
+  "O contrato permite que a ICEYE US participe da avaliação, pelo National Reconnaissance Office, de empresas comerciais de sensoriamento remoto que operam satélites SAR.": "El contrato permite que ICEYE US participe en la evaluación, por parte de la National Reconnaissance Office, de empresas comerciales de teledetección que operan satélites SAR.",
+  "O contrato": "El contrato",
+  "Em 20 de janeiro de 2022, a ICEYE US, subsidiária da ICEYE, anunciou ter recebido um contrato do National Reconnaissance Office (NRO). O contrato permite que a empresa participe da avaliação, conduzida pelo NRO, de companhias comerciais de sensoriamento remoto que operam satélites de radar de abertura sintética (SAR), no âmbito de um Broad Agency Announcement.": "El 20 de enero de 2022, ICEYE US, filial de ICEYE, anunció que había recibido un contrato de la National Reconnaissance Office (NRO). El contrato permite que la empresa participe en la evaluación, conducida por la NRO, de compañías comerciales de teledetección que operan satélites de radar de apertura sintética (SAR), en el marco de un Broad Agency Announcement.",
+  "O que a ICEYE US faz": "Qué hace ICEYE US",
+  "Com foco em modelagem e simulação, a ICEYE US apoia a avaliação detalhada do NRO sobre modos de imageamento, qualidade de imagem, precisão de geolocalização e cobertura, entre outros parâmetros técnicos. O objetivo declarado é demonstrar como as espaçonaves da ICEYE oferecem consciência situacional global e complementam os sistemas existentes do governo.": "Con foco en modelado y simulación, ICEYE US apoya la evaluación detallada de la NRO sobre modos de captura de imágenes, calidad de imagen, precisión de geolocalización y cobertura, entre otros parámetros técnicos. El objetivo declarado es demostrar cómo las naves de ICEYE ofrecen conciencia situacional global y complementan los sistemas existentes del gobierno.",
+  "Satélites licenciados nos EUA": "Satélites con licencia en EE. UU.",
+  "A ICEYE US constrói e opera espaçonaves SAR licenciadas nos Estados Unidos a partir de sua unidade em Irvine, na Califórnia. A empresa lançou seu primeiro satélite no início de janeiro de 2022, com a SpaceX e a Exolaunch. Os satélites são pequenos, com cerca de 100 kg (220 libras), e podem ser aprimorados continuamente em solo e em órbita.": "ICEYE US construye y opera naves SAR con licencia en Estados Unidos desde sus instalaciones en Irvine, California. La empresa lanzó su primer satélite a principios de enero de 2022, con SpaceX y Exolaunch. Los satélites son pequeños, de unos 100 kg (220 libras) cada uno, y pueden mejorarse continuamente en tierra y en órbita.",
+  "Por que importa": "Por qué importa",
+  "Segundo o comunicado, o contrato é um passo crítico do plano do NRO de recorrer a provedores comerciais de radar de nova geração para obter imagens inovadoras, resilientes e ágeis para inteligência, defesa e ações humanitárias. Os satélites de radar formam imagens de dia, de noite e através das nuvens, o que dá cobertura persistente de eventos em todas as condições de tempo.": "Según el comunicado, el contrato es un paso crítico del plan de la NRO de recurrir a proveedores comerciales de radar de nueva generación para obtener imágenes innovadoras, resilientes y ágiles para inteligencia, defensa y acciones humanitarias. Los satélites de radar forman imágenes de día, de noche y a través de las nubes, lo que da cobertura persistente de eventos de evolución rápida con cualquier condición climática.",
+  "20 jan. 2022": "20 ene. 2022",
+  "contrato anunciado pela ICEYE US": "contrato anunciado por ICEYE US",
+  "Irvine, CA": "Irvine, CA",
+  "base da ICEYE US, que opera satélites licenciados nos EUA": "sede de ICEYE US, que opera satélites con licencia en EE. UU.",
+  "~100 kg": "~100 kg",
+  "peso de cada satélite ICEYE": "peso de cada satélite de ICEYE",
+  "Comunicado da ICEYE (jan/2022)": "Comunicado de ICEYE (ene/2022)",
+  "ICEYE US vence contrato para participar do Broad Agency Announcement do National Reconnaissance Office para radar comercial": "ICEYE US gana un contrato para participar en el Broad Agency Announcement de la National Reconnaissance Office para radar comercial",
+  "Irvine, CALIFÓRNIA, 20 de janeiro de 2022. A ICEYE US, subsidiária da ICEYE, líder global em monitoramento persistente da Terra com imagens de satélites de radar, anunciou hoje que recebeu um contrato do National Reconnaissance Office (NRO). O contrato permite que a ICEYE US participe da avaliação, feita pelo NRO, de empresas comerciais de sensoriamento remoto que operam satélites de radar de abertura sintética (SAR).": "Irvine, CALIFORNIA, 20 de enero de 2022. ICEYE US, filial de ICEYE, líder global en monitoreo persistente de la Tierra con imágenes de satélites de radar, anunció hoy que recibió un contrato de la National Reconnaissance Office (NRO). El contrato permite que ICEYE US participe en la evaluación, realizada por la NRO, de empresas comerciales de teledetección que operan satélites de radar de apertura sintética (SAR).",
+  "Com foco em modelagem e simulação, a ICEYE US apoiará a avaliação detalhada do NRO sobre modos de imageamento, qualidade de imagem, precisão de geolocalização e cobertura, entre outros parâmetros técnicos importantes. O contrato representa um passo crítico no plano do NRO de recorrer a provedores comerciais de radar de nova geração para entregar imagens de satélite inovadoras, resilientes e ágeis para inteligência, defesa e ações humanitárias.": "Con foco en modelado y simulación, ICEYE US apoyará la evaluación detallada de la NRO sobre modos de captura de imágenes, calidad de imagen, precisión de geolocalización y cobertura, entre otros parámetros técnicos importantes. El contrato representa un paso crítico en el plan de la NRO de recurrir a proveedores comerciales de radar de nueva generación para entregar imágenes satelitales innovadoras, resilientes y ágiles para inteligencia, defensa y acciones humanitarias.",
+  "“A ICEYE US tem o privilégio de ser reconhecida como parceira de missão do NRO”, disse Jerry Welsh, CEO da ICEYE US. “Estamos empenhados em avançar capacidades comerciais de sensoriamento remoto de ponta para o governo dos EUA e em ampliar de forma expressiva o acesso do NRO a satélites já testados em voo que coletam imagens de radar de alta resolução em qualquer lugar da Terra.”": "“ICEYE US tiene el privilegio de ser reconocida como socia de misión de la NRO”, dijo Jerry Welsh, CEO de ICEYE US. “Estamos comprometidos con avanzar capacidades comerciales de teledetección de vanguardia para el gobierno de EE. UU. y con mejorar de forma notable el acceso de la NRO a satélites probados en vuelo que recopilan imágenes de radar de alta resolución en cualquier lugar de la Tierra.”",
+  "A ICEYE US constrói e opera espaçonaves SAR licenciadas nos EUA a partir de sua unidade em Irvine, Califórnia. A empresa lançou com sucesso, no início deste mês, seu primeiro satélite, com a SpaceX e a Exolaunch. Os satélites da ICEYE são pequenos, com cerca de 220 libras (100 kg) cada um, mas oferecem aos clientes imagens e medições detalhadas das atividades na superfície da Terra. Esses satélites podem ser continuamente aprimorados em solo e em órbita, com novas tecnologias e conforme requisitos específicos de cada cliente.": "ICEYE US construye y opera naves SAR con licencia en EE. UU. desde sus instalaciones en Irvine, California. La empresa lanzó con éxito, a principios de este mes, su primer satélite, con SpaceX y Exolaunch. Los satélites de ICEYE son pequeños, de unas 220 libras (100 kg) cada uno, pero ofrecen a los clientes imágenes y mediciones detalladas de las actividades en la superficie de la Tierra. Estos satélites pueden mejorarse continuamente en tierra y en órbita, con nuevas tecnologías y según requisitos específicos de cada cliente.",
+  "“Nosso objetivo com este trabalho junto ao NRO é demonstrar como as espaçonaves da ICEYE oferecem consciência situacional global e complementam os sistemas existentes do governo, para que o NRO possa atender da melhor forma aos futuros requisitos de GEOINT do governo dos EUA”, disse Eric Jensen, presidente da ICEYE US. “Temos grande satisfação em ser parceiros do NRO para dar aos usuários finais os dados mais relevantes e de alta qualidade necessários para apoiar decisões críticas.”": "“Nuestro objetivo con este trabajo con la NRO es demostrar cómo las naves de ICEYE ofrecen conciencia situacional global y complementan los sistemas existentes del gobierno, para que la NRO pueda satisfacer de la mejor manera los futuros requisitos de GEOINT del gobierno de EE. UU.”, dijo Eric Jensen, presidente de ICEYE US. “Nos complace asociarnos con la NRO para dotar a los usuarios finales de los datos más relevantes y de alta calidad necesarios para apoyar decisiones críticas.”",
+  "A cada momento, a maior parte da Terra está coberta por nuvens ou escuridão. Diferentemente dos satélites tradicionais de observação da Terra, os pequenos satélites de imagens por radar da ICEYE formam imagens de alta resolução de áreas da Terra à luz do dia, à noite e através das nuvens. Em outras palavras, podem “ver” qualquer parte da Terra várias vezes por dia. Os satélites da ICEYE podem coletar imagens de grandes áreas e imagens ainda mais detalhadas de pontos de interesse menores. Isso dá aos clientes cobertura persistente de eventos de evolução rápida em solo, em todas as condições meteorológicas.": "En todo momento, la mayor parte de la Tierra está cubierta de nubes u oscuridad. A diferencia de los satélites tradicionales de observación de la Tierra, los pequeños satélites de imágenes por radar de ICEYE forman imágenes de alta resolución de áreas de la Tierra a la luz del día, de noche y a través de las nubes. En otras palabras, pueden “ver” cualquier parte de la Tierra varias veces al día. Los satélites de ICEYE pueden recopilar imágenes de grandes áreas e imágenes aún más detalladas de puntos de interés más pequeños. Esto ofrece a los clientes cobertura persistente de eventos de evolución rápida en tierra, con cualquier condición meteorológica.",
+  "Agência de reconhecimento por satélite do governo dos EUA.": "Agencia de reconocimiento por satélite del gobierno de EE. UU.",
+  "EUA": "EE. UU.",
+  "Defesa": "Defensa",
+  "Contrato público": "Contrato público",
+  "Em janeiro de 2022, a ICEYE US recebeu um contrato do NRO para participar da avaliação de provedores comerciais de radar SAR, com foco em modelagem e simulação de modos de imageamento, qualidade, geolocalização e cobertura.": "En enero de 2022, ICEYE US recibió un contrato de la NRO para participar en la evaluación de proveedores comerciales de radar SAR, con foco en modelado y simulación de modos de captura, calidad, geolocalización y cobertura."
+ }
+}

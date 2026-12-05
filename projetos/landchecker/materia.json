@@ -1,0 +1,64 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-enhances-historical-flood-reporting-with-landchecker",
+   "title": {
+    "en": "ICEYE enhances historical flood reporting with Landchecker",
+    "pt": "ICEYE reforça os relatórios históricos de enchentes com a Landchecker"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE has partnered with Landchecker to enhance Landchecker’s platform’s historical flood reporting.",
+     "pt": "A ICEYE fez parceria com a Landchecker para reforçar os relatórios históricos de enchentes da plataforma da Landchecker."
+    },
+    {
+     "t": "p",
+     "en": "Melbourne, Australia – April 22, 2025 - To enhance its platform’s historical flood reporting, Landchecker has partnered with ICEYE, the world's leader in SAR satellite operations and Earth observation-based natural catastrophe solutions and insights.",
+     "pt": "Melbourne, Austrália, 22 de abril de 2025. Para reforçar os relatórios históricos de enchentes de sua plataforma, a Landchecker fez parceria com a ICEYE, líder mundial em operação de satélites SAR e em soluções e informações sobre catástrofes naturais baseadas em observação da Terra."
+    },
+    {
+     "t": "p",
+     "en": "Landchecker is a fast and accurate all-in-one property platform used by over 160,000 property professionals. The Platform's easy-to-use map interface empowers property professionals to have the most up-to-date view on land size, planning permits, Development Applications (DAs), Zoning and Overlays, and High-Resolution Aerial Imagery, helping generate fast insights and Due Diligence on any property in Australia. Founded in 2017, Landchecker is owned by RACV and PEXA.",
+     "pt": "A Landchecker é uma plataforma imobiliária completa, rápida e precisa, usada por mais de 160.000 profissionais do setor. A interface de mapa, fácil de usar, dá aos profissionais a visão mais atualizada de tamanho de terreno, licenças de planejamento, pedidos de desenvolvimento (DAs), zoneamento e sobreposições e imagens aéreas de alta resolução, ajudando a gerar informações rápidas e diligência prévia sobre qualquer imóvel na Austrália. Fundada em 2017, a Landchecker pertence à RACV e à PEXA."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE’s Flood Insights is the world’s first global and always-on data utility developed for the unique needs of the insurance sector. Empowered by the world's largest constellation of cloud-penetrating satellites, we enable our clients to accurately and quickly size damage, streamline the claims process, build new products like parametric offerings, and move into untapped markets.",
+     "pt": "O Flood Insights da ICEYE é a primeira utilidade de dados global e permanente do mundo, desenvolvida para as necessidades específicas do setor de seguros. Com a maior constelação do mundo de satélites que penetram nuvens, permitimos que nossos clientes dimensionem danos com precisão e rapidez, simplifiquem o processo de sinistros, criem novos produtos, como ofertas paramétricas, e entrem em mercados ainda inexplorados."
+    },
+    {
+     "t": "p",
+     "en": "A derivative of ICEYE’s historical Flood Insights data across Australia will be available to premium tier users of Landchecker’s platform within the on-map functionality and reports of individual property locations, which conclude whether or not a flood had occurred and the estimated depth of the flood.",
+     "pt": "Uma derivação dos dados históricos do Flood Insights da ICEYE na Austrália estará disponível aos usuários do nível premium da plataforma da Landchecker, na funcionalidade do mapa e nos relatórios de cada imóvel, que informam se houve ou não uma enchente e a profundidade estimada."
+    },
+    {
+     "t": "p",
+     "en": "For a small fee, standard users can upgrade to a Premium ICEYE Flood Report that unlocks ICEYE’s historical Flood Insights outlining the impact of flood events and the flood depth of the event on properties within Australia. Paired with existing detail within Landchecker, including land size, frontage, orientation, school information, recent planning scheme amendments, proposed planning scheme amendments, aerial imagery, comparable sales, planning permit history, nearby planning permits, elevation, and digitised easements.",
+     "pt": "Por uma pequena taxa, usuários padrão podem passar ao ICEYE Flood Report premium, que libera o Flood Insights histórico da ICEYE com o impacto dos eventos de enchente e a profundidade da enchente em imóveis da Austrália. O relatório se soma aos dados já existentes na Landchecker, como tamanho do terreno, testada, orientação, informações escolares, alterações recentes e propostas dos esquemas de planejamento, imagens aéreas, vendas comparáveis, histórico de licenças de planejamento, licenças próximas, elevação e servidões digitalizadas."
+    },
+    {
+     "t": "p",
+     "en": "Adam Gandolfo, CEO of Landchecker, said: “ICEYE’s data is a game-changer for the Landchecker Platform. Access to accurate actual flood event data empowers our premium members to make informed decisions for their clients or for individuals to mitigate risk and ensure the long-term value of their properties. We're committed to continue to provide our members with the best possible data, and this collaboration is a significant step forward.”",
+     "pt": "Adam Gandolfo, CEO da Landchecker, disse: “Os dados da ICEYE mudam o jogo para a plataforma Landchecker. O acesso a dados precisos de eventos reais de enchente permite que nossos membros premium tomem decisões informadas para seus clientes ou para pessoas que querem mitigar riscos e garantir o valor de longo prazo de seus imóveis. Continuamos comprometidos em oferecer aos nossos membros os melhores dados possíveis, e essa colaboração é um passo importante.”"
+    },
+    {
+     "t": "p",
+     "en": "Paul Barron, ICEYE’s Head of Global Partnerships, stated: “Landchecker’s premium customers have direct interests in historical flood information. Developers, architects, and planners need ready access to accurate data that will inform decisions efficiently. Landchecker’s platform and reports provide an efficient way to search for site potential and feasibility which are enhanced by ICEYE’s Flood Insights.”",
+     "pt": "Paul Barron, chefe de Parcerias Globais da ICEYE, afirmou: “Os clientes premium da Landchecker têm interesse direto em informações históricas de enchentes. Desenvolvedores, arquitetos e urbanistas precisam de acesso rápido a dados precisos que orientem decisões com eficiência. A plataforma e os relatórios da Landchecker oferecem uma forma eficiente de avaliar o potencial e a viabilidade de um terreno, o que é reforçado pelo Flood Insights da ICEYE.”"
+    },
+    {
+     "t": "p",
+     "en": "Flooding is one of the biggest risks impacting Australian property today yet most due diligence still relies on static flood models.",
+     "pt": "As enchentes estão entre os maiores riscos que afetam hoje os imóveis australianos, mas a maior parte da diligência prévia ainda depende de modelos estáticos de enchente."
+    },
+    {
+     "t": "p",
+     "en": "Join Landchecker and ICEYE, the global leader in flood event detection via SAR satellites, to see how new technology is changing the game, Webinar link.",
+     "pt": "Participe com a Landchecker e a ICEYE, líder global em detecção de eventos de enchente por satélites SAR, para ver como a nova tecnologia está mudando o jogo (link do webinar)."
+    }
+   ]
+  }
+ ]
+}

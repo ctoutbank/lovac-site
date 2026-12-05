@@ -1,0 +1,44 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-juniper-re-announce-multi-year-flood-and-wildfire-data-collaboration",
+   "title": {
+    "en": "ICEYE and Juniper Re, LLC announce multi-year flood and wildfire data collaboration",
+    "pt": "ICEYE e Juniper Re anunciam colaboração plurianual de dados de enchentes e incêndios florestais"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Helsinki, Finland — April 25, 2024 — ICEYE, a global leader in satellite-powered disaster management solutions, has announced a new data collaboration with Juniper Re, LLC (“Juniper Re”), the dynamic reinsurance broking arm and indirect subsidiary of BRP Group, Inc. (NASDAQ: BRP).",
+     "pt": "Helsinque, Finlândia, 25 de abril de 2024. A ICEYE, líder global em soluções de gestão de desastres baseadas em satélites, anunciou uma nova colaboração de dados com a Juniper Re, LLC (“Juniper Re”), braço dinâmico de corretagem de resseguros e subsidiária indireta da BRP Group, Inc. (NASDAQ: BRP)."
+    },
+    {
+     "t": "p",
+     "en": "Juniper Re will leverage ICEYE’s Flood and Wildfire Insights data to support their carrier clients by accessing near real-time observed data on large-scale events to determine the impact within hours and support data-driven decisions.",
+     "pt": "A Juniper Re vai usar os dados Flood e Wildfire Insights da ICEYE para apoiar seus clientes seguradoras, acessando dados observados em tempo quase real sobre eventos de grande escala para determinar o impacto em horas e embasar decisões orientadas por dados."
+    },
+    {
+     "t": "p",
+     "en": "This collaboration forms part of Juniper Re’s investment in innovative solutions to enhance their ability to support clients. Rapid access to ICEYE’s hazard and damage data will enable Juniper Re’s clients to respond to natural disasters accurately and quickly, improving their decision-making, and ultimately transforming their ability to manage the loss.",
+     "pt": "A colaboração faz parte do investimento da Juniper Re em soluções inovadoras para ampliar sua capacidade de apoiar clientes. O acesso rápido aos dados de perigo e de danos da ICEYE permitirá que os clientes da Juniper Re respondam a desastres naturais com precisão e rapidez, melhorando suas decisões e, no fim, transformando sua capacidade de gerir a perda."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE operates the world's largest constellation of synthetic aperture radar (SAR) satellites, offering unrivaled access to actionable Earth observation data. This provides the insurance sector with an entirely new level of persistent monitoring for any location on Earth, delivering uninterrupted visibility, both day and night, in any weather conditions.",
+     "pt": "A ICEYE opera a maior constelação do mundo de satélites de radar de abertura sintética (SAR), oferecendo acesso incomparável a dados acionáveis de observação da Terra. Isso dá ao setor de seguros um nível totalmente novo de monitoramento persistente para qualquer local do planeta, com visibilidade ininterrupta, de dia e de noite, em qualquer condição de tempo."
+    },
+    {
+     "t": "p",
+     "en": "Adam Miron, Head of Catastrophe Analytics, Juniper Re, commented: “ICEYE’s ground-breaking technology is a game changer for persistent monitoring and actionable insights. The ability to identify specific risks and ground-truth damage at scale, no matter the condition, in near real-time is revolutionary. Damage can be understood in hours as opposed to days, allowing our clients to quickly understand the impact of an event and promptly undertake loss mitigation steps.”",
+     "pt": "Adam Miron, chefe de Catastrophe Analytics da Juniper Re, comentou: “A tecnologia pioneira da ICEYE muda o jogo em monitoramento persistente e informações acionáveis. A capacidade de identificar riscos específicos e confirmar danos em campo em escala, independentemente das condições, em tempo quase real, é revolucionária. Os danos podem ser compreendidos em horas, e não em dias, o que permite aos nossos clientes entender rapidamente o impacto de um evento e tomar sem demora medidas de mitigação de perdas.”"
+    },
+    {
+     "t": "p",
+     "en": "Kurt Jackson, Head of Insurance, Americas at ICEYE, said: “We are delighted to collaborate with Juniper Re and support the development of leading-edge data solutions. This collaboration aligns with ICEYE’s mission to get near real-time observed data into the hands of carriers and brokers following extreme weather events, enabling the industry to make better and faster decisions.”",
+     "pt": "Kurt Jackson, chefe de Seguros para as Américas da ICEYE, disse: “Temos grande satisfação em colaborar com a Juniper Re e apoiar o desenvolvimento de soluções de dados de ponta. A colaboração está alinhada à missão da ICEYE de colocar dados observados em tempo quase real nas mãos de seguradoras e corretores após eventos climáticos extremos, permitindo que o setor tome decisões melhores e mais rápidas.”"
+    }
+   ]
+  }
+ ]
+}

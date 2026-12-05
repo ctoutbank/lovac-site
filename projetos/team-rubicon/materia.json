@@ -1,0 +1,199 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/blog/how-team-rubicon-uses-satellite-data-for-faster-emergency-response-at-the-speed-of-need",
+   "title": {
+    "en": "How Team Rubicon uses satellite data for faster emergency response at the speed of need",
+    "pt": "Como a Team Rubicon usa dados de satélite para uma resposta de emergência mais rápida, na velocidade da necessidade"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "When natural disasters like hurricanes, floods, earthquakes, and wildfires strike anywhere on Earth, Team Rubicon jumps into action. This veteran-led humanitarian organization coordinates disaster response, recovery, medical support, and workforce development operations to ensure that even the most vulnerable and underserved communities can get back on their feet after natural disasters.",
+     "pt": "Quando desastres naturais como furacões, enchentes, terremotos e incêndios florestais atingem qualquer lugar da Terra, a Team Rubicon entra em ação. Essa organização humanitária liderada por veteranos coordena operações de resposta a desastres, recuperação, apoio médico e desenvolvimento de equipes, para que até as comunidades mais vulneráveis e desassistidas consigam se reerguer depois dos desastres."
+    },
+    {
+     "t": "p",
+     "en": "However, coordinating disaster response and relief operations is difficult and dangerous. Emergency responders are deployed to austere locations that may lack essential services and critical infrastructure. Roads and bridges could be destroyed, floodwaters could make entire regions inaccessible, and volunteers could find themselves quite literally wading into the unknown.",
+     "pt": "No entanto, coordenar a resposta a desastres e as operações de socorro é difícil e perigoso. Os socorristas são enviados a locais de difícil acesso, que podem não ter serviços essenciais nem infraestrutura crítica. Estradas e pontes podem ser destruídas, as águas podem tornar regiões inteiras inacessíveis e os voluntários podem literalmente entrar no desconhecido."
+    },
+    {
+     "t": "p",
+     "en": "That is why Team Rubicon is embracing advanced Geographic Information Systems (GIS), and GIS-ready datasets such as Synthetic Aperture Radar (SAR)-derived insights, to gain situational awareness after disasters and accelerate decisions on when and where to deploy.",
+     "pt": "Por isso a Team Rubicon adota sistemas avançados de informação geográfica (GIS) e conjuntos de dados prontos para GIS, como informações derivadas de radar de abertura sintética (SAR), para obter consciência situacional após desastres e agilizar as decisões sobre quando e onde atuar."
+    },
+    {
+     "t": "p",
+     "en": "We recently spoke with Caitlin Kohl, Mission Support Senior Associate, Adam Martin, Mission Support Manager, and Ed Amrhein, GIS Cadre Lead, of Team Rubicon about how SAR-derived satellite insights are impacting their operations.",
+     "pt": "Conversamos recentemente com Caitlin Kohl, Mission Support Senior Associate, Adam Martin, Mission Support Manager, e Ed Amrhein, GIS Cadre Lead, da Team Rubicon, sobre como as informações de satélite derivadas de SAR estão afetando suas operações."
+    },
+    {
+     "t": "h",
+     "en": "Can you tell our readers a bit about Team Rubicon and what role it plays in disaster response?",
+     "pt": "Pode contar um pouco aos nossos leitores sobre a Team Rubicon e o papel que ela desempenha na resposta a desastres?"
+    },
+    {
+     "t": "p",
+     "en": "Adam Martin: Team Rubicon is a veteran-led humanitarian organization that serves global communities before, during, and after disasters and crises. The organization was founded after the 2010 Haiti earthquake. Today, we have more than 200,000 volunteers across the US and have launched more than 1,300 operations in the U.S. and overseas.",
+     "pt": "Adam Martin: A Team Rubicon é uma organização humanitária liderada por veteranos que atende comunidades do mundo todo antes, durante e depois de desastres e crises. A organização foi fundada após o terremoto do Haiti, em 2010. Hoje, temos mais de 200 mil voluntários nos EUA e realizamos mais de 1.300 operações nos EUA e no exterior."
+    },
+    {
+     "t": "p",
+     "en": "T o drive equity across disaster and humanitarian services , we focus on preparedness and mitigation, response and recovery, and workforce development .",
+     "pt": "Para promover a equidade nos serviços humanitários e de resposta a desastres, nosso foco está em preparação e mitigação, resposta e recuperação, e desenvolvimento de equipes."
+    },
+    {
+     "t": "h",
+     "en": "When does the organization deploy to areas impacted by natural disasters, and what triggers that decision?",
+     "pt": "Quando a organização é enviada às áreas atingidas por desastres naturais, e o que desencadeia essa decisão?"
+    },
+    {
+     "t": "p",
+     "en": "Caitlin Kohl: The decision is multifactorial, but it always comes down to three basic questions: Did a disaster occur? Are there unmet needs? And are those unmet needs within Team Rubicon’s capabilities?",
+     "pt": "Caitlin Kohl: A decisão é multifatorial, mas sempre se resume a três perguntas básicas: Ocorreu um desastre? Existem necessidades não atendidas? E essas necessidades estão dentro das capacidades da Team Rubicon?"
+    },
+    {
+     "t": "p",
+     "en": "If there is a disaster, there are unmet needs, and those needs are within our capabilities, we move forward with planning a potential operation.",
+     "pt": "Se há um desastre, há necessidades não atendidas e elas estão dentro de nossas capacidades, seguimos com o planejamento de uma possível operação."
+    },
+    {
+     "t": "h",
+     "en": "Before SAR-derived satellite data was available to you, how did Team Rubicon build its initial picture of an affected area? What did that process cost you in time?",
+     "pt": "Antes de ter acesso a dados de satélite derivados de SAR, como a Team Rubicon montava o quadro inicial de uma área afetada? Quanto tempo isso custava?"
+    },
+    {
+     "t": "p",
+     "en": "Caitlin Kohl: Before using SAR, for real-time flood data we were limited to whatever data organizations such as the National Weather Service, FEMA, or the National Labs have available. When, and if, they make it available, then we're able to map it in our GIS and overlay it with other data layers for a more complete picture of the disaster.",
+     "pt": "Caitlin Kohl: Antes de usar SAR, para dados de inundação em tempo real estávamos limitados ao que organizações como o Serviço Meteorológico Nacional, a FEMA ou os laboratórios nacionais tinham disponível. Quando, e se, eles os disponibilizavam, conseguíamos mapeá-los em nosso GIS e sobrepô-los a outras camadas de dados para obter um quadro mais completo do desastre."
+    },
+    {
+     "t": "p",
+     "en": "Ed Amrhein: During a disaster, before SAR-derived satellite data was available to us, we spent a lot of time finding data.",
+     "pt": "Ed Amrhein: Durante um desastre, antes de termos dados de satélite derivados de SAR, gastávamos muito tempo procurando dados."
+    },
+    {
+     "t": "p",
+     "en": "There's no real national warehouse when it comes to localized damage areas. Sure, Florida probably has a decent GIS shop that's able to generate and publicly share impact maps quickly, but you take something that happened in, say, Central Tennessee, and they might not have the robust GIS capability that another state or other locale does.",
+     "pt": "Não existe um depósito nacional de verdade para áreas de danos localizados. É claro que a Flórida provavelmente tem uma equipe de GIS competente, capaz de gerar e divulgar mapas de impacto rapidamente, mas, se algo acontece, por exemplo, no centro do Tennessee, talvez não haja uma capacidade de GIS tão robusta quanto em outros estados ou localidades."
+    },
+    {
+     "t": "p",
+     "en": "So, for us, the challenges had been: One, is there data, and if so, where is it? Two: Is it available to nonprofits like ourselves, or is it hidden behind a firewall? And three: Is the data in a GIS format or is it something we can readily bring into GIS, or would we have to write scripts to process the data and then be able to display it in our map layers to provide a picture of the disaster?",
+     "pt": "Então, para nós, os desafios eram: primeiro, existem dados e, se sim, onde estão? Segundo: estão disponíveis para organizações sem fins lucrativos como a nossa ou estão atrás de um firewall? E terceiro: os dados estão em formato GIS ou em algo que possamos trazer facilmente para o GIS, ou teríamos de escrever scripts para processá-los e só então exibi-los em nossas camadas de mapa para ter um quadro do desastre?"
+    },
+    {
+     "t": "p",
+     "en": "All of that's time-consuming. Searching for data is very time-consuming.",
+     "pt": "Tudo isso consome tempo. Procurar dados consome muito tempo."
+    },
+    {
+     "t": "p",
+     "en": "Ed Amrhein: Today, we use GIS to ingest and overlay as many data layers as we can find. This includes using electro-optical (EO) satellite imagery from commercial satellite providers when it’s available, although after a hurricane it can take a couple of days to capture imagery because of extensive cloud cover.",
+     "pt": "Ed Amrhein: Hoje, usamos o GIS para ingerir e sobrepor o maior número possível de camadas de dados. Isso inclui imagens de satélite eletro-ópticas (EO) de provedores comerciais, quando disponíveis, embora, após um furacão, possam levar alguns dias para ser capturadas por causa da extensa cobertura de nuvens."
+    },
+    {
+     "t": "p",
+     "en": "We also rely on partner weather apps as well as NOAA for GIS-ready weather data for both observed and forecasted conditions.",
+     "pt": "Também contamos com aplicativos meteorológicos de parceiros e com a NOAA para dados meteorológicos prontos para GIS, tanto observados quanto previstos."
+    },
+    {
+     "t": "p",
+     "en": "We coalesce all of that onto a map. This expedites the planning process and creates a clear picture faster, so teams can get boots on the ground sooner.",
+     "pt": "Reunimos tudo isso em um mapa. Isso agiliza o planejamento e cria um quadro claro mais rápido, para que as equipes cheguem ao campo mais cedo."
+    },
+    {
+     "t": "h",
+     "en": "Why does an organization like Team Rubicon need access to SAR-derived data during floods, hurricanes, and tropical storms? What does the data tell you that other sources do not?",
+     "pt": "Por que uma organização como a Team Rubicon precisa de acesso a dados derivados de SAR durante enchentes, furacões e tempestades tropicais? O que o dado mostra que outras fontes não mostram?"
+    },
+    {
+     "t": "p",
+     "en": "Ed Amrhein: It helps answer the questions that Caitlin laid out: Did a disaster occur, and where? With electro-optical overhead imagery, it can take a couple of days before you get a picture of the ground because of cloud cover.",
+     "pt": "Ed Amrhein: Ele ajuda a responder às perguntas que a Caitlin apresentou: ocorreu um desastre e onde? Com imagens aéreas eletro-ópticas, pode levar alguns dias até se ter uma imagem do solo por causa da cobertura de nuvens."
+    },
+    {
+     "t": "p",
+     "en": "SAR can penetrate the clouds, so it doesn’t matter that a storm is happening; you can still capture data using radar. You get a firsthand picture of water coverage or flooding, often before you see it reflected in other data streams.",
+     "pt": "O SAR penetra as nuvens, então não importa que haja uma tempestade; ainda é possível capturar dados com radar. Obtém-se uma visão direta da cobertura de água ou da inundação, muitas vezes antes de ela aparecer em outros fluxos de dados."
+    },
+    {
+     "t": "p",
+     "en": "Adam Martin: One phrase we throw around a lot at Team Rubicon is “Speed to need.” Our whole mission is to identify the most vulnerable communities that have been impacted, and how, so we can put the right teams in the right place as quickly as possible. Anything that speeds up that decision cycle is valuable.",
+     "pt": "Adam Martin: Uma expressão que usamos muito na Team Rubicon é “Speed to need” (velocidade até a necessidade). Toda a nossa missão é identificar as comunidades mais vulneráveis que foram afetadas, e como, para colocar as equipes certas nos lugares certos o mais rápido possível. Tudo que acelera esse ciclo de decisão é valioso."
+    },
+    {
+     "t": "p",
+     "en": "Ed Amrhein: Being able to use ICEYE SAR-data has definitely shortened the length of time it takes for us to verify that a disaster happened; see where, precisely, it happened; and get a good idea of what's going on on the ground or judge any type of impact.",
+     "pt": "Ed Amrhein: Poder usar os dados SAR da ICEYE com certeza encurtou o tempo que levamos para verificar que um desastre ocorreu, ver exatamente onde ocorreu e ter uma boa ideia do que está acontecendo em campo ou avaliar qualquer tipo de impacto."
+    },
+    {
+     "t": "p",
+     "en": "One of the things we've been doing with the ICEYE data is to take their flood polygons and overlay a hex grid and building data from Esri's Living Atlas. Then we count how many residential buildings are in each hexagon within the flood area while also analyzing CDC Social Vulnerability Index (SVI) data.",
+     "pt": "Uma das coisas que temos feito com os dados da ICEYE é pegar os polígonos de inundação e sobrepor uma grade hexagonal e os dados de edificações do Living Atlas da Esri. Depois contamos quantos edifícios residenciais há em cada hexágono dentro da área inundada, ao mesmo tempo em que analisamos os dados do Índice de Vulnerabilidade Social (SVI) do CDC."
+    },
+    {
+     "t": "p",
+     "en": "We create a bivariate map allowing us to quickly see areas that might have the greatest need for assistance. By highlighting hexagons with the highest number of buildings and also the highest SVI, we can decide which areas to look at first.",
+     "pt": "Criamos um mapa bivariado que nos permite ver rapidamente as áreas que podem ter maior necessidade de ajuda. Ao destacar os hexágonos com mais edificações e também com o SVI mais alto, decidimos quais áreas examinar primeiro."
+    },
+    {
+     "t": "p",
+     "en": "With this ICEYE data, we're able to get to a decision about whether or not to respond and where to respond much faster than we were able to for previous disasters.",
+     "pt": "Com esses dados da ICEYE, conseguimos decidir se vamos responder e onde responder muito mais rápido do que em desastres anteriores."
+    },
+    {
+     "t": "h",
+     "en": "How has Team Rubicon used this data in past operations? What did it change about how you deployed volunteers?",
+     "pt": "Como a Team Rubicon usou esses dados em operações passadas? O que mudou na forma de enviar voluntários?"
+    },
+    {
+     "t": "p",
+     "en": "Caitlin Kohl: In our most recent hurricane response operation, we built an internal common operating picture for our emergency operations center activation, with multiple layers built on the satellite data. We put the social vulnerability index on top, then road closures and initial damage assessments, some of which came from the satellite data.",
+     "pt": "Caitlin Kohl: Em nossa operação mais recente de resposta a furacão, montamos um quadro operacional comum interno para a ativação do nosso centro de operações de emergência, com várias camadas construídas sobre os dados de satélite. Colocamos o índice de vulnerabilidade social por cima, depois fechamentos de vias e avaliações iniciais de danos, algumas delas vindas dos dados de satélite."
+    },
+    {
+     "t": "p",
+     "en": "It was one of our quickest responses ever from disaster to boots on the ground.",
+     "pt": "Foi uma de nossas respostas mais rápidas, do desastre até as equipes em campo."
+    },
+    {
+     "t": "p",
+     "en": "We used preliminary SAR-derived data to stage route clearance and recon teams safely as the storm came in, and they were out conducting damage assessments and route clearance within 14 hours of the eye making landfall. And we could stay ahead of those teams by looking at the map and alerting them to bridge closures, flooding, and highly vulnerable areas.",
+     "pt": "Usamos dados preliminares derivados de SAR para posicionar com segurança as equipes de desobstrução de rotas e reconhecimento enquanto a tempestade chegava, e elas estavam avaliando danos e liberando rotas em até 14 horas depois de o olho do furacão tocar a costa. E conseguíamos ficar à frente dessas equipes olhando o mapa e alertando sobre fechamentos de pontes, alagamentos e áreas altamente vulneráveis."
+    },
+    {
+     "t": "h",
+     "en": "Why is it important to leverage numerous GIS tools in the work that Team Rubicon does?",
+     "pt": "Por que é importante aproveitar várias ferramentas de GIS no trabalho da Team Rubicon?"
+    },
+    {
+     "t": "p",
+     "en": "Ed Amrhein: There is no one magical tool out there that tells you every little thing you need to know. Each data layer provides another piece of the puzzle, and when you put the pieces together, in a GIS context, you get a clear picture of what’s going on.",
+     "pt": "Ed Amrhein: Não existe uma ferramenta mágica que diga tudo que você precisa saber. Cada camada de dados fornece uma peça do quebra-cabeça e, ao juntar as peças em um contexto de GIS, você tem um quadro claro do que está acontecendo."
+    },
+    {
+     "t": "p",
+     "en": "You’d be significantly hindered if you relied on just one during a disaster, because you’d miss a lot. SAR data helps us confirm what happened and where. Combine that with other GIS layers, and you get additional context, such as the impact on the community and who is most affected. That gives you better situational awareness.",
+     "pt": "Você ficaria muito limitado se dependesse de uma só durante um desastre, porque perderia muita coisa. O SAR nos ajuda a confirmar o que aconteceu e onde. Combinado com outras camadas de GIS, dá contexto adicional, como o impacto na comunidade e quem é mais afetado. Isso dá melhor consciência situacional."
+    },
+    {
+     "t": "h",
+     "en": "Team Rubicon has mostly used SAR for flood and storm response. Do you see it applying to wildfire or earthquake operations? Are there plans to expand its use?",
+     "pt": "A Team Rubicon usou o SAR principalmente em resposta a enchentes e tempestades. Vocês veem aplicação em operações de incêndios florestais ou terremotos? Há planos de ampliar o uso?"
+    },
+    {
+     "t": "p",
+     "en": "Caitlin Kohl: Our wildfire mitigation capability is rapidly growing, and we plan for our GIS cadre to support it. We’ll take imagery from before and after a mitigation operation, then compare and contrast it to determine how much defensible space we created.",
+     "pt": "Caitlin Kohl: Nossa capacidade de mitigação de incêndios florestais está crescendo rapidamente, e planejamos que nosso grupo de GIS a apoie. Pegaremos imagens de antes e depois de uma operação de mitigação e as compararemos para determinar quanto espaço defensável criamos."
+    },
+    {
+     "t": "p",
+     "en": "If a wildfire later occurs in an area where we did mitigation work, we want to know whether that work actually saved structures, prevented the fire from spreading, or had a significant impact by removing natural fuel.",
+     "pt": "Se um incêndio florestal ocorrer depois em uma área onde fizemos trabalho de mitigação, queremos saber se esse trabalho realmente salvou estruturas, impediu a propagação do fogo ou teve impacto significativo ao remover combustível natural."
+    }
+   ]
+  }
+ ]
+}

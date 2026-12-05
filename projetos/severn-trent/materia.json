@@ -1,0 +1,49 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/severn-trent-and-iceye-pioneer-satellite-based-flood-and-wastewater-monitoring-in-the-uk",
+   "title": {
+    "en": "Severn Trent and ICEYE Pioneer Satellite-Based Flood and Wastewater Monitoring in the UK",
+    "pt": "Severn Trent e ICEYE inauguram o monitoramento por satélite de enchentes e esgoto no Reino Unido"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE Flood Solutions will provide full flood extent analysis throughout the entire flood cycle",
+     "pt": "As soluções de enchente da ICEYE fornecerão análise completa da extensão da enchente ao longo de todo o ciclo do evento"
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, Finland – December 15th, 2025 – In a groundbreaking move to boost climate resilience and protect the environment, Severn Trent is working with satellite technology leader ICEYE to enhance flood and wastewater management capabilities across its network in the Midlands.",
+     "pt": "Helsinque, Finlândia, 15 de dezembro de 2025. Em uma iniciativa pioneira para reforçar a resiliência climática e proteger o meio ambiente, a Severn Trent trabalha com a ICEYE, líder em tecnologia de satélites, para aprimorar a gestão de enchentes e de esgoto em sua rede nas Midlands."
+    },
+    {
+     "t": "p",
+     "en": "Severn Trent, one of the UK’s largest water utility companies serving over 8 million customers, is leveraging ICEYE’s Flood Insights Solution, powered by cutting-edge Synthetic Aperture Radar (SAR) satellites, to monitor inundation to its wastewater assets. This collaboration supports Severn Trent’s commitment to meeting stringent Environment Agency regulatory requirements while improving transparency, operational response, and public trust.",
+     "pt": "A Severn Trent, uma das maiores empresas de água do Reino Unido, com mais de 8 milhões de clientes, usa a solução Flood Insights da ICEYE, movida por satélites de radar de abertura sintética (SAR) de ponta, para monitorar a inundação de seus ativos de esgoto. A colaboração apoia o compromisso da Severn Trent de cumprir os rigorosos requisitos regulatórios da Agência Ambiental, ao mesmo tempo em que melhora a transparência, a resposta operacional e a confiança do público."
+    },
+    {
+     "t": "p",
+     "en": "“This is a transformational step forward for us,” said Richard Walwyn, Head of Asset Intelligence and Innovation at Severn Trent. “ICEYE’s satellite technology gives us a clear view of what’s happened on the ground during extreme weather despite cloud coverage. Having a better understanding of how inundation affects our assets enables us to plan interventions and optimise how our network performs to minimise impacts for our customers and the environment.”",
+     "pt": "“Este é um passo transformador para nós”, disse Richard Walwyn, chefe de Inteligência de Ativos e Inovação da Severn Trent. “A tecnologia de satélites da ICEYE nos dá uma visão clara do que aconteceu em campo durante eventos climáticos extremos, apesar da cobertura de nuvens. Entender melhor como a inundação afeta nossos ativos nos permite planejar intervenções e otimizar o desempenho da rede para minimizar os impactos para nossos clientes e para o meio ambiente.”"
+    },
+    {
+     "t": "p",
+     "en": "Severn Trent is the first UK water utility to adopt ICEYE’s SAR satellite technology, marking a significant shift in how the industry tackles flooding and storm-related disruptions. The relationship began by assessing how past floods impacted critical infrastructure in Shrewsbury, one of England’s most flood-prone towns due to the River Severn, and is now expanding access across the company’s full service area.",
+     "pt": "A Severn Trent é a primeira empresa de água do Reino Unido a adotar a tecnologia de satélites SAR da ICEYE, o que marca uma mudança significativa na forma como o setor enfrenta enchentes e interrupções causadas por tempestades. A relação começou avaliando como enchentes passadas afetaram a infraestrutura crítica em Shrewsbury, uma das cidades inglesas mais sujeitas a enchentes por causa do rio Severn, e agora amplia o acesso para toda a área de atendimento da empresa."
+    },
+    {
+     "t": "p",
+     "en": "Following severe weather, ICEYE’s satellite data enables Severn Trent to rapidly assess flood extent and depth. By integrating ICEYE’s data into its existing GIS and applying data science to analyse its sensor readings, Severn Trent is able to get a better understanding of the impact of river flooding on its waste network. Severn Trent uses this capability to improve incident transparency and identify preventative measures to mitigate inundation and its impact on wastewater management services.",
+     "pt": "Após eventos climáticos severos, os dados de satélite da ICEYE permitem à Severn Trent avaliar rapidamente a extensão e a profundidade da enchente. Ao integrar os dados da ICEYE ao seu GIS e aplicar ciência de dados à análise das leituras de seus sensores, a Severn Trent entende melhor o impacto das cheias dos rios em sua rede de esgoto. A empresa usa essa capacidade para aumentar a transparência dos incidentes e identificar medidas preventivas que reduzam a inundação e seu impacto nos serviços de gestão de esgoto."
+    },
+    {
+     "t": "p",
+     "en": "“With the pressure on water companies to act faster and communicate better during climate events, our flood data gives Severn Trent the clarity it needs to protect its customers, serving as a source of storm impact data. We’re proud to support utility companies and water management organisations around the world, setting the standard for innovation and responsibility,” said Andy Read, Global Head of Government Solutions, ICEYE.",
+     "pt": "“Com a pressão sobre as empresas de água para agir mais rápido e se comunicar melhor durante eventos climáticos, nossos dados de enchente dão à Severn Trent a clareza de que ela precisa para proteger seus clientes, servindo como fonte de dados sobre o impacto de tempestades. Temos orgulho de apoiar empresas de saneamento e organizações de gestão de água em todo o mundo, estabelecendo o padrão de inovação e responsabilidade”, disse Andy Read, chefe global de Soluções para Governos da ICEYE."
+    }
+   ]
+  }
+ ]
+}

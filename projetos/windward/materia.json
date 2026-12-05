@@ -1,0 +1,49 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/blog/iceye-and-windward-maritime-domain-awareness",
+   "title": {
+    "en": "Combining SAR with AI & Optical Imagery to Support Maritime Awareness",
+    "pt": "Combinando SAR com IA e imagens ópticas para apoiar a consciência marítima"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "ICEYE’s mission is to enable everyone to make better decisions based on timely & reliable Earth Observation data.",
+     "pt": "A missão da ICEYE é permitir que todos tomem melhores decisões com base em dados de observação da Terra oportunos e confiáveis."
+    },
+    {
+     "t": "p",
+     "en": "Capturing a full picture of the Maritime Domain provides a daunting challenge that is multi-faceted in nature. A multi-faceted problem requires a solution that is commensurate in complexity and agility.",
+     "pt": "Obter um retrato completo do domínio marítimo é um desafio imenso e de natureza multifacetada. Um problema multifacetado exige uma solução à altura em complexidade e agilidade."
+    },
+    {
+     "t": "p",
+     "en": "In many cases, nations attempting to detect and counter suspicious maritime activities must employ multiple sources of data from highly classified National-level sensors. Unfortunately, this methodology drastically limits the ability to share relevant information with Allies and Partners.",
+     "pt": "Em muitos casos, as nações que tentam detectar e combater atividades marítimas suspeitas precisam empregar várias fontes de dados de sensores nacionais altamente sigilosos. Infelizmente, essa metodologia limita drasticamente a capacidade de compartilhar informações relevantes com aliados e parceiros."
+    },
+    {
+     "t": "h",
+     "en": "Multi-Source Intelligence to Overcome the Challenge of Capturing the Maritime Activities",
+     "pt": "Inteligência de múltiplas fontes para superar o desafio de captar as atividades marítimas"
+    },
+    {
+     "t": "p",
+     "en": "Like ICEYE, our partner Windward AI believes information sharing is the foundation of future solutions, and encourages military and law enforcement organizations to multi-laterally address nefarious maritime activities. Windward recently performed an impressive feat, by incorporating ICEYE SAR data with AIS and advanced AI algorithms; helping a leading intelligence unit obtain evidence of foreign military presence in the Philippines EEZ. Windward’s solution seamlessly integrated SAR imagery with maritime AI and optical imagery, which produced actionable insights for host-nation decision makers to address.",
+     "pt": "Assim como a ICEYE, nossa parceira Windward AI acredita que o compartilhamento de informações é a base das soluções do futuro e incentiva organizações militares e policiais a enfrentar de forma multilateral as atividades marítimas ilícitas. A Windward realizou recentemente um feito notável ao combinar dados SAR da ICEYE com AIS e algoritmos avançados de IA, ajudando uma importante unidade de inteligência a obter provas da presença militar estrangeira na ZEE das Filipinas. A solução da Windward integrou de forma contínua imagens SAR, IA marítima e imagens ópticas, o que gerou informações acionáveis para os tomadores de decisão do país anfitrião."
+    },
+    {
+     "t": "p",
+     "en": "This Strip mode image acquired by ICEYE SAR satellite constellation enabled detecting suspected vessels in Phillippines EEZ. Next, the image was integrated it into the Windward platform, overlaid with Windward AI’s fused identity layers, the actionable insights were highlighted to help drive the investigation deeper. See our Case Study with Windward below to discover more.",
+     "pt": "Esta imagem em modo Strip, adquirida pela constelação de satélites SAR da ICEYE, permitiu detectar embarcações suspeitas na ZEE das Filipinas. Em seguida, a imagem foi integrada à plataforma da Windward e sobreposta às camadas de identidade fundidas da Windward AI; as informações acionáveis foram destacadas para aprofundar a investigação. Veja abaixo o nosso estudo de caso com a Windward para saber mais."
+    },
+    {
+     "t": "p",
+     "en": "Matthew Morris, Director, Defence & Civil, ICEYE US – “To achieve persistent awareness in the maritime domain, military and law enforcement organizations must pursue comprehensive and holistic tactics. This includes the fusion of multi-source intelligence, from both National and Commercial, to provide a timely and accurate depiction of open sea activities; ideally integrated into an interoperable common operating picture (COP). The luxury of commercial remote sensing data is that it is infinitely shareable to our Allies and Partners, which typically cannot be done with National Technical Means (NTM). Never before has persistent data and seamless integration into the Intelligence Cycle been so readily available.“",
+     "pt": "Matthew Morris, diretor de Defesa e Civil da ICEYE US: “Para alcançar consciência persistente no domínio marítimo, as organizações militares e policiais precisam adotar táticas abrangentes e holísticas. Isso inclui a fusão de inteligência de múltiplas fontes, nacionais e comerciais, para oferecer um retrato oportuno e preciso das atividades em alto-mar, idealmente integrado a um quadro operacional comum (COP) interoperável. A vantagem dos dados comerciais de sensoriamento remoto é que podem ser compartilhados sem limite com nossos aliados e parceiros, o que normalmente não se faz com os meios técnicos nacionais (NTM). Nunca antes dados persistentes e a integração contínua ao ciclo de inteligência estiveram tão disponíveis.”"
+    }
+   ]
+  }
+ ]
+}

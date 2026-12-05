@@ -1,0 +1,44 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-us-army-to-pursue-collaborative-research-and-development",
+   "title": {
+    "en": "ICEYE and U.S. Army to Pursue Collaborative Research and Development",
+    "pt": "ICEYE e Exército dos EUA vão buscar pesquisa e desenvolvimento em colaboração"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "Irvine, CALIFORNIA – November 18, 2021 – ICEYE, the global leader in persistent monitoring with radar satellite imaging, announced today that it has entered into a cooperative research and development agreement (CRADA) with the U.S. Army’s Space and Missile Defense Technical Center (SMDTC) to advance state-of-the-art Earth observation technology in support of U.S. Army missions.",
+     "pt": "Irvine, Califórnia – 18 de novembro de 2021 – A ICEYE, líder global em monitoramento persistente com imagens de satélite por radar, anunciou hoje que firmou um acordo de pesquisa e desenvolvimento cooperativo (CRADA) com o Centro Técnico de Defesa Espacial e de Mísseis (SMDTC) do Exército dos EUA, para fazer avançar a tecnologia de observação da Terra de ponta em apoio às missões do Exército."
+    },
+    {
+     "t": "p",
+     "en": "This joint R&D effort will explore low-cost, on-orbit, synthetic-aperture radar (SAR) related concepts. The areas of interest include exploration of cost-effective SAR systems including imagery tasking and uplink, SAR satellite downlink and ground station(s), image processing, and image dissemination as these abilities relate to U.S. Army and other DoD requirements more broadly. Emphasis will be placed on significant data latency reduction between the sensor and the shooter, as well as interfacing with the U.S. Army’s current Common Ground Terminal (CGT) and the future Tactical Intelligence Targeting Access Node (TITAN), a mobile ground station system that’s currently under development.",
+     "pt": "Este esforço conjunto de P&D explorará conceitos relacionados a radar de abertura sintética (SAR) em órbita e de baixo custo. As áreas de interesse incluem sistemas SAR econômicos, com programação de imagens e enlace de subida, enlace de descida de satélites SAR e estação(ões) terrestre(s), processamento e disseminação de imagens, na medida em que essas capacidades se relacionam com os requisitos do Exército dos EUA e do Departamento de Defesa em geral. A ênfase será na redução significativa da latência de dados entre o sensor e o atirador, bem como na interface com o atual Terminal Terrestre Comum (CGT) do Exército e com o futuro Nó de Acesso a Alvos de Inteligência Tática (TITAN), um sistema de estação terrestre móvel atualmente em desenvolvimento."
+    },
+    {
+     "t": "p",
+     "en": "“The U.S Army is looking for affordable and versatile SAR and other advanced sensor technology to enhance its many systems and missions. High-quality, frequent-revisit commercial SAR is particularly important to us because it enables day-night, all-weather imaging and complements national satellite systems,” said Colonel Matt Anderson, SMDC’s Space Directorate leader.",
+     "pt": "“O Exército dos EUA busca tecnologia SAR e de outros sensores avançados que seja acessível e versátil para aprimorar seus muitos sistemas e missões. O SAR comercial de alta qualidade e revisita frequente é particularmente importante para nós porque permite imagens de dia e de noite, com qualquer clima, e complementa os sistemas nacionais de satélite”, disse o coronel Matt Anderson, líder da Diretoria Espacial do SMDC."
+    },
+    {
+     "t": "p",
+     "en": "“It’s our privilege to be the U.S. Army’s mission partner in this cooperative R&D effort,” said Eric Jensen, President of ICEYE U.S. “We look forward to working closely with SMDTC as we bring ICEYE’s first-of-its-kind capability to a variety of U.S. Army experiments and demonstrations.”",
+     "pt": "“É um privilégio ser o parceiro de missão do Exército dos EUA neste esforço cooperativo de P&D”, disse Eric Jensen, presidente da ICEYE U.S. “Esperamos trabalhar em estreita colaboração com o SMDTC para levar a capacidade inédita da ICEYE a diversos experimentos e demonstrações do Exército dos EUA.”"
+    },
+    {
+     "t": "p",
+     "en": "Noted Jerry Welsh, CEO of ICEYE U.S., “We are proud to be manufacturing, launching, and operating our satellites in the United States, where we are delivering on our commitments and earning the trust of defense, civil, intelligence, and commercial customers.”",
+     "pt": "Jerry Welsh, CEO da ICEYE U.S., afirmou: “Temos orgulho de fabricar, lançar e operar nossos satélites nos Estados Unidos, onde cumprimos nossos compromissos e conquistamos a confiança de clientes de defesa, civis, de inteligência e comerciais.”"
+    },
+    {
+     "t": "p",
+     "en": "At any given time, most of the Earth is covered in clouds or darkness. Unlike traditional Earth observation satellites, ICEYE’s small radar imaging satellites can form high-resolution images of areas of the Earth in daylight, at night, and through cloud cover. In other words, they can “see” any part of the Earth multiple times a day. ICEYE’s satellites can collect images over very wide areas as well as spot collects over specific sites anywhere in the world. ICEYE has successfully launched 14 spacecraft to date and operates the world’s largest fleet of commercial SAR satellites.",
+     "pt": "Em qualquer momento, a maior parte da Terra está coberta por nuvens ou escuridão. Ao contrário dos satélites tradicionais de observação da Terra, os pequenos satélites de imagens por radar da ICEYE formam imagens de alta resolução de áreas da Terra de dia, à noite e através de nuvens. Em outras palavras, podem “enxergar” qualquer parte da Terra várias vezes ao dia. Os satélites da ICEYE podem coletar imagens de áreas muito amplas e também imagens pontuais de locais específicos em qualquer lugar do mundo. A ICEYE já lançou com sucesso 14 espaçonaves e opera a maior frota de satélites SAR comerciais do mundo."
+    }
+   ]
+  }
+ ]
+}

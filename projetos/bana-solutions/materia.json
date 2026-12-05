@@ -1,0 +1,49 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-delivers-flood-insights-from-recent-hurricanes-to-fema-in-collaboration-with-new-light-technologies-and-bana-solutions",
+   "title": {
+    "en": "ICEYE Delivers Flood Insights from Recent Hurricanes to FEMA in Collaboration with New Light Technologies and Bana Solutions",
+    "pt": "ICEYE entrega à FEMA informações de enchentes de furacões recentes em colaboração com a New Light Technologies e a Bana Solutions"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE's near real-time flood extent and depth data has been critical in informing immediate response and recovery for several U.S. flood events in the recent months",
+     "pt": "Os dados de extensão e profundidade de inundações da ICEYE, quase em tempo real, foram decisivos para orientar a resposta imediata e a recuperação em vários eventos de enchente nos EUA nos últimos meses"
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – October 27, 2022 – ICEYE, a world-leading provider of natural catastrophe solutions and insights, has delivered crucial flood insights over the past several months to the Federal Emergency Management Agency (FEMA). Delivered through ICEYE’s partnership with New Light Technologies (NLT) and Bana Solutions (Bana), ICEYE’s rapid flood extent and depth information have now supported FEMA’s immediate response efforts for four major flood events.",
+     "pt": "Helsinque, FINLÂNDIA, 27 de outubro de 2022. A ICEYE, provedora líder mundial de soluções e informações sobre catástrofes naturais, entregou nos últimos meses informações cruciais sobre enchentes à Agência Federal de Gestão de Emergências dos EUA (FEMA). Entregues por meio da parceria da ICEYE com a New Light Technologies (NLT) e a Bana Solutions (Bana), as informações rápidas da ICEYE sobre extensão e profundidade das inundações já apoiaram os esforços de resposta imediata da FEMA em quatro grandes eventos de enchente."
+    },
+    {
+     "t": "p",
+     "en": "“Our unique ability to capture the impacts of flooding as the event is unfolding brings a new level of situational awareness to our government clients. We are proud of our collaboration with the Bana-NLT team and to see our flood data supporting FEMA’s immediate response and lifesaving activities,” said Andy Read, Global Head of Government Solutions at ICEYE.",
+     "pt": "“Nossa capacidade única de captar os impactos das enchentes enquanto o evento acontece traz um novo nível de consciência situacional aos nossos clientes governamentais. Temos orgulho de nossa colaboração com a equipe Bana-NLT e de ver nossos dados de enchentes apoiando a resposta imediata e as atividades de salvamento da FEMA”, disse Andy Read, diretor global de Soluções para Governos da ICEYE."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE’s Flood data has now been delivered to FEMA for the July floods in Kentucky, coastal flooding in Alaska, Hurricane Fiona in Puerto Rico, and Hurricane Ian's affected areas. ICEYE owns the world's largest synthetic-aperture radar (SAR) satellite constellation and utilizes multiple auxiliary information sources in providing near real-time flood extent and depth data for critical decision-making during storm events.",
+     "pt": "Os dados de enchentes da ICEYE já foram entregues à FEMA para as inundações de julho em Kentucky, as inundações costeiras no Alasca, o furacão Fiona em Porto Rico e as áreas atingidas pelo furacão Ian. A ICEYE possui a maior constelação de satélites de radar de abertura sintética (SAR) do mundo e utiliza diversas fontes auxiliares de informação para fornecer dados de extensão e profundidade de inundações quase em tempo real para decisões críticas durante eventos de tempestade."
+    },
+    {
+     "t": "p",
+     "en": "When large-scale natural catastrophes impact communities, it is critical that emergency response activities are not delayed in remote locations, or due to ongoing storm conditions and cloud cover. Unlike conventional Earth observation satellites, ICEYE’s small radar imaging satellites can form high-resolution images of areas of the Earth in daylight, at night, and even through cloud cover and rain.",
+     "pt": "Quando grandes catástrofes naturais atingem comunidades, é fundamental que as atividades de resposta a emergências não sejam atrasadas em locais remotos nem por causa de tempestades em curso e da cobertura de nuvens. Ao contrário dos satélites convencionais de observação da Terra, os pequenos satélites de imagens por radar da ICEYE formam imagens de alta resolução de áreas da Terra à luz do dia, à noite e até através de nuvens e chuva."
+    },
+    {
+     "t": "p",
+     "en": "“ICEYE’s data significantly improves the ability to monitor weather events and their impacts on communities while serving as a key input to NLT’s disaster response models, revolutionizing the speed and accuracy of the analytics we supply to our customers,” said Dr. Ran Goldblatt, Chief Scientist of New Light Technologies.",
+     "pt": "“Os dados da ICEYE melhoram significativamente a capacidade de monitorar eventos climáticos e seus impactos nas comunidades, além de serem um insumo-chave dos modelos de resposta a desastres da NLT, revolucionando a velocidade e a precisão das análises que fornecemos aos nossos clientes”, disse o Dr. Ran Goldblatt, cientista-chefe da New Light Technologies."
+    },
+    {
+     "t": "p",
+     "en": "According to New Light Technologies’ Program Manager Robert Pitts, this data has proven to be invaluable to FEMA for their response during events such as Hurricane Ian and Hurricane Fiona. Bana Solutions’ CEO, Ricky Berrios, adds, “As a Puerto Rican it makes me proud to know that we are supporting a prioritized approach to FEMA’s response to these natural disasters such that the federal response is optimized.”",
+     "pt": "Segundo o gerente de programa da New Light Technologies, Robert Pitts, esses dados se mostraram inestimáveis para a resposta da FEMA em eventos como os furacões Ian e Fiona. O CEO da Bana Solutions, Ricky Berrios, acrescenta: “Como porto-riquenho, me deixa orgulhoso saber que estamos apoiando uma abordagem priorizada na resposta da FEMA a esses desastres naturais, de modo que a resposta federal seja otimizada.”"
+    }
+   ]
+  }
+ ]
+}

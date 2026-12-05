@@ -1,0 +1,59 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/new-30-year-antarctic-study-reveals-massive-ice-loss-uncovered-by-commercial-satellite-radar",
+   "title": {
+    "en": "New 30-year Antarctic study reveals massive ice loss, uncovered by commercial satellite radar",
+    "pt": "Novo estudo de 30 anos revela perda massiva de gelo, descoberta por radar de satélites comerciais"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "ICEYE’s daily-revisit satellites provided radar data that augmented the international satellite record for UC Irvine-led research; Study shows Antarctica has lost nearly 5,000 square miles of grounded ice — equivalent to 10 cities the size of Greater Los Angeles.",
+     "pt": "Os satélites da ICEYE, com revisita diária, forneceram dados de radar que ampliaram o registro internacional de satélites da pesquisa liderada pela UC Irvine; o estudo mostra que a Antártida perdeu quase 5.000 milhas quadradas de gelo apoiado em terra, o equivalente a 10 cidades do tamanho da Grande Los Angeles."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, Finland – March 3, 2026 - Nearly a quarter of Antarctica’s coast-reaching glaciers are in retreat, shedding the equivalent of one Greater Los Angeles every three years, according to a landmark study published today in Proceedings of the National Academy of Sciences.",
+     "pt": "Helsinque, Finlândia, 3 de março de 2026. Quase um quarto das geleiras da Antártida que chegam à costa está em recuo, perdendo o equivalente a uma Grande Los Angeles a cada três anos, segundo um estudo marcante publicado hoje na revista Proceedings of the National Academy of Sciences."
+    },
+    {
+     "t": "p",
+     "en": "The research, led by University of California, Irvine glaciologists and funded by NASA, assembles a multi-mission record of how Antarctica’s grounding lines - the boundaries where ice resting on bedrock meets the ocean and begins to float - have shifted across the continent over three decades. Accurate and frequent mapping of the continental  grounding line record is crucial for ice sheet models tasked with projecting future sea level rise, directly informing planning for coastal communities worldwide.",
+     "pt": "A pesquisa, liderada por glaciologistas da Universidade da Califórnia em Irvine e financiada pela NASA, reúne um registro de várias missões sobre como as linhas de ancoragem da Antártida, os limites em que o gelo apoiado no leito rochoso encontra o oceano e começa a flutuar, se deslocaram pelo continente ao longo de três décadas. O mapeamento preciso e frequente do registro continental das linhas de ancoragem é essencial para os modelos de manto de gelo que projetam a elevação futura do nível do mar, o que orienta diretamente o planejamento de comunidades costeiras em todo o mundo."
+    },
+    {
+     "t": "p",
+     "en": "Accurately mapping grounding lines in the fastest-moving sectors requires daily revisit by synthetic aperture radar (SAR) satellites, which use high-temporal-frequency radar to image ice through cloud cover and months of polar darkness. ICEYE has provided this capability over key Antarctic sectors since 2023, complementing data provided by satellites  like the European Space Agency’s Sentinel-1 , which has a longer 6- to 12-day repeat.",
+     "pt": "Mapear com precisão as linhas de ancoragem nos setores de movimento mais rápido exige revisita diária por satélites de radar de abertura sintética (SAR), que usam radar de alta frequência temporal para imagear o gelo através de nuvens e de meses de escuridão polar. A ICEYE oferece essa capacidade sobre setores-chave da Antártida desde 2023, complementando dados de satélites como o Sentinel-1 da Agência Espacial Europeia, cujo ciclo de repetição é mais longo, de 6 a 12 dias."
+    },
+    {
+     "t": "p",
+     "en": "“The grounding line is a direct indicator of ice sheet stability, so if we can’t map it accurately, we can’t model the ice sheet realistically,” said Michael Wollersheim, Director of InSAR Analytics at ICEYE.  “That boundary moves with the tides on timescales of hours to days. Mapping it requires repeat-pass SAR interferometry, which detects the subtle vertical motion as ice lifts off its bed. In fast-moving sectors, the surface changes quickly enough that waiting too long between observations means losing the ability to measure that motion. Short temporal revisit reduces that risk and helps ensure the retreat we report reflects the true pace of change.”",
+     "pt": "“A linha de ancoragem é um indicador direto da estabilidade do manto de gelo; se não conseguimos mapeá-la com precisão, não conseguimos modelar o manto de gelo de forma realista”, disse Michael Wollersheim, diretor de InSAR Analytics da ICEYE. “Esse limite se move com as marés, em escalas de horas a dias. Mapeá-lo exige interferometria SAR de passagens repetidas, que detecta o sutil movimento vertical quando o gelo se desprende do leito. Em setores de movimento rápido, a superfície muda tão depressa que esperar demais entre as observações significa perder a capacidade de medir esse movimento. Uma revisita curta reduz esse risco e ajuda a garantir que o recuo relatado reflita o ritmo real da mudança.”"
+    },
+    {
+     "t": "p",
+     "en": "Researchers found that while 77 percent of Antarctica’s coastline has remained stable since 1996, concentrated retreat in West Antarctica, the Antarctic Peninsula and portions of East Antarctica has resulted in a total loss of 12,820 square kilometers — nearly 5,000 square miles — of grounded ice. The most active retreat is in West Antarctica’s Amundsen Sea and Getz sectors, where Pine Island Glacier has pulled back 33 kilometers, Thwaites Glacier 26 kilometers, and Smith Glacier 42 kilometers.",
+     "pt": "Os pesquisadores constataram que, enquanto 77% do litoral da Antártida permaneceu estável desde 1996, o recuo concentrado na Antártida Ocidental, na Península Antártica e em partes da Antártida Oriental resultou na perda total de 12.820 quilômetros quadrados, quase 5.000 milhas quadradas, de gelo apoiado em terra. O recuo mais ativo ocorre nos setores do mar de Amundsen e de Getz, na Antártida Ocidental, onde a geleira Pine Island recuou 33 quilômetros, a Thwaites 26 quilômetros e a Smith 42 quilômetros."
+    },
+    {
+     "t": "p",
+     "en": "To build the 30-year record, the UC Irvine–led team stitched together observations from satellites operated by the European Space Agency, Canada, Japan, Italy, Germany and Argentina, alongside commercial data from ICEYE and Airbus U.S. supplied in part through NASA’s Commercial Satellite Data Acquisition program. The study marks the program’s first major polar research success involving commercial SAR providers. UC Irvine has maintained a longstanding collaboration with ICEYE, including earlier work tracking the rapid deterioration of Thwaites Glacier.",
+     "pt": "Para montar o registro de 30 anos, a equipe liderada pela UC Irvine combinou observações de satélites operados pela Agência Espacial Europeia, Canadá, Japão, Itália, Alemanha e Argentina, além de dados comerciais da ICEYE e da Airbus U.S., fornecidos em parte pelo programa Commercial Satellite Data Acquisition da NASA. O estudo marca o primeiro grande sucesso de pesquisa polar do programa com provedores comerciais de SAR. A UC Irvine mantém uma colaboração de longa data com a ICEYE, incluindo trabalhos anteriores sobre a rápida deterioração da geleira Thwaites."
+    },
+    {
+     "t": "p",
+     "en": "\"30 years ago, monitoring Antarctica's ice meant waiting months between satellite passes and hoping for clear skies,\" said Eric Jensen, CEO of ICEYE US. \"Today, commercial SAR constellations revisit critical areas daily, in any weather, at any time of day. This study demonstrates the value of commercial radar for understanding our planet, and governments, researchers, and defense planners should expect to rely on it far more in the years ahead.\"",
+     "pt": "“Há 30 anos, monitorar o gelo da Antártida significava esperar meses entre as passagens dos satélites e torcer por céu limpo”, disse Eric Jensen, CEO da ICEYE US. “Hoje, as constelações SAR comerciais revisitam áreas críticas todos os dias, com qualquer tempo e a qualquer hora. Este estudo demonstra o valor do radar comercial para entender o nosso planeta, e governos, pesquisadores e planejadores de defesa devem contar com ele muito mais nos próximos anos.”"
+    },
+    {
+     "t": "p",
+     "en": "The research team included scientists from UC Irvine, NASA's Jet Propulsion Laboratory, France's University Grenoble Alpes, and the University of Washington, as well as collaborators from ICEYE Global in Finland and ICEYE US in Irvine, California. The study was funded by NASA.",
+     "pt": "A equipe de pesquisa incluiu cientistas da UC Irvine, do Laboratório de Propulsão a Jato da NASA, da Université Grenoble Alpes, da França, e da Universidade de Washington, além de colaboradores da ICEYE Global, na Finlândia, e da ICEYE US, em Irvine, na Califórnia. O estudo foi financiado pela NASA."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "slug": "betterview",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "Betterview",
+  "Betterview"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "21 de novembro de 2022",
+  "November 21, 2022"
+ ],
+ "img": "https://www.iceye.com/hubfs/Betterview-ICEYE.jpg",
+ "title": [
+  "Betterview anuncia parceria com a ICEYE para levar dados de enchente às seguradoras",
+  "Betterview announces partnership with ICEYE to bring flood data to insurers"
+ ],
+ "sub": [
+  "Os dados da ICEYE passam a estar disponíveis a todos os usuários da Betterview no PartnerHub, o marketplace da plataforma de inteligência de propriedades e gestão de riscos.",
+  "ICEYE data is now available to all Betterview users in PartnerHub, the marketplace of its Property Intelligence & Risk Management Platform."
+ ],
+ "secs": [
+  [
+   [
+    "A parceria",
+    "The partnership"
+   ],
+   [
+    "Em 21 de novembro de 2022, a Betterview, insurtech em que seguradoras confiam para identificar e gerenciar o risco de imóveis, anunciou uma nova parceria com a ICEYE. Os dados da ICEYE passam a estar disponíveis a todos os usuários da Betterview no PartnerHub, o marketplace de terceiros dentro de sua plataforma de Property Intelligence & Risk Management.",
+    "On November 21, 2022, Betterview, the insurtech company insurers rely on to identify and manage real property risk, announced a new partnership with ICEYE. Data from ICEYE is now available to all Betterview users within PartnerHub, the third-party marketplace within its Property Intelligence & Risk Management Platform."
+   ]
+  ],
+  [
+   [
+    "Dados SAR após catástrofes",
+    "SAR data after catastrophes"
+   ],
+   [
+    "Os sensores SAR da ICEYE \"enxergam através\" de nuvens e fumaça, e conseguem captar dados antes que aeronaves possam sobrevoar uma área. As imagens SAR de alta qualidade da ICEYE são especialmente úteis para obter imagens após um evento climático catastrófico.",
+    "ICEYE’s SAR sensors can “see through” clouds and smoke, allowing them to capture data before aircraft are able to fly over an area. ICEYE’s high-quality, reliable SAR imagery is particularly useful for obtaining imagery following a catastrophic weather event."
+   ]
+  ],
+  [
+   [
+    "Como será usado",
+    "How it will be used"
+   ],
+   [
+    "Ao combinar as imagens SAR da ICEYE com outros insights da plataforma Betterview, como a elevação do primeiro piso, as seguradoras podem identificar imóveis com danos de enchente bem antes de uma equipe de inspeção física. As imagens pós-enchente também se somam às detecções por visão computacional e às ferramentas de gestão de fluxo de trabalho do Betterview Catastrophic Response System.",
+    "By combining ICEYE SAR imagery with additional insights on the Betterview platform, such as first-floor elevation, insurers can identify properties with flood damage well before a physical inspection team. Post-flood SAR imagery also joins the computer vision detections and workflow management tools of the Betterview Catastrophic Response System."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo a Betterview, a parceria vai ampliar de forma significativa a capacidade das seguradoras de responder a eventos catastróficos, em especial enchentes, atendendo sinistros com mais rapidez e protegendo melhor residências, empresas e comunidades. Para as duas empresas, o objetivo é eliminar o improviso na forma como as seguradoras respondem a esses eventos.",
+    "According to Betterview, the partnership will dramatically expand how insurers can respond to catastrophic events, particularly floods, handling claims more rapidly and better protecting homeowners, businesses and communities. For both companies, the aim is to remove the guesswork from how insurers respond to such events."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "PartnerHub",
+   "PartnerHub",
+   "marketplace da Betterview que recebe os dados",
+   "Betterview marketplace carrying the data"
+  ],
+  [
+   "Todos",
+   "All",
+   "os usuários da Betterview com acesso",
+   "Betterview users with access"
+  ],
+  [
+   "Nov 2022",
+   "Nov 2022",
+   "anúncio da parceria",
+   "partnership announced"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/betterview-announces-partnership-with-iceye",
+   [
+    "Comunicado da ICEYE (nov/2022)",
+    "ICEYE press release (Nov 2022)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/betterview-announces-partnership-with-iceye",
+    "title": {
+     "en": "Betterview Announces Partnership with ICEYE",
+     "pt": "Betterview anuncia parceria com a ICEYE"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "San Francisco, CA – November 21, 2022 – Betterview, the insurtech company insurers rely on to identify and manage real property risk, today announced a new partnership with ICEYE, the leading provider of reliable, timely, and accessible geospatial data. Data from ICEYE will now be available to all Betterview users within PartnerHub, the third-party marketplace within the company’s Property Intelligence & Risk Management Platform.",
+      "pt": "San Francisco, Califórnia – 21 de novembro de 2022 – A Betterview, insurtech em que as seguradoras confiam para identificar e gerenciar o risco de imóveis, anunciou hoje uma nova parceria com a ICEYE, líder em dados geoespaciais confiáveis, oportunos e acessíveis. Os dados da ICEYE passam a estar disponíveis a todos os usuários da Betterview no PartnerHub, o marketplace de terceiros dentro de sua plataforma de Property Intelligence & Risk Management."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE was conceptualized and founded in 2012 by a group of researchers exploring how Synthetic Aperture Radar (SAR) technology could solve problems related to geospatial imagery. SAR sensors can even “see through” clouds and smoke, allowing them to capture data before aircraft are able to fly over an area. Thanks to SAR, the ICEYE team was able to build a product that provided information about every square meter of the globe updated every hour, regardless of weather. ICEYE’s high-quality, reliable SAR imagery is perfectly suited for geospatial use cases across multiple industries and is particularly useful for obtaining imagery following a catastrophic weather event.",
+      "pt": "A ICEYE foi concebida e fundada em 2012 por um grupo de pesquisadores que exploravam como a tecnologia de radar de abertura sintética (SAR) poderia resolver problemas ligados a imagens geoespaciais. Os sensores SAR conseguem “enxergar através” de nuvens e fumaça, captando dados antes que aeronaves possam sobrevoar uma área. Graças ao SAR, a equipe da ICEYE conseguiu construir um produto que fornece informação sobre cada metro quadrado do planeta atualizada a cada hora, independentemente do clima. As imagens SAR confiáveis e de alta qualidade da ICEYE são perfeitas para casos de uso geoespaciais em vários setores e especialmente úteis para obter imagens após um evento climático catastrófico."
+     },
+     {
+      "t": "p",
+      "en": "“The partnership between our two companies is going to dramatically expand how insurers can respond to catastrophic events, particularly floods,” says Armin Monajemi, vice president of strategic partnerships at Betterview. “By combining ICEYE SAR imagery with additional insights on the Betterview platform – such as first-floor elevation – insurers can identify properties with flood damage well before a physical inspection team. Insurers can respond more rapidly to claims, better protecting homeowners, businesses, and communities in their hour of need.”",
+      "pt": "“A parceria entre nossas duas empresas vai ampliar de forma dramática a maneira como as seguradoras respondem a eventos catastróficos, em particular enchentes”, diz Armin Monajemi, vice-presidente de parcerias estratégicas da Betterview. “Ao combinar as imagens SAR da ICEYE com outros insights da plataforma Betterview, como a elevação do primeiro piso, as seguradoras podem identificar imóveis com danos de enchente bem antes de uma equipe de inspeção física. As seguradoras podem responder mais rapidamente aos sinistros, protegendo melhor residências, empresas e comunidades em sua hora de necessidade.”"
+     },
+     {
+      "t": "p",
+      "en": "Working together, the two companies aim to remove the guesswork from how insurers respond to catastrophic events. “The technologies we are dealing with have the capacity to solve some of the most challenging problems in the world,” says Paul Barron, global head of partnerships, at ICEYE. “When you synthesize our post-flood SAR imagery with the computer vision detections and workflow management tools on the Betterview Catastrophic Response System, you have all the tools you need to respond immediately and strategically after a catastrophic event.”",
+      "pt": "Trabalhando juntas, as duas empresas pretendem eliminar o improviso na forma como as seguradoras respondem a eventos catastróficos. “As tecnologias com que lidamos têm capacidade de resolver alguns dos problemas mais desafiadores do mundo”, diz Paul Barron, chefe global de parcerias da ICEYE. “Ao sintetizar nossas imagens SAR pós-enchente com as detecções por visão computacional e as ferramentas de gestão de fluxo de trabalho do Betterview Catastrophic Response System, você tem todas as ferramentas para responder de imediato e de forma estratégica após um evento catastrófico.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Betterview",
+  "domain": "betterview.com",
+  "desc": "Insurtech de inteligência de propriedades e gestão de riscos.",
+  "country": "EUA",
+  "sector": "Seguros",
+  "relation": "Parceiro tecnológico",
+  "explanation": "Parceria de 11/2022 que disponibiliza os dados de enchente da ICEYE a todos os usuários da Betterview no PartnerHub, para seguradoras identificarem imóveis danificados antes da inspeção física."
+ },
+ "topics": [
+  "floods",
+  "insurance"
+ ],
+ "es": {
+  "Betterview": "Betterview",
+  "Estados Unidos": "Estados Unidos",
+  "21 de novembro de 2022": "21 de noviembre de 2022",
+  "Betterview anuncia parceria com a ICEYE para levar dados de enchente às seguradoras": "Betterview anuncia una alianza con ICEYE para llevar datos de inundación a las aseguradoras",
+  "Os dados da ICEYE passam a estar disponíveis a todos os usuários da Betterview no PartnerHub, o marketplace da plataforma de inteligência de propriedades e gestão de riscos.": "Los datos de ICEYE pasan a estar disponibles para todos los usuarios de Betterview en PartnerHub, el marketplace de su plataforma de inteligencia de propiedades y gestión de riesgos.",
+  "A parceria": "La alianza",
+  "Em 21 de novembro de 2022, a Betterview, insurtech em que seguradoras confiam para identificar e gerenciar o risco de imóveis, anunciou uma nova parceria com a ICEYE. Os dados da ICEYE passam a estar disponíveis a todos os usuários da Betterview no PartnerHub, o marketplace de terceiros dentro de sua plataforma de Property Intelligence & Risk Management.": "El 21 de noviembre de 2022, Betterview, la insurtech en la que confían las aseguradoras para identificar y gestionar el riesgo de bienes inmuebles, anunció una nueva alianza con ICEYE. Los datos de ICEYE pasan a estar disponibles para todos los usuarios de Betterview en PartnerHub, el marketplace de terceros dentro de su plataforma de Property Intelligence & Risk Management.",
+  "Dados SAR após catástrofes": "Datos SAR tras catástrofes",
+  "Os sensores SAR da ICEYE \"enxergam através\" de nuvens e fumaça, e conseguem captar dados antes que aeronaves possam sobrevoar uma área. As imagens SAR de alta qualidade da ICEYE são especialmente úteis para obter imagens após um evento climático catastrófico.": "Los sensores SAR de ICEYE pueden «ver a través» de las nubes y el humo, y captar datos antes de que las aeronaves puedan sobrevolar una zona. Las imágenes SAR de alta calidad y confiables de ICEYE son especialmente útiles para obtener imágenes tras un evento climático catastrófico.",
+  "Como será usado": "Cómo se usará",
+  "Ao combinar as imagens SAR da ICEYE com outros insights da plataforma Betterview, como a elevação do primeiro piso, as seguradoras podem identificar imóveis com danos de enchente bem antes de uma equipe de inspeção física. As imagens pós-enchente também se somam às detecções por visão computacional e às ferramentas de gestão de fluxo de trabalho do Betterview Catastrophic Response System.": "Al combinar las imágenes SAR de ICEYE con otros datos de la plataforma Betterview, como la elevación del primer piso, las aseguradoras pueden identificar propiedades con daños por inundación mucho antes que un equipo de inspección física. Las imágenes SAR posteriores a la inundación también se suman a las detecciones por visión por computadora y a las herramientas de gestión de flujos de trabajo del Betterview Catastrophic Response System.",
+  "Por que importa": "Por qué importa",
+  "Segundo a Betterview, a parceria vai ampliar de forma significativa a capacidade das seguradoras de responder a eventos catastróficos, em especial enchentes, atendendo sinistros com mais rapidez e protegendo melhor residências, empresas e comunidades. Para as duas empresas, o objetivo é eliminar o improviso na forma como as seguradoras respondem a esses eventos.": "Según Betterview, la alianza ampliará de forma significativa la capacidad de las aseguradoras de responder a eventos catastróficos, en especial inundaciones, atendiendo los siniestros con mayor rapidez y protegiendo mejor a hogares, empresas y comunidades. Para ambas empresas, el objetivo es eliminar las conjeturas en la forma en que las aseguradoras responden a estos eventos.",
+  "PartnerHub": "PartnerHub",
+  "marketplace da Betterview que recebe os dados": "marketplace de Betterview que recibe los datos",
+  "Todos": "Todos",
+  "os usuários da Betterview com acesso": "los usuarios de Betterview con acceso",
+  "Nov 2022": "Nov 2022",
+  "anúncio da parceria": "anuncio de la alianza",
+  "Comunicado da ICEYE (nov/2022)": "Comunicado de ICEYE (nov/2022)",
+  "Betterview anuncia parceria com a ICEYE": "Betterview anuncia una alianza con ICEYE",
+  "San Francisco, Califórnia – 21 de novembro de 2022 – A Betterview, insurtech em que as seguradoras confiam para identificar e gerenciar o risco de imóveis, anunciou hoje uma nova parceria com a ICEYE, líder em dados geoespaciais confiáveis, oportunos e acessíveis. Os dados da ICEYE passam a estar disponíveis a todos os usuários da Betterview no PartnerHub, o marketplace de terceiros dentro de sua plataforma de Property Intelligence & Risk Management.": "San Francisco, California – 21 de noviembre de 2022 – Betterview, la insurtech en la que confían las aseguradoras para identificar y gestionar el riesgo de bienes inmuebles, anunció hoy una nueva alianza con ICEYE, líder en datos geoespaciales confiables, oportunos y accesibles. Los datos de ICEYE pasan a estar disponibles para todos los usuarios de Betterview en PartnerHub, el marketplace de terceros dentro de su plataforma de Property Intelligence & Risk Management.",
+  "A ICEYE foi concebida e fundada em 2012 por um grupo de pesquisadores que exploravam como a tecnologia de radar de abertura sintética (SAR) poderia resolver problemas ligados a imagens geoespaciais. Os sensores SAR conseguem “enxergar através” de nuvens e fumaça, captando dados antes que aeronaves possam sobrevoar uma área. Graças ao SAR, a equipe da ICEYE conseguiu construir um produto que fornece informação sobre cada metro quadrado do planeta atualizada a cada hora, independentemente do clima. As imagens SAR confiáveis e de alta qualidade da ICEYE são perfeitas para casos de uso geoespaciais em vários setores e especialmente úteis para obter imagens após um evento climático catastrófico.": "ICEYE fue concebida y fundada en 2012 por un grupo de investigadores que exploraban cómo la tecnología de radar de apertura sintética (SAR) podía resolver problemas relacionados con imágenes geoespaciales. Los sensores SAR pueden «ver a través» de las nubes y el humo, captando datos antes de que las aeronaves puedan sobrevolar una zona. Gracias al SAR, el equipo de ICEYE pudo construir un producto que ofrece información sobre cada metro cuadrado del planeta actualizada cada hora, sin importar el clima. Las imágenes SAR confiables y de alta calidad de ICEYE son perfectas para casos de uso geoespaciales en múltiples industrias y especialmente útiles para obtener imágenes tras un evento climático catastrófico.",
+  "“A parceria entre nossas duas empresas vai ampliar de forma dramática a maneira como as seguradoras respondem a eventos catastróficos, em particular enchentes”, diz Armin Monajemi, vice-presidente de parcerias estratégicas da Betterview. “Ao combinar as imagens SAR da ICEYE com outros insights da plataforma Betterview, como a elevação do primeiro piso, as seguradoras podem identificar imóveis com danos de enchente bem antes de uma equipe de inspeção física. As seguradoras podem responder mais rapidamente aos sinistros, protegendo melhor residências, empresas e comunidades em sua hora de necessidade.”": "«La alianza entre nuestras dos empresas ampliará de forma drástica la manera en que las aseguradoras pueden responder a eventos catastróficos, en particular inundaciones», dice Armin Monajemi, vicepresidente de alianzas estratégicas de Betterview. «Al combinar las imágenes SAR de ICEYE con otra información de la plataforma Betterview, como la elevación del primer piso, las aseguradoras pueden identificar propiedades con daños por inundación mucho antes que un equipo de inspección física. Las aseguradoras pueden responder más rápidamente a los siniestros, protegiendo mejor a hogares, empresas y comunidades en su momento de necesidad».",
+  "Trabalhando juntas, as duas empresas pretendem eliminar o improviso na forma como as seguradoras respondem a eventos catastróficos. “As tecnologias com que lidamos têm capacidade de resolver alguns dos problemas mais desafiadores do mundo”, diz Paul Barron, chefe global de parcerias da ICEYE. “Ao sintetizar nossas imagens SAR pós-enchente com as detecções por visão computacional e as ferramentas de gestão de fluxo de trabalho do Betterview Catastrophic Response System, você tem todas as ferramentas para responder de imediato e de forma estratégica após um evento catastrófico.”": "Trabajando juntas, ambas empresas buscan eliminar las conjeturas en la forma en que las aseguradoras responden a eventos catastróficos. «Las tecnologías con las que trabajamos tienen capacidad para resolver algunos de los problemas más desafiantes del mundo», dice Paul Barron, jefe global de alianzas de ICEYE. «Al sintetizar nuestras imágenes SAR posteriores a la inundación con las detecciones por visión por computadora y las herramientas de gestión de flujos de trabajo del Betterview Catastrophic Response System, se dispone de todas las herramientas para responder de inmediato y de forma estratégica tras un evento catastrófico».",
+  "Insurtech de inteligência de propriedades e gestão de riscos.": "Insurtech de inteligencia de propiedades y gestión de riesgos.",
+  "EUA": "EE. UU.",
+  "Seguros": "Seguros",
+  "Parceiro tecnológico": "Socio tecnológico",
+  "Parceria de 11/2022 que disponibiliza os dados de enchente da ICEYE a todos os usuários da Betterview no PartnerHub, para seguradoras identificarem imóveis danificados antes da inspeção física.": "Alianza de 11/2022 que pone los datos de inundación de ICEYE a disposición de todos los usuarios de Betterview en PartnerHub, para que las aseguradoras identifiquen propiedades dañadas antes de la inspección física."
+ }
+}

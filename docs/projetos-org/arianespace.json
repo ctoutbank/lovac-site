@@ -1,0 +1,199 @@
+{
+ "slug": "arianespace",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "img": "https://www.iceye.com/hubfs/ICEYE%20x%20Arianespace-1.png",
+ "name": [
+  "Arianespace",
+  "Arianespace"
+ ],
+ "country": [
+  "França",
+  "France"
+ ],
+ "date": [
+  "9 de setembro de 2026",
+  "September 9, 2026"
+ ],
+ "title": [
+  "ICEYE e Arianespace firmam memorando para reforçar o acesso soberano da Europa ao espaço",
+  "ICEYE and Arianespace partner to strengthen Europe’s sovereign access to space"
+ ],
+ "sub": [
+  "As empresas vão explorar o uso do Ariane 6 para lançar futuras missões da ICEYE voltadas a governos e instituições europeus. A ICEYE planeja dobrar a produção para 100 satélites por ano.",
+  "The companies will explore using Ariane 6 to launch future ICEYE missions aimed at European governmental and institutional customers. ICEYE plans to double production to 100 satellites a year."
+ ],
+ "secs": [
+  [
+   [
+    "O memorando",
+    "The memorandum"
+   ],
+   [
+    "Em 9 de setembro de 2026, em Paris, a ICEYE anunciou um Memorando de Entendimento (MoU) com a Arianespace. Pelo acordo, as duas empresas vão explorar o uso dos serviços de lançamento da Arianespace, a bordo do Ariane 6, para futuras missões com satélites da ICEYE, voltadas especificamente a missões governamentais e institucionais europeias.",
+    "On September 9, 2026, in Paris, ICEYE announced a Memorandum of Understanding (MoU) with Arianespace. Under the agreement, the two companies will explore the use of Arianespace’s launch services aboard Ariane 6 for future missions carrying ICEYE satellites, specifically targeting European governmental and institutional missions."
+   ]
+  ],
+  [
+   [
+    "O que está em discussão",
+    "What is under discussion"
+   ],
+   [
+    "A ICEYE e a Arianespace discutem a contratação de serviços de lançamento nos próximos anos. O MoU reforça o compromisso da ICEYE com o ecossistema europeu de lançamentos e com a ampliação da capacidade de lançamento do continente, para garantir acesso soberano ao espaço a seus parceiros e clientes.",
+    "ICEYE and Arianespace are discussing booking launch services in the coming years. The MoU highlights ICEYE’s commitment to the European launch ecosystem and its participation in boosting Europe’s launch capacity, aiming to ensure European sovereign access to space for its partners and customers."
+   ]
+  ],
+  [
+   [
+    "O lançador Ariane 6",
+    "The Ariane 6 launcher"
+   ],
+   [
+    "O Ariane 6 é o novo lançador pesado europeu, desenvolvido pela Agência Espacial Europeia (ESA) com a ArianeGroup como contratada principal. A Arianespace soma 362 lançamentos concluídos e mais de 1.200 satélites colocados em órbita para 150 clientes. O Ariane 6 já completou nove voos, quatro deles neste ano.",
+    "Ariane 6 is Europe’s new-generation heavy-lift launcher, developed by the European Space Agency (ESA) with ArianeGroup as prime contractor. Arianespace has 362 completed launches and over 1,200 satellites deployed for 150 customers. Ariane 6 has already completed nine flights, four of them this year."
+   ]
+  ],
+  [
+   [
+    "Escala de produção e soberania",
+    "Production scale and sovereignty"
+   ],
+   [
+    "A taxa de produção da ICEYE está dobrando: de 50 satélites por ano hoje para uma meta de 100 por ano em 2027 e depois. As constelações construídas pela ICEYE são uma capacidade totalmente soberana, livre de restrições ITAR, e podem ser lançadas e operadas em até 12 meses. Sete governos europeus já adquiriram constelações soberanas da empresa.",
+    "ICEYE’s production rate is doubling, from 50 satellites per year today to a target of 100 annually in 2027 and beyond. ICEYE-built constellations are a fully sovereign capability, free from ITAR restrictions, and can be launched, deployed and operational within 12 months. Seven governments across Europe have procured sovereign constellations from the company."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Ariane 6",
+   "Ariane 6",
+   "lançador pesado europeu avaliado",
+   "European heavy-lift launcher under evaluation"
+  ],
+  [
+   "50 → 100",
+   "50 → 100",
+   "satélites por ano, meta de produção para 2027",
+   "satellites per year, production target for 2027"
+  ],
+  [
+   "7",
+   "7",
+   "governos europeus com constelações soberanas",
+   "European governments with sovereign constellations"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-and-arianespace-partner-to-strengthen-europes-sovereign-access-to-space",
+   [
+    "Comunicado da ICEYE (set/2026)",
+    "ICEYE press release (Sep 2026)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-arianespace-partner-to-strengthen-europes-sovereign-access-to-space",
+    "title": {
+     "en": "ICEYE and Arianespace partner to strengthen Europe’s sovereign access to space",
+     "pt": "ICEYE e Arianespace firmam parceria para reforçar o acesso soberano da Europa ao espaço"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "Paris, France – September 9, 2026 – ICEYE, the European leader in sovereign intelligence from space, announced the signing of a Memorandum of Understanding (MoU) with Arianespace. Under this agreement, the two companies will explore the use of Arianespace’s launch services for future missions carrying ICEYE satellites aboard Ariane 6 – European heavy-lift launcher, specifically targeting European governmental and institutional missions.",
+      "pt": "Paris, França, 9 de setembro de 2026. A ICEYE, líder europeia em inteligência soberana a partir do espaço, anunciou a assinatura de um Memorando de Entendimento (MoU) com a Arianespace. Por este acordo, as duas empresas vão explorar o uso dos serviços de lançamento da Arianespace para futuras missões com satélites da ICEYE a bordo do Ariane 6, o lançador pesado europeu, voltadas especificamente a missões governamentais e institucionais europeias."
+     },
+     {
+      "t": "p",
+      "en": "Under the MoU, ICEYE and Arianespace are discussing booking launch services in the coming years. The MoU highlights ICEYE’s ongoing commitment to the European launch ecosystem and its active participation in boosting Europe’s launch capacity. ICEYE aims to ensure European sovereign access to space for its partners and customers.",
+      "pt": "Pelo MoU, a ICEYE e a Arianespace discutem a contratação de serviços de lançamento nos próximos anos. O MoU destaca o compromisso contínuo da ICEYE com o ecossistema europeu de lançamentos e sua participação ativa no aumento da capacidade de lançamento da Europa. A ICEYE busca garantir o acesso soberano europeu ao espaço para seus parceiros e clientes."
+     },
+     {
+      "t": "p",
+      "en": "The potential cooperation would combine Ariane 6’s launch capabilities with ICEYE’s expertise in synthetic aperture radar (SAR) Earth observation, helping to meet Europe’s strategic needs for sovereign access to space and Earth observation data.",
+      "pt": "A cooperação potencial combinaria as capacidades de lançamento do Ariane 6 com a experiência da ICEYE em observação da Terra por radar de abertura sintética (SAR), ajudando a atender às necessidades estratégicas da Europa de acesso soberano ao espaço e a dados de observação da Terra."
+     },
+     {
+      "t": "p",
+      "en": "Developed by the European Space Agency (ESA), with ArianeGroup as prime contractor, Ariane 6 is Europe’s new-generation heavy-lift launcher, providing a sovereign, reliable launch system to Europe, while serving both institutional and commercial customers worldwide. Arianespace brings a proven track record to orbit: 362 completed launches and over 1,200 satellites deployed for 150 global customers. Ariane 6 has already successfully completed nine flights, including four this year.",
+      "pt": "Desenvolvido pela Agência Espacial Europeia (ESA), com a ArianeGroup como contratada principal, o Ariane 6 é o lançador pesado de nova geração da Europa, que oferece à Europa um sistema de lançamento soberano e confiável e atende a clientes institucionais e comerciais no mundo todo. A Arianespace traz um histórico comprovado em órbita: 362 lançamentos concluídos e mais de 1.200 satélites colocados em órbita para 150 clientes globais. O Ariane 6 já completou com sucesso nove voos, incluindo quatro neste ano."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE’s production rate is now doubling, from 50 satellites per year today to a target of 100 annually in 2027 and beyond.",
+      "pt": "A taxa de produção da ICEYE está agora dobrando, de 50 satélites por ano hoje para uma meta de 100 por ano em 2027 e depois."
+     },
+     {
+      "t": "p",
+      "en": "Rafał Modrzewski, CEO and Co-founder of ICEYE, said: “This MoU allows us to explore Ariane 6 as a large, highly reliable, European launch provider, supporting the delivery of sovereign missions for customers. Scaling our satellite production goes hand in hand with scaling resilient, multiple routes to space and we are deeply committed to reinforcing the continent’s sovereign space infrastructure.”",
+      "pt": "Rafał Modrzewski, CEO e cofundador da ICEYE, disse: “Este MoU nos permite explorar o Ariane 6 como um provedor de lançamento europeu, grande e altamente confiável, apoiando a entrega de missões soberanas aos clientes. Ampliar a produção de satélites anda junto com ampliar rotas resilientes e múltiplas até o espaço, e estamos profundamente comprometidos em reforçar a infraestrutura espacial soberana do continente.”"
+     },
+     {
+      "t": "p",
+      "en": "David Cavaillolès, CEO of Arianespace, said: “We are delighted to partner with ICEYE, an innovative and fast-growing European company. This partnership illustrates our commitment to maintaining sovereign access to space and supporting critical capabilities such as Earth observation. This agreement further illustrates Arianespace’s commitment to supporting European governments and institutions and contributing to a strong and autonomous European space sector.”",
+      "pt": "David Cavaillolès, CEO da Arianespace, disse: “Estamos muito satisfeitos em firmar parceria com a ICEYE, uma empresa europeia inovadora e de rápido crescimento. Esta parceria ilustra nosso compromisso de manter o acesso soberano ao espaço e de apoiar capacidades críticas, como a observação da Terra. O acordo ilustra ainda o compromisso da Arianespace de apoiar governos e instituições europeus e de contribuir para um setor espacial europeu forte e autônomo.”"
+     },
+     {
+      "t": "p",
+      "en": "ICEYE-built constellations are available as a fully sovereign capability, free from ITAR restrictions. ICEYE delivers constellations as part of a complete, secure system that can be launched, deployed, and operational within 12 months, including ground segment, comprehensive training, and continuous software updates. Seven governments to date across Europe have procured sovereign constellations from ICEYE, making it the leading European provider of space-based intelligence.",
+      "pt": "As constelações construídas pela ICEYE estão disponíveis como uma capacidade totalmente soberana, livre de restrições ITAR. A ICEYE entrega constelações como parte de um sistema completo e seguro, que pode ser lançado, implantado e estar operacional em até 12 meses, incluindo segmento terrestre, treinamento abrangente e atualizações contínuas de software. Até hoje, sete governos europeus adquiriram constelações soberanas da ICEYE, o que a torna a principal provedora europeia de inteligência espacial."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Arianespace",
+  "domain": "arianespace.com",
+  "desc": "Operadora de lançamentos do foguete europeu Ariane 6.",
+  "country": "França",
+  "sector": "Espacial",
+  "relation": "Parceiro",
+  "explanation": "Memorando de Entendimento (set/2026) para explorar lançamentos de satélites da ICEYE no Ariane 6, voltados a missões governamentais e institucionais europeias."
+ },
+ "topics": [
+  "technology"
+ ],
+ "es": {
+  "Arianespace": "Arianespace",
+  "França": "Francia",
+  "9 de setembro de 2026": "9 de septiembre de 2026",
+  "ICEYE e Arianespace firmam memorando para reforçar o acesso soberano da Europa ao espaço": "ICEYE y Arianespace firman un memorando para reforzar el acceso soberano de Europa al espacio",
+  "As empresas vão explorar o uso do Ariane 6 para lançar futuras missões da ICEYE voltadas a governos e instituições europeus. A ICEYE planeja dobrar a produção para 100 satélites por ano.": "Las empresas explorarán el uso del Ariane 6 para lanzar futuras misiones de ICEYE dirigidas a gobiernos e instituciones europeos. ICEYE planea duplicar su producción a 100 satélites por año.",
+  "O memorando": "El memorando",
+  "Em 9 de setembro de 2026, em Paris, a ICEYE anunciou um Memorando de Entendimento (MoU) com a Arianespace. Pelo acordo, as duas empresas vão explorar o uso dos serviços de lançamento da Arianespace, a bordo do Ariane 6, para futuras missões com satélites da ICEYE, voltadas especificamente a missões governamentais e institucionais europeias.": "El 9 de septiembre de 2026, en París, ICEYE anunció un Memorando de Entendimiento (MoU) con Arianespace. Según el acuerdo, las dos empresas explorarán el uso de los servicios de lanzamiento de Arianespace, a bordo del Ariane 6, para futuras misiones con satélites de ICEYE, dirigidas específicamente a misiones gubernamentales e institucionales europeas.",
+  "O que está em discussão": "Qué se está discutiendo",
+  "A ICEYE e a Arianespace discutem a contratação de serviços de lançamento nos próximos anos. O MoU reforça o compromisso da ICEYE com o ecossistema europeu de lançamentos e com a ampliação da capacidade de lançamento do continente, para garantir acesso soberano ao espaço a seus parceiros e clientes.": "ICEYE y Arianespace conversan sobre la contratación de servicios de lanzamiento en los próximos años. El MoU refuerza el compromiso de ICEYE con el ecosistema europeo de lanzamientos y con la ampliación de la capacidad de lanzamiento del continente, para garantizar acceso soberano al espacio a sus socios y clientes.",
+  "O lançador Ariane 6": "El lanzador Ariane 6",
+  "O Ariane 6 é o novo lançador pesado europeu, desenvolvido pela Agência Espacial Europeia (ESA) com a ArianeGroup como contratada principal. A Arianespace soma 362 lançamentos concluídos e mais de 1.200 satélites colocados em órbita para 150 clientes. O Ariane 6 já completou nove voos, quatro deles neste ano.": "El Ariane 6 es el nuevo lanzador pesado europeo, desarrollado por la Agencia Espacial Europea (ESA) con ArianeGroup como contratista principal. Arianespace suma 362 lanzamientos completados y más de 1.200 satélites puestos en órbita para 150 clientes. El Ariane 6 ya completó nueve vuelos, cuatro de ellos este año.",
+  "Escala de produção e soberania": "Escala de producción y soberanía",
+  "A taxa de produção da ICEYE está dobrando: de 50 satélites por ano hoje para uma meta de 100 por ano em 2027 e depois. As constelações construídas pela ICEYE são uma capacidade totalmente soberana, livre de restrições ITAR, e podem ser lançadas e operadas em até 12 meses. Sete governos europeus já adquiriram constelações soberanas da empresa.": "La tasa de producción de ICEYE se está duplicando: de 50 satélites por año hoy a una meta de 100 por año en 2027 y después. Las constelaciones construidas por ICEYE son una capacidad totalmente soberana, libre de restricciones ITAR, y pueden lanzarse y estar operativas en hasta 12 meses. Siete gobiernos europeos ya adquirieron constelaciones soberanas de la empresa.",
+  "Ariane 6": "Ariane 6",
+  "lançador pesado europeu avaliado": "lanzador pesado europeo en evaluación",
+  "50 → 100": "50 → 100",
+  "satélites por ano, meta de produção para 2027": "satélites por año, meta de producción para 2027",
+  "7": "7",
+  "governos europeus com constelações soberanas": "gobiernos europeos con constelaciones soberanas",
+  "Comunicado da ICEYE (set/2026)": "Comunicado de ICEYE (sep/2026)",
+  "ICEYE e Arianespace firmam parceria para reforçar o acesso soberano da Europa ao espaço": "ICEYE y Arianespace se asocian para reforzar el acceso soberano de Europa al espacio",
+  "Paris, França, 9 de setembro de 2026. A ICEYE, líder europeia em inteligência soberana a partir do espaço, anunciou a assinatura de um Memorando de Entendimento (MoU) com a Arianespace. Por este acordo, as duas empresas vão explorar o uso dos serviços de lançamento da Arianespace para futuras missões com satélites da ICEYE a bordo do Ariane 6, o lançador pesado europeu, voltadas especificamente a missões governamentais e institucionais europeias.": "París, Francia, 9 de septiembre de 2026. ICEYE, líder europea en inteligencia soberana desde el espacio, anunció la firma de un Memorando de Entendimiento (MoU) con Arianespace. Mediante este acuerdo, las dos empresas explorarán el uso de los servicios de lanzamiento de Arianespace para futuras misiones con satélites de ICEYE a bordo del Ariane 6, el lanzador pesado europeo, dirigidas específicamente a misiones gubernamentales e institucionales europeas.",
+  "Pelo MoU, a ICEYE e a Arianespace discutem a contratação de serviços de lançamento nos próximos anos. O MoU destaca o compromisso contínuo da ICEYE com o ecossistema europeu de lançamentos e sua participação ativa no aumento da capacidade de lançamento da Europa. A ICEYE busca garantir o acesso soberano europeu ao espaço para seus parceiros e clientes.": "Mediante el MoU, ICEYE y Arianespace conversan sobre la contratación de servicios de lanzamiento en los próximos años. El MoU destaca el compromiso continuo de ICEYE con el ecosistema europeo de lanzamientos y su participación activa en el aumento de la capacidad de lanzamiento de Europa. ICEYE busca garantizar el acceso soberano europeo al espacio para sus socios y clientes.",
+  "A cooperação potencial combinaria as capacidades de lançamento do Ariane 6 com a experiência da ICEYE em observação da Terra por radar de abertura sintética (SAR), ajudando a atender às necessidades estratégicas da Europa de acesso soberano ao espaço e a dados de observação da Terra.": "La cooperación potencial combinaría las capacidades de lanzamiento del Ariane 6 con la experiencia de ICEYE en observación de la Tierra por radar de apertura sintética (SAR), ayudando a atender las necesidades estratégicas de Europa de acceso soberano al espacio y a datos de observación de la Tierra.",
+  "Desenvolvido pela Agência Espacial Europeia (ESA), com a ArianeGroup como contratada principal, o Ariane 6 é o lançador pesado de nova geração da Europa, que oferece à Europa um sistema de lançamento soberano e confiável e atende a clientes institucionais e comerciais no mundo todo. A Arianespace traz um histórico comprovado em órbita: 362 lançamentos concluídos e mais de 1.200 satélites colocados em órbita para 150 clientes globais. O Ariane 6 já completou com sucesso nove voos, incluindo quatro neste ano.": "Desarrollado por la Agencia Espacial Europea (ESA), con ArianeGroup como contratista principal, el Ariane 6 es el lanzador pesado de nueva generación de Europa, que ofrece a Europa un sistema de lanzamiento soberano y confiable y atiende a clientes institucionales y comerciales en todo el mundo. Arianespace aporta un historial comprobado en órbita: 362 lanzamientos completados y más de 1.200 satélites puestos en órbita para 150 clientes globales. El Ariane 6 ya completó con éxito nueve vuelos, incluidos cuatro este año.",
+  "A taxa de produção da ICEYE está agora dobrando, de 50 satélites por ano hoje para uma meta de 100 por ano em 2027 e depois.": "La tasa de producción de ICEYE se está duplicando ahora, de 50 satélites por año hoy a una meta de 100 por año en 2027 y después.",
+  "Rafał Modrzewski, CEO e cofundador da ICEYE, disse: “Este MoU nos permite explorar o Ariane 6 como um provedor de lançamento europeu, grande e altamente confiável, apoiando a entrega de missões soberanas aos clientes. Ampliar a produção de satélites anda junto com ampliar rotas resilientes e múltiplas até o espaço, e estamos profundamente comprometidos em reforçar a infraestrutura espacial soberana do continente.”": "Rafał Modrzewski, CEO y cofundador de ICEYE, dijo: “Este MoU nos permite explorar el Ariane 6 como un proveedor de lanzamiento europeo, grande y muy confiable, que apoya la entrega de misiones soberanas a los clientes. Ampliar la producción de satélites va de la mano con ampliar rutas resilientes y múltiples hacia el espacio, y estamos profundamente comprometidos con reforzar la infraestructura espacial soberana del continente.”",
+  "David Cavaillolès, CEO da Arianespace, disse: “Estamos muito satisfeitos em firmar parceria com a ICEYE, uma empresa europeia inovadora e de rápido crescimento. Esta parceria ilustra nosso compromisso de manter o acesso soberano ao espaço e de apoiar capacidades críticas, como a observação da Terra. O acordo ilustra ainda o compromisso da Arianespace de apoiar governos e instituições europeus e de contribuir para um setor espacial europeu forte e autônomo.”": "David Cavaillolès, CEO de Arianespace, dijo: “Estamos encantados de asociarnos con ICEYE, una empresa europea innovadora y de rápido crecimiento. Esta alianza ilustra nuestro compromiso de mantener el acceso soberano al espacio y de apoyar capacidades críticas, como la observación de la Tierra. El acuerdo ilustra además el compromiso de Arianespace de apoyar a gobiernos e instituciones europeos y de contribuir a un sector espacial europeo fuerte y autónomo.”",
+  "As constelações construídas pela ICEYE estão disponíveis como uma capacidade totalmente soberana, livre de restrições ITAR. A ICEYE entrega constelações como parte de um sistema completo e seguro, que pode ser lançado, implantado e estar operacional em até 12 meses, incluindo segmento terrestre, treinamento abrangente e atualizações contínuas de software. Até hoje, sete governos europeus adquiriram constelações soberanas da ICEYE, o que a torna a principal provedora europeia de inteligência espacial.": "Las constelaciones construidas por ICEYE están disponibles como una capacidad totalmente soberana, libre de restricciones ITAR. ICEYE entrega constelaciones como parte de un sistema completo y seguro, que puede lanzarse, desplegarse y estar operativo en hasta 12 meses, incluidos segmento terrestre, capacitación integral y actualizaciones continuas de software. Hasta hoy, siete gobiernos europeos adquirieron constelaciones soberanas de ICEYE, lo que la convierte en la principal proveedora europea de inteligencia espacial.",
+  "Operadora de lançamentos do foguete europeu Ariane 6.": "Operadora de lanzamientos del cohete europeo Ariane 6.",
+  "Espacial": "Espacial",
+  "Parceiro": "Socio",
+  "Memorando de Entendimento (set/2026) para explorar lançamentos de satélites da ICEYE no Ariane 6, voltados a missões governamentais e institucionais europeias.": "Memorando de Entendimiento (sep/2026) para explorar lanzamientos de satélites de ICEYE en el Ariane 6, dirigidos a misiones gubernamentales e institucionales europeas."
+ }
+}

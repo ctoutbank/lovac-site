@@ -1,0 +1,74 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-partners-with-ororatech-to-deliver-full-lifecycle-wildfire-intelligence",
+   "title": {
+    "en": "ICEYE partners with OroraTech to deliver full-lifecycle wildfire intelligence",
+    "pt": "A ICEYE se une à OroraTech para entregar inteligência sobre incêndios florestais em todo o ciclo de vida"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "New integrated capability delivers near real-time wildfire detection, fire progression monitoring, and damage assessment in a single platform",
+     "pt": "A nova capacidade integrada entrega detecção de incêndios em tempo quase real, monitoramento da progressão do fogo e avaliação de danos em uma única plataforma"
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, Finland – October 22, 2026 – ICEYE, the world leader in sovereign intelligence from space, today announced a new partnership with OroraTech that expands ICEYE’s wildfire intelligence capabilities across the full lifecycle of an event. By integrating OroraTech’s thermal satellite data with ICEYE’s synthetic aperture radar (SAR) observations, the new capability enables governments, insurers, utilities and other organizations to detect wildfires earlier, monitor how they progress, assess impacts to structures and infrastructure, and understand the full extent of damage through recovery.",
+     "pt": "Helsinque, Finlândia, 22 de outubro de 2026: a ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciou hoje uma nova parceria com a OroraTech que amplia as capacidades de inteligência da ICEYE sobre incêndios florestais em todo o ciclo de vida de um evento. Ao integrar os dados térmicos de satélite da OroraTech às observações de radar de abertura sintética (SAR) da ICEYE, a nova capacidade permite que governos, seguradoras, concessionárias de serviços públicos e outras organizações detectem incêndios mais cedo, monitorem sua progressão, avaliem impactos em estruturas e infraestrutura e compreendam toda a extensão dos danos até a recuperação."
+    },
+    {
+     "t": "p",
+     "en": "The partnership marks a significant expansion of ICEYE’s existing wildfire intelligence offering. While ICEYE’s SAR capabilities have enabled customers to assess building-level damage during active wildfires, integrating OroraTech’s thermal intelligence extends that visibility earlier in an event, from the initial ignition and evolving fire front through impact. The result is a more complete picture of both the natural and built environment, particularly where wildfires move toward communities and critical infrastructure.",
+     "pt": "A parceria marca uma expansão significativa da oferta atual da ICEYE em inteligência sobre incêndios florestais. Enquanto as capacidades SAR da ICEYE já permitiam avaliar danos por edificação durante incêndios ativos, a integração da inteligência térmica da OroraTech estende essa visibilidade a um momento anterior do evento, desde a ignição inicial e a frente de fogo em evolução até o impacto. O resultado é um quadro mais completo do ambiente natural e construído, especialmente onde os incêndios avançam em direção a comunidades e infraestrutura crítica."
+    },
+    {
+     "t": "p",
+     "en": "“Wildfires are dynamic events, and the intelligence decision-makers need to evolve with them, from understanding where a fire starts and how it is progressing to what may be in its path and what has ultimately been impacted,” said Will Panchaud, Senior Director of Product Management, Solutions at ICEYE. “Bringing OroraTech’s thermal intelligence together with ICEYE’s SAR capabilities allows us to provide that full-lifecycle view across both the wildland and built environment in one space borne solution. Giving decision-makers a more complete picture to act on throughout an event.”",
+     "pt": "“Incêndios florestais são eventos dinâmicos, e a inteligência de que os tomadores de decisão precisam evolui com eles, desde entender onde o fogo começa e como avança até o que pode estar em seu caminho e o que foi afinal atingido”, disse Will Panchaud, diretor sênior de Gestão de Produto, Soluções, da ICEYE. “Reunir a inteligência térmica da OroraTech e as capacidades SAR da ICEYE nos permite oferecer essa visão de todo o ciclo de vida, tanto da área natural quanto do ambiente construído, em uma única solução espacial. Isso dá aos tomadores de decisão um quadro mais completo para agir ao longo de todo o evento.”"
+    },
+    {
+     "t": "p",
+     "en": "“The earlier organizations can detect and understand a wildfire, the more time they have to make informed decisions as conditions evolve,” said Dr. Ignacio Zuleta, Chief Technology and Product Officer at OroraTech. “Our thermal satellite intelligence provides that critical visibility from the earliest stages of an event, detecting hotspots and tracking fire activity as it develops. By bringing that intelligence together with ICEYE’s SAR capabilities, we can help decision-makers maintain a more continuous understanding of a wildfire, from first detection through its impact on communities, infrastructure and the surrounding environment.”",
+     "pt": "“Quanto mais cedo as organizações conseguem detectar e entender um incêndio, mais tempo têm para tomar decisões informadas à medida que as condições mudam”, disse o Dr. Ignacio Zuleta, diretor de Tecnologia e Produto da OroraTech. “Nossa inteligência térmica por satélite oferece essa visibilidade crítica desde as primeiras etapas de um evento, detectando focos de calor e acompanhando a atividade do fogo à medida que se desenvolve. Ao reunir essa inteligência às capacidades SAR da ICEYE, ajudamos os tomadores de decisão a manter um entendimento mais contínuo do incêndio, da primeira detecção até seu impacto em comunidades, infraestrutura e no ambiente ao redor.”"
+    },
+    {
+     "t": "p",
+     "en": "Today, wildfire intelligence is often fragmented across separate sources and systems. Unlike grounded aerial assets and cloud-blocked optical imagery, ICEYE's integrated thermal and SAR system delivers continuous wildfire monitoring day and night, through smoke and darkness, providing decision-makers with uninterrupted near real-time intelligence when other methods fail. The new joint ICEYE and OroraTech capability brings those views together into a single integrated solution.",
+     "pt": "Hoje, a inteligência sobre incêndios florestais costuma estar fragmentada em fontes e sistemas separados. Diferentemente de meios aéreos em solo e de imagens ópticas bloqueadas por nuvens, o sistema integrado térmico e SAR da ICEYE entrega monitoramento contínuo de incêndios de dia e de noite, através da fumaça e da escuridão, oferecendo aos tomadores de decisão inteligência ininterrupta em tempo quase real quando outros métodos falham. A nova capacidade conjunta da ICEYE e da OroraTech reúne essas visões em uma única solução integrada."
+    },
+    {
+     "t": "p",
+     "en": "OroraTech's space-based thermal intelligence enables early detection and ongoing monitoring of active fires, including during the day and at night, identifying initial hotspots and tracking the active fire front as an event progresses. ICEYE's SAR satellites then provide observations through smoke, clouds and darkness to determine building-level impacts even while an event is still underway.",
+     "pt": "A inteligência térmica espacial da OroraTech permite a detecção precoce e o monitoramento contínuo de incêndios ativos, de dia e de noite, identificando os focos iniciais e acompanhando a frente de fogo ativa à medida que o evento avança. Os satélites SAR da ICEYE, então, fazem observações através da fumaça, das nuvens e da escuridão para determinar impactos por edificação mesmo com o evento ainda em curso."
+    },
+    {
+     "t": "p",
+     "en": "Together, these capabilities give decision-makers a more continuous view of a wildfire as it evolves, helping answer not only what has been damaged, but where the fire is now, where it is progressing, and what may be in its path. This integrated approach is particularly important in the wildland-urban interface, where wildfire events can move rapidly between forests, communities and critical infrastructure, connecting visibility across both the evolving fire and its consequences for people, property and infrastructure.",
+     "pt": "Juntas, essas capacidades dão aos tomadores de decisão uma visão mais contínua do incêndio à medida que ele evolui, ajudando a responder não só o que foi danificado, mas onde o fogo está agora, para onde avança e o que pode estar em seu caminho. Essa abordagem integrada é especialmente importante na interface entre áreas silvestres e urbanas, onde os incêndios podem se mover rapidamente entre florestas, comunidades e infraestrutura crítica, conectando a visibilidade do fogo em evolução e de suas consequências para pessoas, bens e infraestrutura."
+    },
+    {
+     "t": "p",
+     "en": "For government and emergency management organizations, that intelligence can help inform decisions such as pre-positioning resources, refining evacuation priorities, coordinating response across agencies and substantiating disaster declarations. Utilities can use information about fire progression and verified impact to better understand threats to grid infrastructure and prioritize response. For insurers, the combination of early fire intelligence and building-level damage assessment can support exposure monitoring, claims triage, reserve setting and adjuster deployment. The proposition was specifically designed to replace siloed workflows with a shared event timeline and verified intelligence across the response chain.",
+     "pt": "Para governos e organizações de gestão de emergências, essa inteligência pode embasar decisões como o pré-posicionamento de recursos, o refinamento de prioridades de evacuação, a coordenação da resposta entre agências e a fundamentação de declarações de desastre. As concessionárias podem usar informações sobre a progressão do fogo e o impacto verificado para entender melhor as ameaças à infraestrutura da rede e priorizar a resposta. Para as seguradoras, a combinação de inteligência precoce sobre o fogo e avaliação de danos por edificação pode apoiar o monitoramento de exposição, a triagem de sinistros, a definição de reservas e o envio de reguladores. A proposta foi desenhada especificamente para substituir fluxos de trabalho isolados por uma linha do tempo compartilhada do evento e por inteligência verificada ao longo de toda a cadeia de resposta."
+    },
+    {
+     "t": "p",
+     "en": "The result is compressed decision timelines. Pre-positioning shifts from estimated threat to verified fire location. Evacuations are ordered based on observed fire progression, not model predictions. Damage assessments support disaster declarations within 24 hours instead of weeks.",
+     "pt": "O resultado são prazos de decisão mais curtos. O pré-posicionamento passa da ameaça estimada para a localização verificada do fogo. As evacuações são ordenadas com base na progressão observada do fogo, não em previsões de modelos. As avaliações de danos apoiam declarações de desastre em 24 horas, em vez de semanas."
+    },
+    {
+     "t": "h",
+     "en": "About OroraTech",
+     "pt": "Sobre a OroraTech"
+    },
+    {
+     "t": "p",
+     "en": "OroraTech is a global leader in space-based thermal intelligence. Headquartered in Munich, Germany, the company develops, manufactures and operates thermal infrared satellite technology and transforms thermal observations into actionable intelligence for governments, civil protection organizations and commercial customers. OroraTech operates the world's largest commercial thermal infrared satellite constellation, supporting applications including wildfire intelligence, critical infrastructure monitoring, environmental intelligence, and emerging security applications.",
+     "pt": "A OroraTech é líder global em inteligência térmica espacial. Com sede em Munique, na Alemanha, a empresa desenvolve, fabrica e opera tecnologia de satélites de infravermelho térmico e transforma observações térmicas em inteligência acionável para governos, organizações de proteção civil e clientes comerciais. A OroraTech opera a maior constelação comercial de satélites de infravermelho térmico do mundo, com aplicações como inteligência sobre incêndios florestais, monitoramento de infraestrutura crítica, inteligência ambiental e aplicações emergentes de segurança."
+    }
+   ]
+  }
+ ]
+}

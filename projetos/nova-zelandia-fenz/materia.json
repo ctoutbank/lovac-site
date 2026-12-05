@@ -1,0 +1,84 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/blog/new-zealand-flood-cyclone-gabriel",
+   "title": {
+    "en": "Effective flood response with ICEYE Flood Insights in New Zealand",
+    "pt": "Resposta eficaz a enchentes com o ICEYE Flood Insights na Nova Zelândia"
+   },
+   "body": [
+    {
+     "t": "p",
+     "en": "ICEYE’s mission is to enable everyone to make better decisions based on timely & reliable Earth Observation data.",
+     "pt": "A missão da ICEYE é permitir que todos tomem melhores decisões com base em dados de observação da Terra oportunos e confiáveis."
+    },
+    {
+     "t": "p",
+     "en": "At the beginning of October 2024, the Otago region and Dunedin, the second-largest city in the South Island of New Zealand, recorded its wettest day in a century. Our team constantly monitored the situation and analyzed data to provide near-real-time flood extent and depth information in the region.",
+     "pt": "No início de outubro de 2024, a região de Otago e Dunedin, a segunda maior cidade da Ilha Sul da Nova Zelândia, registrou o dia mais chuvoso em um século. Nossa equipe monitorou a situação constantemente e analisou dados para fornecer informações de extensão e profundidade das enchentes na região em tempo quase real."
+    },
+    {
+     "t": "h",
+     "en": "Actionable flood insights via Esri ArcGIS",
+     "pt": "Informações acionáveis sobre enchentes pelo Esri ArcGIS"
+    },
+    {
+     "t": "p",
+     "en": "“A low-pressure system brought rainfall to both South Island and North Island starting from 2 October. The heavy rainfall was focused across the Southland and Otago regions of South Island, with more than 75 millimeters already observed. Additional rainfall through 4 October led to more flooding concerns, as the region experienced more rain in 3 days than their normal average October rainfall.” explained Pyry Poutanen, ICEYE’s Meteorologist and Solutions Operations Specialist, as our team prepared for our first analysis on October 4, 2024.",
+     "pt": "“Um sistema de baixa pressão trouxe chuva para a Ilha Sul e para a Ilha Norte a partir de 2 de outubro. A chuva forte se concentrou nas regiões de Southland e Otago, na Ilha Sul, com mais de 75 milímetros já observados. Mais chuva até 4 de outubro aumentou a preocupação com enchentes, pois a região registrou mais chuva em 3 dias do que a média normal de outubro”, explicou Pyry Poutanen, meteorologista e especialista em operações de soluções da ICEYE, enquanto a equipe se preparava para a primeira análise, em 4 de outubro de 2024."
+    },
+    {
+     "t": "p",
+     "en": "Thanks to our data reselling partnership with Eagle Technology Group, in the event of a major cyclone or flood anywhere in New Zealand, ICEYE’s near real-time hazard analytics, including Flood Insights for observation-derived flood depth and extent, is available via the Esri ArcGIS platform.",
+     "pt": "Graças à nossa parceria de revenda de dados com o Eagle Technology Group, em caso de grande ciclone ou enchente em qualquer lugar da Nova Zelândia, a análise de perigos da ICEYE em tempo quase real, incluindo o Flood Insights, com profundidade e extensão das enchentes derivadas de observações, fica disponível pela plataforma Esri ArcGIS."
+    },
+    {
+     "t": "p",
+     "en": "The partnership between ICEYE and Eagle Technology enables Flood Insights in ArcGIS Online to transform the approach to emergency management operations and positively impact all New Zealanders during the response efforts.",
+     "pt": "A parceria entre a ICEYE e a Eagle Technology permite que o Flood Insights no ArcGIS Online transforme a abordagem das operações de gestão de emergências e tenha impacto positivo em todos os neozelandeses durante os esforços de resposta."
+    },
+    {
+     "t": "h",
+     "en": "Satellite-powered flood data for tropical Cyclone Gabrielle",
+     "pt": "Dados de enchentes por satélite para o ciclone tropical Gabrielle"
+    },
+    {
+     "t": "p",
+     "en": "An important example of how ICEYE’s Flood Insights can help first responders is from February 2023, when Cyclone Gabrielle devastated New Zealand’s North Island with historic rainfall and flooding.",
+     "pt": "Um exemplo importante de como o Flood Insights da ICEYE pode ajudar as equipes de primeira resposta é o de fevereiro de 2023, quando o ciclone Gabrielle devastou a Ilha Norte da Nova Zelândia com chuvas e enchentes históricas."
+    },
+    {
+     "t": "p",
+     "en": "The storm claimed 11 lives, displaced 10,000+ residents, and triggered more than 140,000 landslides across the country. Gabrielle caused an estimated $8.5bn (NZ $14.5bn) in damages and became the costliest tropical cyclone to ever hit the Southern Hemisphere.",
+     "pt": "A tempestade tirou 11 vidas, deslocou mais de 10.000 moradores e provocou mais de 140.000 deslizamentos de terra em todo o país. O Gabrielle causou danos estimados em US$ 8,5 bilhões (NZ$ 14,5 bilhões) e tornou-se o ciclone tropical mais caro já registrado no Hemisfério Sul."
+    },
+    {
+     "t": "p",
+     "en": "Faced with the challenges posed by Cyclone Gabrielle, Fire and Emergency New Zealand (FENZ) recognized the need for improved coordination and decision-making across emergency response agencies. Leveraging ICEYE’s Flood Insights and Esri's ArcGIS platform from Eagle Technology, FENZ established a Common Operating Platform (COP) to facilitate data sharing among government agencies to improve the widespread response and recovery efforts.",
+     "pt": "Diante dos desafios impostos pelo ciclone Gabrielle, a Fire and Emergency New Zealand (FENZ) reconheceu a necessidade de melhorar a coordenação e a tomada de decisão entre as agências de resposta a emergências. Com o Flood Insights da ICEYE e a plataforma ArcGIS da Esri, fornecida pela Eagle Technology, a FENZ criou uma Plataforma Operacional Comum (COP) para facilitar o compartilhamento de dados entre agências governamentais e melhorar os esforços amplos de resposta e recuperação."
+    },
+    {
+     "t": "p",
+     "en": "“The COP provided crucial situational awareness to various stakeholder groups, including NZ Police, NZDF, NEMA, MBIE, and MPI, who were involved in response and recovery activities. The COP was designed using Esri's ArcGIS Online platform and featured various geospatial map layers and tools.",
+     "pt": "“A COP deu consciência situacional essencial a vários grupos de partes interessadas, incluindo a Polícia da Nova Zelândia, a NZDF, a NEMA, o MBIE e o MPI, envolvidos em atividades de resposta e recuperação. A COP foi projetada na plataforma ArcGIS Online da Esri e reunia diversas camadas de mapas geoespaciais e ferramentas."
+    },
+    {
+     "t": "p",
+     "en": "Key features of the COP included its accessibility, user-friendliness, and information layers contributed by third-party sources or created by Fire and Emergency (FENZ/USAR). These datasets proved invaluable for primary stakeholders in gaining a high-level understanding of the response activities and conditions in affected areas.” via GEMA Storymap and Hamish McEwen from Fire and Emergency New Zealand, 2023.",
+     "pt": "Entre as principais características da COP estavam a acessibilidade, a facilidade de uso e as camadas de informação fornecidas por terceiros ou criadas pela Fire and Emergency (FENZ/USAR). Esses conjuntos de dados se mostraram valiosos para as principais partes interessadas obterem uma compreensão geral das atividades de resposta e das condições nas áreas afetadas.” Fonte: GEMA Storymap e Hamish McEwen, da Fire and Emergency New Zealand, 2023."
+    },
+    {
+     "t": "h",
+     "en": "Enhancing flood resilience in New Zealand",
+     "pt": "Reforçando a resiliência a enchentes na Nova Zelândia"
+    },
+    {
+     "t": "p",
+     "en": "FENZ is actively enhancing its platform to improve emergency management operations in anticipation of future disasters. By integrating over 30 geospatial and imagery datasets, FENZ has launched a nationwide disaster response hub to empower others involved in emergency response. Improved sharing of timely insights, including Flood Insights, will facilitate more efficient preparedness, response, recovery, and mitigation moving forward.",
+     "pt": "A FENZ está aprimorando ativamente sua plataforma para melhorar as operações de gestão de emergências diante de desastres futuros. Ao integrar mais de 30 conjuntos de dados geoespaciais e de imagens, a FENZ lançou um centro nacional de resposta a desastres para capacitar outros envolvidos na resposta a emergências. O melhor compartilhamento de informações oportunas, incluindo o Flood Insights, facilitará uma preparação, resposta, recuperação e mitigação mais eficientes daqui para frente."
+    }
+   ]
+  }
+ ]
+}

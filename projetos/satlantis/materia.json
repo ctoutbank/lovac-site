@@ -1,0 +1,49 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-satlantis-propose-new-tandem4eo-constellation-combining-radar-and-optical-imaging-for-europe",
+   "title": {
+    "en": "ICEYE and SATLANTIS Propose New Tandem4EO Constellation, Combining Radar and Optical Imaging for Europe",
+    "pt": "ICEYE e SATLANTIS propõem a nova constelação Tandem4EO, combinando radar e imagem óptica para a Europa"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "The new constellation is planned to be launched as a collection of four satellites in total, each capable of under 1-meter resolution imaging.",
+     "pt": "A nova constelação deve ser lançada como um conjunto de quatro satélites no total, cada um capaz de imagens com resolução inferior a 1 metro."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – September 14, 2022 – ICEYE, the owner of the world’s largest synthetic-aperture radar (SAR) satellite constellation and SATLANTIS, a leading New Space optical imaging company, today announced preliminary plans to develop and manufacture a proposed Tandem for Earth Observation (Tandem4EO) constellation consisting of two radar and two VHR optical satellites. The announced program is planned to support the New Space strategy of several European Union nations, with a focus on Spain.",
+     "pt": "Helsinque, Finlândia, 14 de setembro de 2022. A ICEYE, dona da maior constelação de satélites de radar de abertura sintética (SAR) do mundo, e a SATLANTIS, empresa líder em imagem óptica do segmento New Space, anunciaram hoje planos preliminares para desenvolver e fabricar a constelação proposta Tandem for Earth Observation (Tandem4EO), formada por dois satélites de radar e dois ópticos de resolução muito alta (VHR). O programa anunciado deve apoiar a estratégia New Space de várias nações da União Europeia, com foco na Espanha."
+    },
+    {
+     "t": "p",
+     "en": "Current ICEYE manufacturing and R&D facilities in Jumilla, Spain, and the headquarters of SATLANTIS in Bilbao, Spain, will be at the heart of the development, manufacturing and planned cooperation. Both companies will continue to increase their investments in their local operations, supporting Earth observation downstream applications in the European Union, and the growth of the local New Space ecosystem.",
+     "pt": "As atuais instalações de fabricação e P&D da ICEYE em Jumilla, na Espanha, e a sede da SATLANTIS em Bilbao, também na Espanha, estarão no centro do desenvolvimento, da fabricação e da cooperação planejada. As duas empresas continuarão ampliando seus investimentos nas operações locais, apoiando as aplicações de observação da Terra na União Europeia e o crescimento do ecossistema New Space local."
+    },
+    {
+     "t": "p",
+     "en": "The Tandem4EO constellation is planned to be launched as a collection of four satellites in total, each capable of under 1-meter resolution imaging. The satellites are to be flown in a sun-synchronous orbit, with two ICEYE SAR imaging spacecraft flying in a bistatic formation, and two SATLANTIS very high-resolution optical imaging spacecraft trailing behind. With closely coordinated operations, the constellation intends to serve solutions related to natural catastrophes, security, environmental monitoring at land and sea, infrastructure development, precise SAR Interferometry (InSAR) based change detection and more.",
+     "pt": "A constelação Tandem4EO deve ser lançada como um conjunto de quatro satélites no total, cada um capaz de imagens com resolução inferior a 1 metro. Os satélites voarão em órbita heliossíncrona, com dois satélites de imagem SAR da ICEYE em formação biestática e dois satélites de imagem óptica de resolução muito alta da SATLANTIS logo atrás. Com operações estreitamente coordenadas, a constelação pretende atender soluções ligadas a catástrofes naturais, segurança, monitoramento ambiental em terra e no mar, desenvolvimento de infraestrutura, detecção precisa de mudanças por interferometria SAR (InSAR) e mais."
+    },
+    {
+     "t": "p",
+     "en": "“Earth observation is ultimately about truly understanding what is happening in a selected location - with confidence,” says Rafal Modrzewski, CEO and Co-founder of ICEYE. “To achieve robust and fast analysis, combining the strengths of optical and SAR satellites in a single constellation yields incredibly useful insights for stakeholders in Spain and Europe.”",
+     "pt": "“A observação da Terra é, no fim, entender de verdade o que está acontecendo em um local escolhido, com confiança”, diz Rafal Modrzewski, CEO e cofundador da ICEYE. “Para obter análises robustas e rápidas, combinar os pontos fortes dos satélites ópticos e SAR em uma única constelação gera informações incrivelmente úteis para as partes interessadas na Espanha e na Europa.”"
+    },
+    {
+     "t": "p",
+     "en": "“Spain is in a remarkable position in Europe, with two leading New Space companies established in its territory opening new and unique opportunities in Earth observation,” says Juan Tomás Hernani, CEO of SATLANTIS. “This proposed initiative is the type of aerospace collaboration that would not have been feasible before. We’re in the golden age of New Space, and now is the right time to act on it.”",
+     "pt": "“A Espanha está em uma posição notável na Europa, com duas empresas líderes do New Space estabelecidas em seu território, abrindo oportunidades novas e únicas em observação da Terra”, diz Juan Tomás Hernani, CEO da SATLANTIS. “Essa iniciativa proposta é o tipo de colaboração aeroespacial que não seria viável antes. Estamos na era de ouro do New Space, e agora é a hora de agir.”"
+    },
+    {
+     "t": "p",
+     "en": "What makes the development of the Tandem4EO constellation unique, is that the combination of SAR and optical imaging with video capability will enable a new level of effectiveness for assessing in detail what is happening in a location of interest right now and over time. With this dual-instrument approach, data users will gain the benefits of versatility, reliability, and ease of use. In addition, the bi-static nature of the ICEYE SAR satellites allows for simultaneous radar acquisitions to produce InSAR data.",
+     "pt": "O que torna único o desenvolvimento da constelação Tandem4EO é que a combinação de imagem SAR e óptica com capacidade de vídeo permitirá um novo nível de eficácia para avaliar em detalhe o que está acontecendo em um local de interesse agora e ao longo do tempo. Com essa abordagem de instrumento duplo, os usuários dos dados ganharão versatilidade, confiabilidade e facilidade de uso. Além disso, a natureza biestática dos satélites SAR da ICEYE permite aquisições de radar simultâneas para produzir dados InSAR."
+    }
+   ]
+  }
+ ]
+}

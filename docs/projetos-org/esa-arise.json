@@ -1,0 +1,292 @@
+{
+ "slug": "esa-arise",
+ "kind": "international",
+ "coa": null,
+ "logo_url": "https://www.iceye.com/hubfs/_Partner%20logos/ESA_logo.svg",
+ "name": [
+  "Agência Espacial Europeia (ESA), consórcio ARISE",
+  "European Space Agency (ESA), ARISE consortium"
+ ],
+ "country": [
+  "Internacional",
+  "International"
+ ],
+ "date": [
+  "17 de setembro de 2026",
+  "September 17, 2026"
+ ],
+ "img": "https://www.iceye.com/hubfs/ESA%20PR%20Final%2017.09png.png",
+ "title": [
+  "A ESA seleciona o consórcio ARISE, liderado pela ICEYE, para projetar a arquitetura do serviço europeu soberano de observação da Terra",
+  "ESA selects ARISE consortium, led by ICEYE, to design blueprint for Europe's sovereign Earth Observation Governmental Service"
+ ],
+ "sub": [
+  "O estudo de 12+8 meses, financiado pela DG DEFIS, definirá a arquitetura do EOGS, o futuro sistema de inteligência espacial da UE. A cooperação entre ICEYE e ESA remonta a 2018.",
+  "The 12+8 months study, funded by DG DEFIS, will define the architecture of EOGS, the EU's future space-based intelligence system. Cooperation between ICEYE and ESA dates back to 2018."
+ ],
+ "secs": [
+  [
+   [
+    "O que foi acordado",
+    "What was agreed"
+   ],
+   [
+    "Em 17 de setembro de 2026, a ESA selecionou o consórcio ARISE (Architecture for Resilient and Federated ISR in Sovereign Europe), liderado pela ICEYE, para um estudo de projeto de arquitetura do Serviço Governamental de Observação da Terra da UE (EOGS). O estudo faz parte da iniciativa European Resilience from Space (ERS) e define um projeto de referência para um sistema soberano de inteligência espacial a serviço de usuários europeus de segurança civil e defesa. É financiado pela DG DEFIS e executado em seu nome.",
+    "On September 17, 2026, ESA selected the ARISE consortium (Architecture for Resilient and Federated ISR in Sovereign Europe), led by ICEYE, for an architecture design study of the EU Earth Observation Governmental Service (EOGS). The study is part of the European Resilience from Space (ERS) initiative and defines a blueprint for a sovereign space-based intelligence system serving European civil security and defence users. It is funded by and implemented on behalf of DG DEFIS."
+   ]
+  ],
+  [
+   [
+    "O que o estudo define",
+    "What the study defines"
+   ],
+   [
+    "O estudo, de 12+8 meses, definirá a arquitetura de ponta a ponta: segmento espacial, segmento terrestre, segmento de usuários, conceito de operações, modelo de segurança e governança. As escolhas feitas ajudarão a moldar como a Europa desenvolve capacidades soberanas de observação da Terra na próxima década e depois, integrando capacidades nacionais, institucionais e comerciais em um marco operacional comum. Os resultados subsidiarão a implementação do EOGS no Quadro Financeiro Plurianual 2028–2034.",
+    "The 12+8 months study will define the end-to-end architecture: space segment, ground segment, user segment, concept of operations, security model and governance. The choices made will help shape how Europe develops sovereign Earth Observation capabilities for the next decade and beyond, integrating national, institutional and commercial capabilities into a common operational framework. The results will inform EOGS implementation under the 2028–2034 Multiannual Financial Framework."
+   ]
+  ],
+  [
+   [
+    "O consórcio",
+    "The consortium"
+   ],
+   [
+    "A ICEYE lidera um consórcio que cobre toda a cadeia industrial europeia. A equipe central reúne Indra Space, Rheinmetall e HISDESAT, complementada por Starion, T-Systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments e CTI Aeroespacial, com apoio de consultoria da FSO Instruments, da OroraTech e da Unseenlabs. Juntos, combinam sistemas operacionais comprovados com capacidades em defesa, segurança, observação da Terra classificada, operações de uso duplo, nuvem soberana, acreditação e análise de inteligência.",
+    "ICEYE leads a consortium covering the full European industrial chain. The core team brings together Indra Space, Rheinmetall and HISDESAT, complemented by Starion, T-Systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments and CTI Aeroespacial, with consulting support from FSO Instruments, OroraTech and Unseenlabs. Together they combine proven operational systems with capabilities in defence, security, classified Earth Observation, dual-use operations, sovereign cloud, accreditation and intelligence analytics."
+   ]
+  ],
+  [
+   [
+    "Uma relação que vem de 2018",
+    "A relationship that dates back to 2018"
+   ],
+   [
+    "A cooperação entre a ICEYE e a ESA começou em 26 de março de 2018, quando a ICEYE anunciou um acordo para explorar em conjunto as oportunidades de sua tecnologia. Abrangeu o projeto do microssatélite da ICEYE e de seu instrumento SAR em banda X, além da identificação das aplicações mais promissoras para os dados de uma constelação de microssatélites. O diretor de Observação da Terra da ESA, Josef Aschbacher, disse que a colaboração aproximava a agência de seus objetivos no setor New Space.",
+    "Cooperation between ICEYE and ESA began on March 26, 2018, when ICEYE announced an agreement to jointly explore the opportunities of its technology. It covered the design of the ICEYE microsatellite and its X-band SAR instrument, and the identification of the most promising applications for data from a microsatellite constellation. ESA's Director of Earth Observation, Josef Aschbacher, said the collaboration was moving the agency closer to its goals in the New Space industry."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "12+8 meses",
+   "12+8 months",
+   "duração do estudo de arquitetura",
+   "duration of the architecture study"
+  ],
+  [
+   "2028–2034",
+   "2028–2034",
+   "Quadro Financeiro Plurianual da UE para a implementação do EOGS",
+   "EU Multiannual Financial Framework for EOGS implementation"
+  ],
+  [
+   "Desde 2018",
+   "Since 2018",
+   "cooperação entre a ICEYE e a ESA",
+   "cooperation between ICEYE and ESA"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/esa-selects-arise-consortium-to-design-blueprint-for-europes-sovereign-earth-observation-governmental-service",
+   [
+    "Comunicado da ICEYE (set/2026)",
+    "ICEYE press release (Sep 2026)"
+   ]
+  ],
+  [
+   "https://www.iceye.com/newsroom/press-releases/european-space-agency-partnership-to-change-the-future-of-earth-observation",
+   [
+    "Comunicado da ICEYE (mar/2018)",
+    "ICEYE press release (Mar 2018)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/esa-selects-arise-consortium-to-design-blueprint-for-europes-sovereign-earth-observation-governmental-service",
+    "title": {
+     "en": "ESA selects ARISE consortium to design blueprint for Europe's sovereign Earth Observation Governmental Service",
+     "pt": "A ESA seleciona o consórcio ARISE para projetar a arquitetura do Serviço Governamental de Observação da Terra soberano da Europa"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "ICEYE leads pan-European industrial coalition to define the architecture for the EU's future space-based intelligence system.",
+      "pt": "A ICEYE lidera uma coalizão industrial pan-europeia para definir a arquitetura do futuro sistema de inteligência espacial da UE."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, Finland – September 17, 2026 – The European Space Agency (ESA) has selected the ARISE consortium (Architecture for Resilient and Federated ISR in Sovereign Europe), led by ICEYE, the European leader in sovereign intelligence from space, to conduct an architecture design study for the EU Earth Observation Governmental Service (EOGS). The study, part of the European Resilience from Space (ERS) initiative, will define a blueprint for a sovereign, space-based intelligence system serving European civil security and defence users.",
+      "pt": "Helsinque, Finlândia, 17 de setembro de 2026: a Agência Espacial Europeia (ESA) selecionou o consórcio ARISE (Architecture for Resilient and Federated ISR in Sovereign Europe), liderado pela ICEYE, líder europeia em inteligência soberana a partir do espaço, para realizar um estudo de projeto de arquitetura do Serviço Governamental de Observação da Terra da UE (EOGS). O estudo, parte da iniciativa European Resilience from Space (ERS), definirá um projeto de referência para um sistema soberano de inteligência espacial a serviço de usuários europeus de segurança civil e defesa."
+     },
+     {
+      "t": "p",
+      "en": "Access to sovereign space-based intelligence has become a definitive requirement for European strategic autonomy. The 12+8 months study, funded by and implemented on behalf of DG DEFIS, will define the end-to-end architecture – space segment, ground segment, user segment, concept of operations, security model, and governance.",
+      "pt": "O acesso à inteligência espacial soberana tornou-se um requisito definitivo para a autonomia estratégica europeia. O estudo, de 12+8 meses, financiado pela DG DEFIS e executado em seu nome, definirá a arquitetura de ponta a ponta: segmento espacial, segmento terrestre, segmento de usuários, conceito de operações, modelo de segurança e governança."
+     },
+     {
+      "t": "p",
+      "en": "The significance of EOGS extends beyond a single program. The architectural choices made through this study will help shape how Europe develops sovereign Earth Observation capabilities for the next decade and beyond. As the EU strengthens its security, resilience and strategic autonomy, EOGS provides an opportunity to integrate national, institutional and commercial capabilities into a common operational framework.",
+      "pt": "A importância do EOGS vai além de um único programa. As escolhas de arquitetura feitas neste estudo ajudarão a moldar como a Europa desenvolve capacidades soberanas de observação da Terra na próxima década e depois. À medida que a UE fortalece sua segurança, resiliência e autonomia estratégica, o EOGS é uma oportunidade de integrar capacidades nacionais, institucionais e comerciais em um marco operacional comum."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE leads a consortium that covers the full European industrial chain, including Indra Space, Rheinmetall, HISDESAT as the core team, complemented with Starion, T-systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments, CTI Aeroespacial, with focused consulting support from FSO Instruments, OroraTech and Unseenlabs. Together, these partners combine proven operational systems with institutional and national capabilities across defence, security, classified Earth Observation, dual-use operations, sovereign cloud and data infrastructure, system accreditation, intelligence analytics, and mission and upstream development.",
+      "pt": "A ICEYE lidera um consórcio que cobre toda a cadeia industrial europeia, com Indra Space, Rheinmetall e HISDESAT como equipe central, complementada por Starion, T-Systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments e CTI Aeroespacial, com apoio de consultoria pontual da FSO Instruments, da OroraTech e da Unseenlabs. Juntos, esses parceiros combinam sistemas operacionais comprovados com capacidades institucionais e nacionais em defesa, segurança, observação da Terra classificada, operações de uso duplo, nuvem e infraestrutura de dados soberanas, acreditação de sistemas, análise de inteligência e desenvolvimento de missões e de etapas iniciais."
+     },
+     {
+      "t": "p",
+      "en": "“Europe cannot defend what it cannot see,” said Rafał Modrzewski, CEO and Co-founder of ICEYE. “The study awarded today will help fundamentally define Europe's future architecture for resilience and security – the first step toward a federated system of interoperable sovereign space capabilities delivering European-scale security and situational awareness. We are proud to work closely with European institutions to help build an environment in which Europe’s technology companies can scale in Europe, become global champions, and ensure that critical sovereign capabilities remain firmly in European hands.”",
+      "pt": "“A Europa não pode defender o que não consegue ver”, disse Rafał Modrzewski, CEO e cofundador da ICEYE. “O estudo concedido hoje ajudará a definir de forma fundamental a futura arquitetura europeia de resiliência e segurança, o primeiro passo rumo a um sistema federado de capacidades espaciais soberanas interoperáveis, que entregue segurança e consciência situacional em escala europeia. Temos orgulho de trabalhar de perto com as instituições europeias para ajudar a construir um ambiente em que as empresas de tecnologia da Europa possam crescer na Europa, tornar-se campeãs globais e garantir que as capacidades soberanas críticas permaneçam firmemente em mãos europeias.”"
+     },
+     {
+      "t": "p",
+      "en": "“Europe's future Earth Observation capability has to be built on trusted institutional expertise and strong industrial collaboration. This contract advances a more sovereign and resilient European capability, fully aligned with Indra's strategy to develop integrated space systems that strengthen Europe's autonomy, security and resilience,” said Miguel Ángel Panduro, CEO of Indra Space.",
+      "pt": "“A futura capacidade europeia de observação da Terra precisa ser construída sobre expertise institucional confiável e forte colaboração industrial. Este contrato avança uma capacidade europeia mais soberana e resiliente, plenamente alinhada à estratégia da Indra de desenvolver sistemas espaciais integrados que fortaleçam a autonomia, a segurança e a resiliência da Europa”, disse Miguel Ángel Panduro, CEO da Indra Space."
+     },
+     {
+      "t": "p",
+      "en": "“Future defence capabilities will increasingly depend on the seamless integration of space, land, air, sea and digital domains. Consortia like ARISE are an important step towards strengthening Europe’s resilience across this connected battlespace,” said Timo Haas, CEO Rheinmetall-Division Digital Systems.",
+      "pt": "“As futuras capacidades de defesa dependerão cada vez mais da integração fluida dos domínios espacial, terrestre, aéreo, marítimo e digital. Consórcios como o ARISE são um passo importante para fortalecer a resiliência da Europa neste campo de batalha conectado”, disse Timo Haas, CEO da divisão Digital Systems da Rheinmetall."
+     },
+     {
+      "t": "p",
+      "en": "“Hisdesat, as dual‑use operator with 25-year track record in secure satellite operations, brings agility, robust data resilience, and proven security protocols to the ARISE consortium, ensuring that the EOGS architecture study delivers both rapid responsiveness and enduring, interoperable solutions for Earth observation,” said Ana María Molina Sánchez, Chief Executive Officer, HISDESAT S.A.",
+      "pt": "“A Hisdesat, como operadora de uso duplo com 25 anos de histórico em operações seguras de satélites, traz agilidade, resiliência robusta de dados e protocolos de segurança comprovados ao consórcio ARISE, garantindo que o estudo de arquitetura do EOGS entregue tanto resposta rápida quanto soluções duradouras e interoperáveis de observação da Terra”, disse Ana María Molina Sánchez, CEO da HISDESAT S.A."
+     },
+     {
+      "t": "p",
+      "en": "ESA’s Director of Earth Observation Programmes, Simonetta Cheli, said, \"This is an important step in paving the way towards a sovereign European Earth observation capability supporting security and resilience. We are pleased that ICEYE and the ARISE consortium are now poised to contribute to the blueprint to help shape Europe’s Earth observation capabilities for the next decade and beyond, bringing together national, institutional and commercial assets within a shared operational framework aimed to strengthen Europe’s resilience and strategic autonomy.\"",
+      "pt": "A diretora de Programas de Observação da Terra da ESA, Simonetta Cheli, disse: “Este é um passo importante para abrir caminho a uma capacidade europeia soberana de observação da Terra que apoie a segurança e a resiliência. Temos satisfação em ver que a ICEYE e o consórcio ARISE estão prontos para contribuir com o projeto de referência que ajudará a moldar as capacidades europeias de observação da Terra na próxima década e depois, reunindo ativos nacionais, institucionais e comerciais em um marco operacional compartilhado, voltado a fortalecer a resiliência e a autonomia estratégica da Europa.”"
+     },
+     {
+      "t": "p",
+      "en": "The study’s results will inform EOGS implementation under the EU Multiannual Financial Framework 2028–2034.",
+      "pt": "Os resultados do estudo subsidiarão a implementação do EOGS no âmbito do Quadro Financeiro Plurianual da UE 2028–2034."
+     }
+    ]
+   },
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/european-space-agency-partnership-to-change-the-future-of-earth-observation",
+    "title": {
+     "en": "ICEYE and European Space Agency Announce Partnership to Change the Future of Earth Observation",
+     "pt": "A ICEYE e a Agência Espacial Europeia anunciam parceria para mudar o futuro da observação da Terra"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "New Space movement in Europe ramps up with the aim of improving access to crucial satellite imaging data.",
+      "pt": "O movimento New Space na Europa ganha força com o objetivo de melhorar o acesso a dados cruciais de imagens de satélite."
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, FINLAND – March 26, 2018 – ICEYE, a New Space satellite manufacturer active in synthetic-aperture radar (SAR) technology, today announced a cooperation with the European Space Agency (ESA) to mutually explore opportunities provided by ICEYE’s technology. By using ICEYE’s SAR satellite technology and imagery, this new agreement demonstrates ESA’s interest in taking advantage of recent innovative New Space developments to foster business.",
+      "pt": "Helsinque, Finlândia, 26 de março de 2018: a ICEYE, fabricante de satélites New Space atuante em tecnologia de radar de abertura sintética (SAR), anunciou hoje uma cooperação com a Agência Espacial Europeia (ESA) para explorar em conjunto as oportunidades oferecidas pela tecnologia da ICEYE. Ao usar a tecnologia de satélites SAR e as imagens da ICEYE, o novo acordo demonstra o interesse da ESA em aproveitar os recentes desenvolvimentos inovadores do New Space para fomentar negócios."
+     },
+     {
+      "t": "p",
+      "en": "The cooperation encompasses activities that focus on the design of the ICEYE microsatellite and its X-band SAR instrument, as well identifying the most promising applications for the data collected by such a microsatellite constellation.",
+      "pt": "A cooperação abrange atividades voltadas ao projeto do microssatélite da ICEYE e de seu instrumento SAR em banda X, bem como à identificação das aplicações mais promissoras para os dados coletados por uma constelação de microssatélites desse tipo."
+     },
+     {
+      "t": "p",
+      "en": "“The collaboration with ICEYE in this endeavour is helping us move distinct steps closer to our goals as we explore the potential in the New Space industry,” said ESA’s Director of Earth Observation, Josef Aschbacher.",
+      "pt": "“A colaboração com a ICEYE neste empreendimento nos aproxima de nossos objetivos enquanto exploramos o potencial da indústria New Space”, disse o diretor de Observação da Terra da ESA, Josef Aschbacher."
+     },
+     {
+      "t": "p",
+      "en": "By empowering ESA with ICEYE data, the constellation is helping to shape the future of observing our planet from space. Data collected by ICEYE benefits both researchers and a wide range of commercial industries. Challenging issues such as natural disaster response and climate change research, oil spill and illegal fishing detection all require repeated and timely imaging, regardless of the weather conditions or time of day. This shared effort to gain vast SAR imaging capabilities from new technological developments impacts the whole Earth observation industry and its end users.",
+      "pt": "Ao dar à ESA acesso aos dados da ICEYE, a constelação ajuda a moldar o futuro da observação do nosso planeta a partir do espaço. Os dados coletados pela ICEYE beneficiam tanto pesquisadores quanto uma ampla gama de setores comerciais. Temas desafiadores como a resposta a desastres naturais, a pesquisa sobre mudanças climáticas e a detecção de vazamentos de óleo e de pesca ilegal exigem imagens repetidas e oportunas, independentemente do clima ou da hora do dia. Esse esforço compartilhado para obter amplas capacidades de imageamento SAR a partir de novos desenvolvimentos tecnológicos impacta toda a indústria de observação da Terra e seus usuários finais."
+     },
+     {
+      "t": "p",
+      "en": "“ICEYE’s successful first SAR mission, ICEYE-X1, and the forward-looking response to New Space from ESA have given rise to an extraordinary opportunity to push forward together,” said Rafal Modrzewski, CEO and co-founder of ICEYE.",
+      "pt": "“A primeira missão SAR bem-sucedida da ICEYE, a ICEYE-X1, e a resposta visionária da ESA ao New Space abriram uma oportunidade extraordinária de avançarmos juntos”, disse Rafal Modrzewski, CEO e cofundador da ICEYE."
+     },
+     {
+      "t": "p",
+      "en": "ICEYE recently announced collaborations with two other European entities, Kongsberg Satellite Service (KSAT) and Aker Arctic, to collect and provide SAR data for maritime and ice monitoring. ICEYE remains on track to launch its next two SAR-enabled satellites, ICEYE-X2 and ICEYE-X3, later this year.",
+      "pt": "A ICEYE anunciou recentemente colaborações com duas outras entidades europeias, a Kongsberg Satellite Service (KSAT) e a Aker Arctic, para coletar e fornecer dados SAR para monitoramento marítimo e de gelo. A ICEYE segue no cronograma para lançar seus próximos dois satélites com SAR, ICEYE-X2 e ICEYE-X3, ainda este ano."
+     },
+     {
+      "t": "h",
+      "en": "About European Space Agency",
+      "pt": "Sobre a Agência Espacial Europeia"
+     },
+     {
+      "t": "p",
+      "en": "The European Space Agency (ESA) is Europe’s gateway to space. Its mission is to shape the development of Europe’s space capability and ensure that investment in space continues to deliver benefits to the citizens of Europe and the world. ESA is an international organisation with 22 Member States. By coordinating the financial and intellectual resources of its members, it can undertake programmes and activities far beyond the scope of any single European country.",
+      "pt": "A Agência Espacial Europeia (ESA) é a porta de entrada da Europa para o espaço. Sua missão é moldar o desenvolvimento da capacidade espacial europeia e garantir que o investimento no espaço continue trazendo benefícios aos cidadãos da Europa e do mundo. A ESA é uma organização internacional com 22 Estados-Membros. Ao coordenar os recursos financeiros e intelectuais de seus membros, pode realizar programas e atividades muito além do alcance de qualquer país europeu isolado."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Agência Espacial Europeia (ESA)",
+  "domain": "esa.int",
+  "desc": "Agência espacial intergovernamental europeia.",
+  "country": "Internacional",
+  "sector": "Espacial",
+  "relation": "Contrato público",
+  "explanation": "Em setembro de 2026 a ESA selecionou o consórcio ARISE, liderado pela ICEYE, para um estudo de arquitetura de 12+8 meses do EOGS, o serviço de inteligência espacial da UE. Cooperação com a ICEYE desde 2018."
+ },
+ "topics": [
+  "defence-borders",
+  "government"
+ ],
+ "es": {
+  "Agência Espacial Europeia (ESA), consórcio ARISE": "Agencia Espacial Europea (ESA), consorcio ARISE",
+  "Internacional": "Internacional",
+  "17 de setembro de 2026": "17 de septiembre de 2026",
+  "A ESA seleciona o consórcio ARISE, liderado pela ICEYE, para projetar a arquitetura do serviço europeu soberano de observação da Terra": "La ESA selecciona al consorcio ARISE, liderado por ICEYE, para diseñar la arquitectura del servicio europeo soberano de observación de la Tierra",
+  "O estudo de 12+8 meses, financiado pela DG DEFIS, definirá a arquitetura do EOGS, o futuro sistema de inteligência espacial da UE. A cooperação entre ICEYE e ESA remonta a 2018.": "El estudio de 12+8 meses, financiado por la DG DEFIS, definirá la arquitectura de EOGS, el futuro sistema de inteligencia espacial de la UE. La cooperación entre ICEYE y la ESA se remonta a 2018.",
+  "O que foi acordado": "Qué se acordó",
+  "Em 17 de setembro de 2026, a ESA selecionou o consórcio ARISE (Architecture for Resilient and Federated ISR in Sovereign Europe), liderado pela ICEYE, para um estudo de projeto de arquitetura do Serviço Governamental de Observação da Terra da UE (EOGS). O estudo faz parte da iniciativa European Resilience from Space (ERS) e define um projeto de referência para um sistema soberano de inteligência espacial a serviço de usuários europeus de segurança civil e defesa. É financiado pela DG DEFIS e executado em seu nome.": "El 17 de septiembre de 2026, la ESA seleccionó al consorcio ARISE (Architecture for Resilient and Federated ISR in Sovereign Europe), liderado por ICEYE, para un estudio de diseño de arquitectura del Servicio Gubernamental de Observación de la Tierra de la UE (EOGS). El estudio forma parte de la iniciativa European Resilience from Space (ERS) y define un diseño de referencia para un sistema soberano de inteligencia espacial al servicio de usuarios europeos de seguridad civil y defensa. Está financiado por la DG DEFIS y ejecutado en su nombre.",
+  "O que o estudo define": "Qué define el estudio",
+  "O estudo, de 12+8 meses, definirá a arquitetura de ponta a ponta: segmento espacial, segmento terrestre, segmento de usuários, conceito de operações, modelo de segurança e governança. As escolhas feitas ajudarão a moldar como a Europa desenvolve capacidades soberanas de observação da Terra na próxima década e depois, integrando capacidades nacionais, institucionais e comerciais em um marco operacional comum. Os resultados subsidiarão a implementação do EOGS no Quadro Financeiro Plurianual 2028–2034.": "El estudio, de 12+8 meses, definirá la arquitectura de extremo a extremo: segmento espacial, segmento terrestre, segmento de usuarios, concepto de operaciones, modelo de seguridad y gobernanza. Las decisiones tomadas ayudarán a moldear cómo Europa desarrolla capacidades soberanas de observación de la Tierra en la próxima década y después, integrando capacidades nacionales, institucionales y comerciales en un marco operativo común. Los resultados servirán de base para la implementación de EOGS en el marco financiero plurianual 2028–2034.",
+  "O consórcio": "El consorcio",
+  "A ICEYE lidera um consórcio que cobre toda a cadeia industrial europeia. A equipe central reúne Indra Space, Rheinmetall e HISDESAT, complementada por Starion, T-Systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments e CTI Aeroespacial, com apoio de consultoria da FSO Instruments, da OroraTech e da Unseenlabs. Juntos, combinam sistemas operacionais comprovados com capacidades em defesa, segurança, observação da Terra classificada, operações de uso duplo, nuvem soberana, acreditação e análise de inteligência.": "ICEYE lidera un consorcio que abarca toda la cadena industrial europea. El equipo central reúne a Indra Space, Rheinmetall e HISDESAT, complementado por Starion, T-Systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments y CTI Aeroespacial, con apoyo de consultoría de FSO Instruments, OroraTech y Unseenlabs. Juntos combinan sistemas operativos comprobados con capacidades en defensa, seguridad, observación de la Tierra clasificada, operaciones de uso dual, nube soberana, acreditación y análisis de inteligencia.",
+  "Uma relação que vem de 2018": "Una relación que se remonta a 2018",
+  "A cooperação entre a ICEYE e a ESA começou em 26 de março de 2018, quando a ICEYE anunciou um acordo para explorar em conjunto as oportunidades de sua tecnologia. Abrangeu o projeto do microssatélite da ICEYE e de seu instrumento SAR em banda X, além da identificação das aplicações mais promissoras para os dados de uma constelação de microssatélites. O diretor de Observação da Terra da ESA, Josef Aschbacher, disse que a colaboração aproximava a agência de seus objetivos no setor New Space.": "La cooperación entre ICEYE y la ESA comenzó el 26 de marzo de 2018, cuando ICEYE anunció un acuerdo para explorar conjuntamente las oportunidades de su tecnología. Abarcó el diseño del microsatélite de ICEYE y de su instrumento SAR en banda X, y la identificación de las aplicaciones más prometedoras para los datos de una constelación de microsatélites. El director de Observación de la Tierra de la ESA, Josef Aschbacher, dijo que la colaboración acercaba a la agencia a sus objetivos en la industria New Space.",
+  "Comunicado da ICEYE (set/2026)": "Comunicado de ICEYE (sep/2026)",
+  "Comunicado da ICEYE (mar/2018)": "Comunicado de ICEYE (mar/2018)",
+  "12+8 meses": "12+8 meses",
+  "duração do estudo de arquitetura": "duración del estudio de arquitectura",
+  "2028–2034": "2028–2034",
+  "Quadro Financeiro Plurianual da UE para a implementação do EOGS": "marco financiero plurianual de la UE para la implementación de EOGS",
+  "Desde 2018": "Desde 2018",
+  "cooperação entre a ICEYE e a ESA": "cooperación entre ICEYE y la ESA",
+  "A ICEYE lidera uma coalizão industrial pan-europeia para definir a arquitetura do futuro sistema de inteligência espacial da UE.": "ICEYE lidera una coalición industrial paneuropea para definir la arquitectura del futuro sistema de inteligencia espacial de la UE.",
+  "Helsinque, Finlândia, 17 de setembro de 2026: a Agência Espacial Europeia (ESA) selecionou o consórcio ARISE (Architecture for Resilient and Federated ISR in Sovereign Europe), liderado pela ICEYE, líder europeia em inteligência soberana a partir do espaço, para realizar um estudo de projeto de arquitetura do Serviço Governamental de Observação da Terra da UE (EOGS). O estudo, parte da iniciativa European Resilience from Space (ERS), definirá um projeto de referência para um sistema soberano de inteligência espacial a serviço de usuários europeus de segurança civil e defesa.": "Helsinki, Finlandia, 17 de septiembre de 2026: la Agencia Espacial Europea (ESA) seleccionó al consorcio ARISE (Architecture for Resilient and Federated ISR in Sovereign Europe), liderado por ICEYE, líder europea en inteligencia soberana desde el espacio, para realizar un estudio de diseño de arquitectura del Servicio Gubernamental de Observación de la Tierra de la UE (EOGS). El estudio, parte de la iniciativa European Resilience from Space (ERS), definirá un diseño de referencia para un sistema soberano de inteligencia espacial al servicio de usuarios europeos de seguridad civil y defensa.",
+  "O acesso à inteligência espacial soberana tornou-se um requisito definitivo para a autonomia estratégica europeia. O estudo, de 12+8 meses, financiado pela DG DEFIS e executado em seu nome, definirá a arquitetura de ponta a ponta: segmento espacial, segmento terrestre, segmento de usuários, conceito de operações, modelo de segurança e governança.": "El acceso a la inteligencia espacial soberana se ha convertido en un requisito definitivo para la autonomía estratégica europea. El estudio, de 12+8 meses, financiado por la DG DEFIS y ejecutado en su nombre, definirá la arquitectura de extremo a extremo: segmento espacial, segmento terrestre, segmento de usuarios, concepto de operaciones, modelo de seguridad y gobernanza.",
+  "A importância do EOGS vai além de um único programa. As escolhas de arquitetura feitas neste estudo ajudarão a moldar como a Europa desenvolve capacidades soberanas de observação da Terra na próxima década e depois. À medida que a UE fortalece sua segurança, resiliência e autonomia estratégica, o EOGS é uma oportunidade de integrar capacidades nacionais, institucionais e comerciais em um marco operacional comum.": "La importancia de EOGS va más allá de un solo programa. Las decisiones de arquitectura de este estudio ayudarán a moldear cómo Europa desarrolla capacidades soberanas de observación de la Tierra en la próxima década y después. A medida que la UE fortalece su seguridad, resiliencia y autonomía estratégica, EOGS ofrece una oportunidad para integrar capacidades nacionales, institucionales y comerciales en un marco operativo común.",
+  "A ICEYE lidera um consórcio que cobre toda a cadeia industrial europeia, com Indra Space, Rheinmetall e HISDESAT como equipe central, complementada por Starion, T-Systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments e CTI Aeroespacial, com apoio de consultoria pontual da FSO Instruments, da OroraTech e da Unseenlabs. Juntos, esses parceiros combinam sistemas operacionais comprovados com capacidades institucionais e nacionais em defesa, segurança, observação da Terra classificada, operações de uso duplo, nuvem e infraestrutura de dados soberanas, acreditação de sistemas, análise de inteligência e desenvolvimento de missões e de etapas iniciais.": "ICEYE lidera un consorcio que abarca toda la cadena industrial europea, con Indra Space, Rheinmetall e HISDESAT como equipo central, complementado por Starion, T-Systems, SafranAI, Rheinmetall ICEYE Space Solutions (RISS), Creotech Instruments y CTI Aeroespacial, con apoyo de consultoría puntual de FSO Instruments, OroraTech y Unseenlabs. Juntos, estos socios combinan sistemas operativos comprobados con capacidades institucionales y nacionales en defensa, seguridad, observación de la Tierra clasificada, operaciones de uso dual, nube e infraestructura de datos soberanas, acreditación de sistemas, análisis de inteligencia y desarrollo de misiones y de etapas iniciales.",
+  "“A Europa não pode defender o que não consegue ver”, disse Rafał Modrzewski, CEO e cofundador da ICEYE. “O estudo concedido hoje ajudará a definir de forma fundamental a futura arquitetura europeia de resiliência e segurança, o primeiro passo rumo a um sistema federado de capacidades espaciais soberanas interoperáveis, que entregue segurança e consciência situacional em escala europeia. Temos orgulho de trabalhar de perto com as instituições europeias para ajudar a construir um ambiente em que as empresas de tecnologia da Europa possam crescer na Europa, tornar-se campeãs globais e garantir que as capacidades soberanas críticas permaneçam firmemente em mãos europeias.”": "“Europa no puede defender lo que no puede ver”, dijo Rafał Modrzewski, CEO y cofundador de ICEYE. “El estudio adjudicado hoy ayudará a definir de forma fundamental la futura arquitectura europea de resiliencia y seguridad, el primer paso hacia un sistema federado de capacidades espaciales soberanas interoperables que entregue seguridad y conciencia situacional a escala europea. Nos enorgullece trabajar estrechamente con las instituciones europeas para ayudar a construir un entorno en el que las empresas tecnológicas de Europa puedan crecer en Europa, convertirse en campeonas globales y asegurar que las capacidades soberanas críticas permanezcan firmemente en manos europeas.”",
+  "“A futura capacidade europeia de observação da Terra precisa ser construída sobre expertise institucional confiável e forte colaboração industrial. Este contrato avança uma capacidade europeia mais soberana e resiliente, plenamente alinhada à estratégia da Indra de desenvolver sistemas espaciais integrados que fortaleçam a autonomia, a segurança e a resiliência da Europa”, disse Miguel Ángel Panduro, CEO da Indra Space.": "“La futura capacidad europea de observación de la Tierra debe construirse sobre experiencia institucional confiable y una sólida colaboración industrial. Este contrato impulsa una capacidad europea más soberana y resiliente, plenamente alineada con la estrategia de Indra de desarrollar sistemas espaciales integrados que fortalezcan la autonomía, la seguridad y la resiliencia de Europa”, dijo Miguel Ángel Panduro, CEO de Indra Space.",
+  "“As futuras capacidades de defesa dependerão cada vez mais da integração fluida dos domínios espacial, terrestre, aéreo, marítimo e digital. Consórcios como o ARISE são um passo importante para fortalecer a resiliência da Europa neste campo de batalha conectado”, disse Timo Haas, CEO da divisão Digital Systems da Rheinmetall.": "“Las futuras capacidades de defensa dependerán cada vez más de la integración fluida de los dominios espacial, terrestre, aéreo, marítimo y digital. Consorcios como ARISE son un paso importante para fortalecer la resiliencia de Europa en este campo de batalla conectado”, dijo Timo Haas, CEO de la división Digital Systems de Rheinmetall.",
+  "“A Hisdesat, como operadora de uso duplo com 25 anos de histórico em operações seguras de satélites, traz agilidade, resiliência robusta de dados e protocolos de segurança comprovados ao consórcio ARISE, garantindo que o estudo de arquitetura do EOGS entregue tanto resposta rápida quanto soluções duradouras e interoperáveis de observação da Terra”, disse Ana María Molina Sánchez, CEO da HISDESAT S.A.": "“Hisdesat, como operadora de uso dual con 25 años de trayectoria en operaciones seguras de satélites, aporta agilidad, sólida resiliencia de datos y protocolos de seguridad comprobados al consorcio ARISE, asegurando que el estudio de arquitectura de EOGS entregue tanto respuesta rápida como soluciones duraderas e interoperables de observación de la Tierra”, dijo Ana María Molina Sánchez, directora ejecutiva de HISDESAT S.A.",
+  "A diretora de Programas de Observação da Terra da ESA, Simonetta Cheli, disse: “Este é um passo importante para abrir caminho a uma capacidade europeia soberana de observação da Terra que apoie a segurança e a resiliência. Temos satisfação em ver que a ICEYE e o consórcio ARISE estão prontos para contribuir com o projeto de referência que ajudará a moldar as capacidades europeias de observação da Terra na próxima década e depois, reunindo ativos nacionais, institucionais e comerciais em um marco operacional compartilhado, voltado a fortalecer a resiliência e a autonomia estratégica da Europa.”": "La directora de Programas de Observación de la Tierra de la ESA, Simonetta Cheli, dijo: “Este es un paso importante para allanar el camino hacia una capacidad europea soberana de observación de la Tierra que apoye la seguridad y la resiliencia. Nos complace que ICEYE y el consorcio ARISE estén listos para contribuir al diseño de referencia que ayudará a moldear las capacidades europeas de observación de la Tierra en la próxima década y después, reuniendo activos nacionales, institucionales y comerciales en un marco operativo compartido destinado a fortalecer la resiliencia y la autonomía estratégica de Europa.”",
+  "Os resultados do estudo subsidiarão a implementação do EOGS no âmbito do Quadro Financeiro Plurianual da UE 2028–2034.": "Los resultados del estudio servirán de base para la implementación de EOGS en el marco financiero plurianual de la UE 2028–2034.",
+  "A ESA seleciona o consórcio ARISE para projetar a arquitetura do Serviço Governamental de Observação da Terra soberano da Europa": "La ESA selecciona al consorcio ARISE para diseñar la arquitectura del Servicio Gubernamental de Observación de la Tierra soberano de Europa",
+  "O movimento New Space na Europa ganha força com o objetivo de melhorar o acesso a dados cruciais de imagens de satélite.": "El movimiento New Space en Europa gana impulso con el objetivo de mejorar el acceso a datos cruciales de imágenes satelitales.",
+  "Helsinque, Finlândia, 26 de março de 2018: a ICEYE, fabricante de satélites New Space atuante em tecnologia de radar de abertura sintética (SAR), anunciou hoje uma cooperação com a Agência Espacial Europeia (ESA) para explorar em conjunto as oportunidades oferecidas pela tecnologia da ICEYE. Ao usar a tecnologia de satélites SAR e as imagens da ICEYE, o novo acordo demonstra o interesse da ESA em aproveitar os recentes desenvolvimentos inovadores do New Space para fomentar negócios.": "Helsinki, Finlandia, 26 de marzo de 2018: ICEYE, fabricante de satélites New Space activa en tecnología de radar de apertura sintética (SAR), anunció hoy una cooperación con la Agencia Espacial Europea (ESA) para explorar conjuntamente las oportunidades que ofrece la tecnología de ICEYE. Al usar la tecnología de satélites SAR y las imágenes de ICEYE, el nuevo acuerdo demuestra el interés de la ESA en aprovechar los recientes desarrollos innovadores del New Space para fomentar negocios.",
+  "A cooperação abrange atividades voltadas ao projeto do microssatélite da ICEYE e de seu instrumento SAR em banda X, bem como à identificação das aplicações mais promissoras para os dados coletados por uma constelação de microssatélites desse tipo.": "La cooperación abarca actividades centradas en el diseño del microsatélite de ICEYE y de su instrumento SAR en banda X, así como en la identificación de las aplicaciones más prometedoras para los datos recopilados por una constelación de microsatélites de este tipo.",
+  "“A colaboração com a ICEYE neste empreendimento nos aproxima de nossos objetivos enquanto exploramos o potencial da indústria New Space”, disse o diretor de Observação da Terra da ESA, Josef Aschbacher.": "“La colaboración con ICEYE en esta iniciativa nos acerca claramente a nuestros objetivos mientras exploramos el potencial de la industria New Space”, dijo el director de Observación de la Tierra de la ESA, Josef Aschbacher.",
+  "Ao dar à ESA acesso aos dados da ICEYE, a constelação ajuda a moldar o futuro da observação do nosso planeta a partir do espaço. Os dados coletados pela ICEYE beneficiam tanto pesquisadores quanto uma ampla gama de setores comerciais. Temas desafiadores como a resposta a desastres naturais, a pesquisa sobre mudanças climáticas e a detecção de vazamentos de óleo e de pesca ilegal exigem imagens repetidas e oportunas, independentemente do clima ou da hora do dia. Esse esforço compartilhado para obter amplas capacidades de imageamento SAR a partir de novos desenvolvimentos tecnológicos impacta toda a indústria de observação da Terra e seus usuários finais.": "Al dotar a la ESA de datos de ICEYE, la constelación ayuda a moldear el futuro de la observación de nuestro planeta desde el espacio. Los datos recopilados por ICEYE benefician tanto a investigadores como a una amplia gama de industrias comerciales. Temas desafiantes como la respuesta a desastres naturales, la investigación del cambio climático y la detección de derrames de petróleo y de pesca ilegal requieren imágenes repetidas y oportunas, sin importar las condiciones meteorológicas ni la hora del día. Este esfuerzo compartido por obtener amplias capacidades de imágenes SAR a partir de nuevos desarrollos tecnológicos impacta a toda la industria de observación de la Tierra y a sus usuarios finales.",
+  "“A primeira missão SAR bem-sucedida da ICEYE, a ICEYE-X1, e a resposta visionária da ESA ao New Space abriram uma oportunidade extraordinária de avançarmos juntos”, disse Rafal Modrzewski, CEO e cofundador da ICEYE.": "“La exitosa primera misión SAR de ICEYE, ICEYE-X1, y la respuesta visionaria de la ESA al New Space han dado lugar a una oportunidad extraordinaria de avanzar juntos”, dijo Rafal Modrzewski, CEO y cofundador de ICEYE.",
+  "A ICEYE anunciou recentemente colaborações com duas outras entidades europeias, a Kongsberg Satellite Service (KSAT) e a Aker Arctic, para coletar e fornecer dados SAR para monitoramento marítimo e de gelo. A ICEYE segue no cronograma para lançar seus próximos dois satélites com SAR, ICEYE-X2 e ICEYE-X3, ainda este ano.": "ICEYE anunció recientemente colaboraciones con otras dos entidades europeas, Kongsberg Satellite Service (KSAT) y Aker Arctic, para recopilar y proporcionar datos SAR para el monitoreo marítimo y de hielo. ICEYE sigue en camino de lanzar sus próximos dos satélites con SAR, ICEYE-X2 e ICEYE-X3, a finales de este año.",
+  "Sobre a Agência Espacial Europeia": "Sobre la Agencia Espacial Europea",
+  "A Agência Espacial Europeia (ESA) é a porta de entrada da Europa para o espaço. Sua missão é moldar o desenvolvimento da capacidade espacial europeia e garantir que o investimento no espaço continue trazendo benefícios aos cidadãos da Europa e do mundo. A ESA é uma organização internacional com 22 Estados-Membros. Ao coordenar os recursos financeiros e intelectuais de seus membros, pode realizar programas e atividades muito além do alcance de qualquer país europeu isolado.": "La Agencia Espacial Europea (ESA) es la puerta de Europa al espacio. Su misión es moldear el desarrollo de la capacidad espacial europea y asegurar que la inversión en el espacio siga beneficiando a los ciudadanos de Europa y del mundo. La ESA es una organización internacional con 22 Estados miembros. Al coordinar los recursos financieros e intelectuales de sus miembros, puede emprender programas y actividades que van mucho más allá del alcance de cualquier país europeo por sí solo.",
+  "A ICEYE e a Agência Espacial Europeia anunciam parceria para mudar o futuro da observação da Terra": "ICEYE y la Agencia Espacial Europea anuncian una alianza para cambiar el futuro de la observación de la Tierra",
+  "Agência Espacial Europeia (ESA)": "Agencia Espacial Europea (ESA)",
+  "Agência espacial intergovernamental europeia.": "Agencia espacial intergubernamental europea.",
+  "Em setembro de 2026 a ESA selecionou o consórcio ARISE, liderado pela ICEYE, para um estudo de arquitetura de 12+8 meses do EOGS, o serviço de inteligência espacial da UE. Cooperação com a ICEYE desde 2018.": "En septiembre de 2026 la ESA seleccionó al consorcio ARISE, liderado por ICEYE, para un estudio de arquitectura de 12+8 meses de EOGS, el servicio de inteligencia espacial de la UE. Cooperación con ICEYE desde 2018.",
+  "Espacial": "Espacial",
+  "Contrato público": "Contrato público"
+ }
+}

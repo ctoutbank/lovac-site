@@ -1,0 +1,195 @@
+{
+ "slug": "kt-sat",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "KT SAT",
+  "KT SAT"
+ ],
+ "country": [
+  "Coreia do Sul",
+  "South Korea"
+ ],
+ "date": [
+  "23 de julho de 2026",
+  "July 23, 2026"
+ ],
+ "img": "https://www.iceye.com/hubfs/KTsat-ICEYE-PR-widePR.png?width=1800",
+ "title": [
+  "ICEYE e KT SAT levam inteligência de inundação em tempo quase real à Coreia do Sul",
+  "ICEYE and KT SAT partner to bring near real-time flood intelligence to South Korea"
+ ],
+ "sub": [
+  "Primeira implantação das ICEYE Solutions na Coreia do Sul e primeiro uso da tecnologia pelo governo coreano, com a KT SAT oferecendo monitoramento de enchentes a órgãos públicos e empresas.",
+  "The first deployment of ICEYE Solutions in South Korea and the first use of the technology by the Korean Government, with KT SAT offering flood monitoring to government agencies and commercial organizations."
+ ],
+ "secs": [
+  [
+   [
+    "O que foi acordado",
+    "What was agreed"
+   ],
+   [
+    "Em 23 de julho de 2026, a ICEYE anunciou uma parceria estratégica com a KT SAT para levar soluções avançadas de monitoramento de enchentes a órgãos do governo sul-coreano e a organizações comerciais. É a primeira implantação das ICEYE Solutions na Coreia do Sul e o primeiro uso da tecnologia pelo governo coreano.",
+    "On July 23, 2026, ICEYE announced a strategic partnership with KT SAT to deliver advanced flood monitoring solutions to South Korean government agencies and commercial organizations. The partnership marks the first deployment of ICEYE Solutions in South Korea and the first use of the technology by the Korean Government."
+   ]
+  ],
+  [
+   [
+    "O que a KT SAT oferece",
+    "What KT SAT offers"
+   ],
+   [
+    "A KT SAT usará as ICEYE Solutions, incluindo produtos de dados gerados pela constelação de satélites SAR da ICEYE, para oferecer monitoramento de riscos e inteligência sobre danos de enchentes em tempo quase real. Ao mercado sul-coreano, oferecerá um conjunto de soluções de dados prontos para GIS, incluindo monitoramento de enchentes e de subsidência do solo, para melhorar a consciência situacional antes, durante e depois de desastres naturais.",
+    "KT SAT will use ICEYE Solutions, including data products generated from ICEYE's SAR satellite constellation, to provide near real-time hazard monitoring and flood damage intelligence. For the South Korean market it will offer a suite of GIS-ready data solutions, including flood monitoring and land subsidence monitoring, helping customers improve situational awareness before, during and after natural disasters."
+   ]
+  ],
+  [
+   [
+    "Uso pelo governo coreano",
+    "Use by the Korean Government"
+   ],
+   [
+    "O governo da Coreia usará a solução Flood Rapid Impact da ICEYE durante a temporada anual de monções. Em poucas horas após os primeiros sinais de uma enchente, a solução entrega mapas detalhados da extensão da inundação, derivados de observações SAR, dando aos gestores de emergência uma compreensão em tempo quase real da escala do evento e das áreas mais afetadas, mesmo com nuvens, fumaça ou escuridão.",
+    "The Korean Government will use ICEYE's Flood Rapid Impact solution during the country's annual monsoon season. Within hours of the first signs of a flood event, the solution delivers detailed flood extent maps derived from SAR satellite observations, giving emergency managers a near real-time understanding of a flood's scale and the areas most affected, even through cloud cover, smoke or darkness."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo Joowhan Lee, da KT SAT, a ICEYE tem condições de se tornar uma provedora-chave de inteligência em tempo real durante as piores enchentes da Coreia do Sul. A parceria deve se ampliar com o tempo para atender mais órgãos governamentais locais e clientes comerciais, com soluções de dados por satélite para gestão de emergências, monitoramento ambiental e planejamento de resiliência.",
+    "According to Joowhan Lee of KT SAT, ICEYE is positioned to become a key provider of real-time intelligence during South Korea's most severe flood events. The partnership is expected to expand over time to support additional local government agencies and commercial customers with satellite-based data solutions for emergency management, environmental monitoring and broader resilience planning."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "1ª",
+   "1st",
+   "implantação das ICEYE Solutions na Coreia do Sul",
+   "deployment of ICEYE Solutions in South Korea"
+  ],
+  [
+   "Flood Rapid Impact",
+   "Flood Rapid Impact",
+   "solução usada pelo governo coreano na temporada de monções",
+   "solution used by the Korean Government in monsoon season"
+  ],
+  [
+   "Jul 2026",
+   "Jul 2026",
+   "parceria estratégica anunciada",
+   "strategic partnership announced"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-and-kt-sat-partner-to-bring-near-real-time-flood-intelligence-to-south-korea",
+   [
+    "Comunicado da ICEYE (jul/2026)",
+    "ICEYE press release (Jul 2026)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-kt-sat-partner-to-bring-near-real-time-flood-intelligence-to-south-korea",
+    "title": {
+     "en": "ICEYE and KT SAT partner to bring near real-time flood intelligence to South Korea",
+     "pt": "ICEYE e KT SAT firmam parceria para levar inteligência de inundação em tempo quase real à Coreia do Sul"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "The first deployment of ICEYE Solutions in South Korea delivers advanced flood intelligence to support faster, more informed disaster response",
+      "pt": "A primeira implantação das ICEYE Solutions na Coreia do Sul entrega inteligência avançada de inundação para apoiar uma resposta a desastres mais rápida e bem informada"
+     },
+     {
+      "t": "p",
+      "en": "SEOUL, Korea – July 23, 2026 – ICEYE, the world leader in sovereign intelligence from space, today announced a strategic partnership with KT SAT to deliver advanced flood monitoring solutions to South Korean government agencies and commercial organizations.The partnership marks the first deployment of ICEYE Solutions in South Korea and the first use of the technology by the Korean Government. Under the agreement, KT SAT will leverage ICEYE Solutions, including data products generated from ICEYE's world-leading SAR satellite constellation, to provide near real-time hazard monitoring and flood damage intelligence that supports faster, more informed disaster response.",
+      "pt": "SEUL, Coreia, 23 de julho de 2026. A ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciou hoje uma parceria estratégica com a KT SAT para levar soluções avançadas de monitoramento de enchentes a órgãos do governo sul-coreano e a organizações comerciais. A parceria marca a primeira implantação das ICEYE Solutions na Coreia do Sul e o primeiro uso da tecnologia pelo governo coreano. Pelo acordo, a KT SAT usará as ICEYE Solutions, incluindo produtos de dados gerados pela constelação de satélites SAR líder mundial da ICEYE, para oferecer monitoramento de riscos em tempo quase real e inteligência sobre danos de enchentes, que apoiam uma resposta a desastres mais rápida e bem informada."
+     },
+     {
+      "t": "p",
+      "en": "Through the partnership, KT SAT will offer a suite of GIS-ready data solutions for the South Korean market, including flood monitoring and land subsidence monitoring, helping customers improve situational awareness before, during, and after natural disasters.",
+      "pt": "Por meio da parceria, a KT SAT oferecerá ao mercado sul-coreano um conjunto de soluções de dados prontos para GIS, incluindo monitoramento de enchentes e de subsidência do solo, ajudando os clientes a melhorar a consciência situacional antes, durante e depois de desastres naturais."
+     },
+     {
+      "t": "p",
+      "en": "\"ICEYE is positioned to become a key provider of real-time intelligence during South Korea's most severe flood events,\" said Joowhan Lee, Senior Sales Manager at KT SAT. \"By combining our satellite capabilities with KT SAT's local expertise, we can help organizations make faster, more informed decisions when every minute matters.\"",
+      "pt": "“A ICEYE está posicionada para se tornar uma provedora-chave de inteligência em tempo real durante as enchentes mais graves da Coreia do Sul”, disse Joowhan Lee, gerente sênior de vendas da KT SAT. “Ao combinar as capacidades de satélite com a experiência local da KT SAT, podemos ajudar as organizações a tomar decisões mais rápidas e bem informadas quando cada minuto conta.”"
+     },
+     {
+      "t": "p",
+      "en": "The Korean Government will utilize ICEYE's Flood Rapid Impact solution during the country's annual monsoon season. Within hours of the first signs of a flood event, the solution delivers detailed flood extent maps derived from SAR satellite observations, providing emergency managers with a near real-time understanding of a flood's scale and the areas most affected, even through cloud cover, smoke, or darkness.",
+      "pt": "O governo da Coreia usará a solução Flood Rapid Impact da ICEYE durante a temporada anual de monções do país. Em poucas horas após os primeiros sinais de uma enchente, a solução entrega mapas detalhados da extensão da inundação, derivados de observações por satélite SAR, dando aos gestores de emergência uma compreensão em tempo quase real da escala da enchente e das áreas mais afetadas, mesmo com nuvens, fumaça ou escuridão."
+     },
+     {
+      "t": "p",
+      "en": "The partnership is also expected to expand over time to support additional local government agencies and commercial customers with satellite-based data solutions for emergency management, environmental monitoring, and broader resilience planning.",
+      "pt": "Espera-se também que a parceria se amplie com o tempo para atender mais órgãos governamentais locais e clientes comerciais com soluções de dados por satélite para gestão de emergências, monitoramento ambiental e planejamento de resiliência em sentido mais amplo."
+     },
+     {
+      "t": "p",
+      "en": "\"Our partnership with KT SAT represents an important milestone as we expand ICEYE Solutions into South Korea,\" said Eric Rhee, Mission Sales Director, Korea at ICEYE. \"Together, we're helping government agencies and commercial organizations access timely, actionable flood intelligence that enables faster response and better-informed decisions before, during, and after disasters.\"",
+      "pt": "“Nossa parceria com a KT SAT representa um marco importante na expansão das ICEYE Solutions para a Coreia do Sul”, disse Eric Rhee, diretor de Vendas de Missão para a Coreia da ICEYE. “Juntos, ajudamos órgãos governamentais e organizações comerciais a acessar inteligência de inundação oportuna e acionável, que permite resposta mais rápida e decisões mais bem informadas antes, durante e depois de desastres.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "KT SAT",
+  "domain": "ktsat.com",
+  "desc": "Operadora sul-coreana de comunicações por satélite.",
+  "country": "Coreia do Sul",
+  "sector": "Telecomunicações",
+  "relation": "Revendedor",
+  "explanation": "Parceria de julho de 2026: a KT SAT oferece as ICEYE Solutions (monitoramento de enchentes e de subsidência) no mercado sul-coreano; o governo usará o Flood Rapid Impact."
+ },
+ "topics": [
+  "floods",
+  "civil-protection",
+  "government"
+ ],
+ "es": {
+  "KT SAT": "KT SAT",
+  "Coreia do Sul": "Corea del Sur",
+  "23 de julho de 2026": "23 de julio de 2026",
+  "ICEYE e KT SAT levam inteligência de inundação em tempo quase real à Coreia do Sul": "ICEYE y KT SAT llevan inteligencia de inundación en tiempo casi real a Corea del Sur",
+  "Primeira implantação das ICEYE Solutions na Coreia do Sul e primeiro uso da tecnologia pelo governo coreano, com a KT SAT oferecendo monitoramento de enchentes a órgãos públicos e empresas.": "Primera implementación de ICEYE Solutions en Corea del Sur y primer uso de la tecnología por el gobierno coreano, con KT SAT ofreciendo monitoreo de inundaciones a organismos públicos y empresas.",
+  "O que foi acordado": "Qué se acordó",
+  "Em 23 de julho de 2026, a ICEYE anunciou uma parceria estratégica com a KT SAT para levar soluções avançadas de monitoramento de enchentes a órgãos do governo sul-coreano e a organizações comerciais. É a primeira implantação das ICEYE Solutions na Coreia do Sul e o primeiro uso da tecnologia pelo governo coreano.": "El 23 de julio de 2026, ICEYE anunció una alianza estratégica con KT SAT para llevar soluciones avanzadas de monitoreo de inundaciones a organismos del gobierno surcoreano y a organizaciones comerciales. Es la primera implementación de ICEYE Solutions en Corea del Sur y el primer uso de la tecnología por parte del gobierno coreano.",
+  "O que a KT SAT oferece": "Qué ofrece KT SAT",
+  "A KT SAT usará as ICEYE Solutions, incluindo produtos de dados gerados pela constelação de satélites SAR da ICEYE, para oferecer monitoramento de riscos e inteligência sobre danos de enchentes em tempo quase real. Ao mercado sul-coreano, oferecerá um conjunto de soluções de dados prontos para GIS, incluindo monitoramento de enchentes e de subsidência do solo, para melhorar a consciência situacional antes, durante e depois de desastres naturais.": "KT SAT usará ICEYE Solutions, incluidos productos de datos generados por la constelación de satélites SAR de ICEYE, para ofrecer monitoreo de amenazas e inteligencia sobre daños por inundación en tiempo casi real. Para el mercado surcoreano ofrecerá un conjunto de soluciones de datos listas para GIS, incluidos monitoreo de inundaciones y de subsidencia del terreno, para mejorar la conciencia situacional antes, durante y después de los desastres naturales.",
+  "Uso pelo governo coreano": "Uso por el gobierno coreano",
+  "O governo da Coreia usará a solução Flood Rapid Impact da ICEYE durante a temporada anual de monções. Em poucas horas após os primeiros sinais de uma enchente, a solução entrega mapas detalhados da extensão da inundação, derivados de observações SAR, dando aos gestores de emergência uma compreensão em tempo quase real da escala do evento e das áreas mais afetadas, mesmo com nuvens, fumaça ou escuridão.": "El gobierno de Corea usará la solución Flood Rapid Impact de ICEYE durante la temporada anual de monzones. En pocas horas tras las primeras señales de una inundación, la solución entrega mapas detallados de la extensión de la inundación, derivados de observaciones SAR, y da a los gestores de emergencias una comprensión en tiempo casi real de la escala del evento y de las áreas más afectadas, incluso con nubes, humo u oscuridad.",
+  "Por que importa": "Por qué importa",
+  "Segundo Joowhan Lee, da KT SAT, a ICEYE tem condições de se tornar uma provedora-chave de inteligência em tempo real durante as piores enchentes da Coreia do Sul. A parceria deve se ampliar com o tempo para atender mais órgãos governamentais locais e clientes comerciais, com soluções de dados por satélite para gestão de emergências, monitoramento ambiental e planejamento de resiliência.": "Según Joowhan Lee, de KT SAT, ICEYE está en condiciones de convertirse en un proveedor clave de inteligencia en tiempo real durante las inundaciones más graves de Corea del Sur. Se espera que la alianza se amplíe con el tiempo para atender a más organismos de gobiernos locales y clientes comerciales con soluciones de datos satelitales para gestión de emergencias, monitoreo ambiental y planificación de la resiliencia.",
+  "1ª": "1.ª",
+  "implantação das ICEYE Solutions na Coreia do Sul": "implementación de ICEYE Solutions en Corea del Sur",
+  "Flood Rapid Impact": "Flood Rapid Impact",
+  "solução usada pelo governo coreano na temporada de monções": "solución usada por el gobierno coreano en la temporada de monzones",
+  "Jul 2026": "Jul 2026",
+  "parceria estratégica anunciada": "alianza estratégica anunciada",
+  "Comunicado da ICEYE (jul/2026)": "Comunicado de ICEYE (jul/2026)",
+  "ICEYE e KT SAT firmam parceria para levar inteligência de inundação em tempo quase real à Coreia do Sul": "ICEYE y KT SAT se asocian para llevar inteligencia de inundación en tiempo casi real a Corea del Sur",
+  "A primeira implantação das ICEYE Solutions na Coreia do Sul entrega inteligência avançada de inundação para apoiar uma resposta a desastres mais rápida e bem informada": "La primera implementación de ICEYE Solutions en Corea del Sur entrega inteligencia avanzada de inundación para apoyar una respuesta a desastres más rápida e informada",
+  "SEUL, Coreia, 23 de julho de 2026. A ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciou hoje uma parceria estratégica com a KT SAT para levar soluções avançadas de monitoramento de enchentes a órgãos do governo sul-coreano e a organizações comerciais. A parceria marca a primeira implantação das ICEYE Solutions na Coreia do Sul e o primeiro uso da tecnologia pelo governo coreano. Pelo acordo, a KT SAT usará as ICEYE Solutions, incluindo produtos de dados gerados pela constelação de satélites SAR líder mundial da ICEYE, para oferecer monitoramento de riscos em tempo quase real e inteligência sobre danos de enchentes, que apoiam uma resposta a desastres mais rápida e bem informada.": "SEÚL, Corea, 23 de julio de 2026. ICEYE, líder mundial en inteligencia soberana desde el espacio, anunció hoy una alianza estratégica con KT SAT para llevar soluciones avanzadas de monitoreo de inundaciones a organismos del gobierno surcoreano y a organizaciones comerciales. La alianza marca la primera implementación de ICEYE Solutions en Corea del Sur y el primer uso de la tecnología por parte del gobierno coreano. Según el acuerdo, KT SAT aprovechará ICEYE Solutions, incluidos productos de datos generados por la constelación de satélites SAR líder mundial de ICEYE, para ofrecer monitoreo de amenazas en tiempo casi real e inteligencia sobre daños por inundación, que apoyan una respuesta a desastres más rápida e informada.",
+  "Por meio da parceria, a KT SAT oferecerá ao mercado sul-coreano um conjunto de soluções de dados prontos para GIS, incluindo monitoramento de enchentes e de subsidência do solo, ajudando os clientes a melhorar a consciência situacional antes, durante e depois de desastres naturais.": "Mediante la alianza, KT SAT ofrecerá al mercado surcoreano un conjunto de soluciones de datos listas para GIS, incluidos monitoreo de inundaciones y de subsidencia del terreno, ayudando a los clientes a mejorar la conciencia situacional antes, durante y después de los desastres naturales.",
+  "“A ICEYE está posicionada para se tornar uma provedora-chave de inteligência em tempo real durante as enchentes mais graves da Coreia do Sul”, disse Joowhan Lee, gerente sênior de vendas da KT SAT. “Ao combinar as capacidades de satélite com a experiência local da KT SAT, podemos ajudar as organizações a tomar decisões mais rápidas e bem informadas quando cada minuto conta.”": "“ICEYE está posicionada para convertirse en un proveedor clave de inteligencia en tiempo real durante las inundaciones más graves de Corea del Sur”, dijo Joowhan Lee, gerente senior de ventas de KT SAT. “Al combinar las capacidades satelitales con la experiencia local de KT SAT, podemos ayudar a las organizaciones a tomar decisiones más rápidas e informadas cuando cada minuto cuenta.”",
+  "O governo da Coreia usará a solução Flood Rapid Impact da ICEYE durante a temporada anual de monções do país. Em poucas horas após os primeiros sinais de uma enchente, a solução entrega mapas detalhados da extensão da inundação, derivados de observações por satélite SAR, dando aos gestores de emergência uma compreensão em tempo quase real da escala da enchente e das áreas mais afetadas, mesmo com nuvens, fumaça ou escuridão.": "El gobierno de Corea usará la solución Flood Rapid Impact de ICEYE durante la temporada anual de monzones del país. En pocas horas tras las primeras señales de una inundación, la solución entrega mapas detallados de la extensión de la inundación, derivados de observaciones satelitales SAR, y da a los gestores de emergencias una comprensión en tiempo casi real de la escala de la inundación y de las áreas más afectadas, incluso con nubes, humo u oscuridad.",
+  "Espera-se também que a parceria se amplie com o tempo para atender mais órgãos governamentais locais e clientes comerciais com soluções de dados por satélite para gestão de emergências, monitoramento ambiental e planejamento de resiliência em sentido mais amplo.": "También se espera que la alianza se amplíe con el tiempo para atender a más organismos de gobiernos locales y clientes comerciales con soluciones de datos satelitales para gestión de emergencias, monitoreo ambiental y planificación de la resiliencia en un sentido más amplio.",
+  "“Nossa parceria com a KT SAT representa um marco importante na expansão das ICEYE Solutions para a Coreia do Sul”, disse Eric Rhee, diretor de Vendas de Missão para a Coreia da ICEYE. “Juntos, ajudamos órgãos governamentais e organizações comerciais a acessar inteligência de inundação oportuna e acionável, que permite resposta mais rápida e decisões mais bem informadas antes, durante e depois de desastres.”": "“Nuestra alianza con KT SAT representa un hito importante en la expansión de ICEYE Solutions a Corea del Sur”, dijo Eric Rhee, director de Ventas de Misión para Corea de ICEYE. “Juntos, ayudamos a organismos gubernamentales y organizaciones comerciales a acceder a inteligencia de inundación oportuna y accionable, que permite una respuesta más rápida y decisiones mejor informadas antes, durante y después de los desastres.”",
+  "Operadora sul-coreana de comunicações por satélite.": "Operadora surcoreana de comunicaciones por satélite.",
+  "Parceria de julho de 2026: a KT SAT oferece as ICEYE Solutions (monitoramento de enchentes e de subsidência) no mercado sul-coreano; o governo usará o Flood Rapid Impact.": "Alianza de julio de 2026: KT SAT ofrece ICEYE Solutions (monitoreo de inundaciones y de subsidencia) en el mercado surcoreano; el gobierno usará Flood Rapid Impact.",
+  "Telecomunicações": "Telecomunicaciones",
+  "Revendedor": "Revendedor"
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "slug": "windward",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "Windward",
+  "Windward"
+ ],
+ "country": [
+  "Israel",
+  "Israel"
+ ],
+ "date": [
+  "4 de julho de 2023",
+  "July 4, 2023"
+ ],
+ "img": "https://www.iceye.com/hubfs/SAR-Strip_Philippines_blog.jpeg?width=1800",
+ "title": [
+  "ICEYE e Windward combinam dados SAR, AIS e IA marítima para a consciência do domínio marítimo",
+  "ICEYE and Windward combine SAR data, AIS and maritime AI for maritime domain awareness"
+ ],
+ "sub": [
+  "A Windward integrou dados SAR da ICEYE a AIS e algoritmos de IA para ajudar uma unidade de inteligência a obter provas de presença militar estrangeira na ZEE das Filipinas.",
+  "Windward combined ICEYE SAR data with AIS and AI algorithms to help an intelligence unit obtain evidence of foreign military presence in the Philippines EEZ."
+ ],
+ "secs": [
+  [
+   [
+    "A parceria",
+    "The partnership"
+   ],
+   [
+    "A Windward é descrita pela ICEYE como parceira. As duas empresas defendem que o compartilhamento de informações é a base das soluções futuras e incentivam organizações militares e policiais a enfrentar de forma multilateral as atividades marítimas ilícitas, em vez de depender apenas de sensores nacionais sigilosos.",
+    "ICEYE describes Windward as a partner. Both companies hold that information sharing is the foundation of future solutions and encourage military and law enforcement organizations to address illicit maritime activity multilaterally, rather than relying only on classified national sensors."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "A ICEYE fornece imagens SAR da sua constelação, como uma imagem em modo Strip que permitiu detectar embarcações suspeitas na zona econômica exclusiva (ZEE) das Filipinas. A Windward sobrepõe essas imagens às suas camadas de identidade fundidas, com AIS, IA marítima e imagens ópticas, e destaca as informações acionáveis para aprofundar a investigação.",
+    "ICEYE provides SAR imagery from its constellation, such as a Strip mode image that made it possible to detect suspected vessels in the Philippines exclusive economic zone (EEZ). Windward overlays it with its fused identity layers, combining AIS, maritime AI and optical imagery, and highlights actionable insights to take the investigation deeper."
+   ]
+  ],
+  [
+   [
+    "Caso C4ADS",
+    "The C4ADS case"
+   ],
+   [
+    "Em um estudo de caso separado, a ICEYE mostra como seus dados SAR e a IA marítima da Windward permitiram à C4ADS detectar uma provável transferência de petróleo entre navios sob a cobertura da noite, sob o título “Dark vessels brought to light: detecting oil trafficking from space”.",
+    "In a separate case study, ICEYE shows how its SAR data and Windward’s maritime AI enabled C4ADS to detect a likely ship-to-ship oil transfer under the cover of night, titled “Dark vessels brought to light: Detecting oil trafficking from space”."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "Segundo Matthew Morris, da ICEYE US, os dados comerciais de sensoriamento remoto podem ser compartilhados sem limite com aliados e parceiros, o que normalmente não se faz com os meios técnicos nacionais. A fusão de fontes nacionais e comerciais, integrada a um quadro operacional comum, sustenta a consciência persistente no domínio marítimo.",
+    "According to Matthew Morris of ICEYE US, commercial remote sensing data can be shared without limit with allies and partners, which typically cannot be done with national technical means. Fusing national and commercial sources, integrated into a common operating picture, underpins persistent awareness in the maritime domain."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "Modo Strip",
+   "Strip mode",
+   "imagem SAR que detectou embarcações suspeitas",
+   "SAR image that detected suspected vessels"
+  ],
+  [
+   "SAR + AIS + IA",
+   "SAR + AIS + AI",
+   "fontes fundidas na plataforma da Windward",
+   "sources fused in the Windward platform"
+  ],
+  [
+   "ZEE das Filipinas",
+   "Philippines EEZ",
+   "área do caso documentado",
+   "area of the documented case"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/blog/iceye-and-windward-maritime-domain-awareness",
+   [
+    "Blog da ICEYE: consciência do domínio marítimo (2023)",
+    "ICEYE blog: maritime domain awareness (2023)"
+   ]
+  ],
+  [
+   "https://www.iceye.com/lp/case-study-detecting-oil-trafficking-from-space",
+   [
+    "Estudo de caso da ICEYE: tráfico de petróleo (C4ADS)",
+    "ICEYE case study: oil trafficking (C4ADS)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/blog/iceye-and-windward-maritime-domain-awareness",
+    "title": {
+     "en": "Combining SAR with AI & Optical Imagery to Support Maritime Awareness",
+     "pt": "Combinando SAR com IA e imagens ópticas para apoiar a consciência marítima"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "ICEYE’s mission is to enable everyone to make better decisions based on timely & reliable Earth Observation data.",
+      "pt": "A missão da ICEYE é permitir que todos tomem melhores decisões com base em dados de observação da Terra oportunos e confiáveis."
+     },
+     {
+      "t": "p",
+      "en": "Capturing a full picture of the Maritime Domain provides a daunting challenge that is multi-faceted in nature. A multi-faceted problem requires a solution that is commensurate in complexity and agility.",
+      "pt": "Obter um retrato completo do domínio marítimo é um desafio imenso e de natureza multifacetada. Um problema multifacetado exige uma solução à altura em complexidade e agilidade."
+     },
+     {
+      "t": "p",
+      "en": "In many cases, nations attempting to detect and counter suspicious maritime activities must employ multiple sources of data from highly classified National-level sensors. Unfortunately, this methodology drastically limits the ability to share relevant information with Allies and Partners.",
+      "pt": "Em muitos casos, as nações que tentam detectar e combater atividades marítimas suspeitas precisam empregar várias fontes de dados de sensores nacionais altamente sigilosos. Infelizmente, essa metodologia limita drasticamente a capacidade de compartilhar informações relevantes com aliados e parceiros."
+     },
+     {
+      "t": "h",
+      "en": "Multi-Source Intelligence to Overcome the Challenge of Capturing the Maritime Activities",
+      "pt": "Inteligência de múltiplas fontes para superar o desafio de captar as atividades marítimas"
+     },
+     {
+      "t": "p",
+      "en": "Like ICEYE, our partner Windward AI believes information sharing is the foundation of future solutions, and encourages military and law enforcement organizations to multi-laterally address nefarious maritime activities. Windward recently performed an impressive feat, by incorporating ICEYE SAR data with AIS and advanced AI algorithms; helping a leading intelligence unit obtain evidence of foreign military presence in the Philippines EEZ. Windward’s solution seamlessly integrated SAR imagery with maritime AI and optical imagery, which produced actionable insights for host-nation decision makers to address.",
+      "pt": "Assim como a ICEYE, nossa parceira Windward AI acredita que o compartilhamento de informações é a base das soluções do futuro e incentiva organizações militares e policiais a enfrentar de forma multilateral as atividades marítimas ilícitas. A Windward realizou recentemente um feito notável ao combinar dados SAR da ICEYE com AIS e algoritmos avançados de IA, ajudando uma importante unidade de inteligência a obter provas da presença militar estrangeira na ZEE das Filipinas. A solução da Windward integrou de forma contínua imagens SAR, IA marítima e imagens ópticas, o que gerou informações acionáveis para os tomadores de decisão do país anfitrião."
+     },
+     {
+      "t": "p",
+      "en": "This Strip mode image acquired by ICEYE SAR satellite constellation enabled detecting suspected vessels in Phillippines EEZ. Next, the image was integrated it into the Windward platform, overlaid with Windward AI’s fused identity layers, the actionable insights were highlighted to help drive the investigation deeper. See our Case Study with Windward below to discover more.",
+      "pt": "Esta imagem em modo Strip, adquirida pela constelação de satélites SAR da ICEYE, permitiu detectar embarcações suspeitas na ZEE das Filipinas. Em seguida, a imagem foi integrada à plataforma da Windward e sobreposta às camadas de identidade fundidas da Windward AI; as informações acionáveis foram destacadas para aprofundar a investigação. Veja abaixo o nosso estudo de caso com a Windward para saber mais."
+     },
+     {
+      "t": "p",
+      "en": "Matthew Morris, Director, Defence & Civil, ICEYE US – “To achieve persistent awareness in the maritime domain, military and law enforcement organizations must pursue comprehensive and holistic tactics. This includes the fusion of multi-source intelligence, from both National and Commercial, to provide a timely and accurate depiction of open sea activities; ideally integrated into an interoperable common operating picture (COP). The luxury of commercial remote sensing data is that it is infinitely shareable to our Allies and Partners, which typically cannot be done with National Technical Means (NTM). Never before has persistent data and seamless integration into the Intelligence Cycle been so readily available.“",
+      "pt": "Matthew Morris, diretor de Defesa e Civil da ICEYE US: “Para alcançar consciência persistente no domínio marítimo, as organizações militares e policiais precisam adotar táticas abrangentes e holísticas. Isso inclui a fusão de inteligência de múltiplas fontes, nacionais e comerciais, para oferecer um retrato oportuno e preciso das atividades em alto-mar, idealmente integrado a um quadro operacional comum (COP) interoperável. A vantagem dos dados comerciais de sensoriamento remoto é que podem ser compartilhados sem limite com nossos aliados e parceiros, o que normalmente não se faz com os meios técnicos nacionais (NTM). Nunca antes dados persistentes e a integração contínua ao ciclo de inteligência estiveram tão disponíveis.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Windward",
+  "domain": "windward.ai",
+  "desc": "Empresa de IA marítima e inteligência de risco.",
+  "country": "Israel",
+  "sector": "Marítimo",
+  "relation": "Parceiro tecnológico",
+  "explanation": "A Windward integra dados SAR da ICEYE a AIS e IA marítima para a consciência do domínio marítimo, como na detecção de embarcações suspeitas na ZEE das Filipinas e no caso C4ADS de tráfico de petróleo."
+ },
+ "topics": [
+  "maritime",
+  "defence-borders"
+ ],
+ "es": {
+  "A missão da ICEYE é permitir que todos tomem melhores decisões com base em dados de observação da Terra oportunos e confiáveis.": "La misión de ICEYE es permitir que todos tomen mejores decisiones a partir de datos de observación de la Tierra oportunos y confiables.",
+  "Obter um retrato completo do domínio marítimo é um desafio imenso e de natureza multifacetada. Um problema multifacetado exige uma solução à altura em complexidade e agilidade.": "Obtener una imagen completa del dominio marítimo es un desafío enorme y de naturaleza multifacética. Un problema multifacético requiere una solución acorde en complejidad y agilidad.",
+  "Em muitos casos, as nações que tentam detectar e combater atividades marítimas suspeitas precisam empregar várias fontes de dados de sensores nacionais altamente sigilosos. Infelizmente, essa metodologia limita drasticamente a capacidade de compartilhar informações relevantes com aliados e parceiros.": "En muchos casos, las naciones que intentan detectar y contrarrestar actividades marítimas sospechosas deben emplear múltiples fuentes de datos de sensores nacionales altamente clasificados. Lamentablemente, esta metodología limita drásticamente la capacidad de compartir información relevante con aliados y socios.",
+  "Inteligência de múltiplas fontes para superar o desafio de captar as atividades marítimas": "Inteligencia de múltiples fuentes para superar el desafío de captar las actividades marítimas",
+  "Assim como a ICEYE, nossa parceira Windward AI acredita que o compartilhamento de informações é a base das soluções do futuro e incentiva organizações militares e policiais a enfrentar de forma multilateral as atividades marítimas ilícitas. A Windward realizou recentemente um feito notável ao combinar dados SAR da ICEYE com AIS e algoritmos avançados de IA, ajudando uma importante unidade de inteligência a obter provas da presença militar estrangeira na ZEE das Filipinas. A solução da Windward integrou de forma contínua imagens SAR, IA marítima e imagens ópticas, o que gerou informações acionáveis para os tomadores de decisão do país anfitrião.": "Al igual que ICEYE, nuestro socio Windward AI cree que el intercambio de información es la base de las soluciones del futuro y alienta a las organizaciones militares y policiales a abordar de forma multilateral las actividades marítimas ilícitas. Windward logró recientemente una hazaña notable al incorporar datos SAR de ICEYE con AIS y algoritmos avanzados de IA, lo que ayudó a una importante unidad de inteligencia a obtener pruebas de la presencia militar extranjera en la ZEE de Filipinas. La solución de Windward integró sin fisuras imágenes SAR con IA marítima e imágenes ópticas, lo que produjo información accionable para los tomadores de decisiones del país anfitrión.",
+  "Esta imagem em modo Strip, adquirida pela constelação de satélites SAR da ICEYE, permitiu detectar embarcações suspeitas na ZEE das Filipinas. Em seguida, a imagem foi integrada à plataforma da Windward e sobreposta às camadas de identidade fundidas da Windward AI; as informações acionáveis foram destacadas para aprofundar a investigação. Veja abaixo o nosso estudo de caso com a Windward para saber mais.": "Esta imagen en modo Strip, adquirida por la constelación de satélites SAR de ICEYE, permitió detectar embarcaciones sospechosas en la ZEE de Filipinas. Luego, la imagen se integró en la plataforma de Windward y se superpuso a las capas de identidad fusionadas de Windward AI; la información accionable se destacó para profundizar la investigación. Consulte abajo nuestro estudio de caso con Windward para saber más.",
+  "Matthew Morris, diretor de Defesa e Civil da ICEYE US: “Para alcançar consciência persistente no domínio marítimo, as organizações militares e policiais precisam adotar táticas abrangentes e holísticas. Isso inclui a fusão de inteligência de múltiplas fontes, nacionais e comerciais, para oferecer um retrato oportuno e preciso das atividades em alto-mar, idealmente integrado a um quadro operacional comum (COP) interoperável. A vantagem dos dados comerciais de sensoriamento remoto é que podem ser compartilhados sem limite com nossos aliados e parceiros, o que normalmente não se faz com os meios técnicos nacionais (NTM). Nunca antes dados persistentes e a integração contínua ao ciclo de inteligência estiveram tão disponíveis.”": "Matthew Morris, director de Defensa y Civil de ICEYE US: “Para lograr una conciencia persistente en el dominio marítimo, las organizaciones militares y policiales deben adoptar tácticas integrales y holísticas. Esto incluye la fusión de inteligencia de múltiples fuentes, nacionales y comerciales, para ofrecer una representación oportuna y precisa de las actividades en alta mar, idealmente integrada en un cuadro operativo común (COP) interoperable. La ventaja de los datos comerciales de teledetección es que se pueden compartir sin límites con nuestros aliados y socios, algo que normalmente no se puede hacer con los medios técnicos nacionales (NTM). Nunca antes los datos persistentes y la integración fluida en el ciclo de inteligencia habían estado tan disponibles.”",
+  "Combinando SAR com IA e imagens ópticas para apoiar a consciência marítima": "Combinando SAR con IA e imágenes ópticas para apoyar la conciencia marítima",
+  "Windward": "Windward",
+  "Israel": "Israel",
+  "4 de julho de 2023": "4 de julio de 2023",
+  "ICEYE e Windward combinam dados SAR, AIS e IA marítima para a consciência do domínio marítimo": "ICEYE y Windward combinan datos SAR, AIS e IA marítima para la conciencia del dominio marítimo",
+  "A Windward integrou dados SAR da ICEYE a AIS e algoritmos de IA para ajudar uma unidade de inteligência a obter provas de presença militar estrangeira na ZEE das Filipinas.": "Windward integró datos SAR de ICEYE con AIS y algoritmos de IA para ayudar a una unidad de inteligencia a obtener pruebas de presencia militar extranjera en la ZEE de Filipinas.",
+  "A parceria": "La alianza",
+  "A Windward é descrita pela ICEYE como parceira. As duas empresas defendem que o compartilhamento de informações é a base das soluções futuras e incentivam organizações militares e policiais a enfrentar de forma multilateral as atividades marítimas ilícitas, em vez de depender apenas de sensores nacionais sigilosos.": "ICEYE describe a Windward como socio. Ambas empresas sostienen que el intercambio de información es la base de las soluciones futuras y alientan a las organizaciones militares y policiales a abordar de forma multilateral la actividad marítima ilícita, en lugar de depender solo de sensores nacionales clasificados.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "A ICEYE fornece imagens SAR da sua constelação, como uma imagem em modo Strip que permitiu detectar embarcações suspeitas na zona econômica exclusiva (ZEE) das Filipinas. A Windward sobrepõe essas imagens às suas camadas de identidade fundidas, com AIS, IA marítima e imagens ópticas, e destaca as informações acionáveis para aprofundar a investigação.": "ICEYE proporciona imágenes SAR de su constelación, como una imagen en modo Strip que permitió detectar embarcaciones sospechosas en la zona económica exclusiva (ZEE) de Filipinas. Windward la superpone a sus capas de identidad fusionadas, que combinan AIS, IA marítima e imágenes ópticas, y destaca la información accionable para profundizar la investigación.",
+  "Caso C4ADS": "El caso C4ADS",
+  "Em um estudo de caso separado, a ICEYE mostra como seus dados SAR e a IA marítima da Windward permitiram à C4ADS detectar uma provável transferência de petróleo entre navios sob a cobertura da noite, sob o título “Dark vessels brought to light: detecting oil trafficking from space”.": "En un estudio de caso aparte, ICEYE muestra cómo sus datos SAR y la IA marítima de Windward permitieron a C4ADS detectar una probable transferencia de petróleo entre buques bajo el amparo de la noche, titulado “Dark vessels brought to light: Detecting oil trafficking from space”.",
+  "Por que importa": "Por qué importa",
+  "Segundo Matthew Morris, da ICEYE US, os dados comerciais de sensoriamento remoto podem ser compartilhados sem limite com aliados e parceiros, o que normalmente não se faz com os meios técnicos nacionais. A fusão de fontes nacionais e comerciais, integrada a um quadro operacional comum, sustenta a consciência persistente no domínio marítimo.": "Según Matthew Morris, de ICEYE US, los datos comerciales de teledetección pueden compartirse sin límites con aliados y socios, algo que normalmente no se puede hacer con los medios técnicos nacionales. La fusión de fuentes nacionales y comerciales, integrada en un cuadro operativo común, sustenta la conciencia persistente en el dominio marítimo.",
+  "Modo Strip": "Modo Strip",
+  "imagem SAR que detectou embarcações suspeitas": "imagen SAR que detectó embarcaciones sospechosas",
+  "SAR + AIS + IA": "SAR + AIS + IA",
+  "fontes fundidas na plataforma da Windward": "fuentes fusionadas en la plataforma de Windward",
+  "ZEE das Filipinas": "ZEE de Filipinas",
+  "área do caso documentado": "área del caso documentado",
+  "Blog da ICEYE: consciência do domínio marítimo (2023)": "Blog de ICEYE: conciencia del dominio marítimo (2023)",
+  "Estudo de caso da ICEYE: tráfico de petróleo (C4ADS)": "Estudio de caso de ICEYE: tráfico de petróleo (C4ADS)",
+  "Empresa de IA marítima e inteligência de risco.": "Empresa de IA marítima e inteligencia de riesgo.",
+  "Marítimo": "Marítimo",
+  "Parceiro tecnológico": "Socio tecnológico",
+  "A Windward integra dados SAR da ICEYE a AIS e IA marítima para a consciência do domínio marítimo, como na detecção de embarcações suspeitas na ZEE das Filipinas e no caso C4ADS de tráfico de petróleo.": "Windward integra datos SAR de ICEYE con AIS e IA marítima para la conciencia del dominio marítimo, como en la detección de embarcaciones sospechosas en la ZEE de Filipinas y en el caso C4ADS de tráfico de petróleo."
+ }
+}

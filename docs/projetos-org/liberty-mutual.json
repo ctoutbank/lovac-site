@@ -1,0 +1,208 @@
+{
+ "slug": "liberty-mutual",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "Liberty Mutual Insurance",
+  "Liberty Mutual Insurance"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "15 de junho de 2026",
+  "June 15, 2026"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/Liberty-ICEYE-PR-wide%20(1)%202.png?width=1800",
+ "title": [
+  "Liberty e ICEYE lançam o primeiro seguro paramétrico de incêndios florestais por edificação do mercado",
+  "Liberty and ICEYE partner to deliver market-first Parametric Wildfire Insurance Cover"
+ ],
+ "sub": [
+  "A solução usa imagens SAR e aprendizado de máquina para classificar cada imóvel segurado como “destruído” ou “intacto”, com resultados em horas e início do pagamento em dias; disponível inicialmente nos EUA e na Austrália.",
+  "The solution uses SAR imagery and machine learning to classify each insured property as “destroyed” or “undamaged”, with results within hours and payout procedures within days; initially available in the US and Australia."
+ ],
+ "secs": [
+  [
+   [
+    "O que foi lançado",
+    "What was launched"
+   ],
+   [
+    "Em 15 de junho de 2026, a Liberty e a ICEYE anunciaram o lançamento de uma solução paramétrica pioneira de seguro contra incêndios florestais em nível de edificação. A cobertura paramétrica de propriedades da Liberty, detectada remotamente, dá acesso imediato a liquidez quando mais se precisa. Está disponível inicialmente nos EUA e na Austrália, onde a exposição a incêndios é particularmente alta, e deve se expandir junto com a ampliação do escopo de produtos da ICEYE.",
+    "On June 15, 2026, Liberty and ICEYE announced the launch of a pioneering building-level parametric wildfire insurance solution. Liberty's remotely sensed parametric property wildfire solution provides immediate access to liquidity when it is needed most. It is initially available in the US and Australia, where wildfire exposure is particularly high, and is targeted to expand together with ICEYE's product scope expansion."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "No centro da solução está a constelação global de satélites SAR da ICEYE, que monitora continuamente áreas atingidas por incêndios e capta imagens de alta resolução através da fumaça, à noite e em qualquer condição meteorológica. Após o evento, as imagens SAR são combinadas com dados detalhados das pegadas dos imóveis e com algoritmos automatizados de aprendizado de máquina para produzir uma avaliação objetiva de danos por edificação.",
+    "At the core of the solution is ICEYE's global constellation of SAR satellites, which provides continuous monitoring of wildfire-affected areas and captures high-resolution imagery through smoke, at night and in all weather conditions. After a wildfire event, SAR imagery is combined with detailed property footprint data and advanced automated machine learning algorithms to deliver an objective, building-level damage assessment."
+   ]
+  ],
+  [
+   [
+    "Como funciona o pagamento",
+    "How the payout works"
+   ],
+   [
+    "Cada imóvel segurado é classificado segundo critérios predefinidos como “destruído” ou “intacto”, com resultados que podem ser entregues em horas. A abordagem binária e transparente dispensa visitas ao local, peritos de sinistros e avaliações subjetivas, e dá início aos procedimentos de pagamento em dias, quando os parâmetros acordados são atingidos.",
+    "Each insured property is classified against predefined criteria as either “destroyed” or “undamaged”, with results that could be delivered within hours. This transparent, binary approach eliminates the need for site visits, loss adjusters or subjective assessments, and triggers payout procedures within days when agreed parameters are met."
+   ]
+  ],
+  [
+   [
+    "Para quem é",
+    "Who it is for"
+   ],
+   [
+    "A cobertura complementa o seguro tradicional e foi desenhada para associações de proprietários, comunidades residenciais, municípios e fundos públicos de risco, além de proprietários de infraestrutura crítica e de (res)seguradoras com carteiras de imóveis residenciais e comerciais que buscam reduzir a exposição a incêndios florestais.",
+    "The cover complements traditional insurance and is designed for homeowner associations, residential communities, municipalities and public risk pools, as well as owners of critical infrastructure and (re)insurers with residential and commercial property portfolios seeking to reduce their wildfire exposure."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "EUA e Austrália",
+   "US and Australia",
+   "mercados iniciais da cobertura",
+   "initial markets for the cover"
+  ],
+  [
+   "Horas",
+   "Hours",
+   "para entregar a classificação de cada imóvel",
+   "to deliver each property's classification"
+  ],
+  [
+   "Dias",
+   "Days",
+   "para iniciar os procedimentos de pagamento",
+   "to trigger payout procedures"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/liberty-and-iceye-partner-to-deliver-market-first-parametric-wildfire-insurance-cover",
+   [
+    "Comunicado da ICEYE (jun/2026)",
+    "ICEYE press release (Jun 2026)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/liberty-and-iceye-partner-to-deliver-market-first-parametric-wildfire-insurance-cover",
+    "title": {
+     "en": "Liberty and ICEYE partner to deliver market-first Parametric Wildfire Insurance Cover",
+     "pt": "Liberty e ICEYE firmam parceria para lançar o primeiro seguro paramétrico de incêndios florestais do mercado"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "As wildfires increase in frequency and severity, remotely sensed parametric wildfire solution addresses critical protection gaps by enabling rapid payouts",
+      "pt": "Com incêndios florestais cada vez mais frequentes e severos, a solução paramétrica detectada remotamente cobre lacunas críticas de proteção ao permitir pagamentos rápidos"
+     },
+     {
+      "t": "p",
+      "en": "Helsinki, Finland – June 15, 2026 – Liberty and ICEYE, the world leader in sovereign intelligence from space, today announced the launch of a pioneering building-level parametric wildfire insurance solution.",
+      "pt": "Helsinque, Finlândia, 15 de junho de 2026. A Liberty e a ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciaram hoje o lançamento de uma solução pioneira de seguro paramétrico contra incêndios florestais em nível de edificação."
+     },
+     {
+      "t": "p",
+      "en": "As wildfires increase in frequency and severity, impacting communities and driving significant economic losses, the need for faster, more responsive risk solutions has never been greater. Liberty’s remotely sensed parametric property wildfire solution enables a rapid response providing immediate access to liquidity when it is needed most. The solution is initially available in the US and Australia, where wildfire exposure is particularly high, but targeted to expand together with ICEYE’s product scope expansion.",
+      "pt": "À medida que os incêndios florestais se tornam mais frequentes e severos, afetando comunidades e causando perdas econômicas significativas, a necessidade de soluções de risco mais rápidas e responsivas nunca foi tão grande. A solução paramétrica de incêndios florestais para propriedades da Liberty, detectada remotamente, permite uma resposta rápida, com acesso imediato a liquidez quando mais se precisa. A solução está disponível inicialmente nos EUA e na Austrália, onde a exposição a incêndios é particularmente alta, mas deve se expandir junto com a ampliação do escopo de produtos da ICEYE."
+     },
+     {
+      "t": "p",
+      "en": "At the core of the solution is ICEYE’s global constellation of Synthetic Aperture Radar (SAR) satellites, which provides continuous monitoring of wildfire-affected areas. These satellites capture high-resolution imagery through smoke, at night, and in all weather conditions, ensuring reliable and uninterrupted data collection.",
+      "pt": "No centro da solução está a constelação global de satélites de radar de abertura sintética (SAR) da ICEYE, que monitora continuamente as áreas atingidas por incêndios. Esses satélites captam imagens de alta resolução através da fumaça, à noite e em qualquer condição meteorológica, garantindo coleta de dados confiável e ininterrupta."
+     },
+     {
+      "t": "p",
+      "en": "Following a wildfire event, SAR imagery is combined with detailed property footprint data and advanced automated machine learning algorithms to deliver an objective, building-level damage assessment. Each insured property is classified against predefined criteria as either “destroyed” or “undamaged,” with results that could be delivered within hours.",
+      "pt": "Após um incêndio florestal, as imagens SAR são combinadas com dados detalhados das pegadas dos imóveis e com algoritmos automatizados avançados de aprendizado de máquina para produzir uma avaliação objetiva de danos em nível de edificação. Cada imóvel segurado é classificado segundo critérios predefinidos como “destruído” ou “intacto”, com resultados que podem ser entregues em horas."
+     },
+     {
+      "t": "p",
+      "en": "This transparent, binary approach eliminates the need for site visits, loss adjusters, or subjective assessments. Instead, it enables fast and consistent evaluations at the individual property level, triggering payout procedures within days when agreed parameters are met.",
+      "pt": "Essa abordagem binária e transparente elimina a necessidade de visitas ao local, peritos de sinistros ou avaliações subjetivas. Em vez disso, permite avaliações rápidas e consistentes em nível de cada imóvel, acionando os procedimentos de pagamento em dias quando os parâmetros acordados são atingidos."
+     },
+     {
+      "t": "p",
+      "en": "Leveraging this technology, Liberty’s parametric wildfire cover offers scalable protection that complements traditional insurance. This solution is designed for a wide range of clients, including homeowner associations, residential communities, municipalities and public risk pools, as well as owners of critical infrastructure and (re)insurers with residential and commercial property portfolios seeking to reduce their wildfire exposure.",
+      "pt": "Com essa tecnologia, a cobertura paramétrica de incêndios florestais da Liberty oferece proteção escalável que complementa o seguro tradicional. A solução foi desenhada para uma ampla gama de clientes, incluindo associações de proprietários, comunidades residenciais, municípios e fundos públicos de risco, além de proprietários de infraestrutura crítica e (res)seguradoras com carteiras de imóveis residenciais e comerciais que buscam reduzir sua exposição a incêndios florestais."
+     },
+     {
+      "t": "p",
+      "en": "Jean-Christophe Garaix, Head of Parametrics & Agriculture at Liberty, said: “By pushing the boundaries of technology, we are delivering a new generation of parametric wildfire coverage that is faster, more responsive, and fully data driven. Our property wildfire cover is remotely sensed and designed to address the growing threat of wildfires, providing reliable protection alongside traditional insurance that allows for more efficient claims settlement.”",
+      "pt": "Jean-Christophe Garaix, chefe de Paramétricos e Agricultura da Liberty, disse: “Ao ampliar os limites da tecnologia, estamos entregando uma nova geração de cobertura paramétrica de incêndios florestais, mais rápida, mais responsiva e totalmente baseada em dados. Nossa cobertura de incêndios florestais para propriedades é detectada remotamente e foi desenhada para enfrentar a ameaça crescente dos incêndios, oferecendo proteção confiável ao lado do seguro tradicional, com liquidação de sinistros mais eficiente.”"
+     },
+     {
+      "t": "p",
+      "en": "Anke Sielker, Head of Reinsurance Solutions at ICEYE, added: “We are delighted to be working with Liberty on this ground-breaking solution. Built on rapid and verifiable observation data from our SAR satellite constellation, this offering provides quick confirmation when agreed loss parameters are met. The result is fast, precise, and consistent damage assessments at the individual property level, and can be deployed in high-risk areas to support multi-asset portfolios or regional programs.”",
+      "pt": "Anke Sielker, chefe de Soluções de Resseguro da ICEYE, acrescentou: “Temos grande satisfação em trabalhar com a Liberty nesta solução inovadora. Construída sobre dados de observação rápidos e verificáveis da nossa constelação de satélites SAR, a oferta confirma rapidamente quando os parâmetros de perda acordados são atingidos. O resultado são avaliações de danos rápidas, precisas e consistentes em nível de cada imóvel, que podem ser implantadas em áreas de alto risco para apoiar carteiras multiativos ou programas regionais.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Liberty Mutual",
+  "domain": "libertymutualgroup.com",
+  "desc": "Seguradora global de propriedade e acidentes.",
+  "country": "EUA",
+  "sector": "Seguros",
+  "relation": "Parceiro",
+  "explanation": "Cobertura paramétrica de incêndios florestais por edificação (jun/2026), com imagens SAR da ICEYE; disponível inicialmente nos EUA e na Austrália."
+ },
+ "topics": [
+  "wildfires",
+  "insurance"
+ ],
+ "es": {
+  "Liberty Mutual Insurance": "Liberty Mutual Insurance",
+  "Estados Unidos": "Estados Unidos",
+  "15 de junho de 2026": "15 de junio de 2026",
+  "Liberty e ICEYE lançam o primeiro seguro paramétrico de incêndios florestais por edificação do mercado": "Liberty e ICEYE lanzan el primer seguro paramétrico de incendios forestales por edificio del mercado",
+  "A solução usa imagens SAR e aprendizado de máquina para classificar cada imóvel segurado como “destruído” ou “intacto”, com resultados em horas e início do pagamento em dias; disponível inicialmente nos EUA e na Austrália.": "La solución usa imágenes SAR y aprendizaje automático para clasificar cada inmueble asegurado como “destruido” o “sin daños”, con resultados en horas e inicio del pago en días; disponible inicialmente en EE. UU. y Australia.",
+  "O que foi lançado": "Qué se lanzó",
+  "Em 15 de junho de 2026, a Liberty e a ICEYE anunciaram o lançamento de uma solução paramétrica pioneira de seguro contra incêndios florestais em nível de edificação. A cobertura paramétrica de propriedades da Liberty, detectada remotamente, dá acesso imediato a liquidez quando mais se precisa. Está disponível inicialmente nos EUA e na Austrália, onde a exposição a incêndios é particularmente alta, e deve se expandir junto com a ampliação do escopo de produtos da ICEYE.": "El 15 de junio de 2026, Liberty e ICEYE anunciaron el lanzamiento de una solución paramétrica pionera de seguro contra incendios forestales a nivel de edificio. La cobertura paramétrica de propiedades de Liberty, detectada de forma remota, brinda acceso inmediato a liquidez cuando más se necesita. Está disponible inicialmente en EE. UU. y Australia, donde la exposición a incendios es particularmente alta, y se prevé ampliarla junto con la expansión del alcance de productos de ICEYE.",
+  "O que a ICEYE entrega": "Qué entrega ICEYE",
+  "No centro da solução está a constelação global de satélites SAR da ICEYE, que monitora continuamente áreas atingidas por incêndios e capta imagens de alta resolução através da fumaça, à noite e em qualquer condição meteorológica. Após o evento, as imagens SAR são combinadas com dados detalhados das pegadas dos imóveis e com algoritmos automatizados de aprendizado de máquina para produzir uma avaliação objetiva de danos por edificação.": "En el centro de la solución está la constelación global de satélites SAR de ICEYE, que monitorea de forma continua las áreas afectadas por incendios y capta imágenes de alta resolución a través del humo, de noche y en cualquier condición meteorológica. Tras el evento, las imágenes SAR se combinan con datos detallados de las huellas de los inmuebles y con algoritmos automatizados de aprendizaje automático para producir una evaluación objetiva de daños por edificio.",
+  "Como funciona o pagamento": "Cómo funciona el pago",
+  "Cada imóvel segurado é classificado segundo critérios predefinidos como “destruído” ou “intacto”, com resultados que podem ser entregues em horas. A abordagem binária e transparente dispensa visitas ao local, peritos de sinistros e avaliações subjetivas, e dá início aos procedimentos de pagamento em dias, quando os parâmetros acordados são atingidos.": "Cada inmueble asegurado se clasifica según criterios predefinidos como “destruido” o “sin daños”, con resultados que pueden entregarse en horas. Este enfoque binario y transparente elimina la necesidad de visitas al lugar, peritos de siniestros y evaluaciones subjetivas, y activa los procedimientos de pago en días cuando se cumplen los parámetros acordados.",
+  "Para quem é": "Para quién es",
+  "A cobertura complementa o seguro tradicional e foi desenhada para associações de proprietários, comunidades residenciais, municípios e fundos públicos de risco, além de proprietários de infraestrutura crítica e de (res)seguradoras com carteiras de imóveis residenciais e comerciais que buscam reduzir a exposição a incêndios florestais.": "La cobertura complementa el seguro tradicional y está diseñada para asociaciones de propietarios, comunidades residenciales, municipios y fondos públicos de riesgo, así como para propietarios de infraestructura crítica y (re)aseguradoras con carteras de inmuebles residenciales y comerciales que buscan reducir su exposición a incendios forestales.",
+  "EUA e Austrália": "EE. UU. y Australia",
+  "mercados iniciais da cobertura": "mercados iniciales de la cobertura",
+  "Horas": "Horas",
+  "para entregar a classificação de cada imóvel": "para entregar la clasificación de cada inmueble",
+  "Dias": "Días",
+  "para iniciar os procedimentos de pagamento": "para iniciar los procedimientos de pago",
+  "Comunicado da ICEYE (jun/2026)": "Comunicado de ICEYE (jun/2026)",
+  "Liberty e ICEYE firmam parceria para lançar o primeiro seguro paramétrico de incêndios florestais do mercado": "Liberty e ICEYE se asocian para lanzar la primera cobertura de seguro paramétrico de incendios forestales del mercado",
+  "Com incêndios florestais cada vez mais frequentes e severos, a solução paramétrica detectada remotamente cobre lacunas críticas de proteção ao permitir pagamentos rápidos": "A medida que los incendios forestales aumentan en frecuencia y severidad, la solución paramétrica detectada de forma remota cubre brechas críticas de protección al permitir pagos rápidos",
+  "Helsinque, Finlândia, 15 de junho de 2026. A Liberty e a ICEYE, líder mundial em inteligência soberana a partir do espaço, anunciaram hoje o lançamento de uma solução pioneira de seguro paramétrico contra incêndios florestais em nível de edificação.": "Helsinki, Finlandia, 15 de junio de 2026. Liberty e ICEYE, líder mundial en inteligencia soberana desde el espacio, anunciaron hoy el lanzamiento de una solución pionera de seguro paramétrico contra incendios forestales a nivel de edificio.",
+  "À medida que os incêndios florestais se tornam mais frequentes e severos, afetando comunidades e causando perdas econômicas significativas, a necessidade de soluções de risco mais rápidas e responsivas nunca foi tão grande. A solução paramétrica de incêndios florestais para propriedades da Liberty, detectada remotamente, permite uma resposta rápida, com acesso imediato a liquidez quando mais se precisa. A solução está disponível inicialmente nos EUA e na Austrália, onde a exposição a incêndios é particularmente alta, mas deve se expandir junto com a ampliação do escopo de produtos da ICEYE.": "A medida que los incendios forestales aumentan en frecuencia y severidad, afectando a las comunidades y provocando pérdidas económicas significativas, la necesidad de soluciones de riesgo más rápidas y receptivas nunca ha sido mayor. La solución paramétrica de incendios forestales para propiedades de Liberty, detectada de forma remota, permite una respuesta rápida, con acceso inmediato a liquidez cuando más se necesita. La solución está disponible inicialmente en EE. UU. y Australia, donde la exposición a incendios es particularmente alta, pero se prevé ampliarla junto con la expansión del alcance de productos de ICEYE.",
+  "No centro da solução está a constelação global de satélites de radar de abertura sintética (SAR) da ICEYE, que monitora continuamente as áreas atingidas por incêndios. Esses satélites captam imagens de alta resolução através da fumaça, à noite e em qualquer condição meteorológica, garantindo coleta de dados confiável e ininterrupta.": "En el centro de la solución está la constelación global de satélites de radar de apertura sintética (SAR) de ICEYE, que monitorea de forma continua las áreas afectadas por incendios. Estos satélites captan imágenes de alta resolución a través del humo, de noche y en cualquier condición meteorológica, lo que garantiza una recolección de datos confiable e ininterrumpida.",
+  "Após um incêndio florestal, as imagens SAR são combinadas com dados detalhados das pegadas dos imóveis e com algoritmos automatizados avançados de aprendizado de máquina para produzir uma avaliação objetiva de danos em nível de edificação. Cada imóvel segurado é classificado segundo critérios predefinidos como “destruído” ou “intacto”, com resultados que podem ser entregues em horas.": "Tras un incendio forestal, las imágenes SAR se combinan con datos detallados de las huellas de los inmuebles y con algoritmos automatizados avanzados de aprendizaje automático para producir una evaluación objetiva de daños a nivel de edificio. Cada inmueble asegurado se clasifica según criterios predefinidos como “destruido” o “sin daños”, con resultados que podrían entregarse en horas.",
+  "Essa abordagem binária e transparente elimina a necessidade de visitas ao local, peritos de sinistros ou avaliações subjetivas. Em vez disso, permite avaliações rápidas e consistentes em nível de cada imóvel, acionando os procedimentos de pagamento em dias quando os parâmetros acordados são atingidos.": "Este enfoque binario y transparente elimina la necesidad de visitas al lugar, peritos de siniestros o evaluaciones subjetivas. En cambio, permite evaluaciones rápidas y consistentes a nivel de cada inmueble, activando los procedimientos de pago en días cuando se cumplen los parámetros acordados.",
+  "Com essa tecnologia, a cobertura paramétrica de incêndios florestais da Liberty oferece proteção escalável que complementa o seguro tradicional. A solução foi desenhada para uma ampla gama de clientes, incluindo associações de proprietários, comunidades residenciais, municípios e fundos públicos de risco, além de proprietários de infraestrutura crítica e (res)seguradoras com carteiras de imóveis residenciais e comerciais que buscam reduzir sua exposição a incêndios florestais.": "Con esta tecnología, la cobertura paramétrica de incendios forestales de Liberty ofrece una protección escalable que complementa el seguro tradicional. La solución está diseñada para una amplia gama de clientes, incluidas asociaciones de propietarios, comunidades residenciales, municipios y fondos públicos de riesgo, así como propietarios de infraestructura crítica y (re)aseguradoras con carteras de inmuebles residenciales y comerciales que buscan reducir su exposición a incendios forestales.",
+  "Jean-Christophe Garaix, chefe de Paramétricos e Agricultura da Liberty, disse: “Ao ampliar os limites da tecnologia, estamos entregando uma nova geração de cobertura paramétrica de incêndios florestais, mais rápida, mais responsiva e totalmente baseada em dados. Nossa cobertura de incêndios florestais para propriedades é detectada remotamente e foi desenhada para enfrentar a ameaça crescente dos incêndios, oferecendo proteção confiável ao lado do seguro tradicional, com liquidação de sinistros mais eficiente.”": "Jean-Christophe Garaix, jefe de Paramétricos y Agricultura de Liberty, dijo: “Al ampliar los límites de la tecnología, estamos entregando una nueva generación de cobertura paramétrica de incendios forestales, más rápida, más receptiva y totalmente basada en datos. Nuestra cobertura de incendios forestales para propiedades es detectada de forma remota y está diseñada para hacer frente a la creciente amenaza de los incendios, ofreciendo protección confiable junto con el seguro tradicional, con una liquidación de siniestros más eficiente.”",
+  "Anke Sielker, chefe de Soluções de Resseguro da ICEYE, acrescentou: “Temos grande satisfação em trabalhar com a Liberty nesta solução inovadora. Construída sobre dados de observação rápidos e verificáveis da nossa constelação de satélites SAR, a oferta confirma rapidamente quando os parâmetros de perda acordados são atingidos. O resultado são avaliações de danos rápidas, precisas e consistentes em nível de cada imóvel, que podem ser implantadas em áreas de alto risco para apoiar carteiras multiativos ou programas regionais.”": "Anke Sielker, jefa de Soluciones de Reaseguro de ICEYE, añadió: “Estamos encantados de trabajar con Liberty en esta solución innovadora. Construida sobre datos de observación rápidos y verificables de nuestra constelación de satélites SAR, la oferta confirma rápidamente cuándo se cumplen los parámetros de pérdida acordados. El resultado son evaluaciones de daños rápidas, precisas y consistentes a nivel de cada inmueble, que pueden desplegarse en zonas de alto riesgo para apoyar carteras multiactivo o programas regionales.”",
+  "Seguradora global de propriedade e acidentes.": "Aseguradora global de propiedad y accidentes.",
+  "Cobertura paramétrica de incêndios florestais por edificação (jun/2026), com imagens SAR da ICEYE; disponível inicialmente nos EUA e na Austrália.": "Cobertura paramétrica de incendios forestales por edificio (jun/2026), con imágenes SAR de ICEYE; disponible inicialmente en EE. UU. y Australia.",
+  "EUA": "EE. UU.",
+  "Seguros": "Seguros",
+  "Parceiro": "Socio",
+  "Liberty Mutual": "Liberty Mutual"
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "slug": "aechelon-technology",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "Aechelon Technology",
+  "Aechelon Technology"
+ ],
+ "country": [
+  "Estados Unidos",
+  "United States"
+ ],
+ "date": [
+  "12 de novembro de 2024",
+  "November 12, 2024"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/ICEYE-Aechelon_photo.jpg",
+ "title": [
+  "ICEYE e Aechelon Technology firmam parceria em fusão de sensores em tempo real e consciência situacional 3D com SAR",
+  "ICEYE and Aechelon Technology partner on real-time sensor fusion and 3D situational awareness with SAR"
+ ],
+ "sub": [
+  "A parceria une as imagens SAR da ICEYE ao processamento 3D em tempo real, movido por GPU, da Aechelon para defesa nacional, resposta a emergências e operações com aliados.",
+  "The partnership brings ICEYE SAR imagery together with Aechelon’s real-time, GPU-driven 3D processing for national defence, emergency response and allied operations."
+ ],
+ "secs": [
+  [
+   [
+    "A parceria",
+    "The partnership"
+   ],
+   [
+    "Em 12 de novembro de 2024, a Aechelon Technology Inc. e a ICEYE anunciaram uma parceria para levar ao mercado tecnologia de satélites SAR com fusão de sensores em tempo real e exploração por aprendizado de máquina. A colaboração busca entregar consciência situacional 3D eletro-óptica/infravermelha (EO/IR) aprimorada para defesa nacional, resposta a emergências e operações com aliados.",
+    "On November 12, 2024, Aechelon Technology Inc. and ICEYE announced a partnership to bring SAR satellite technology with real-time sensor fusion and machine learning exploitation to the market. The collaboration is meant to deliver enhanced 3D electro-optical/infrared (EO/IR) situational awareness for national defence, emergency response and allied operations."
+   ]
+  ],
+  [
+   [
+    "O que cada lado traz",
+    "What each side brings"
+   ],
+   [
+    "A ICEYE entra com sua constelação SAR, a maior do mundo, com imagens não afetadas por noite, clima ou fumaça. A Aechelon entra com processamento 3D multiespectral em tempo real, movido por GPU, e com capacidade de gêmeos digitais, que fundem várias fontes de dados de ISR em uma visão 3D realista dos dados SAR da ICEYE, alimentada pela exploração de ISR ao vivo da ICEYE.",
+    "ICEYE contributes its SAR constellation, the largest in the world, with imagery unaffected by night, weather or smoke. Aechelon contributes real-time, GPU-driven, multi-spectral 3D processing and digital twin capabilities, which fuse multiple ISR data sources into a realistic 3D view of ICEYE’s SAR data, powered by ICEYE’s live ISR exploitation."
+   ]
+  ],
+  [
+   [
+    "Testes em campo",
+    "Testing in the field"
+   ],
+   [
+    "A Aechelon vai instalar geradores de imagem/sensor em estações móveis de teste em solo na Finlândia, para avaliações de campo com nações aliadas, e nos Estados Unidos, para as soluções da ICEYE exclusivas dos EUA. O objetivo é uma consciência situacional precisa e sob demanda, que supere os limites de clima, fumaça e escuridão.",
+    "Aechelon will deploy Image/Sensor Generators at mobile ground testing stations in Finland, for field evaluations with allied nations, and in the United States, for ICEYE’s US-exclusive solutions. The aim is precise, on-demand situational awareness that overcomes the limits of weather, smoke and darkness."
+   ]
+  ],
+  [
+   [
+    "Por que importa",
+    "Why it matters"
+   ],
+   [
+    "As empresas afirmam que a solução combinada dá a quem decide imagens intuitivas, de alta resolução e 24 horas por dia, para respostas rápidas a eventos globais. O cofundador da Aechelon acrescenta que ela também dá a equipes de primeira resposta capacidades únicas em crises naturais ou provocadas pelo homem, para que a ajuda chegue a quem precisa quando mais importa.",
+    "The companies say the combined solution gives decision-makers intuitive, high-resolution, 24/7 imagery for quick responses to global events. Aechelon’s co-founder adds that it also offers first responders unique capabilities in natural or man-made crises, so help reaches those in need when it matters most."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "24/7",
+   "24/7",
+   "imagens SAR sem influência de noite, clima ou fumaça",
+   "SAR imagery unaffected by night, weather or smoke"
+  ],
+  [
+   "EUA e Finlândia",
+   "US and Finland",
+   "estações móveis de teste em solo",
+   "mobile ground testing stations"
+  ],
+  [
+   "Nov/2024",
+   "Nov 2024",
+   "anúncio da parceria",
+   "partnership announced"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-and-aechelon-technology-partner-to-deliver-advanced-real-time-sensor-fusion-and-3d-situational-awareness-using-sar-satellite-and-ml-technology",
+   [
+    "Comunicado da ICEYE (nov/2024)",
+    "ICEYE press release (Nov 2024)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-aechelon-technology-partner-to-deliver-advanced-real-time-sensor-fusion-and-3d-situational-awareness-using-sar-satellite-and-ml-technology",
+    "title": {
+     "en": "ICEYE and Aechelon Technology Partner to Deliver Advanced Real-Time Sensor Fusion and 3D Situational Awareness Using SAR Satellite and ML Technology",
+     "pt": "ICEYE e Aechelon Technology firmam parceria para fusão de sensores em tempo real e consciência situacional 3D com satélites SAR e aprendizado de máquina"
+    },
+    "body": [
+     {
+      "t": "p",
+      "en": "HELSINKI, Finland. - November 12, 2024 - Aechelon Technology Inc. and ICEYE have announced a partnership to bring cutting-edge synthetic aperture radar (SAR) satellite technology with real-time sensor fusion and machine learning (ML) exploitation capabilities to the market. The collaboration will deliver enhanced 3D electro-optical/infrared (EO/IR) situational awareness solutions, providing unparalleled insights for national defense, emergency response, and allied operations.",
+      "pt": "Helsinque, Finlândia, 12 de novembro de 2024. A Aechelon Technology Inc. e a ICEYE anunciaram uma parceria para levar ao mercado tecnologia de satélites de radar de abertura sintética (SAR) com fusão de sensores em tempo real e exploração por aprendizado de máquina (ML). A colaboração vai entregar soluções avançadas de consciência situacional 3D eletro-óptica/infravermelha (EO/IR), com informações inéditas para defesa nacional, resposta a emergências e operações com aliados."
+     },
+     {
+      "t": "p",
+      "en": "This innovative partnership integrates ICEYE’s advanced SAR satellite constellation with Aechelon Technology's expertise in real-time, GPU-driven, multi-spectral 3D processing. The joint solution will empower decision-makers with intuitive, high-resolution, 24/7 SAR imagery, unaffected by night, weather or smoke, ensuring quick and effective responses to global events.",
+      "pt": "A parceria integra a avançada constelação de satélites SAR da ICEYE à experiência da Aechelon Technology em processamento 3D multiespectral em tempo real, movido por GPU. A solução conjunta vai dar a quem decide imagens SAR intuitivas, de alta resolução e 24 horas por dia, sem influência de noite, clima ou fumaça, para respostas rápidas e eficazes a eventos globais."
+     },
+     {
+      "t": "p",
+      "en": "As the world's leading provider of SAR satellite technology, ICEYE owns and operates the world’s largest synthetic aperture imaging radar constellation, offering near real-time earth observation capabilities. This partnership enhances ICEYE’s mission to deliver reliable, actionable information to global defense and response agencies.",
+      "pt": "Como principal fornecedora mundial de tecnologia de satélites SAR, a ICEYE possui e opera a maior constelação de radares de imageamento de abertura sintética do mundo, com observação da Terra em tempo quase real. A parceria reforça a missão da ICEYE de entregar informação confiável e acionável a agências de defesa e resposta no mundo todo."
+     },
+     {
+      "t": "p",
+      "en": "Aechelon Technology’s advanced digital twin processing capabilities will fuse multiple ISR (Intelligence, Surveillance, and Reconnaissance) data sources, providing users with an in-context, realistic 3D representation of ICEYE’s SAR data, powered by ICEYE’s live ISR exploitation. This high-fidelity visual representation will assist leaders in making informed, rapid decisions with a natural understanding of real-time events.",
+      "pt": "A capacidade avançada de processamento de gêmeos digitais da Aechelon Technology vai fundir várias fontes de dados de ISR (inteligência, vigilância e reconhecimento), oferecendo aos usuários uma representação 3D realista e contextualizada dos dados SAR da ICEYE, alimentada pela exploração de ISR ao vivo da ICEYE. Essa representação visual de alta fidelidade vai ajudar líderes a decidir com rapidez e informação, com uma compreensão natural dos eventos em tempo real."
+     },
+     {
+      "t": "p",
+      "en": "In support of the collaboration, Aechelon will deploy Image/Sensor Generators at mobile ground testing stations in Finland for field evaluations with allied nations, and in the United States for ICEYE’s US-exclusive solutions.",
+      "pt": "Em apoio à colaboração, a Aechelon vai instalar geradores de imagem/sensor em estações móveis de teste em solo na Finlândia, para avaliações de campo com nações aliadas, e nos Estados Unidos, para as soluções da ICEYE exclusivas dos EUA."
+     },
+     {
+      "t": "p",
+      "en": "“Meeting the ICEYE team in Finland and seeing their commitment to innovation firsthand was a career highlight,” said Javier Castellar, Co-Founder & Chief Strategy Officer of Aechelon Technology. “Their relentless pursuit of technological advancement shows that the future is now. Together, our companies will provide the US and allied nations with precise, on-demand situational awareness, overcoming the limitations of weather, smoke, and night conditions. This solution not only enhances national security but also provides unique capabilities for first responders in times of natural or man-made crises, ensuring help reaches those in need when it matters most.”",
+      "pt": "“Conhecer a equipe da ICEYE na Finlândia e ver de perto o compromisso dela com a inovação foi um ponto alto da minha carreira”, disse Javier Castellar, cofundador e diretor de Estratégia da Aechelon Technology. “A busca incansável deles por avanço tecnológico mostra que o futuro é agora. Juntas, nossas empresas vão oferecer aos EUA e a nações aliadas consciência situacional precisa e sob demanda, superando as limitações de clima, fumaça e noite. Essa solução não só reforça a segurança nacional, como também dá capacidades únicas a equipes de primeira resposta em crises naturais ou provocadas pelo homem, garantindo que a ajuda chegue a quem precisa quando mais importa.”"
+     },
+     {
+      "t": "p",
+      "en": "“ICEYE is excited to partner with Aechelon Technology and combine the capability of the world’s largest SAR satellite constellation with Aechelon’s world leading global database and simulation capabilities to provide customers with unparalleled situational awareness and decision making capabilities. Aechelon Technology and ICEYE both have a culture of driving innovation and serving the most demanding customers in the US and allied national security sectors so we think we are very well positioned to work together,” says ICEYE’s Co-founder and Chief Strategy Officer Pekka Laurila.",
+      "pt": "“A ICEYE tem a satisfação de se associar à Aechelon Technology e combinar a capacidade da maior constelação de satélites SAR do mundo com o banco de dados global e a capacidade de simulação líderes mundiais da Aechelon, para oferecer aos clientes consciência situacional e capacidade de decisão incomparáveis. A Aechelon Technology e a ICEYE têm a cultura de impulsionar a inovação e atender os clientes mais exigentes dos setores de segurança nacional dos EUA e de aliados, e por isso achamos que estamos muito bem posicionadas para trabalhar juntas”, diz Pekka Laurila, cofundador e diretor de Estratégia da ICEYE."
+     },
+     {
+      "t": "p",
+      "en": "Through this partnership, ICEYE and Aechelon Technology are committed to delivering transformative real-time capabilities, offering defense and response agencies a decisive edge in rapidly changing environments.",
+      "pt": "Com esta parceria, ICEYE e Aechelon Technology se comprometem a entregar capacidades transformadoras em tempo real, dando a agências de defesa e de resposta uma vantagem decisiva em ambientes que mudam rapidamente."
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Aechelon Technology",
+  "domain": "aechelon.com",
+  "desc": "Simulação e processamento 3D em tempo real.",
+  "country": "EUA",
+  "sector": "Defesa",
+  "relation": "Parceiro tecnológico",
+  "explanation": "Parceria anunciada em novembro de 2024 para unir as imagens SAR da ICEYE ao processamento 3D e à fusão de sensores em tempo real da Aechelon, com testes em solo na Finlândia e nos EUA."
+ },
+ "topics": [
+  "defence-borders",
+  "technology"
+ ],
+ "es": {
+  "Helsinque, Finlândia, 12 de novembro de 2024. A Aechelon Technology Inc. e a ICEYE anunciaram uma parceria para levar ao mercado tecnologia de satélites de radar de abertura sintética (SAR) com fusão de sensores em tempo real e exploração por aprendizado de máquina (ML). A colaboração vai entregar soluções avançadas de consciência situacional 3D eletro-óptica/infravermelha (EO/IR), com informações inéditas para defesa nacional, resposta a emergências e operações com aliados.": "Helsinki, Finlandia, 12 de noviembre de 2024. Aechelon Technology Inc. e ICEYE anunciaron una alianza para llevar al mercado tecnología de satélites de radar de apertura sintética (SAR) con fusión de sensores en tiempo real y explotación mediante aprendizaje automático (ML). La colaboración entregará soluciones avanzadas de conciencia situacional 3D electroóptica/infrarroja (EO/IR), con información sin precedentes para la defensa nacional, la respuesta a emergencias y las operaciones con aliados.",
+  "A parceria integra a avançada constelação de satélites SAR da ICEYE à experiência da Aechelon Technology em processamento 3D multiespectral em tempo real, movido por GPU. A solução conjunta vai dar a quem decide imagens SAR intuitivas, de alta resolução e 24 horas por dia, sem influência de noite, clima ou fumaça, para respostas rápidas e eficazes a eventos globais.": "La alianza integra la avanzada constelación de satélites SAR de ICEYE con la experiencia de Aechelon Technology en procesamiento 3D multiespectral en tiempo real impulsado por GPU. La solución conjunta dará a quienes toman decisiones imágenes SAR intuitivas, de alta resolución y las 24 horas del día, sin afectación por la noche, el clima o el humo, para respuestas rápidas y eficaces ante eventos globales.",
+  "Como principal fornecedora mundial de tecnologia de satélites SAR, a ICEYE possui e opera a maior constelação de radares de imageamento de abertura sintética do mundo, com observação da Terra em tempo quase real. A parceria reforça a missão da ICEYE de entregar informação confiável e acionável a agências de defesa e resposta no mundo todo.": "Como principal proveedor mundial de tecnología de satélites SAR, ICEYE posee y opera la mayor constelación de radares de imágenes de apertura sintética del mundo, con observación de la Tierra en tiempo casi real. La alianza refuerza la misión de ICEYE de entregar información confiable y accionable a las agencias de defensa y respuesta de todo el mundo.",
+  "A capacidade avançada de processamento de gêmeos digitais da Aechelon Technology vai fundir várias fontes de dados de ISR (inteligência, vigilância e reconhecimento), oferecendo aos usuários uma representação 3D realista e contextualizada dos dados SAR da ICEYE, alimentada pela exploração de ISR ao vivo da ICEYE. Essa representação visual de alta fidelidade vai ajudar líderes a decidir com rapidez e informação, com uma compreensão natural dos eventos em tempo real.": "La capacidad avanzada de procesamiento de gemelos digitales de Aechelon Technology fusionará varias fuentes de datos de ISR (inteligencia, vigilancia y reconocimiento) y ofrecerá a los usuarios una representación 3D realista y contextualizada de los datos SAR de ICEYE, alimentada por la explotación de ISR en vivo de ICEYE. Esta representación visual de alta fidelidad ayudará a los líderes a decidir con rapidez e información, con una comprensión natural de los eventos en tiempo real.",
+  "Em apoio à colaboração, a Aechelon vai instalar geradores de imagem/sensor em estações móveis de teste em solo na Finlândia, para avaliações de campo com nações aliadas, e nos Estados Unidos, para as soluções da ICEYE exclusivas dos EUA.": "En apoyo de la colaboración, Aechelon desplegará generadores de imagen/sensor en estaciones móviles de pruebas en tierra en Finlandia, para evaluaciones de campo con naciones aliadas, y en Estados Unidos, para las soluciones de ICEYE exclusivas de EE. UU.",
+  "“Conhecer a equipe da ICEYE na Finlândia e ver de perto o compromisso dela com a inovação foi um ponto alto da minha carreira”, disse Javier Castellar, cofundador e diretor de Estratégia da Aechelon Technology. “A busca incansável deles por avanço tecnológico mostra que o futuro é agora. Juntas, nossas empresas vão oferecer aos EUA e a nações aliadas consciência situacional precisa e sob demanda, superando as limitações de clima, fumaça e noite. Essa solução não só reforça a segurança nacional, como também dá capacidades únicas a equipes de primeira resposta em crises naturais ou provocadas pelo homem, garantindo que a ajuda chegue a quem precisa quando mais importa.”": "“Conocer al equipo de ICEYE en Finlandia y ver de primera mano su compromiso con la innovación fue lo más destacado de mi carrera”, dijo Javier Castellar, cofundador y director de Estrategia de Aechelon Technology. “Su búsqueda incansable de avances tecnológicos demuestra que el futuro es ahora. Juntas, nuestras empresas ofrecerán a EE. UU. y a las naciones aliadas conciencia situacional precisa y bajo demanda, superando las limitaciones del clima, el humo y la noche. Esta solución no solo refuerza la seguridad nacional, sino que también da capacidades únicas a los equipos de primera respuesta en crisis naturales o causadas por el hombre, para que la ayuda llegue a quienes la necesitan cuando más importa.”",
+  "“A ICEYE tem a satisfação de se associar à Aechelon Technology e combinar a capacidade da maior constelação de satélites SAR do mundo com o banco de dados global e a capacidade de simulação líderes mundiais da Aechelon, para oferecer aos clientes consciência situacional e capacidade de decisão incomparáveis. A Aechelon Technology e a ICEYE têm a cultura de impulsionar a inovação e atender os clientes mais exigentes dos setores de segurança nacional dos EUA e de aliados, e por isso achamos que estamos muito bem posicionadas para trabalhar juntas”, diz Pekka Laurila, cofundador e diretor de Estratégia da ICEYE.": "“ICEYE se complace en asociarse con Aechelon Technology y combinar la capacidad de la mayor constelación de satélites SAR del mundo con la base de datos global y la capacidad de simulación líderes de Aechelon, para ofrecer a los clientes una conciencia situacional y una capacidad de decisión incomparables. Tanto Aechelon Technology como ICEYE tienen una cultura de impulsar la innovación y atender a los clientes más exigentes de los sectores de seguridad nacional de EE. UU. y de sus aliados, por lo que creemos que estamos muy bien posicionadas para trabajar juntas”, afirma Pekka Laurila, cofundador y director de Estrategia de ICEYE.",
+  "Com esta parceria, ICEYE e Aechelon Technology se comprometem a entregar capacidades transformadoras em tempo real, dando a agências de defesa e de resposta uma vantagem decisiva em ambientes que mudam rapidamente.": "Con esta alianza, ICEYE y Aechelon Technology se comprometen a entregar capacidades transformadoras en tiempo real, y dan a las agencias de defensa y de respuesta una ventaja decisiva en entornos que cambian con rapidez.",
+  "ICEYE e Aechelon Technology firmam parceria para fusão de sensores em tempo real e consciência situacional 3D com satélites SAR e aprendizado de máquina": "ICEYE y Aechelon Technology firman una alianza para la fusión de sensores en tiempo real y la conciencia situacional 3D con satélites SAR y aprendizaje automático",
+  "Aechelon Technology": "Aechelon Technology",
+  "Estados Unidos": "Estados Unidos",
+  "12 de novembro de 2024": "12 de noviembre de 2024",
+  "ICEYE e Aechelon Technology firmam parceria em fusão de sensores em tempo real e consciência situacional 3D com SAR": "ICEYE y Aechelon Technology firman una alianza en fusión de sensores en tiempo real y conciencia situacional 3D con SAR",
+  "A parceria une as imagens SAR da ICEYE ao processamento 3D em tempo real, movido por GPU, da Aechelon para defesa nacional, resposta a emergências e operações com aliados.": "La alianza une las imágenes SAR de ICEYE con el procesamiento 3D en tiempo real, impulsado por GPU, de Aechelon para la defensa nacional, la respuesta a emergencias y las operaciones con aliados.",
+  "A parceria": "La alianza",
+  "Em 12 de novembro de 2024, a Aechelon Technology Inc. e a ICEYE anunciaram uma parceria para levar ao mercado tecnologia de satélites SAR com fusão de sensores em tempo real e exploração por aprendizado de máquina. A colaboração busca entregar consciência situacional 3D eletro-óptica/infravermelha (EO/IR) aprimorada para defesa nacional, resposta a emergências e operações com aliados.": "El 12 de noviembre de 2024, Aechelon Technology Inc. e ICEYE anunciaron una alianza para llevar al mercado tecnología de satélites SAR con fusión de sensores en tiempo real y explotación mediante aprendizaje automático. La colaboración busca entregar una conciencia situacional 3D electroóptica/infrarroja (EO/IR) mejorada para la defensa nacional, la respuesta a emergencias y las operaciones con aliados.",
+  "O que cada lado traz": "Qué aporta cada parte",
+  "A ICEYE entra com sua constelação SAR, a maior do mundo, com imagens não afetadas por noite, clima ou fumaça. A Aechelon entra com processamento 3D multiespectral em tempo real, movido por GPU, e com capacidade de gêmeos digitais, que fundem várias fontes de dados de ISR em uma visão 3D realista dos dados SAR da ICEYE, alimentada pela exploração de ISR ao vivo da ICEYE.": "ICEYE aporta su constelación SAR, la mayor del mundo, con imágenes no afectadas por la noche, el clima o el humo. Aechelon aporta procesamiento 3D multiespectral en tiempo real impulsado por GPU y capacidades de gemelos digitales, que fusionan varias fuentes de datos de ISR en una vista 3D realista de los datos SAR de ICEYE, alimentada por la explotación de ISR en vivo de ICEYE.",
+  "Testes em campo": "Pruebas en campo",
+  "A Aechelon vai instalar geradores de imagem/sensor em estações móveis de teste em solo na Finlândia, para avaliações de campo com nações aliadas, e nos Estados Unidos, para as soluções da ICEYE exclusivas dos EUA. O objetivo é uma consciência situacional precisa e sob demanda, que supere os limites de clima, fumaça e escuridão.": "Aechelon desplegará generadores de imagen/sensor en estaciones móviles de pruebas en tierra en Finlandia, para evaluaciones de campo con naciones aliadas, y en Estados Unidos, para las soluciones de ICEYE exclusivas de EE. UU. El objetivo es una conciencia situacional precisa y bajo demanda, que supere los límites del clima, el humo y la oscuridad.",
+  "Por que importa": "Por qué importa",
+  "As empresas afirmam que a solução combinada dá a quem decide imagens intuitivas, de alta resolução e 24 horas por dia, para respostas rápidas a eventos globais. O cofundador da Aechelon acrescenta que ela também dá a equipes de primeira resposta capacidades únicas em crises naturais ou provocadas pelo homem, para que a ajuda chegue a quem precisa quando mais importa.": "Las empresas afirman que la solución combinada da a quienes toman decisiones imágenes intuitivas, de alta resolución y las 24 horas del día, para responder con rapidez a eventos globales. El cofundador de Aechelon agrega que también ofrece a los equipos de primera respuesta capacidades únicas en crisis naturales o causadas por el hombre, para que la ayuda llegue a quienes la necesitan cuando más importa.",
+  "Comunicado da ICEYE (nov/2024)": "Comunicado de ICEYE (nov/2024)",
+  "Simulação e processamento 3D em tempo real.": "Simulación y procesamiento 3D en tiempo real.",
+  "EUA": "EE. UU.",
+  "Defesa": "Defensa",
+  "Parceiro tecnológico": "Socio tecnológico",
+  "Parceria anunciada em novembro de 2024 para unir as imagens SAR da ICEYE ao processamento 3D e à fusão de sensores em tempo real da Aechelon, com testes em solo na Finlândia e nos EUA.": "Alianza anunciada en noviembre de 2024 para unir las imágenes SAR de ICEYE con el procesamiento 3D y la fusión de sensores en tiempo real de Aechelon, con pruebas en tierra en Finlandia y EE. UU.",
+  "imagens SAR sem influência de noite, clima ou fumaça": "imágenes SAR sin afectación por noche, clima o humo",
+  "EUA e Finlândia": "EE. UU. y Finlandia",
+  "estações móveis de teste em solo": "estaciones móviles de pruebas en tierra",
+  "anúncio da parceria": "anuncio de la alianza"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "articles": [
+  {
+   "publisher": "ICEYE",
+   "source": "https://www.iceye.com/newsroom/press-releases/iceye-launches-pilot-flood-scheme-with-if-p-and-c-insurance",
+   "title": {
+    "en": "ICEYE Launches Pilot Flood Scheme with If P&C Insurance",
+    "pt": "ICEYE lança esquema piloto de enchentes com a If P&C Insurance"
+   },
+   "body": [
+    {
+     "t": "h",
+     "en": "If P&C Insurance adopts ICEYE Flood Insights product to enhance flood-related claims capabilities and support proactive response.",
+     "pt": "A If P&C Insurance adota o produto Flood Insights da ICEYE para aprimorar suas capacidades em sinistros de enchente e apoiar uma resposta proativa."
+    },
+    {
+     "t": "p",
+     "en": "Helsinki, FINLAND – September 13, 2022 – ICEYE, a world-leading provider of natural catastrophe data, announced today that it has entered a pilot scheme with If P&C Insurance to use its Flood Insights product.",
+     "pt": "Helsinque, Finlândia – 13 de setembro de 2022 – A ICEYE, líder mundial em dados sobre catástrofes naturais, anunciou hoje que firmou um esquema piloto com a If P&C Insurance para usar seu produto Flood Insights."
+    },
+    {
+     "t": "p",
+     "en": "ICEYE’s data and insights enable users to gain rapid situational awareness of any flood event globally. High resolution flood imagery is captured via ICEYE’s proprietary synthetic aperture radar (SAR) satellite constellation and combined with auxiliary information, including elevation models, ground sensors and river gauges, to generate flood extent and depth insights within 24 hours of a flood’s peak.",
+     "pt": "Os dados e insights da ICEYE permitem aos usuários obter rápida consciência situacional de qualquer enchente no mundo. Imagens de enchentes em alta resolução são captadas pela constelação de satélites de radar de abertura sintética (SAR) proprietária da ICEYE e combinadas com informações auxiliares, incluindo modelos de elevação, sensores terrestres e medidores de rio, para gerar insights de extensão e profundidade da inundação em até 24 horas após o pico da enchente."
+    },
+    {
+     "t": "p",
+     "en": "If P&C Insurance will use the data produced to support data-driven claims handling processes for flood-related losses and proactively respond to customer needs during an event. Furthermore, the accurate sizing of flood losses will support better understanding of potential financial impacts and reserve setting for events.",
+     "pt": "A If P&C Insurance usará os dados produzidos para apoiar processos de gestão de sinistros de perdas por enchente baseados em dados e responder proativamente às necessidades dos clientes durante um evento. Além disso, o dimensionamento preciso das perdas por enchente ajudará a entender melhor os possíveis impactos financeiros e a definir reservas para eventos."
+    },
+    {
+     "t": "p",
+     "en": "“One of the known megatrends is global climate change. We at If want to seek new innovative ways to be on top of this development and increase our ability to be by our customers’ side,” says Tuomas Räikkönen, Head of Large & International Claims, If P&C Insurance, Finland. “ICEYE provides a great example of technology-enabled and data-driven services that can be embedded into the more traditional claims-handling services.”",
+     "pt": "“Uma das megatendências conhecidas é a mudança climática global. Na If, queremos buscar novas formas inovadoras de acompanhar esse desenvolvimento e ampliar nossa capacidade de estar ao lado dos nossos clientes”, diz Tuomas Räikkönen, chefe de Sinistros Grandes e Internacionais da If P&C Insurance, Finlândia. “A ICEYE é um ótimo exemplo de serviços baseados em tecnologia e dados que podem ser incorporados aos serviços mais tradicionais de gestão de sinistros.”"
+    },
+    {
+     "t": "p",
+     "en": "“We are keen to support If P&C Insurance in their efforts to ensure they are best positioned to respond to the demands of an increasingly flood-exposed world,” says Rafal Modrzewski, CEO & Co-founder of ICEYE. “ICEYE’s rapid-response data capabilities and ability to monitor floods with accuracy and consistency enables insurers to quickly and efficiently size losses, allocate resources effectively, and deliver a more customer-centric claims process.”",
+     "pt": "“Temos grande interesse em apoiar a If P&C Insurance em seus esforços para estar na melhor posição possível diante das demandas de um mundo cada vez mais exposto a enchentes”, diz Rafal Modrzewski, CEO e cofundador da ICEYE. “A capacidade de resposta rápida da ICEYE em dados e sua habilidade de monitorar enchentes com precisão e consistência permitem que as seguradoras dimensionem perdas de forma rápida e eficiente, aloquem recursos com eficácia e ofereçam um processo de sinistros mais centrado no cliente.”"
+    }
+   ]
+  }
+ ]
+}

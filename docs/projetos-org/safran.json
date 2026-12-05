@@ -1,0 +1,200 @@
+{
+ "slug": "safran",
+ "kind": "company",
+ "coa": null,
+ "logo_url": null,
+ "name": [
+  "Safran",
+  "Safran"
+ ],
+ "country": [
+  "França",
+  "France"
+ ],
+ "date": [
+  "19 de maio de 2025",
+  "May 19, 2025"
+ ],
+ "img": "https://www.iceye.com/hubfs/Press_Releases/ICEYE%20x%20Safran-5%20%281%29.png",
+ "title": [
+  "ICEYE e Safran anunciam parceria estratégica em vigilância persistente",
+  "ICEYE and Safran announce strategic partnership on persistent surveillance capabilities"
+ ],
+ "sub": [
+  "A Safran.AI e a ICEYE combinam IA de visão com a maior constelação SAR comercial para dar aos governos análise geoespacial mais rápida e precisa.",
+  "Safran.AI and ICEYE combine vision AI with the largest commercial SAR constellation to give governments faster, more accurate geospatial intelligence."
+ ],
+ "secs": [
+  [
+   [
+    "A parceria",
+    "The partnership"
+   ],
+   [
+    "Em 19 de maio de 2025, em Paris e Helsinque, a Safran.AI e a ICEYE anunciaram uma parceria estratégica de longo prazo. O objetivo é entregar soluções avançadas de inteligência artificial multissensor que permitam aos governos decidir com mais rapidez e precisão em inteligência geoespacial (GEOINT), reforçando sua autonomia estratégica.",
+    "On May 19, 2025, in Paris and Helsinki, Safran.AI and ICEYE announced a long-term strategic partnership. The aim is to deliver advanced multisensor artificial intelligence solutions that let governments make faster and more accurate decisions in geospatial intelligence (GEOINT), strengthening their strategic autonomy."
+   ]
+  ],
+  [
+   [
+    "O que a ICEYE entrega",
+    "What ICEYE delivers"
+   ],
+   [
+    "A ICEYE opera a maior constelação comercial de radar de abertura sintética (SAR) do mundo. Seus sensores entregam resolução de 25 cm, alta qualidade de imagem, alta taxa de revisita e entrega da imagem em poucas horas. O SAR permite detectar e classificar objetos de interesse a qualquer hora e com qualquer clima, o que o torna valioso para a defesa e a inteligência, em especial no monitoramento de atividades militares.",
+    "ICEYE operates the world’s largest commercial Synthetic Aperture Radar (SAR) constellation. Its sensors deliver 25 cm resolution, high image quality, a high revisit rate and image delivery in just a few hours. SAR allows objects of interest to be detected and classified at any time of day and in all weather conditions, which makes it valuable for defense and intelligence, particularly for monitoring military activities."
+   ]
+  ],
+  [
+   [
+    "O que a Safran.AI entrega",
+    "What Safran.AI delivers"
+   ],
+   [
+    "A Safran.AI traz reconhecida experiência em IA de visão. A parceria elevará suas capacidades em imagens SAR a um novo patamar. Combinadas à sua experiência em IA para imagens de satélite eletro-ópticas, as novas soluções de IA multimodal vão ampliar o monitoramento persistente global. A ICEYE destaca que a IA processa informações quase em tempo real e acelera o ciclo de inteligência para operadores sujeitos a prazos críticos.",
+    "Safran.AI brings globally recognized proficiency in vision AI. The partnership will elevate its capabilities in SAR imagery to unprecedented levels. Combined with its AI expertise in electro-optical satellite imagery, its new multi-modal AI solutions will enhance global persistent monitoring. The release notes that AI processes information in near real time and accelerates the intelligence cycle for time-sensitive operators."
+   ]
+  ],
+  [
+   [
+    "Relação anterior",
+    "Existing relationship"
+   ],
+   [
+    "O anúncio é um marco na colaboração entre as duas empresas e amplia uma parceria já existente: a Safran já fornece à ICEYE soluções de enlace espaço-solo para a transmissão rápida de imagens de alta resolução. Segundo a Safran.AI, a ideia é alcançar na análise automática de imagens SAR um desempenho comparável ao de seus detectores para imagens eletro-ópticas.",
+    "The announcement is a milestone in the collaboration between the two companies and builds on an existing partnership: Safran already provides ICEYE with space-to-ground link solutions for the rapid transmission of high-resolution imagery. According to Safran.AI, the goal is automatic SAR image analysis performance comparable to that of its electro-optical image detectors."
+   ]
+  ]
+ ],
+ "facts": [
+  [
+   "25 cm",
+   "25 cm",
+   "resolução dos sensores SAR",
+   "SAR sensor resolution"
+  ],
+  [
+   "Poucas horas",
+   "A few hours",
+   "tempo de entrega da imagem",
+   "image delivery time"
+  ],
+  [
+   "Longo prazo",
+   "Long-term",
+   "parceria estratégica",
+   "strategic partnership"
+  ]
+ ],
+ "src": [
+  [
+   "https://www.iceye.com/newsroom/press-releases/iceye-and-safran-announce-strategic-partnership",
+   [
+    "Comunicado da ICEYE (mai/2025)",
+    "ICEYE press release (May 2025)"
+   ]
+  ]
+ ],
+ "materia": {
+  "articles": [
+   {
+    "publisher": "ICEYE",
+    "source": "https://www.iceye.com/newsroom/press-releases/iceye-and-safran-announce-strategic-partnership",
+    "title": {
+     "en": "ICEYE and Safran Announce Strategic Partnership on Persistent Surveillance Capabilities",
+     "pt": "ICEYE e Safran anunciam parceria estratégica em capacidades de vigilância persistente"
+    },
+    "body": [
+     {
+      "t": "h",
+      "en": "ICEYE and Safran join forces to deliver cutting-edge Artificial Intelligence (AI) solutions for geospatial intelligence (GEOINT), forging a unique partnership to strengthen strategic autonomy for governments.",
+      "pt": "A ICEYE e a Safran unem forças para entregar soluções de Inteligência Artificial (IA) de ponta para inteligência geoespacial (GEOINT), criando uma parceria única para fortalecer a autonomia estratégica dos governos."
+     },
+     {
+      "t": "p",
+      "en": "Paris and Helsinki - May 19, 2025 - Safran.AI and ICEYE announce a long-term strategic partnership, leveraging their combined expertise to deliver advanced multisensor Artificial Intelligence (AI) solutions that enable governments to achieve faster and more accurate decision-making in geospatial intelligence. This collaboration unites Safran.AI’s globally recognized proficiency in vision AI with ICEYE’s operation of the world's largest commercial Synthetic Aperture Radar (SAR) constellation.",
+      "pt": "Paris e Helsinque – 19 de maio de 2025 – A Safran.AI e a ICEYE anunciam uma parceria estratégica de longo prazo, combinando sua experiência para entregar soluções avançadas de Inteligência Artificial (IA) multissensor que permitem aos governos tomar decisões mais rápidas e precisas em inteligência geoespacial. A colaboração une a reconhecida proficiência da Safran.AI em IA de visão à operação, pela ICEYE, da maior constelação comercial de radar de abertura sintética (SAR) do mundo."
+     },
+     {
+      "t": "p",
+      "en": "SAR satellite imagery allows the detection and classification of objects of interest at any time of the day and in all weather conditions, making it an invaluable resource for defense and intelligence applications, and particularly for monitoring military activities. ICEYE's SAR satellite constellation stands out with its state-of-the-art sensors that deliver 25 cm resolution, high image quality, a high revisit rate, and an image delivery time of just a few hours.",
+      "pt": "As imagens de satélite SAR permitem detectar e classificar objetos de interesse a qualquer hora do dia e em todas as condições climáticas, o que as torna um recurso inestimável para aplicações de defesa e inteligência, em especial para o monitoramento de atividades militares. A constelação SAR da ICEYE se destaca por sensores de última geração que entregam resolução de 25 cm, alta qualidade de imagem, alta taxa de revisita e tempo de entrega da imagem de apenas algumas horas."
+     },
+     {
+      "t": "p",
+      "en": "Artificial intelligence on the battlefield has a major impact on both strategic and tactical levels. It accelerates the intelligence cycle by processing information in near real time and by extracting the most critical insights for time-sensitive operators.",
+      "pt": "A inteligência artificial no campo de batalha tem grande impacto nos níveis estratégico e tático. Ela acelera o ciclo de inteligência ao processar informações quase em tempo real e extrair os insights mais críticos para operadores sujeitos a prazos curtos."
+     },
+     {
+      "t": "p",
+      "en": "This partnership will elevate Safran.AI’s capabilities in SAR imagery to unprecedented levels. Combined with its cutting-edge AI expertise in electro-optical satellite imagery, its new multi-modal AI solutions will enhance global persistent monitoring, enabling governments to make faster and more informed decisions.",
+      "pt": "Esta parceria elevará a um nível sem precedentes as capacidades da Safran.AI em imagens SAR. Combinadas à sua expertise de ponta em IA para imagens de satélite eletro-ópticas, suas novas soluções de IA multimodal ampliarão o monitoramento persistente global, permitindo que os governos tomem decisões mais rápidas e mais bem informadas."
+     },
+     {
+      "t": "p",
+      "en": "This announcement also marks a significant milestone in the collaboration between ICEYE and Safran, building on the existing partnership, with Safran already providing ICEYE with space-to-ground link solutions for the rapid transmission of high-resolution imagery.",
+      "pt": "O anúncio também marca um marco importante na colaboração entre a ICEYE e a Safran, que se baseia na parceria existente: a Safran já fornece à ICEYE soluções de enlace espaço-solo para a transmissão rápida de imagens de alta resolução."
+     },
+     {
+      "t": "p",
+      "en": "\"This partnership with Safran.AI allows us to maximize the value of our SAR data by integrating cutting-edge artificial intelligence technologies,\" said Rafal Modrzewski, CEO and Co-Founder of ICEYE. \"By adding ICEYE SAR imagery to Safran’s analytic capabilities we bring together the industry’s best imagery with the industry’s best multi-sensor image exploitation capability.”",
+      "pt": "“Esta parceria com a Safran.AI nos permite maximizar o valor dos nossos dados SAR ao integrar tecnologias de inteligência artificial de ponta”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Ao somar as imagens SAR da ICEYE às capacidades analíticas da Safran, reunimos as melhores imagens do setor e a melhor capacidade de exploração de imagens multissensor do setor.”"
+     },
+     {
+      "t": "p",
+      "en": "Jean-Yves Courtois, CEO of Safran.AI, emphasized: \"This partnership represents a major breakthrough for our customers and the geospatial intelligence community. By closely collaborating with ICEYE, we will achieve automatic SAR image analysis performance comparable to those of our electro-optical image detectors. Furthermore, we will integrate both imagery sources through multi-modal AI, empowering governments with continuous monitoring capabilities tailored to both their commercial and sovereign data sources.\"",
+      "pt": "Jean-Yves Courtois, CEO da Safran.AI, ressaltou: “Esta parceria representa um grande avanço para nossos clientes e para a comunidade de inteligência geoespacial. Ao colaborar de perto com a ICEYE, alcançaremos um desempenho de análise automática de imagens SAR comparável ao de nossos detectores de imagens eletro-ópticas. Além disso, integraremos as duas fontes de imagens por meio de IA multimodal, dando aos governos capacidades de monitoramento contínuo adaptadas às suas fontes de dados comerciais e soberanas.”"
+     }
+    ]
+   }
+  ]
+ },
+ "table": {
+  "name": "Safran",
+  "domain": "safran-group.com",
+  "desc": "Grupo francês de defesa, aeroespacial e eletrônica.",
+  "country": "França",
+  "sector": "Defesa",
+  "relation": "Parceiro tecnológico",
+  "explanation": "Parceria estratégica de longo prazo (05/2025) entre a Safran.AI e a ICEYE para IA multissensor em inteligência geoespacial, somando imagens SAR de 25 cm a IA de visão; a Safran já fornece à ICEYE enlaces espaço-solo."
+ },
+ "topics": [
+  "defence-borders",
+  "technology"
+ ],
+ "es": {
+  "Safran": "Safran",
+  "França": "Francia",
+  "19 de maio de 2025": "19 de mayo de 2025",
+  "ICEYE e Safran anunciam parceria estratégica em vigilância persistente": "ICEYE y Safran anuncian una alianza estratégica en vigilancia persistente",
+  "A Safran.AI e a ICEYE combinam IA de visão com a maior constelação SAR comercial para dar aos governos análise geoespacial mais rápida e precisa.": "Safran.AI e ICEYE combinan IA de visión con la mayor constelación SAR comercial para dar a los gobiernos inteligencia geoespacial más rápida y precisa.",
+  "A parceria": "La alianza",
+  "Em 19 de maio de 2025, em Paris e Helsinque, a Safran.AI e a ICEYE anunciaram uma parceria estratégica de longo prazo. O objetivo é entregar soluções avançadas de inteligência artificial multissensor que permitam aos governos decidir com mais rapidez e precisão em inteligência geoespacial (GEOINT), reforçando sua autonomia estratégica.": "El 19 de mayo de 2025, en París y Helsinki, Safran.AI e ICEYE anunciaron una alianza estratégica de largo plazo. El objetivo es ofrecer soluciones avanzadas de inteligencia artificial multisensor que permitan a los gobiernos decidir con más rapidez y precisión en inteligencia geoespacial (GEOINT), reforzando su autonomía estratégica.",
+  "O que a ICEYE entrega": "Qué aporta ICEYE",
+  "A ICEYE opera a maior constelação comercial de radar de abertura sintética (SAR) do mundo. Seus sensores entregam resolução de 25 cm, alta qualidade de imagem, alta taxa de revisita e entrega da imagem em poucas horas. O SAR permite detectar e classificar objetos de interesse a qualquer hora e com qualquer clima, o que o torna valioso para a defesa e a inteligência, em especial no monitoramento de atividades militares.": "ICEYE opera la mayor constelación comercial de radar de apertura sintética (SAR) del mundo. Sus sensores ofrecen resolución de 25 cm, alta calidad de imagen, alta tasa de revisita y entrega de la imagen en pocas horas. El SAR permite detectar y clasificar objetos de interés a cualquier hora y con cualquier clima, lo que lo hace valioso para la defensa y la inteligencia, en especial en el monitoreo de actividades militares.",
+  "O que a Safran.AI entrega": "Qué aporta Safran.AI",
+  "A Safran.AI traz reconhecida experiência em IA de visão. A parceria elevará suas capacidades em imagens SAR a um novo patamar. Combinadas à sua experiência em IA para imagens de satélite eletro-ópticas, as novas soluções de IA multimodal vão ampliar o monitoramento persistente global. A ICEYE destaca que a IA processa informações quase em tempo real e acelera o ciclo de inteligência para operadores sujeitos a prazos críticos.": "Safran.AI aporta una reconocida experiencia en IA de visión. La alianza elevará sus capacidades en imágenes SAR a niveles sin precedentes. Combinadas con su experiencia en IA para imágenes satelitales electroópticas, las nuevas soluciones de IA multimodal ampliarán el monitoreo persistente global. El comunicado señala que la IA procesa información casi en tiempo real y acelera el ciclo de inteligencia para operadores con plazos críticos.",
+  "Relação anterior": "Relación previa",
+  "O anúncio é um marco na colaboração entre as duas empresas e amplia uma parceria já existente: a Safran já fornece à ICEYE soluções de enlace espaço-solo para a transmissão rápida de imagens de alta resolução. Segundo a Safran.AI, a ideia é alcançar na análise automática de imagens SAR um desempenho comparável ao de seus detectores para imagens eletro-ópticas.": "El anuncio es un hito en la colaboración entre ambas empresas y amplía una alianza ya existente: Safran ya suministra a ICEYE soluciones de enlace espacio-tierra para la transmisión rápida de imágenes de alta resolución. Según Safran.AI, la meta es lograr en el análisis automático de imágenes SAR un desempeño comparable al de sus detectores para imágenes electroópticas.",
+  "25 cm": "25 cm",
+  "resolução dos sensores SAR": "resolución de los sensores SAR",
+  "Poucas horas": "Pocas horas",
+  "tempo de entrega da imagem": "tiempo de entrega de la imagen",
+  "Longo prazo": "Largo plazo",
+  "parceria estratégica": "alianza estratégica",
+  "Comunicado da ICEYE (mai/2025)": "Comunicado de ICEYE (may/2025)",
+  "ICEYE e Safran anunciam parceria estratégica em capacidades de vigilância persistente": "ICEYE y Safran anuncian una alianza estratégica en capacidades de vigilancia persistente",
+  "A ICEYE e a Safran unem forças para entregar soluções de Inteligência Artificial (IA) de ponta para inteligência geoespacial (GEOINT), criando uma parceria única para fortalecer a autonomia estratégica dos governos.": "ICEYE y Safran unen fuerzas para ofrecer soluciones de Inteligencia Artificial (IA) de vanguardia para inteligencia geoespacial (GEOINT), forjando una alianza única para fortalecer la autonomía estratégica de los gobiernos.",
+  "Paris e Helsinque – 19 de maio de 2025 – A Safran.AI e a ICEYE anunciam uma parceria estratégica de longo prazo, combinando sua experiência para entregar soluções avançadas de Inteligência Artificial (IA) multissensor que permitem aos governos tomar decisões mais rápidas e precisas em inteligência geoespacial. A colaboração une a reconhecida proficiência da Safran.AI em IA de visão à operação, pela ICEYE, da maior constelação comercial de radar de abertura sintética (SAR) do mundo.": "París y Helsinki – 19 de mayo de 2025 – Safran.AI e ICEYE anuncian una alianza estratégica de largo plazo, aprovechando su experiencia conjunta para ofrecer soluciones avanzadas de Inteligencia Artificial (IA) multisensor que permiten a los gobiernos tomar decisiones más rápidas y precisas en inteligencia geoespacial. La colaboración une la reconocida competencia de Safran.AI en IA de visión con la operación, por parte de ICEYE, de la mayor constelación comercial de radar de apertura sintética (SAR) del mundo.",
+  "As imagens de satélite SAR permitem detectar e classificar objetos de interesse a qualquer hora do dia e em todas as condições climáticas, o que as torna um recurso inestimável para aplicações de defesa e inteligência, em especial para o monitoramento de atividades militares. A constelação SAR da ICEYE se destaca por sensores de última geração que entregam resolução de 25 cm, alta qualidade de imagem, alta taxa de revisita e tempo de entrega da imagem de apenas algumas horas.": "Las imágenes satelitales SAR permiten detectar y clasificar objetos de interés a cualquier hora del día y en todas las condiciones climáticas, lo que las convierte en un recurso invaluable para aplicaciones de defensa e inteligencia, en particular para el monitoreo de actividades militares. La constelación SAR de ICEYE se distingue por sensores de última generación que ofrecen resolución de 25 cm, alta calidad de imagen, alta tasa de revisita y un tiempo de entrega de la imagen de apenas unas horas.",
+  "A inteligência artificial no campo de batalha tem grande impacto nos níveis estratégico e tático. Ela acelera o ciclo de inteligência ao processar informações quase em tempo real e extrair os insights mais críticos para operadores sujeitos a prazos curtos.": "La inteligencia artificial en el campo de batalla tiene un gran impacto en los niveles estratégico y táctico. Acelera el ciclo de inteligencia al procesar información casi en tiempo real y extraer los datos más críticos para operadores con plazos ajustados.",
+  "Esta parceria elevará a um nível sem precedentes as capacidades da Safran.AI em imagens SAR. Combinadas à sua expertise de ponta em IA para imagens de satélite eletro-ópticas, suas novas soluções de IA multimodal ampliarão o monitoramento persistente global, permitindo que os governos tomem decisões mais rápidas e mais bem informadas.": "Esta alianza elevará a niveles sin precedentes las capacidades de Safran.AI en imágenes SAR. Combinadas con su experiencia de vanguardia en IA para imágenes satelitales electroópticas, sus nuevas soluciones de IA multimodal ampliarán el monitoreo persistente global, permitiendo a los gobiernos tomar decisiones más rápidas y mejor informadas.",
+  "O anúncio também marca um marco importante na colaboração entre a ICEYE e a Safran, que se baseia na parceria existente: a Safran já fornece à ICEYE soluções de enlace espaço-solo para a transmissão rápida de imagens de alta resolução.": "El anuncio también marca un hito importante en la colaboración entre ICEYE y Safran, que se apoya en la alianza existente: Safran ya suministra a ICEYE soluciones de enlace espacio-tierra para la transmisión rápida de imágenes de alta resolución.",
+  "“Esta parceria com a Safran.AI nos permite maximizar o valor dos nossos dados SAR ao integrar tecnologias de inteligência artificial de ponta”, disse Rafal Modrzewski, CEO e cofundador da ICEYE. “Ao somar as imagens SAR da ICEYE às capacidades analíticas da Safran, reunimos as melhores imagens do setor e a melhor capacidade de exploração de imagens multissensor do setor.”": "«Esta alianza con Safran.AI nos permite maximizar el valor de nuestros datos SAR al integrar tecnologías de inteligencia artificial de vanguardia», dijo Rafal Modrzewski, CEO y cofundador de ICEYE. «Al sumar las imágenes SAR de ICEYE a las capacidades analíticas de Safran, reunimos las mejores imágenes de la industria con la mejor capacidad de explotación de imágenes multisensor de la industria».",
+  "Jean-Yves Courtois, CEO da Safran.AI, ressaltou: “Esta parceria representa um grande avanço para nossos clientes e para a comunidade de inteligência geoespacial. Ao colaborar de perto com a ICEYE, alcançaremos um desempenho de análise automática de imagens SAR comparável ao de nossos detectores de imagens eletro-ópticas. Além disso, integraremos as duas fontes de imagens por meio de IA multimodal, dando aos governos capacidades de monitoramento contínuo adaptadas às suas fontes de dados comerciais e soberanas.”": "Jean-Yves Courtois, CEO de Safran.AI, subrayó: «Esta alianza representa un gran avance para nuestros clientes y para la comunidad de inteligencia geoespacial. Al colaborar estrechamente con ICEYE, lograremos un desempeño de análisis automático de imágenes SAR comparable al de nuestros detectores de imágenes electroópticas. Además, integraremos ambas fuentes de imágenes mediante IA multimodal, dando a los gobiernos capacidades de monitoreo continuo adaptadas a sus fuentes de datos comerciales y soberanas».",
+  "Grupo francês de defesa, aeroespacial e eletrônica.": "Grupo francés de defensa, aeroespacial y electrónica.",
+  "Defesa": "Defensa",
+  "Parceiro tecnológico": "Socio tecnológico",
+  "Parceria estratégica de longo prazo (05/2025) entre a Safran.AI e a ICEYE para IA multissensor em inteligência geoespacial, somando imagens SAR de 25 cm a IA de visão; a Safran já fornece à ICEYE enlaces espaço-solo.": "Alianza estratégica de largo plazo (05/2025) entre Safran.AI e ICEYE para IA multisensor en inteligencia geoespacial, sumando imágenes SAR de 25 cm a IA de visión; Safran ya suministra a ICEYE enlaces espacio-tierra."
+ }
+}
