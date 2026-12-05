@@ -206,8 +206,10 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
 - **Faixas brancas por tema:** `ORG_STRIPS[caminho]` (gerado pelo `build.py` a partir dos `topics` de cada
   relação e das listas `BASE_GOV`/`BASE_ORG`) é aplicado por `lvWho()` depois de cada `render()`: acrescenta quem
   falta na faixa `.uc-nat` da página ou cria a faixa logo abaixo do topo. Relação nova entra pelo JSON + build.
-- **Logos:** nas faixas brancas e fundos claros, logo **na cor original**; versão monocromática (branca) só
-  sobre fundo escuro (topo das páginas, `cu-cli`, citações em fundo escuro).
+- **Logos (regra fixa, pedido do responsável em 05/12/2026):** nas faixas brancas "Quem já usa", logos de empresas e
+  instituições em **preto e branco** (CSS `grayscale` em `.lv-nat-logos`); brasões de países **coloridos**. Versão branca só
+  sobre fundo escuro (topo das páginas, `cu-cli`, citações em fundo escuro). Nomes sem logo aparecem escritos, sem sobrepor
+  (no computador a faixa de logos quebra em linhas e fica centralizada).
 - `/setores/<segmento>/<slug>/` — páginas de aplicação com o conteúdo completo da página
   correspondente da ICEYE, na mesma ordem, em EN e PT (dados em `DEF_USE` no `site.js`; mídias
   copiadas em `midia/<segmento>/<slug>/`). Modelos: `useCasePage` (casos de uso ISR),
@@ -285,7 +287,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Quem já usa (regra fixa):** toda página de solução ou setor traz os governos, parceiros e
   clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
   (Empresas e instituições), como em Seguros. Essas faixas são **sempre brancas** (fundo branco, brasões e logos com os nomes em texto escuro fixo, também no hover), idênticas à faixa de nações da página Defesa: classes `uc-nat`, `uc-nat-cap` (legenda) e `uc-nat-row` (brasões com nome), logos em `uc-nat-row lv-nat-logos`; nada de título grande, divisórias ou fundo escuro. Só entra quem tem relação publicada com o tema
-  (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Nas páginas de Solução, o brasão leva à página do país no nosso site (`/projetos/<pais>/`, com a matéria da relação); só vai para `clientes-parceiros` quem não tem página própria (hoje EUA e Japão). O link para o site da ICEYE fica só em Clientes e parceiros. Os logos aparecem na cor original (NASA e ESA incluídas).
+  (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Nas páginas de Solução, o brasão leva à página do país no nosso site (`/projetos/<pais>/`, com a matéria da relação); só vai para `clientes-parceiros` quem não tem página própria (hoje EUA e Japão). O link para o site da ICEYE fica só em Clientes e parceiros. Logos de empresas em preto e branco; brasões coloridos.
 - **Alinhamento das logos (regra fixa):** nas faixas de logos (`.lv-nat-logos`, `.cu-logos`, `.cu-cli`), o `fitLogoRows()` do `site.js` mede no navegador a área real do desenho de cada logo e dá a todas o mesmo peso visual, centralizadas na linha; a altura escrita no item é só referência.
 - **Depoimentos com marca (regra fixa):** todo depoimento ou citação de empresa, governo, seguradora ou instituição leva a logomarca de quem fala (governo = brasão nacional). Corporate: 5º item do array em `quotes` (`{src,h}` ou o nome em texto, se não houver logo); páginas `DEF_USE`: campo `logo` no bloco `quote`, ou automático por `qLogo` (pessoas da ICEYE → logo ICEYE; `QLOGO_COA` → brasão). Sem logo disponível, o nome aparece escrito (hoje: Juniper Re).
 - **Textos com conteúdo estratégico:** páginas comerciais trazem dados publicados (com link da
