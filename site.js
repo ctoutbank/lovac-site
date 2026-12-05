@@ -2027,6 +2027,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
           var m = measureLogo(img), rc = m.ar * m.bw / m.bh;
           var h = base * Math.pow(rc, -0.3), w = rc * h;
           var q = Math.min(1, base * 6 / w); w *= q; h *= q;
+          var sc = { Aon: 0.72 }[img.alt]; if (sc) { w *= sc; h *= sc; }
           var lk = (typeof ORG_LINK !== "undefined" && ORG_LINK[img.alt]) || "";
           var box = document.createElement(lk ? "a" : "span");
           if (lk) box.href = lk;
