@@ -11,15 +11,21 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Prévia:** cada branch ganha uma prévia automática em
   `https://<nome-do-branch-sanitizado>.lovac-site.pages.dev`. Mudanças passam por branch, prévia
   e aprovação antes do `main`.
-- **Fluxo de trabalho (regra fixa):** toda alteração termina com commit e push no branch da
-  sessão, sem esperar pedido; o push gera a prévia automática daquele branch no Cloudflare.
-  Cada sessão trabalha no **próprio branch** (servidor de prévia próprio), para uma não
-  atrasar a outra; não faça push no branch de outra sessão. Se o push for recusado porque o
-  branch remoto avançou, junte (`git merge`), confira e envie de novo. Depois do push, confira
-  a prévia e envie o link. **Publicação no `main` é padrão** (autorizada pelo responsável em
-  dez/2026: "sempre pode publicar"): depois do push e do build da prévia sem erro, junte o branch
-  da sessão no `main` (`git fetch origin main`, merge, push `origin HEAD:main`), o que publica em
-  lovac.space. Se o `main` tiver avançado, junte-o primeiro no branch da sessão e confira.
+- **Fluxo de trabalho (regra fixa, revista em 05/12/2026 para destravar a fila do Cloudflare):**
+  o Cloudflare monta um build por vez, e cada push em qualquer branch entrava na mesma fila do `main`.
+  1. Cada sessão trabalha no **próprio branch** e não faz push no branch de outra sessão.
+  2. **Todo commit em branch de sessão leva `[CF-Pages-Skip]` na mensagem** (o Cloudflare não monta
+     prévia). A conferência é feita na própria sessão, com o navegador (Playwright) servindo os
+     arquivos do repositório, antes do push.
+  3. **Não mexa nas linhas `site.js?v=`** dos `index.html` no branch da sessão (eram a causa de quase
+     todos os conflitos). Quem troca a versão é a sessão coordenadora, ao publicar.
+  4. **Só a sessão coordenadora publica no `main`** (hoje: branch `claude/novas-atualizacoes-2`,
+     sessão "Centralizar imagens do header por país", definida pelo responsável em 05/12/2026).
+     As demais terminam com commit e push no próprio branch e avisam a coordenadora (`send_message`)
+     com o nome do branch e o que mudou. A coordenadora junta, troca a versão do `site.js` uma vez,
+     testa e publica em lotes (`git push origin HEAD:main`, commit **sem** `[CF-Pages-Skip]`).
+  5. Publicação no `main` continua autorizada ("sempre pode publicar"); o responsável recebe o aviso
+     de que está no ar em lovac.space.
 - **Home:** `index.html` (componente "x-dc", runtime em `support.js`, React via unpkg). O topo alterna em fade suave
   (CSS `lvHeroX`, 28 s) o vídeo da ICEYE e o de Defesa e fronteiras (`.lv-hero-x`); logo abaixo do subtítulo vem a
   faixa de brasões dos governos que usam a ICEYE em defesa (`homeGovs`, links para `/projetos/<pais>/`).
@@ -29,7 +35,7 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Páginas pré-renderizadas:** `docs/tools/prerender.js <pagina>` grava no `index.html` o HTML
   já montado (inglês, o padrão, e português num `<template>`), para a página aparecer antes do
   `site.js` carregar; o `site.js` carrega em seguida e liga os eventos. Hoje: `clientes-parceiros`.
-- **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao`; troque a
+- **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao` (o domínio guarda o arquivo por 4 h no navegador); só a sessão coordenadora troca a
   versão no `index.html` da página quando alterar o código dela.
 - **Menu:** o primeiro item é Home (`/`), sem submenu.
 - **Menu:** Empresa não tem submenu enquanto Parceria ICEYE e Programa de parceiros não existirem: o clique vai direto para `/empresa/` (Sobre a LOVAC).

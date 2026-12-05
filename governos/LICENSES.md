@@ -22,3 +22,4 @@ comercial fora deste site.
 | no.webp | Noruega |
 | ae.webp | Emirados Árabes Unidos |
 | jp.webp | Japão |
+| dk.webp | Dinamarca |
