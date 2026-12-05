@@ -6,7 +6,8 @@ R='/home/user/lovac-site/'
 UA='Mozilla/5.0 (X11; Linux x86_64)'
 EXISTING_DOMAINS=None
 LOCAL_LOGO={'otan':'/nato-flag-circle-logo-editorial-north-atlantic-treaty-organization-circle-flag-icon-symbol-badge-background-sticker-banner-button-sign-free-png.webp',
- 'swiss-re':'/logos/swissre.svg','axa':'/logos/axa.svg','munich-re':'/logos/munichre.svg','guidewire':'/logos/guidewire.svg'}
+ 'swiss-re':'/logos/swissre.svg','axa':'/logos/axa.svg','munich-re':'/logos/munichre.svg','guidewire':'/logos/guidewire.svg',
+ 'arianespace':'/logos/arianespace.svg','bae-systems':'/logos/bae-systems.svg','estados-unidos-diu':'/logos/estados-unidos-diu.svg','iberdrola':'/logos/iberdrola.svg','if-p-c-insurance':'/logos/if-p-c-insurance.svg','ihi':'/logos/ihi.svg','in-q-tel':'/logos/in-q-tel.svg','islandia-imo':'/logos/islandia-imo.png','liberty-mutual':'/logos/liberty-mutual.svg','mapfre-re':'/logos/mapfre-re.svg','nova-zelandia-fenz':'/logos/nova-zelandia-fenz.svg','saab':'/logos/saab.svg','safran':'/logos/safran.svg','uc-irvine':'/logos/uc-irvine.svg'}  # logos oficiais da Wikimedia Commons (dez/2026)
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':'))
 def logo(d):
     if d['slug'] in LOCAL_LOGO:return LOCAL_LOGO[d['slug']]
@@ -70,7 +71,7 @@ BASE_GOV=[('de','/projetos/alemanha/','defence-borders government'),('pl','/proj
  ('dk','/setores/defesa/exercicios-militares/#dinamarca','defence-borders')]
 BASE_ORG=[('/logos/nasa.png','NASA','/projetos/nasa/','environment climate-risk government technology'),
  ('/esa%20icone.png','ESA','/setores/meio-ambiente/esa-tpm/','environment technology'),
- (0,'Rheinmetall','/projetos/alemanha/','defence-borders technology'),(0,'Nokia','/projetos/nokia/','defence-borders technology'),
+ ('/logos/rheinmetall.svg','Rheinmetall','/projetos/alemanha/','defence-borders technology'),('/logos/nokia.svg','Nokia','/projetos/nokia/','defence-borders technology'),
  ('/space42.jpeg','Space42','/projetos/emirados-arabes/','defence-borders technology'),(0,'Bayanat','/projetos/emirados-arabes/','defence-borders'),
  (0,'Yahsat','/projetos/emirados-arabes/','defence-borders'),(0,'CTI Aeroespacial','/projetos/portugal/','defence-borders'),
  (0,'NVE','/projetos/noruega/','floods civil-protection environment'),(0,'FEMA','/cases/fema-2024/','floods hurricanes civil-protection government'),
@@ -79,8 +80,8 @@ BASE_ORG=[('/logos/nasa.png','NASA','/projetos/nasa/','environment climate-risk 
  ('/logo-tokio-marine_logo-1.png.webp','Tokio Marine','/cases/tokio-marine/','floods insurance'),
  ('/Suncorp_Bank_logo_PNG2%20(1)-1.png.webp','Suncorp','/cases/arturo-suncorp/','floods insurance'),(0,'Arturo','/cases/arturo-suncorp/','floods insurance'),
  ('/logos/nsw-government.svg','Transport for NSW','/cases/transport-nsw/','floods assets government'),
- (0,'Esri','','floods wildfires hurricanes technology'),(0,'Blue Horizons','/setores/meio-ambiente/blue-horizons/','environment maritime'),
- (0,'Allianz','','floods insurance'),(0,"Samaritan's Purse",'','hurricanes civil-protection'),(0,'MapAction','','hurricanes civil-protection')]
+ ('/logos/esri.svg','Esri','','floods wildfires hurricanes technology'),(0,'Blue Horizons','/setores/meio-ambiente/blue-horizons/','environment maritime'),
+ ('/logos/allianz.svg','Allianz','','floods insurance'),(0,"Samaritan's Purse",'','hurricanes civil-protection'),(0,'MapAction','','hurricanes civil-protection')]
 ST={}
 def put(path,kind,item):
     d=ST.setdefault(path,{'govs':[],'orgs':[]})
