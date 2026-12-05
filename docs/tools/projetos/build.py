@@ -5,12 +5,17 @@ import json,glob,os,re,subprocess,sys
 R='/home/user/lovac-site/'
 UA='Mozilla/5.0 (X11; Linux x86_64)'
 EXISTING_DOMAINS=None
-LOCAL_LOGO={'otan':'/nato-flag-circle-logo-editorial-north-atlantic-treaty-organization-circle-flag-icon-symbol-badge-background-sticker-banner-button-sign-free-png.webp',
+LOCAL_LOGO={'otan':'/logos/otan.png',
  'swiss-re':'/logos/swissre.svg','axa':'/logos/axa.svg','munich-re':'/logos/munichre.svg','guidewire':'/logos/guidewire.svg',
- 'arianespace':'/logos/arianespace.svg','bae-systems':'/logos/bae-systems.svg','estados-unidos-diu':'/logos/estados-unidos-diu.svg','iberdrola':'/logos/iberdrola.svg','if-p-c-insurance':'/logos/if-p-c-insurance.svg','ihi':'/logos/ihi.svg','in-q-tel':'/logos/in-q-tel.svg','islandia-imo':'/logos/islandia-imo.png','liberty-mutual':'/logos/liberty-mutual.svg','mapfre-re':'/logos/mapfre-re.svg','nova-zelandia-fenz':'/logos/nova-zelandia-fenz.svg','saab':'/logos/saab.svg','safran':'/logos/safran.svg','uc-irvine':'/logos/uc-irvine.svg'}  # logos oficiais da Wikimedia Commons (dez/2026)
+ 'arianespace':'/logos/arianespace.svg','bae-systems':'/logos/bae-systems.svg','estados-unidos-diu':'/logos/estados-unidos-diu.svg','iberdrola':'/logos/iberdrola.svg','if-p-c-insurance':'/logos/if-p-c-insurance.svg','in-q-tel':'/logos/in-q-tel.svg','islandia-imo':'/logos/islandia-imo.png','liberty-mutual':'/logos/liberty-mutual.svg','mapfre-re':'/logos/mapfre-re.svg','nova-zelandia-fenz':'/logos/nova-zelandia-fenz.svg','saab':'/logos/saab.svg','safran':'/logos/safran.svg','uc-irvine':'/logos/uc-irvine.svg'}  # logos oficiais da Wikimedia Commons (dez/2026)
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':'))
+def have(key):
+    for e in ('.svg','.png','.webp','.jpg','.jpeg'):
+        if os.path.exists(R+'logos/'+key+e):return '/logos/'+key+e
+    return None
 def logo(d):
     if d['slug'] in LOCAL_LOGO:return LOCAL_LOGO[d['slug']]
+    if have(d['slug']):return have(d['slug'])
     u=d.get('logo_url')
     if not u:return None
     ext=os.path.splitext(u.split('?')[0])[1].lower() or '.png'
@@ -23,12 +28,12 @@ def logo(d):
             print('LOGO FAIL',d['slug'],code,ct,u);os.path.exists(dst) and os.remove(dst);return None
     return '/logos/'+os.path.basename(dst)
 tpl=open(R+'projetos/noruega/index.html').read()
-pages=[json.load(open(f)) for f in sorted(glob.glob(R+'docs/projetos-org/*.json'))]
+pages=[json.load(open(f)) for f in sorted(glob.glob(R+'docs/projetos-org/*.json')) if not os.path.basename(f).startswith('_')]
 s=open(R+'site.js').read()
 exist_keys=set(re.findall(r'^([a-z-]+):\{coa',s,re.M))|{'nasa','nokia'}
 tbl_existing=set(re.findall(r'\["([^"]+)","([a-z0-9.-]+\.[a-z.]+)"',s[s.find('const govPartners='):s.find('const govPartners=')+60000]))
 exist_dom={d for n,d in tbl_existing};exist_name={n for n,d in tbl_existing}
-G={};LINK={};TABLE=[];ES={}
+G={};LINK={};DLINK={};TABLE=[];ES={}
 for d in pages:
     sl=d['slug']
     if sl in exist_keys:print('skip existing',sl);continue
@@ -45,11 +50,18 @@ for d in pages:
         if t['domain'] not in exist_dom and t['name'] not in exist_name:
             exist_dom.add(t['domain']);exist_name.add(t['name'])
             TABLE.append([t['name'],t['domain'],t['desc'],t['explanation'],(d['src'][0][0] if d['src'] else ''),t['country'],t['sector'],t['relation'],(lg or ('/governos/'+d['coa']+'.webp' if d.get('coa') else '')) if t is d['table'] else ''])
-        LINK.setdefault(t['name'],'/projetos/'+sl+'/')
+        LINK.setdefault(t['name'],'/projetos/'+sl+'/');DLINK.setdefault(t['domain'],'/projetos/'+sl+'/')
     os.makedirs(R+'projetos/'+sl,exist_ok=True)
     open(R+'projetos/'+sl+'/index.html','w').write(re.sub(r'<title>[^<]*</title>','<title>'+(d['name'][0]+' · '+d['title'][0])[:90].replace('&','&amp;').replace('<','&lt;')+' | LOVAC Satelital</title>',tpl))
     json.dump(d['materia'],open(R+'projetos/'+sl+'/materia.json','w'),ensure_ascii=False,indent=1)
     ES.update({k:v for k,v in d.get('es',{}).items() if v and v!=k})
+
+# ---- Linhas só da tabela (sem página própria): docs/projetos-org/_tabela.json ----
+TB=json.load(open(R+'docs/projetos-org/_tabela.json'))
+for t in TB['rows']:
+    if t['domain'] in exist_dom or t['name'] in exist_name:continue
+    TABLE.append([t['name'],t['domain'],t['desc'],t['explanation'],t['src'],t['country'],t['sector'],t['relation'],have(t['slug']) or ''])
+ES.update(TB.get('es',{}))
 
 # ---- Faixas brancas "Quem já usa" (ORG_STRIPS): cada organização entra nas páginas dos seus temas. ----
 TP={'floods':['/solucoes/enchentes/'],'wildfires':['/solucoes/queimadas/'],'hurricanes':['/solucoes/furacoes/'],
@@ -71,7 +83,7 @@ BASE_GOV=[('de','/projetos/alemanha/','defence-borders government'),('pl','/proj
  ('dk','/setores/defesa/exercicios-militares/#dinamarca','defence-borders')]
 BASE_ORG=[('/logos/nasa.png','NASA','/projetos/nasa/','environment climate-risk government technology'),
  ('/esa%20icone.png','ESA','/setores/meio-ambiente/esa-tpm/','environment technology'),
- ('/logos/rheinmetall.svg','Rheinmetall','/projetos/alemanha/','defence-borders technology'),('/logos/nokia.svg','Nokia','/projetos/nokia/','defence-borders technology'),
+ ('/logos/rheinmetall.png','Rheinmetall','/projetos/alemanha/','defence-borders technology'),('/logos/nokia.svg','Nokia','/projetos/nokia/','defence-borders technology'),
  ('/space42.jpeg','Space42','/projetos/emirados-arabes/','defence-borders technology'),(0,'Bayanat','/projetos/emirados-arabes/','defence-borders'),
  (0,'Yahsat','/projetos/emirados-arabes/','defence-borders'),(0,'CTI Aeroespacial','/projetos/portugal/','defence-borders'),
  (0,'NVE','/projetos/noruega/','floods civil-protection environment'),(0,'FEMA','/cases/fema-2024/','floods hurricanes civil-protection government'),
@@ -96,7 +108,9 @@ def paths(topics):
     return out
 for c,l,t in BASE_GOV:
     for q in paths(t.split()):put(q,'govs',[c,l,CN[c]])
+BASE_KEY={'Rheinmetall':'rheinmetall','Nokia':'nokia','Bayanat':'bayanat','Yahsat':'yahsat','CTI Aeroespacial':'cti-aeroespacial','NVE':'nve','FEMA':'fema','New Light Technologies':'new-light-technologies','Copernicus':'copernicus','Esri':'esri','Blue Horizons':'blue-horizons','Allianz':'allianz',"Samaritan's Purse":'samaritans-purse','MapAction':'mapaction','Arturo':'arturo'}
 for lg,nm,l,t in BASE_ORG:
+    lg=lg or have(BASE_KEY.get(nm,'-')) or 0
     if l:LINK.setdefault(nm,l)
     for q in paths(t.split()):put(q,'orgs',[lg,nm,36,l])
 for d in pages:
@@ -104,13 +118,23 @@ for d in pages:
     lg=LOCAL_LOGO.get(sl) or (G.get(sl) or {}).get('logo') or 0
     if LOCAL_LOGO.get(sl):
         G.get(sl,{}).update({'logo':LOCAL_LOGO[sl]})
-    nm=d['table']['name'] if len(d['table']['name'])<=28 else d['name'][1]
+    SHORT={'pgz':'PGZ','polonia-cbk-pan':'CBK PAN','estados-unidos-exercito-smdtc':'U.S. Army SMDTC','estados-unidos-nro':'NRO','estados-unidos-space-force':'U.S. Space Force','esri-australia':'Esri Australia','insurity':'Insurity','idt-taiwan':'IDT','carta-internacional-desastres':'International Charter','estados-unidos-california-cal-oes':'Cal OES','estados-unidos-diu':'DIU','finlandia-f35-participacao-industrial':''}
+    nm=SHORT.get(sl,d['table']['name'] if len(d['table']['name'])<=28 else d['name'][1])
+    if not nm:continue
     for q in paths(d.get('topics',[])):
         if d.get('coa')=='ua' and sl=='ucrania':put(q,'govs',['ua',l,CN['ua']])
         else:put(q,'orgs',[lg,nm,36,l])
+for t in TB['rows']:
+    for q in paths(t.get('topics',[])):put(q,'orgs',[have(t['slug']) or 0,t['name'] if len(t['name'])<=28 else t['name'].split(' (')[0],36,''])
 # logos antes dos nomes escritos
 for v in ST.values():v['orgs'].sort(key=lambda x:0 if x[0] else 1)
-block='/*ORG:START*/\nObject.assign(GOV_PROJECTS,'+js(G)+');\nObject.assign(ORG_LINK,'+js(LINK)+');\nconst ORG_TABLE='+js(TABLE)+';\nconst ORG_STRIPS='+js(ST)+';\n/*ORG:END*/'
+PT={}
+for c,l,t in BASE_GOV:
+    if l.startswith('/projetos/'):PT[l.split('/')[2]]=t.split()
+for lg,nm,l,t in BASE_ORG:
+    if l.startswith('/projetos/') and l.split('/')[2] not in PT:PT[l.split('/')[2]]=t.split()
+for d in pages:PT[d['slug']]=d.get('topics',[])
+block='/*ORG:START*/\nObject.assign(GOV_PROJECTS,'+js(G)+');\nObject.assign(ORG_LINK,'+js(LINK)+');\nconst ORG_DLINK='+js(DLINK)+';\nconst ORG_TABLE='+js(TABLE)+';\nconst ORG_STRIPS='+js(ST)+';\nconst PROJ_TOPICS='+js(PT)+';\n/*ORG:END*/'
 s=re.sub(r'/\*ORG:START\*/.*?/\*ORG:END\*/',lambda m:block,s,flags=re.S)
 open(R+'site.js','w').write(s)
 x=json.load(open(R+'docs/textos/textos-extra-es.json'));x.update(ES)

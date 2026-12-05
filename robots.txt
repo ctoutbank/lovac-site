@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /api/
+
+Sitemap: https://lovac.space/sitemap.xml

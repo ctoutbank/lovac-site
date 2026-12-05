@@ -4,7 +4,7 @@
  "coa": null,
  "logo_url": null,
  "name": [
-  "PNUD, Fórum de Desenvolvimento de Seguros (IDF) e Ministério das Finanças de Gana",
+  "PNUD, Insurance Development Forum (IDF) e Ministério das Finanças de Gana",
   "UNDP, Insurance Development Forum (IDF) and Ghana’s Ministry of Finance"
  ],
  "country": [
@@ -150,7 +150,7 @@
   ]
  },
  "table": {
-  "name": "PNUD (Programa das Nações Unidas para o Desenvolvimento)",
+  "name": "PNUD",
   "domain": "undp.org",
   "desc": "Agência da ONU para o desenvolvimento sustentável.",
   "country": "Internacional",
@@ -160,7 +160,7 @@
  },
  "tables": [
   {
-   "name": "PNUD (Programa das Nações Unidas para o Desenvolvimento)",
+   "name": "PNUD",
    "domain": "undp.org",
    "desc": "Agência da ONU para o desenvolvimento sustentável.",
    "country": "Internacional",
@@ -203,7 +203,7 @@
   "government"
  ],
  "es": {
-  "PNUD, Fórum de Desenvolvimento de Seguros (IDF) e Ministério das Finanças de Gana": "PNUD, Foro de Desarrollo de Seguros (IDF) y Ministerio de Finanzas de Ghana",
+  "PNUD, Insurance Development Forum (IDF) e Ministério das Finanças de Gana": "PNUD, Insurance Development Forum (IDF) y Ministerio de Finanzas de Ghana",
   "Internacional · Gana": "Internacional · Ghana",
   "14 de julho de 2022": "14 de julio de 2022",
   "ICEYE apoia iniciativa do PNUD e do setor de seguros para aumentar a resiliência a enchentes em Gana": "ICEYE apoya la iniciativa del PNUD y del sector de seguros para aumentar la resiliencia a las inundaciones en Ghana",

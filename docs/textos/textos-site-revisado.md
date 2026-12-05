@@ -368,7 +368,7 @@
 
 [T0798] Agência espacial dos Estados Unidos.
 
-[T0800] Agência Espacial Europeia.
+[T0800] European Space Agency.
 
 [T0829] Seguradora e resseguradora
 
@@ -3432,9 +3432,9 @@
 
 [T5003] Proteção de habitats e espécies
 
-[T5004] Monitore corredores de conservação e habitats de espécies ameaçadas, como faz o Instituto Jane Goodall para os grandes primatas na África.
+[T5004] Monitore corredores de conservação e habitats de espécies ameaçadas, como faz o Jane Goodall Institute para os grandes primatas na África.
 
-[T5005] Parceria ICEYE e Instituto Jane Goodall.
+[T5005] Parceria ICEYE e Jane Goodall Institute.
 
 [T5006] Concessões florestais e reflorestamento
 
@@ -9097,7 +9097,7 @@
 
 [T1075] eixo de radar do programa
 
-[T1077] contrato com a Agência Espacial Europeia
+[T1077] contrato com a European Space Agency
 
 ### LOVAC — Inteligência SAR do espaço
 `https://lovac.space/projetos/nasa/`
@@ -12634,7 +12634,7 @@
 
 [T1054] Com quatro satélites, a Força Aérea programa e coleta dados mais rápido, formando uma constelação de alta frequência para o domínio marítimo do Atlântico e a Zona Econômica Exclusiva. A capacidade também atende aplicações civis, como o monitoramento ambiental.
 
-[T1066] A ICEYE assinou com a Agência Espacial Grega, o Ministério da Governança Digital e a Agência Espacial Europeia (ESA) o eixo de radar do Projeto Nacional de Satélites. Ele cobre o segmento espacial SAR grego, imagens de radar e o desenvolvimento do Sistema Grego de Observação, com dois satélites SAR da ICEYE e seus lançamentos.
+[T1066] A ICEYE assinou com a Agência Espacial Grega, o Ministério da Governança Digital e a European Space Agency (ESA) o eixo de radar do Projeto Nacional de Satélites. Ele cobre o segmento espacial SAR grego, imagens de radar e o desenvolvimento do Sistema Grego de Observação, com dois satélites SAR da ICEYE e seus lançamentos.
 
 [T1067] Imagens desde o primeiro dia
 
