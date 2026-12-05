@@ -6654,9 +6654,9 @@
 
 [T2568] SEGUROS · INUNDACIONES
 
-[T2569] Datos para evaluar inundaciones antes, durante y después de las inundaciones
+[T2569] Inteligencia sobre inundaciones en todas las fases del desastre.
 
-[T2628] Identifique la extensión observada de las inundaciones, estime la profundidad del agua y monitoree la duración del evento, con análisis por edificio. Use los datos para dimensionar las pérdidas, ajustar las reservas financieras, agilizar la gestión de siniestros y guiar la respuesta.
+[T2628] Monitoreo por radar satelital para identificar la extensión, estimar la profundidad y seguir la duración de las inundaciones, con análisis individualizado por edificación. Evidencia real para dimensionar pérdidas, ajustar reservas financieras, agilizar la liquidación de siniestros y orientar las operaciones de respuesta.
 
 [T2570] Seguros y aseguradoras reaseguradoras que ya usan los datos de inundaciones de ICEYE
 
