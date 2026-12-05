@@ -1921,9 +1921,45 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       render();
     });
     try{lvVideos(app)}catch(e){console.error(e)}
+    try{lvTidy(app)}catch(e){console.error(e)}
     fitHeroTitle();
     fitLogoRows();
   }
+
+  // Espaços entre blocos e órfãos (pedido de 05/12/2026, páginas de aplicação):
+  // 1) vídeo de largura total no início ou no fim da seção encosta na borda (sem faixa vazia em volta);
+  // 2) duas seções seguidas com o mesmo fundo não somam o espaçamento (a de baixo começa sem margem de topo);
+  // 3) legenda vazia em card de imagem some; 4) a última linha incompleta de cards fica centralizada.
+  function lvTidy(root){
+    var secs=[].slice.call(root.querySelectorAll("section.uc-s"));
+    secs.forEach(function(sc){
+      sc.style.paddingTop="";sc.style.paddingBottom="";sc.style.display="";
+      var w=sc.querySelector(":scope>.wrap");if(!w)return;
+      var vis=function(k){return getComputedStyle(k).display!=="none"};var kids=[].filter.call(w.children,vis);if(!kids.length)return;
+      var full=function(k){return k.matches("figure.lv-vfull,.lv-vrow")};
+      if(full(kids[0])){sc.style.paddingTop="0";kids[0].style.setProperty("margin-top","0","important")}
+      var last=kids[kids.length-1];
+      if(full(last)){sc.style.paddingBottom="0";last.style.setProperty("margin-bottom","0","important")}
+    });
+    var bg=function(e){var c=getComputedStyle(e);return c.backgroundColor+"|"+c.backgroundImage};
+    secs.forEach(function(sc){
+      var pv=sc.previousElementSibling;
+      if(!pv||pv.tagName!=="SECTION"||!pv.classList.contains("uc-s"))return;
+      if(parseFloat(getComputedStyle(pv).paddingBottom)<1||sc.style.paddingTop==="0")return;
+      if(bg(pv)===bg(sc)){sc.style.paddingTop="0";sc.style.display="flow-root"}
+    });
+    [].forEach.call(root.querySelectorAll(".uc-grid"),function(g){
+      var it=[].filter.call(g.children,function(k){k.style.gridColumn="";return getComputedStyle(k).display!=="none"});
+      g.style.gridTemplateColumns="";
+      var cols=getComputedStyle(g).gridTemplateColumns.split(" ").filter(Boolean).length;
+      var rest=it.length%cols;
+      if(cols<2||!rest)return;
+      g.style.gridTemplateColumns="repeat("+(cols*2)+",minmax(0,1fr))";
+      it.forEach(function(k){k.style.gridColumn="span 2"});
+      it[it.length-rest].style.gridColumn=(cols-rest+1)+" / span 2";
+    });
+  }
+  if(!window.__lvTidyR){window.__lvTidyR=1;var __tq;window.addEventListener("resize",function(){clearTimeout(__tq);__tq=setTimeout(function(){var a=document.getElementById("app");if(a)try{lvTidy(a)}catch(e){}},150)})}
 
   // Faixas de logos: mede no navegador a área real do desenho de cada logo (sem margens nem fundo branco)
   // e dá a todas a mesma área visual, centralizadas na linha. Vale para todas as faixas .lv-nat-logos e .cu-logos.
@@ -2004,6 +2040,8 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     st.textContent += ".uc-s.uc-cp{padding:40px 0}.uc-cp:not(.uc-light):not(.uc-bgimg)+.uc-cp:not(.uc-light):not(.uc-bgimg),.uc-cp.uc-light+.uc-cp.uc-light{padding-top:4px}.uc-s.uc-bgimg{position:relative;padding:112px 0;background:linear-gradient(90deg,rgba(4,5,11,.92),rgba(4,5,11,.72) 55%,rgba(4,5,11,.45)),var(--bgi) center/cover no-repeat;color:#e8eefc;border-top:1px solid rgba(160,190,255,.12)}.uc-s.uc-bgimg h2{color:#fff}.uc-s.uc-bgimg p{color:#cdd6e6}.uc-s.uc-bgimg a:not([class]){color:#a9c8ff}@media(max-width:760px){.uc-s.uc-cp{padding:32px 0}.uc-s.uc-bgimg{padding:80px 0}}";
     st.textContent += "main [id]{scroll-margin-top:104px}@media(max-width:760px){main [id]{scroll-margin-top:84px}}";
     st.textContent += ".lv-foot-contact,.lv-foot-contact:visited{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border:1px solid rgba(160,190,255,.3);border-radius:999px;color:#e8eefc;font-size:13px;white-space:nowrap}.lv-foot-contact:hover,.lv-foot-contact:focus-visible{background:#f2f5fb;color:#04050b!important}";
+    /* Títulos sem palavra sozinha na última linha e parágrafos sem órfãos (05/12/2026). */
+    st.textContent += ".sp h1,.sp h2,.sp h3,.sp blockquote,.uc-bq{text-wrap:balance}.sp p,.sp li,.sp figcaption,.sp dd{text-wrap:pretty}.uc-gimg>div:empty{display:none}";
     /* Faixas de países e logos sempre numa linha só (pedido de 05/12/2026): o que não couber rola para o lado. */
     st.textContent += ".uc-nat-row{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;padding:4px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.uc-nat-row>*{flex:0 0 auto}.uc-nat-row>:first-child{margin-left:auto}.uc-nat-row>:last-child{margin-right:auto}@media(min-width:601px){.uc-nat-row:not(.lv-nat-logos){gap:14px 16px}}@media(max-width:600px){.uc-nat-row:not(.lv-nat-logos){gap:12px}.uc-nat-row:not(.lv-nat-logos) a{width:68px}}";
     st.textContent += ".sp .uc-nat-row a:hover{color:#192638}.sp .cu-briefs a:hover{color:inherit}.sp .lv-gov-reference-table a:hover{color:#23588d}.sp .lvm-orig a,.sp .lvm-orig a:hover{color:#23588d}.sp .lvg-coa a:hover{color:#1b2235}";
