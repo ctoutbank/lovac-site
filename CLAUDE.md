@@ -63,7 +63,7 @@ Legenda de situação: **existe** · **renomear** (existe com outro nome ou URL)
 |---|---|---|
 | Enchentes e inundações | `/solucoes/enchentes/` | existe (antes `/eventos/enchentes`, que redireciona) |
 | Desmatamento | `/solucoes/desmatamento/` | existe (antes `/eventos/desmatamento`, que redireciona) |
-| Queimadas e incêndios | `/solucoes/queimadas/` | existe (antes `/eventos/queimadas`, que redireciona) |
+| Queimadas e incêndios | `/solucoes/queimadas/` | existe (antes `/eventos/queimadas`, que redireciona); desde 05/12 reúne também todo o conteúdo de Incêndios florestais da Defesa civil (Wildfire Insights), e `/setores/defesa-civil/incendios/` redireciona (301) para ela |
 | Furacões e tempestades | `/solucoes/furacoes/` | existe (antes `/eventos/furacoes`, que redireciona) |
 | Defesa e fronteiras | `/solucoes/defesa-fronteiras/` | existe (página-índice) |
 | Monitoramento marítimo | `/solucoes/monitoramento-maritimo/` | existe (página-índice) |
@@ -195,7 +195,7 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `exercicios-militares`, `missoes-soberanas`, `sistema-isr`, `isr-cell`, `modos-de-imagem`,
   `copernicus-seguranca`, `modo-dwell`, `gen5`, `dados-sar`, `federacao`, `connect`,
   `software-de-inteligencia`. Defesa civil: `resposta-a-desastres`, `enchentes`,
-  `impacto-de-enchentes`, `incendios`, `furacoes`, `monitoramento-persistente`,
+  `impacto-de-enchentes`, `furacoes`, `monitoramento-persistente`,
   `monitoramento-persistente-tecnologia`, `monitoramento-persistente-visao`, `solucoes`. Meio ambiente:
   `desmatamento`, `copernicus`, `dados-abertos`, `esa-tpm`, `blue-horizons`. Seguros: `enchentes`, `incendios`
   (chaves internas `seguros-enchentes` e `seguros-incendios`; a rota acha a página por segmento +
@@ -233,6 +233,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 `api/contact.js`. Qualquer novo arquivo interno vai em `docs/` ou entra nessa lista.
 
 ## Decisões de conteúdo já tomadas
+- **Uma página por assunto (regra fixa):** o mesmo tema não fica em duas páginas. Queimadas e Incêndios florestais viraram uma página só (`/solucoes/queimadas/`): os blocos de `DEF_USE.incendios` entram nela pelo campo `blk` de `SOL_HUBS` (`useCasePage(chave,{noHero:1,blocks})`), depois das soluções, sem o topo nem as chamadas de contato repetidas.
 - **Vídeos no corpo das páginas (regra fixa, dez/2026):** todo vídeo abaixo do topo ocupa a largura da página, quebrando a sequência dos blocos (`lvVideos` em `site.js`, roda depois de cada `render()`). Vídeo de conteúdo (com controles ou sem loop) vai na largura toda logo depois do texto; animação em loop ao lado de texto curto (até ~560 caracteres) vira faixa com o texto por cima, no estilo do topo; texto longo fica antes e o vídeo vem abaixo. Barra discreta no canto: play/pausa, progresso, tempo e ícone de som (o ícone some se o vídeo não tem áudio). Os vídeos tocam ao chegar na rolagem (metade visível) e pausam ao sair; os de conteúdo tentam começar com som. O navegador só libera som depois do primeiro clique ou toque na página: até lá o vídeo toca mudo e o ícone de som pisca; o primeiro clique liga o som. Ficam de fora: vídeos de topo, pares de vídeos lado a lado (`cu-two`) e vídeos do YouTube.
 
 - **Faixa de vídeo no meio da página (Soluções):** campo `band` em `SOL_HUBS` (`v`, `poster`, `k`, `t`, `p`, `u`, `b`, `n`, `nl`, `ic`) desenha um vídeo de largura total, no estilo do topo, entre Como funciona e as soluções. Só vídeo de cena (sem entrevista nem legenda gravada). Primeira: Queimadas (mapa de danos de Los Angeles).
