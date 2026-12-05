@@ -150,7 +150,7 @@
   ]
  },
  "table": {
-  "name": "PNUD (Programa das Nações Unidas para o Desenvolvimento)",
+  "name": "PNUD",
   "domain": "undp.org",
   "desc": "Agência da ONU para o desenvolvimento sustentável.",
   "country": "Internacional",
@@ -160,7 +160,7 @@
  },
  "tables": [
   {
-   "name": "PNUD (Programa das Nações Unidas para o Desenvolvimento)",
+   "name": "PNUD",
    "domain": "undp.org",
    "desc": "Agência da ONU para o desenvolvimento sustentável.",
    "country": "Internacional",

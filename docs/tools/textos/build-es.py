@@ -27,6 +27,8 @@ NAMES|={m for m in re.findall(r'\["([^"]{2,70})","[a-z0-9.-]+\.[a-z.]+"',gp)}
 NAMES|=set(re.findall(r'\[(?:0|null|"[^"]*"), ?"([^"]{2,70})", ?\d+',sj))
 for f in glob.glob(R+'docs/projetos-org/*.json'):
     d=json.load(open(f,encoding='utf-8'))
+    if 'rows' in d:
+        NAMES|={t['name'] for t in d['rows']};continue
     for t in [d['table']]+d.get('table_extra',[])+d.get('tables',[]):NAMES.add(t['name'])
 NAMES={n for n in NAMES if not GOV.match(n)}
 for n in NAMES:D.pop(n,None)

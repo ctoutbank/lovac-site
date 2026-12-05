@@ -117,7 +117,9 @@ for d in pages:
     lg=LOCAL_LOGO.get(sl) or (G.get(sl) or {}).get('logo') or 0
     if LOCAL_LOGO.get(sl):
         G.get(sl,{}).update({'logo':LOCAL_LOGO[sl]})
-    nm=d['table']['name'] if len(d['table']['name'])<=28 else d['name'][1]
+    SHORT={'pgz':'PGZ','polonia-cbk-pan':'CBK PAN','estados-unidos-exercito-smdtc':'U.S. Army SMDTC','estados-unidos-nro':'NRO','estados-unidos-space-force':'U.S. Space Force','esri-australia':'Esri Australia','insurity':'Insurity','idt-taiwan':'IDT','carta-internacional-desastres':'International Charter','estados-unidos-california-cal-oes':'Cal OES','estados-unidos-diu':'DIU','finlandia-f35-participacao-industrial':''}
+    nm=SHORT.get(sl,d['table']['name'] if len(d['table']['name'])<=28 else d['name'][1])
+    if not nm:continue
     for q in paths(d.get('topics',[])):
         if d.get('coa')=='ua' and sl=='ucrania':put(q,'govs',['ua',l,CN['ua']])
         else:put(q,'orgs',[lg,nm,36,l])
