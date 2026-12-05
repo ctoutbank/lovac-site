@@ -293,7 +293,7 @@ class Component extends DCLogic {
     const iceyeMetrics = [
       { value: ['84', '84'], label: ['Satélites lançados', 'Satellites launched'], eyebrow: ["CONSTELAÇÃO","CONSTELLATION"] },
       { value: ['25', '25'], label: ['Nações atendidas', 'Nations served'], eyebrow: ['PRESENÇA GLOBAL', 'GLOBAL PRESENCE'] },
-      { value: ['€ 1,5 bi', '€ 1.5 bn'], label: ['Contratos em carteira', 'Contract backlog'], eyebrow: ['CARTEIRA COMERCIAL', 'CONTRACT BACKLOG'] },
+      { value: ['€ 1,5 bi', '€ 1.5 bn'], label: ['Carteira de contratos', 'Contract backlog'], eyebrow: ['CARTEIRA COMERCIAL', 'CONTRACT BACKLOG'] },
       { value: ['1.200+', '1,200+'], label: ['Eventos monitorados', 'Events monitored'], eyebrow: ['EVENTOS NATURAIS', 'NATURAL EVENTS'] },
       { value: ['1.500+', '1,500+'], label: ['Colaboradores', 'Employees'], eyebrow: ['EQUIPE GLOBAL', 'GLOBAL TEAM'] },
     ].map(metric => ({
@@ -306,7 +306,7 @@ class Component extends DCLogic {
     const M = 'manus-storage/';
     const I = { hero: M + 'lovac-hero-orbit_6afe3ca7.png', sar: M + 'lovac-sar-split_590c98e1.png', forecast: M + 'lovac-flood-insurance_6d86f99a.png', wildfire: M + 'lovac-wildfire-insurance_47d090b4.png', response: M + 'lovac-damage-intelligence_eb53ba18.png', deforestation: M + 'lovac-deforestation-impact_1787f6a7.png', floodHealth: M + 'lovac-flood-health_38332dd0.png', wildfireHealth: M + 'lovac-wildfire-health_f6ae1b18.png' };
     const T = {
-      insuranceTrust: ["Nossa tecnologia por trás das decisões de grandes seguradoras globais.","Our technology behind the decisions of major global insurers."], commercialTitle: ['Consultas comerciais','Commercial inquiries'], commercialIntro: ['Conecte-se com nossas soluções de inteligência territorial e sistemas de satélites.','Connect with our territorial intelligence and satellite system solutions.'],
+      insuranceTrust: ["Nossa tecnologia por trás das decisões de grandes seguradoras globais.","Our technology behind the decisions of major global insurers."], commercialTitle: ['Consultas comerciais','Commercial inquiries'], commercialIntro: ['Conheça nossas soluções de inteligência territorial e sistemas de satélites para governos e empresas.','Connect with our territorial intelligence and satellite system solutions.'],
       contact: ['Contato', 'Contact'], access: ['Acesso', 'Access'], orbit: ['ÓRBITA / 612 KM', 'ORBIT / 612 KM'],
       eyebrow: ["LOVAC / INTELIGÊNCIA TERRITORIAL","LOVAC / TERRITORIAL INTELLIGENCE"],
       govsCap: ["Governos que já usam a tecnologia ICEYE em defesa e fronteiras","Governments already using ICEYE technology for defence and borders"], h1a: ["Antecipe riscos.","Anticipate risks."], h1b: ["Proteja seus ativos.","Protect your assets."],
@@ -315,12 +315,12 @@ class Component extends DCLogic {
       signal: ['SINAL / TERRITÓRIO', 'SIGNAL / TERRITORY'],
       tag1: ['VANTAGEM COMPETITIVA', 'COMPETITIVE ADVANTAGE'],
       introA: ["Inteligência geoespacial","Geospatial intelligence"], introB: ["aplicada à gestão de riscos.","for risk management."],
-      introP: ['O LOVAC integra dados de radar, informações geoespaciais e modelos de impacto para monitorar mudanças no território, identificar áreas afetadas e apoiar decisões, inclusive sob condições meteorológicas adversas.', 'LOVAC integrates radar data, geospatial information and impact models to monitor changes in the territory, identify affected areas and support decisions, even under adverse weather conditions.'],
+      introP: ['A LOVAC integra dados de radar, informações geoespaciais e modelos de impacto para identificar mudanças no território, avaliar a exposição de ativos e orientar decisões, mesmo sob condições meteorológicas adversas.', 'LOVAC integrates radar data, geospatial information and impact models to monitor changes in the territory, identify affected areas and support decisions, even under adverse weather conditions.'],
       introLink: ["Conheça a tecnologia SAR","Explore SAR technology"],
       o1: ['SINAL BRUTO', 'RAW SIGNAL'], o2: ['LEITURA', 'READING'], o3: ['DECISÃO', 'DECISION'],
       tag2: ['PLATAFORMA EM OPERAÇÃO', 'PLATFORM IN OPERATION'], plNote: ["INTERFACE / MONITORAMENTO REGIONAL","INTERFACE / REGIONAL MONITORING"],
       plA: ["Monitoramento integrado","Integrated monitoring"], plB: ["de áreas e ativos.","of areas and assets."],
-      plP: ['Mapas, previsões, áreas de inundação, níveis de risco e infraestrutura exposta reunidos em uma plataforma para acompanhar eventos, estimar o impacto financeiro e orientar decisões operacionais.', 'Maps, forecasts, flood areas, risk levels and exposed infrastructure brought together in one platform to follow events, estimate the financial impact and guide operational decisions.'],
+      plP: ['Mapas, previsões, áreas inundadas, níveis de risco e infraestrutura exposta em uma única plataforma para acompanhar eventos, estimar perdas financeiras e orientar operações.', 'Maps, forecasts, flood areas, risk levels and exposed infrastructure brought together in one platform to follow events, estimate the financial impact and guide operational decisions.'],
       plLink: ['Ver estrutura técnica', 'See technical structure'],
       plAlt: ['Plataforma LOVAC mostrando a mancha de inundação de Lajeado (RS) por SAR', 'LOVAC platform showing the Lajeado (RS) flood footprint by SAR'],
       plCap1: ['LAJEADO · RS / OPERADOR', 'LAJEADO · RS / OPERATOR'], plCap2: ['OBSERVAÇÃO POR SAR', 'SAR OBSERVATION'],
@@ -338,11 +338,11 @@ class Component extends DCLogic {
       tag4: ['DO SINAL À DECISÃO', 'FROM SIGNAL TO DECISION'],
       tag5: ['SOLUÇÕES PARA SEGUROS', 'INSURANCE SOLUTIONS'], soNote: ["AVALIAÇÃO DE EXPOSIÇÃO E DANOS","EXPOSURE AND DAMAGE ASSESSMENT"],
       soA: ["Gestão de riscos","Risk management"], soB: ["e avaliação de sinistros.","and claims assessment."],
-      soP: ['O LOVAC reúne informações territoriais e dados de eventos naturais para apoiar seguradoras na avaliação de exposição, subscrição, gestão de carteiras e regulação de sinistros.', 'LOVAC brings together territorial information and natural-event data to support insurers in exposure assessment, underwriting, portfolio management and claims adjusting.'],
+      soP: ['A LOVAC reúne evidências territoriais de eventos naturais para aprimorar a subscrição de riscos, dimensionar perdas, proteger reservas financeiras e acelerar a regulação de sinistros.', 'LOVAC brings together territorial information and natural-event data to support insurers in exposure assessment, underwriting, portfolio management and claims adjusting.'],
       soLink: ["Conheça as aplicações","Explore applications"],
       tag6: ['ESTRUTURA TÉCNICA', 'TECHNICAL STRUCTURE'], teNote: ['DADO SAR / ARQUITETURA DE OBSERVAÇÃO', 'SAR DATA / OBSERVATION ARCHITECTURE'],
       teA: ["Radar satelital","Satellite radar"], teB: ["e análise geoespacial.","and geospatial analysis."],
-      teP: ['O LOVAC utiliza informações de radar de abertura sintética e outras fontes geoespaciais para transformar observações do território em dados aplicáveis à gestão de riscos.', 'LOVAC uses synthetic aperture radar information and other geospatial sources to turn territorial observations into data applicable to risk management.'],
+      teP: ['A LOVAC combina dados de radar de abertura sintética e fontes geoespaciais para identificar alterações territoriais, avaliar impactos e fundamentar decisões de gestão de riscos.', 'LOVAC uses synthetic aperture radar information and other geospatial sources to turn territorial observations into data applicable to risk management.'],
       teAn: ['PROCESSAMENTO OPERACIONAL', 'OPERATIONAL PROCESSING'],
       teAnP: ["A LOVAC recebe dados de radar e outras fontes geoespaciais, organiza as informações e disponibiliza análises em mapas, indicadores e relatórios.","LOVAC receives radar and other geospatial data, organizes information and delivers analyses through maps, indicators and reports."],
       r1: ['01 / CAPTAR', '01 / CAPTURE'], r2: ['02 / PROCESSAR', '02 / PROCESS'], r3: ['03 / ANALISAR', '03 / ANALYZE'], r4: ['04 / DISPONIBILIZAR', '04 / DELIVER'],
