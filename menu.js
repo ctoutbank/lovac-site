@@ -52,11 +52,11 @@
     { l: ["Clientes e parceiros", "Clients and partners"], href: "/clientes-parceiros/", ready: true, groups: [] },
     { l: ["Tecnologia", "Technology"], href: "/tecnologia/", ready: true, groups: [{ items: [
       ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", true],
-      ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", true],
+      ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/sar/#constelacao-iceye", true],
       ["Plataforma LOVAC", "LOVAC platform", "/tecnologia/plataforma/", false],
-      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/imagens-dados/", true],
-      ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/inteligencia-geoespacial/", true],
-      ["Integrações e APIs", "Integrations and APIs", "/tecnologia/integracoes-apis/", true]
+      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/sar/#imagens-dados", true],
+      ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/sar/#inteligencia-geoespacial", true],
+      ["Integrações e APIs", "Integrations and APIs", "/tecnologia/sar/#integracoes-apis", true]
     ] }] },
     { l: ["Estudos de caso", "Case studies"], href: "/cases/", ready: true, groups: [{ items: [
       ["Todos os estudos", "All case studies", "/cases/", true],
