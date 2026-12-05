@@ -8,8 +8,13 @@ EXISTING_DOMAINS=None
 LOCAL_LOGO={'otan':'/nato-flag-circle-logo-editorial-north-atlantic-treaty-organization-circle-flag-icon-symbol-badge-background-sticker-banner-button-sign-free-png.webp',
  'swiss-re':'/logos/swissre.svg','axa':'/logos/axa.svg','munich-re':'/logos/munichre.svg','guidewire':'/logos/guidewire.svg'}
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':'))
+def have(key):
+    for e in ('.svg','.png','.webp','.jpg','.jpeg'):
+        if os.path.exists(R+'logos/'+key+e):return '/logos/'+key+e
+    return None
 def logo(d):
     if d['slug'] in LOCAL_LOGO:return LOCAL_LOGO[d['slug']]
+    if have(d['slug']):return have(d['slug'])
     u=d.get('logo_url')
     if not u:return None
     ext=os.path.splitext(u.split('?')[0])[1].lower() or '.png'
@@ -22,7 +27,7 @@ def logo(d):
             print('LOGO FAIL',d['slug'],code,ct,u);os.path.exists(dst) and os.remove(dst);return None
     return '/logos/'+os.path.basename(dst)
 tpl=open(R+'projetos/noruega/index.html').read()
-pages=[json.load(open(f)) for f in sorted(glob.glob(R+'docs/projetos-org/*.json'))]
+pages=[json.load(open(f)) for f in sorted(glob.glob(R+'docs/projetos-org/*.json')) if not os.path.basename(f).startswith('_')]
 s=open(R+'site.js').read()
 exist_keys=set(re.findall(r'^([a-z-]+):\{coa',s,re.M))|{'nasa','nokia'}
 tbl_existing=set(re.findall(r'\["([^"]+)","([a-z0-9.-]+\.[a-z.]+)"',s[s.find('const govPartners='):s.find('const govPartners=')+60000]))
@@ -49,6 +54,13 @@ for d in pages:
     open(R+'projetos/'+sl+'/index.html','w').write(re.sub(r'<title>[^<]*</title>','<title>'+(d['name'][0]+' · '+d['title'][0])[:90].replace('&','&amp;').replace('<','&lt;')+' | LOVAC Satelital</title>',tpl))
     json.dump(d['materia'],open(R+'projetos/'+sl+'/materia.json','w'),ensure_ascii=False,indent=1)
     ES.update({k:v for k,v in d.get('es',{}).items() if v and v!=k})
+
+# ---- Linhas só da tabela (sem página própria): docs/projetos-org/_tabela.json ----
+TB=json.load(open(R+'docs/projetos-org/_tabela.json'))
+for t in TB['rows']:
+    if t['domain'] in exist_dom or t['name'] in exist_name:continue
+    TABLE.append([t['name'],t['domain'],t['desc'],t['explanation'],t['src'],t['country'],t['sector'],t['relation'],have(t['slug']) or ''])
+ES.update(TB.get('es',{}))
 
 # ---- Faixas brancas "Quem já usa" (ORG_STRIPS): cada organização entra nas páginas dos seus temas. ----
 TP={'floods':['/solucoes/enchentes/'],'wildfires':['/solucoes/queimadas/'],'hurricanes':['/solucoes/furacoes/'],
@@ -95,7 +107,9 @@ def paths(topics):
     return out
 for c,l,t in BASE_GOV:
     for q in paths(t.split()):put(q,'govs',[c,l,CN[c]])
+BASE_KEY={'Rheinmetall':'rheinmetall','Nokia':'nokia','Bayanat':'bayanat','Yahsat':'yahsat','CTI Aeroespacial':'cti-aeroespacial','NVE':'nve','FEMA':'fema','New Light Technologies':'new-light-technologies','Copernicus':'copernicus','Esri':'esri','Blue Horizons':'blue-horizons','Allianz':'allianz',"Samaritan's Purse":'samaritans-purse','MapAction':'mapaction','Arturo':'arturo'}
 for lg,nm,l,t in BASE_ORG:
+    lg=lg or have(BASE_KEY.get(nm,'-')) or 0
     if l:LINK.setdefault(nm,l)
     for q in paths(t.split()):put(q,'orgs',[lg,nm,36,l])
 for d in pages:
@@ -107,6 +121,8 @@ for d in pages:
     for q in paths(d.get('topics',[])):
         if d.get('coa')=='ua' and sl=='ucrania':put(q,'govs',['ua',l,CN['ua']])
         else:put(q,'orgs',[lg,nm,36,l])
+for t in TB['rows']:
+    for q in paths(t.get('topics',[])):put(q,'orgs',[have(t['slug']) or 0,t['name'] if len(t['name'])<=28 else t['name'].split(' (')[0],36,''])
 # logos antes dos nomes escritos
 for v in ST.values():v['orgs'].sort(key=lambda x:0 if x[0] else 1)
 block='/*ORG:START*/\nObject.assign(GOV_PROJECTS,'+js(G)+');\nObject.assign(ORG_LINK,'+js(LINK)+');\nconst ORG_TABLE='+js(TABLE)+';\nconst ORG_STRIPS='+js(ST)+';\n/*ORG:END*/'
