@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
 <script>if(["lovac.space","www.lovac.space"].includes(location.hostname.toLowerCase())&&location.pathname==="/"&&location.search!=="?site=1"){location.replace("/entrada/");}</script>
 <meta charset="utf-8">
@@ -8,7 +8,7 @@
 <link rel="icon" href="/icon.png" type="image/png" sizes="256x256">
 <link rel="apple-touch-icon" href="/apple-icon.png" type="image/png" sizes="180x180">
 <link rel="stylesheet" href="/home-metrics.css">
-<script src="/menu.js?v=20261205-revisao-textos"></script>
+<script src="/menu.js?v=20261205-espanhol"></script>
 <script src="/support.js"></script>
 
 <style>.lv-home-references{background:#fff;color:#192638;padding:36px 40px}.lv-home-references-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}.lv-home-references article{display:flex;flex-direction:column;align-items:center;text-align:center;padding:12px 20px;border-right:1px solid #dce2e8}.lv-home-references article:last-child{border:0}.lv-home-reference-mark{height:76px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.lv-home-reference-mark img{max-width:100px;max-height:68px;object-fit:contain}.lv-home-nro-mark{font-size:30px;font-weight:600;letter-spacing:.08em;color:#173f75}.lv-home-references h3{font-size:18px;margin:0 0 8px;color:#192638}.lv-home-references p{font-size:13px;line-height:1.5;margin:0 0 12px;color:#364354}.lv-home-references strong{font-size:12px;color:#192638;font-weight:500;display:block;margin-bottom:6px}@media(max-width:800px){.lv-home-references-inner{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.lv-home-references article:nth-child(2){border:0}}@media(max-width:480px){.lv-home-references{padding:24px 12px}.lv-home-references article{padding:10px}}</style>
@@ -284,8 +284,8 @@ img,video{max-width:100%}
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { menu: false, lang: 'en', story: 0, sol: 'flood' };
-  componentDidMount() { try { const l = localStorage.getItem('lovac.site.lang'); if (l) this.setState({ lang: l }); } catch (e) {} }
+  state = { menu: false, lang: 'pt', story: 0, sol: 'flood' };
+  componentDidMount() { /* inglês oculto desde 05/12/2026: a home monta em português; o espanhol vem do /lang-es.js */ }
 
   renderVals() {
     const L = this.state.lang, p = (o) => o[L];
@@ -426,7 +426,7 @@ class Component extends DCLogic {
 ["Soluções para catástrofes naturais","Natural catastrophe solutions","Governos e seguradoras podem avaliar riscos, monitorar enchentes e incêndios e dimensionar os impactos desses eventos.","Governments and insurers can assess risks, monitor floods and wildfires, and size the impacts of these events."],
 ["Sistemas de satélites","Satellite systems","Consulte as possibilidades de aquisição de sistemas de satélites e capacidade dedicada de observação por radar.","Discuss opportunities to acquire satellite systems and dedicated radar observation capacity."],
 ["Outras consultas","Other inquiries","Fale com a equipe sobre projetos específicos, integrações tecnológicas e parcerias comerciais.","Talk to the team about specific projects, technology integrations and commercial partnerships."]
-].map(a=>({title:L==="pt"?a[0]:a[1],copy:L==="pt"?a[2]:a[3]})), metricsHeading, iceyeMetrics, homeGovs: [["us","Estados Unidos","United States","/clientes-parceiros/#eua"],["de","Alemanha","Germany","/projetos/alemanha/"],["pl","Polônia","Poland","/projetos/polonia/"],["fi","Finlândia","Finland","/projetos/finlandia/"],["se","Suécia","Sweden","/projetos/suecia/"],["nl","Países Baixos","Netherlands","/projetos/paises-baixos/"],["pt","Portugal","Portugal","/projetos/portugal/"],["gr","Grécia","Greece","/projetos/grecia/"],["ua","Ucrânia","Ukraine","/projetos/nokia/"]].map(g=>({src:"/governos/"+g[0]+".webp",name:L==="pt"?g[1]:g[2],href:g[3]})), t, nav, menu: (window.LovacMenu ? LovacMenu.templateSections() : []), steps, platFeatures, platShots, advantages, impacts, story, cur: story[this.state.story], sol, solTabs, tech, cases, featured, langLabel: L === 'pt' ? 'PT / EN' : 'EN / PT', menuOpen: this.state.menu ? 'true' : 'false', menuCls: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), closeMenu: () => this.setState({ menu: false }), toggleLang: () => { const n = L === 'pt' ? 'en' : 'pt'; try { localStorage.setItem('lovac.site.lang', n); } catch (e) {} this.setState({ lang: n }); } };
+].map(a=>({title:L==="pt"?a[0]:a[1],copy:L==="pt"?a[2]:a[3]})), metricsHeading, iceyeMetrics, homeGovs: [["us","Estados Unidos","United States","/clientes-parceiros/#eua"],["de","Alemanha","Germany","/projetos/alemanha/"],["pl","Polônia","Poland","/projetos/polonia/"],["fi","Finlândia","Finland","/projetos/finlandia/"],["se","Suécia","Sweden","/projetos/suecia/"],["nl","Países Baixos","Netherlands","/projetos/paises-baixos/"],["pt","Portugal","Portugal","/projetos/portugal/"],["gr","Grécia","Greece","/projetos/grecia/"],["ua","Ucrânia","Ukraine","/projetos/nokia/"]].map(g=>({src:"/governos/"+g[0]+".webp",name:L==="pt"?g[1]:g[2],href:g[3]})), t, nav, menu: (window.LovacMenu ? LovacMenu.templateSections() : []), steps, platFeatures, platShots, advantages, impacts, story, cur: story[this.state.story], sol, solTabs, tech, cases, featured, langLabel: (() => { try { return localStorage.getItem('lovac.site.lang') === 'es' ? 'ES / PT' : 'PT / ES'; } catch (e) { return 'PT / ES'; } })(), menuOpen: this.state.menu ? 'true' : 'false', menuCls: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), closeMenu: () => this.setState({ menu: false }), toggleLang: () => { let n = 'es'; try { n = localStorage.getItem('lovac.site.lang') === 'es' ? 'pt' : 'es'; localStorage.setItem('lovac.site.lang', n); } catch (e) {} location.reload(); } };
   }
 }
 </script>
