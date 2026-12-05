@@ -37,7 +37,7 @@ G={};LINK={};DLINK={};TABLE=[];ES={}
 for d in pages:
     sl=d['slug']
     if sl in exist_keys:print('skip existing',sl);continue
-    lg=None if d.get('coa') else logo(d)
+    lg=(LOCAL_LOGO.get(sl) or have(sl)) if d.get('coa') else logo(d)  # órgão de governo: logo próprio, se houver arquivo; senão o brasão
     corp=d['kind']=='company'
     lab=d['name'] if (corp or not d.get('coa')) else d['country']
     e={'corp':1} if corp else {}
