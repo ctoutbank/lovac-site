@@ -1858,6 +1858,56 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       render();
     });
     fitHeroTitle();
+    fitLogoRows();
+  }
+
+  // Faixas de logos: mede no navegador a área real do desenho de cada logo (sem margens nem fundo branco)
+  // e dá a todas a mesma área visual, centralizadas na linha. Vale para todas as faixas .lv-nat-logos e .cu-logos.
+  var LOGO_MEASURE = {};
+  function measureLogo(img) {
+    var key = img.currentSrc || img.src;
+    if (LOGO_MEASURE[key]) return LOGO_MEASURE[key];
+    var W = img.naturalWidth || 300, H = img.naturalHeight || 150, k = Math.min(1, 500 / Math.max(W, H));
+    var w = Math.max(1, Math.round(W * k)), h = Math.max(1, Math.round(H * k));
+    var r = { ar: W / H, bx: 0, by: 0, bw: 1, bh: 1 };
+    try {
+      var c = document.createElement("canvas"); c.width = w; c.height = h;
+      var x = c.getContext("2d"); x.drawImage(img, 0, 0, w, h);
+      var d = x.getImageData(0, 0, w, h).data, x0 = w, y0 = h, x1 = -1, y1 = -1;
+      for (var yy = 0; yy < h; yy++) for (var xx = 0; xx < w; xx++) {
+        var i = (yy * w + xx) * 4;
+        if (d[i + 3] > 24 && Math.min(d[i], d[i + 1], d[i + 2]) <= 240) { if (xx < x0) x0 = xx; if (xx > x1) x1 = xx; if (yy < y0) y0 = yy; if (yy > y1) y1 = yy; }
+      }
+      if (x1 >= 0) r = { ar: W / H, bx: x0 / w, by: y0 / h, bw: (x1 - x0 + 1) / w, bh: (y1 - y0 + 1) / h };
+    } catch (e) {}
+    return (LOGO_MEASURE[key] = r);
+  }
+  function fitLogoRows() {
+    [].forEach.call(document.querySelectorAll(".lv-nat-logos,.cu-logos .wrap>div,.cu-cli>div"), function (row) {
+      var imgs = [].slice.call(row.querySelectorAll(":scope>img"));
+      if (!imgs.length) return;
+      var base = row.classList.contains("lv-nat-logos") ? 40 : row.parentElement.classList.contains("cu-cli") ? 36 : 50;
+      if (innerWidth <= 600) base *= 0.75;
+      imgs.forEach(function (img) {
+        var go = function () {
+          if (!img.isConnected || img.dataset.fit) return;
+          var m = measureLogo(img), rc = m.ar * m.bw / m.bh;
+          var h = base * Math.pow(rc, -0.3), w = rc * h;
+          var q = Math.min(1, base * 6 / w); w *= q; h *= q;
+          var box = document.createElement("span");
+          box.className = "lv-lg";
+          box.title = img.title || img.alt || "";
+          box.style.cssText = "display:block;position:relative;overflow:hidden;flex:0 0 auto;width:" + w.toFixed(1) + "px;height:" + h.toFixed(1) + "px";
+          var IW = w / m.bw, IH = h / m.bh;
+          img.dataset.fit = "1";
+          var st = { position: "absolute", "max-width": "none", "max-height": "none", "object-fit": "fill", transform: "none", margin: "0", width: IW.toFixed(1) + "px", height: IH.toFixed(1) + "px", left: (-m.bx * IW).toFixed(1) + "px", top: (-m.by * IH).toFixed(1) + "px" };
+          for (var p in st) img.style.setProperty(p, st[p], "important");
+          img.parentNode.insertBefore(box, img); box.appendChild(img);
+        };
+        img.loading = "eager";
+        if (img.complete && img.naturalWidth) go(); else img.addEventListener("load", go, { once: true });
+      });
+    });
   }
 
   // Título de topo com no máximo 3 linhas: mantém a largura do estilo e só alarga (de 1ch em 1ch) quando passaria de 3 linhas.
