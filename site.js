@@ -2012,6 +2012,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       location.reload();
     });
     try{lvWho(app)}catch(e){console.error(e)}
+    try{lvLogoTables(app)}catch(e){console.error(e)}
     try{lvVideos(app)}catch(e){console.error(e)}
     try{lvTidy(app)}catch(e){console.error(e)}
     fitHeroTitle();
@@ -2088,9 +2089,30 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     } catch (e) {}
     return (LOGO_MEASURE[key] = r);
   }
+  /* Logos de empresas e instituições em seção própria, logo abaixo da faixa de brasões, em tabela de células iguais
+     (8 por linha, 4 no celular). Pedido de 05/12/2026. */
+  function lvLogoTables(app){
+    [].forEach.call(app.querySelectorAll(".uc-nat .lv-nat-logos"),function(row){
+      if(row.dataset.tbl)return;row.dataset.tbl="1";
+      var sec=row.closest(".uc-nat"),wrap=row.parentElement;
+      if(sec&&sec.querySelector(".uc-nat-row:not(.lv-nat-logos)")){
+        var ns=document.createElement("section");ns.className="uc-nat lv-logo-sec";
+        ns.innerHTML='<div class="wrap"><p class="uc-nat-cap">'+esc(p(["Empresas e instituições","Companies and institutions"]))+'</p></div>';
+        sec.parentNode.insertBefore(ns,sec.nextSibling);ns.firstChild.appendChild(row);
+      }else if(sec)sec.classList.add("lv-logo-sec");
+    });
+    [].forEach.call(app.querySelectorAll(".lv-nat-logos,.cu-logos .wrap>div"),function(row){
+      if(row.classList.contains("lv-tbl"))return;
+      var kids=[].slice.call(row.children);if(!kids.length)return;
+      row.classList.add("lv-tbl");
+      kids.forEach(function(k){var c=document.createElement("div");c.className="lv-cell";row.insertBefore(c,k);c.appendChild(k)});
+      row.style.setProperty("--c",Math.min(kids.length,8));row.style.setProperty("--cm",Math.min(kids.length,4));
+    });
+  }
+
   function fitLogoRows() {
     [].forEach.call(document.querySelectorAll(".lv-nat-logos,.cu-logos .wrap>div,.cu-cli>div"), function (row) {
-      var imgs = [].slice.call(row.querySelectorAll(":scope>img"));
+      var imgs = [].slice.call(row.querySelectorAll(":scope>img,:scope>.lv-cell>img"));
       if (!imgs.length) return;
       var base = row.classList.contains("lv-nat-logos") ? 40 : row.parentElement.classList.contains("cu-cli") ? 36 : 50;
       if (innerWidth <= 600) base *= 0.75;
@@ -2101,7 +2123,8 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
           var h = base * Math.pow(rc, -0.3), w = rc * h;
           var q = Math.min(1, base * 6 / w); w *= q; h *= q;
           var sc = { Aon: 0.72, AXA: 0.72 }[img.alt]; if (sc) { w *= sc; h *= sc; }
-          var cw = row.clientWidth / (innerWidth <= 600 ? 4 : 8) - 20; if (cw > 30 && w > cw) { h *= cw / w; w = cw; }
+          var cel = img.parentNode.classList && img.parentNode.classList.contains("lv-cell") ? img.parentNode : null;
+          var cw = (cel ? cel.clientWidth : row.clientWidth / (innerWidth <= 600 ? 4 : 8)) - 24; if (cw > 30 && w > cw) { h *= cw / w; w = cw; }
           var lk = (typeof ORG_LINK !== "undefined" && ORG_LINK[img.alt]) || "";
           var box = document.createElement(lk ? "a" : "span");
           if (lk) box.href = lk;
@@ -2156,6 +2179,8 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     st.textContent += ".sp h1,.sp h2,.sp h3,.sp blockquote,.uc-bq{text-wrap:balance}.sp p,.sp li,.sp figcaption,.sp dd{text-wrap:pretty}.uc-gimg>div:empty{display:none}.uc-ctas>:only-child{grid-column:1/-1}";
     /* Faixas de países e logos sempre numa linha só (pedido de 05/12/2026): o que não couber rola para o lado. */
     st.textContent += ".uc-nat-row{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;padding:4px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.uc-nat-row>*{flex:0 0 auto}.uc-nat-row>:first-child{margin-left:auto}.uc-nat-row>:last-child{margin-right:auto}@media(min-width:601px){.uc-nat-row:not(.lv-nat-logos){gap:14px 16px}}@media(max-width:600px){.uc-nat-row:not(.lv-nat-logos){gap:12px}.uc-nat-row:not(.lv-nat-logos) a{width:68px}}";
+    /* Tabela de logos: células iguais com linhas finas; a tabela encolhe e centraliza quando há menos de 8 (ou 4) logos. */
+    st.textContent += ".uc-nat.lv-logo-sec{padding:26px 0 34px;border-top:1px solid #e6eaf1}.uc-nat+.uc-nat.lv-logo-sec{margin-top:0}.lv-tbl.lv-tbl{display:grid!important;grid-template-columns:repeat(var(--c,8),minmax(0,1fr))!important;grid-auto-rows:auto;width:calc(100% * var(--c,8) / 8);max-width:100%;margin:0 auto!important;padding:0!important;gap:0!important;border-top:1px solid #dfe4ec;border-left:1px solid #dfe4ec;justify-items:stretch;align-items:stretch}.uc-nat-row.lv-nat-logos+.lv-nat-logos{margin-top:0}.lv-tbl>.lv-cell{justify-self:stretch!important;align-self:stretch!important;width:auto!important;max-width:none!important;display:flex;align-items:center;justify-content:center;min-height:92px;padding:14px 12px;box-sizing:border-box;border-right:1px solid #dfe4ec;border-bottom:1px solid #dfe4ec;background:#fff;min-width:0;text-align:center}.lv-tbl>.lv-cell>*{margin:0!important;max-width:100%}.lv-tbl>.lv-cell>.sh-wn{white-space:normal!important;font-size:14px;line-height:1.25;text-align:center;width:auto!important}.cu-logos .lv-tbl,.cu-logos .lv-tbl>.lv-cell{border-color:rgba(160,190,255,.16)}.cu-logos .lv-tbl>.lv-cell{background:transparent}@media(max-width:600px){.lv-tbl.lv-tbl{grid-template-columns:repeat(var(--cm,4),minmax(0,1fr))!important;width:calc(100% * var(--cm,4) / 4)}.lv-tbl>.lv-cell{min-height:72px;padding:10px 4px}.lv-tbl>.lv-cell>.sh-wn{font-size:11.5px!important;hyphens:manual!important;overflow-wrap:normal;word-break:normal}}";
     /* Logos de empresas em grade: 8 por linha, células iguais (4 no celular); brasões seguem numa linha com rolagem (pedido de 05/12/2026). */
     st.textContent += ".uc-nat .uc-nat-row.lv-nat-logos img[src$=\"/qbe.png\"]{filter:brightness(0)!important}.uc-nat-row.lv-nat-logos,.cu-logos .wrap>div,.cu-cli>div{display:grid!important;grid-template-columns:repeat(auto-fit,calc(12.5% - .01px));grid-auto-rows:minmax(68px,auto);justify-content:center;align-items:center;justify-items:center;gap:0!important;overflow:visible!important;flex-wrap:initial}.uc-nat-row.lv-nat-logos>*,.cu-logos .wrap>div>*,.cu-cli>div>*{margin:0!important;max-width:calc(100% - 16px)}.uc-nat-row.lv-nat-logos>.sh-wn,.uc-nat-row.lv-nat-logos>a.sh-wn,.cu-cli>div>span:not(.lv-lg){white-space:normal!important;font-size:14px;line-height:1.25;text-align:center}@media(max-width:600px){.uc-nat-row.lv-nat-logos,.cu-logos .wrap>div,.cu-cli>div{grid-template-columns:repeat(auto-fit,calc(25% - .01px));grid-auto-rows:minmax(56px,auto)}.uc-nat-row.lv-nat-logos>.sh-wn,.uc-nat-row.lv-nat-logos>a.sh-wn,.cu-cli>div>span:not(.lv-lg){font-size:12px!important;hyphens:auto}}";
     st.textContent += ".sp .uc-nat-row a:hover{color:#192638}.sp .cu-briefs a:hover{color:inherit}.sp .lv-gov-reference-table a:hover{color:#23588d}.sp .lvm-orig a,.sp .lvm-orig a:hover{color:#23588d}.sp .lvg-coa a:hover{color:#1b2235}";
