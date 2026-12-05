@@ -32,7 +32,7 @@ s=open(R+'site.js').read()
 exist_keys=set(re.findall(r'^([a-z-]+):\{coa',s,re.M))|{'nasa','nokia'}
 tbl_existing=set(re.findall(r'\["([^"]+)","([a-z0-9.-]+\.[a-z.]+)"',s[s.find('const govPartners='):s.find('const govPartners=')+60000]))
 exist_dom={d for n,d in tbl_existing};exist_name={n for n,d in tbl_existing}
-G={};LINK={};TABLE=[];ES={}
+G={};LINK={};DLINK={};TABLE=[];ES={}
 for d in pages:
     sl=d['slug']
     if sl in exist_keys:print('skip existing',sl);continue
@@ -49,7 +49,7 @@ for d in pages:
         if t['domain'] not in exist_dom and t['name'] not in exist_name:
             exist_dom.add(t['domain']);exist_name.add(t['name'])
             TABLE.append([t['name'],t['domain'],t['desc'],t['explanation'],(d['src'][0][0] if d['src'] else ''),t['country'],t['sector'],t['relation'],(lg or ('/governos/'+d['coa']+'.webp' if d.get('coa') else '')) if t is d['table'] else ''])
-        LINK.setdefault(t['name'],'/projetos/'+sl+'/')
+        LINK.setdefault(t['name'],'/projetos/'+sl+'/');DLINK.setdefault(t['domain'],'/projetos/'+sl+'/')
     os.makedirs(R+'projetos/'+sl,exist_ok=True)
     open(R+'projetos/'+sl+'/index.html','w').write(re.sub(r'<title>[^<]*</title>','<title>'+(d['name'][0]+' · '+d['title'][0])[:90].replace('&','&amp;').replace('<','&lt;')+' | LOVAC Satelital</title>',tpl))
     json.dump(d['materia'],open(R+'projetos/'+sl+'/materia.json','w'),ensure_ascii=False,indent=1)
@@ -127,7 +127,13 @@ for t in TB['rows']:
     for q in paths(t.get('topics',[])):put(q,'orgs',[have(t['slug']) or 0,t['name'] if len(t['name'])<=28 else t['name'].split(' (')[0],36,''])
 # logos antes dos nomes escritos
 for v in ST.values():v['orgs'].sort(key=lambda x:0 if x[0] else 1)
-block='/*ORG:START*/\nObject.assign(GOV_PROJECTS,'+js(G)+');\nObject.assign(ORG_LINK,'+js(LINK)+');\nconst ORG_TABLE='+js(TABLE)+';\nconst ORG_STRIPS='+js(ST)+';\n/*ORG:END*/'
+PT={}
+for c,l,t in BASE_GOV:
+    if l.startswith('/projetos/'):PT[l.split('/')[2]]=t.split()
+for lg,nm,l,t in BASE_ORG:
+    if l.startswith('/projetos/') and l.split('/')[2] not in PT:PT[l.split('/')[2]]=t.split()
+for d in pages:PT[d['slug']]=d.get('topics',[])
+block='/*ORG:START*/\nObject.assign(GOV_PROJECTS,'+js(G)+');\nObject.assign(ORG_LINK,'+js(LINK)+');\nconst ORG_DLINK='+js(DLINK)+';\nconst ORG_TABLE='+js(TABLE)+';\nconst ORG_STRIPS='+js(ST)+';\nconst PROJ_TOPICS='+js(PT)+';\n/*ORG:END*/'
 s=re.sub(r'/\*ORG:START\*/.*?/\*ORG:END\*/',lambda m:block,s,flags=re.S)
 open(R+'site.js','w').write(s)
 x=json.load(open(R+'docs/textos/textos-extra-es.json'));x.update(ES)

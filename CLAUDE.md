@@ -203,6 +203,19 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   (`GOV_PROJECTS`, `ORG_LINK`, `ORG_TABLE`, `ORG_STRIPS`) e as traduções em `textos-extra-es.json`
   (depois, gere o `lang-es.js` e pré-renderize `clientes-parceiros`). `ORG_TABLE` acrescenta linhas à tabela de
   Clientes e parceiros sem mudar o layout; `ORG_LINK` faz cada logo das faixas levar à página da relação.
+- **Índice de projetos — `/projetos/` (dez/2026):** `projectsIndex()` lista todas as relações (`GOV_PROJECTS` + `PROJ_EXTRA`
+  para NASA e Nokia) em cards (`projCard`, logo ou brasão sobre a imagem), com filtro por tema (`/projetos/?tema=<tema>`,
+  rótulos em `PROJ_THEMES`; temas de cada página em `PROJ_TOPICS`, gerado pelo `build.py` a partir dos `topics`). Toda página
+  de projeto termina com **Projetos relacionados** (`projRelated`, três projetos que compartilham temas) e o botão "Todos os
+  projetos". Na tabela de Clientes e parceiros, nome, logo e "Ver projeto" de cada linha levam à página da relação
+  (`orgRowLink`: `ORG_LINK` pelo nome, `ORG_DLINK` pelo domínio, governos pela página do país).
+- **Nomes de organizações não se traduzem (regra fixa):** empresas, órgãos e instituições aparecem com o nome oficial em PT e
+  ES (ex.: International Charter, FEMA, IHI Corporation); só países são traduzidos, e OTAN/PNUD usam a sigla oficial.
+  `docs/tools/projetos/nomes.py` corrige os textos e o `build-es.py` protege esses nomes no `lang-es.js`.
+- **Logos de organizações:** arquivo em `logos/<slug>.(svg|png|webp|jpg)`; o `build.py` usa automaticamente (`have()`), e a
+  tabela usa `localPartnerLogos`. Linhas só da tabela (sem página) ficam em `docs/projetos-org/_tabela.json`.
+- **`sitemap.xml` e `robots.txt`:** gerados por `python3 docs/tools/sitemap.py` (todas as pastas com `index.html`, sem
+  redirecionamentos nem setores ocultos). Rode de novo ao criar ou remover páginas.
 - **Faixas brancas por tema:** `ORG_STRIPS[caminho]` (gerado pelo `build.py` a partir dos `topics` de cada
   relação e das listas `BASE_GOV`/`BASE_ORG`) é aplicado por `lvWho()` depois de cada `render()`: acrescenta quem
   falta na faixa `.uc-nat` da página ou cria a faixa logo abaixo do topo. Relação nova entra pelo JSON + build.
