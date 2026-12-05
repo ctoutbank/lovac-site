@@ -235,6 +235,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Países logo abaixo do topo (regra fixa):** em toda página que mostra países (brasões ou
   cards de nações), essa faixa vem imediatamente abaixo da imagem ou vídeo do topo, antes de
   qualquer outra seção.
+- **Títulos de topo (regra fixa):** o título grande do topo usa largura de até 24ch (`uc-hero`, `cu-hero`, `ci-hero`) e `text-wrap:pretty`, para não abrir uma linha a mais com uma palavra que caberia na anterior.
 - **Links para seções (regra fixa):** se o assunto tem página própria, o link leva ao topo dessa
   página; trecho no meio da página (âncora `#`) só para assunto sem página própria. Nos cards de
   aplicações (`sectorAppsSection`), o primeiro card que leva a cada página vai para o topo e os
