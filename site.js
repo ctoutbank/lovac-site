@@ -1880,6 +1880,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
         if(first&&first.contains(v)&&!v.closest(".sh-band"))return;
         if(v.closest(".lv-nasa-feature,.lv-lb,.cu-two,.lv-photo-card,.cmini,[class*='hero']"))return;
         if(v._lvk)return;v._lvk=1;
+        var vsrc=v.getAttribute("src")||(v.querySelector("source")||{}).src||"";if(/(video-aerodromo|video-naval|video-golfo-de-oma|video-mar-do-norte|video-finlandia|video-bases|video-infraestrutura|rotterdam-tanques)\.mp4/.test(vsrc))return;
         var nk=v.closest(".lv-nokia-partnership-video");if(nk){[].slice.call(nk.querySelectorAll(":scope>button")).forEach(function(x){x.remove()});v.removeAttribute("muted");v.muted=false}
         v._kind=(nk||v.hasAttribute("controls")||!v.loop)?"c":"b";
         v.removeAttribute("controls");v.removeAttribute("autoplay");v.setAttribute("playsinline","");v.playsInline=true;if(v._kind==="c")v.preload="metadata";
