@@ -129,19 +129,17 @@ Corporate, do índice de Setores e dos links das Soluções, porque a ICEYE não
 As páginas continuam no ar pelo endereço direto. A lista fica em `HIDDEN_SECTORS` (`site.js`) e os itens
 estão com `false` no `menu.js`. Regra: página de setor só com conteúdo da ICEYE que trate do setor.
 
-### Tecnologia — `/tecnologia/` (6 páginas)
+### Tecnologia — `/tecnologia/` (página única desde 05/12/2026)
 
-As subpáginas ficam no `DEF_USE` com `parent: "tecnologia"` e `slug` (chaves `tec-<slug>`), mídias em
-`midia/tecnologia/<slug>/`; a rota `/tecnologia/<slug>` usa `useCasePage`. `/tecnologia/` continua a página própria (support.js).
-
-| Página | URL-alvo | Situação hoje |
-|---|---|---|
-| Tecnologia SAR | `/tecnologia/sar/` | existe (espelho de iceye.com/technology) |
-| Constelação ICEYE | `/tecnologia/constelacao-iceye/` | existe (espelho de iceye.com/satellites/design) |
-| Plataforma LOVAC | `/tecnologia/plataforma/` | falta (precisa de informações da própria LOVAC) |
-| Imagens e dados satelitais | `/tecnologia/imagens-dados/` | existe (espelho de iceye.com/satellite-data) |
-| Inteligência geoespacial | `/tecnologia/inteligencia-geoespacial/` | existe (série The Value of SAR) |
-| Integrações e APIs | `/tecnologia/integracoes-apis/` | existe (API, Tasking e SaVoir da ICEYE) |
+`/tecnologia/sar/` reúne todo o conteúdo de Tecnologia numa página só (`techSarPage` em `site.js`): topo em vídeo,
+números, barra fixa de capítulos e cinco capítulos separados por faixas de vídeo (`tx-hero-band`):
+01 Tecnologia SAR (`#sar`), 02 Constelação ICEYE (`#constelacao-iceye`), 03 Imagens e dados (`#imagens-dados`),
+04 Aprenda SAR (`#inteligencia-geoespacial`) e 05 Acesso e APIs (`#integracoes-apis`). O conteúdo continua no `DEF_USE`
+(chaves `tec-<slug>`, mídias em `midia/tecnologia/<slug>/`); o guia de dados e o tutorial do SaVoir ficam inteiros num
+bloco que abre ao clicar ("Ler o guia completo", "Ver o tutorial completo"), e âncoras para trechos dentro dele o abrem
+sozinhas. Os endereços antigos (`/tecnologia/constelacao-iceye/`, `/imagens-dados/`, `/inteligencia-geoespacial/`,
+`/integracoes-apis/`) redirecionam (301, `_redirects`) para o capítulo, e links antigos com âncora levam ao trecho certo.
+`/tecnologia/` continua a página própria (support.js). Falta a Plataforma LOVAC (precisa de informações da própria LOVAC).
 
 ### Estudos de caso — `/cases/` (7 páginas; 56 estudos existem em `/cases/<slug>/`)
 
@@ -305,6 +303,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   clientes ligados ao assunto, com as marcas: brasões em uma faixa (Governos) e logos em outra
   (Empresas e instituições), como em Seguros. Essas faixas são **sempre brancas** (fundo branco, brasões e logos com os nomes em texto escuro fixo, também no hover), idênticas à faixa de nações da página Defesa: classes `uc-nat`, `uc-nat-cap` (legenda) e `uc-nat-row` (brasões com nome), logos em `uc-nat-row lv-nat-logos`; nada de título grande, divisórias ou fundo escuro. Só entra quem tem relação publicada com o tema
   (`GOV_PROJECTS`, `clientes-parceiros`, estudos de caso). Nas páginas de Solução, o brasão leva à página do país no nosso site (`/projetos/<pais>/`, com a matéria da relação); só vai para `clientes-parceiros` quem não tem página própria (hoje EUA e Japão). O link para o site da ICEYE fica só em Clientes e parceiros. Logos de empresas em preto e branco; brasões coloridos.
+- **Grade de logos (regra fixa, 05/12/2026):** logos de empresas e instituições (`.lv-nat-logos`, `.cu-logos`, `.cu-cli`) ficam em grade de **8 por linha, células do mesmo tamanho** (4 por linha no celular), cada logo centralizado na célula. Brasões de países continuam numa linha só, com rolagem para o lado.
 - **Alinhamento das logos (regra fixa):** nas faixas de logos (`.lv-nat-logos`, `.cu-logos`, `.cu-cli`), o `fitLogoRows()` do `site.js` mede no navegador a área real do desenho de cada logo e dá a todas o mesmo peso visual, centralizadas na linha; a altura escrita no item é só referência. Logo de letras muito cheias que ainda pareça grande ganha um fator de redução no mapa `sc` dentro do `fitLogoRows()` (hoje: Aon e AXA, 0,72).
 - **Depoimentos com marca (regra fixa):** todo depoimento ou citação de empresa, governo, seguradora ou instituição leva a logomarca de quem fala (governo = brasão nacional). Corporate: 5º item do array em `quotes` (`{src,h}` ou o nome em texto, se não houver logo); páginas `DEF_USE`: campo `logo` no bloco `quote`, ou automático por `qLogo` (pessoas da ICEYE → logo ICEYE; `QLOGO_COA` → brasão). Sem logo disponível, o nome aparece escrito (hoje: Juniper Re).
 - **Textos com conteúdo estratégico:** páginas comerciais trazem dados publicados (com link da
