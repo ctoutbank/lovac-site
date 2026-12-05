@@ -3,6 +3,18 @@
    Cada item tem [português, inglês, URL, pronto]. Itens com pronto=false ficam fora do menu
    até a página existir; ao criar a página, troque para true. Uma seção sem itens prontos
    e sem página própria não aparece. */
+/* Idiomas visíveis: português e espanhol (inglês oculto desde 05/12/2026). Em espanhol, carrega
+   /lang-es.js, que troca os textos montados em português pelos do dicionário. */
+(function () {
+  var es = false;
+  try { es = localStorage.getItem("lovac.site.lang") === "es"; } catch (e) {}
+  if (!es || window.LV_T_READY || window.LV_ES_LOADING) return;
+  window.LV_ES_LOADING = true;
+  var src = "/lang-es.js?v=20261205-es";
+  var cs = document.currentScript;
+  if (document.readyState === "loading" && cs && !cs.async && !cs.defer && cs.getAttribute("src")) document.write('<script src="' + src + '"><\/script>');
+  else { var s = document.createElement("script"); s.src = src; s.async = false; (document.head || document.documentElement).appendChild(s); }
+})();
 (function () {
   var MENU = [
     { l: ["Início", "Home"], href: "/", ready: true, groups: [] },
@@ -71,7 +83,7 @@
   ];
 
   function lang() {
-    try { return localStorage.getItem("lovac.site.lang") === "en" ? 1 : 0; } catch (e) { return 0; }
+    return 0; // inglês oculto: o menu sai em português e o /lang-es.js traduz quando o idioma é espanhol
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 

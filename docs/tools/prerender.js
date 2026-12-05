@@ -30,7 +30,7 @@ server.listen(0, async () => {
     let html = fs.readFileSync(file, "utf8");
     const clean = html.replace(/<!--pre:css-->[\s\S]*?<!--\/pre:css-->/, "<!--pre:css--><!--/pre:css-->").replace(/<div id="app"[\s\S]*?<!--\/pre:app-->/, '<div id="app"></div><script src="/menu.js"></script><script src="' + SITE(html) + '"></script><!--/pre:app-->');
     const snaps = {};
-    for (const lang of ["en", "pt"]) {
+    for (const lang of ["pt"]) {
       const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
       await ctx.addInitScript(l => { try { localStorage.setItem("lovac.site.lang", l); } catch (e) {} }, lang);
       // Abre a versão sem pré-renderização (o site.js monta tudo do zero).
@@ -60,10 +60,9 @@ server.listen(0, async () => {
       }));
       await ctx.close();
     }
-    // Inglês é o padrão do site.js; quem escolheu português recebe a versão pt antes da primeira pintura.
-    const css = "<!--pre:css--><style id=\"lv-site-css\">" + snaps.en.css + "</style><style id=\"lvm-css\">" + snaps.en.menu + "</style><!--/pre:css-->";
-    const app = '<div id="app" class="sp">' + snaps.en.app + '</div><template id="pre-pt">' + snaps.pt.app + '</template>'
-      + '<script>try{if(localStorage.getItem("lovac.site.lang")==="pt"){document.getElementById("app").innerHTML=document.getElementById("pre-pt").innerHTML;document.documentElement.lang="pt-BR"}}catch(e){}</script>'
+    // Português é o padrão (inglês oculto desde 05/12/2026); em espanhol o /lang-es.js traduz depois que o menu.js carrega.
+    const css = "<!--pre:css--><style id=\"lv-site-css\">" + snaps.pt.css + "</style><style id=\"lvm-css\">" + snaps.pt.menu + "</style><!--/pre:css-->";
+    const app = '<div id="app" class="sp">' + snaps.pt.app + '</div>'
       + '<script>requestAnimationFrame(function(){setTimeout(function(){["/menu.js",' + JSON.stringify(SITE(html)) + ',"/contact-form.js"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})},0)})</script><!--/pre:app-->';
     html = html.replace(/<!--pre:css-->[\s\S]*?<!--\/pre:css-->/, css);
     html = html.replace(/<div id="app"[\s\S]*?<!--\/pre:app-->/, app);

@@ -33,7 +33,7 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   Cada URL precisa de um arquivo estático `<caminho>/index.html` (cópia mínima que carrega
   `/menu.js` e `/site.js`); sem ele, o Cloudflare devolve a página 404 (`404.html`).
 - **Páginas pré-renderizadas:** `docs/tools/prerender.js <pagina>` grava no `index.html` o HTML
-  já montado (inglês, o padrão, e português num `<template>`), para a página aparecer antes do
+  já montado em português (o espanhol é aplicado pelo `lang-es.js` depois), para a página aparecer antes do
   `site.js` carregar; o `site.js` carrega em seguida e liga os eventos. Hoje: `clientes-parceiros`.
 - **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao` (o domínio guarda o arquivo por 4 h no navegador); só a sessão coordenadora troca a
   versão no `index.html` da página quando alterar o código dela.
@@ -43,7 +43,15 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   item tem `pronto` (true/false); o menu mostra só os prontos. Ao criar uma página do mapa:
   1) crie `<caminho>/index.html` carregando `/menu.js` e depois `/site.js`; 2) adicione a rota
   em `site.js`; 3) marque o item como `true` em `menu.js`.
-- **Idiomas:** PT e EN. Todo texto novo vai como par `p(["português","english"])`.
+- **Idiomas (desde 05/12/2026):** o site mostra **português e espanhol**; o inglês está oculto (o botão alterna
+  PT / ES, e quem tinha "en" salvo vê português). O código continua com os pares `p(["português","english"])`
+  (todo texto novo segue nesse formato, para o inglês poder voltar). O espanhol não fica no código: o `menu.js`
+  carrega `/lang-es.js` quando o idioma é "es", e esse arquivo troca cada texto em português pelo espanhol
+  (na função `p()` do `site.js` e, para o resto, direto na página). O `lang-es.js` é gerado por
+  `python3 docs/tools/textos/build-es.py` a partir de `docs/textos/textos-site-revisado.md` (PT),
+  `docs/textos/textos-site-es.md` (ES, mesmos códigos `[T0000]`) e `docs/textos/textos-extra-es.json` (textos
+  que não estavam na exportação). **Texto novo ou alterado em português precisa da versão em espanhol** nesse
+  JSON (chave = texto em português), seguido de nova geração do `lang-es.js`; sem isso aparece em português.
 - **Formulário de contato:** `contact-form.js` envia para `/api/contact`, atendido pela Pages
   Function `functions/api/contact.js` (Resend). Precisa das variáveis `RESEND_API_KEY` e
   `CONTACT_TO` (e opcionalmente `CONTACT_FROM`) no painel do Cloudflare Pages.
