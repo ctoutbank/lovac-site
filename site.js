@@ -2016,6 +2016,56 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     try{lvTidy(app)}catch(e){console.error(e)}
     fitHeroTitle();
     fitLogoRows();
+    lvWhiteLogos();
+  }
+
+  // Logos brancos sobre fundo escuro (regra fixa, 05/12/2026): o filtro brightness(0) invert(1) pinta o logo inteiro de
+  // branco e apaga os detalhes internos (ex.: a estátua da Liberty Mutual vira mancha). Aqui cada logo com esse filtro é
+  // redesenhado num canvas: partes escuras ou coloridas viram branco, partes claras viram transparentes, e o filtro sai.
+  // Logo que já é claro (versão branca) fica como está. Imagem de outro domínio (sem acesso aos pixels) mantém o filtro.
+  var LV_WHITE = {};
+  function lvWhiteLogos() {
+    [].forEach.call(document.querySelectorAll("img"), function (img) {
+      if (img.dataset.lvw) return;
+      var f = getComputedStyle(img).filter || "";
+      if (!/brightness\(0\)/.test(f) || !/invert\(1\)/.test(f)) return;
+      var go = function () {
+        if (img.dataset.lvw) return;
+        img.dataset.lvw = "1";
+        var src = img.currentSrc || img.src;
+        try { if (new URL(src, location.href).origin !== location.origin) return; } catch (e) { return; }
+        var rest = f.replace(/brightness\(0\)/, "").replace(/invert\(1\)/, "").trim() || "none";
+        var apply = function (url) { if (!url) return; img.dataset.lvsrc = src; img.src = url; img.style.setProperty("filter", rest, "important"); };
+        if (LV_WHITE[src] === "keep") { img.style.setProperty("filter", rest, "important"); return; }
+        if (LV_WHITE[src] !== undefined) return apply(LV_WHITE[src]);
+        var w = img.naturalWidth, h = img.naturalHeight;
+        if (!w || !h) { var r = img.getBoundingClientRect(); w = 800; h = Math.round(800 * (r.height || 1) / (r.width || 1)); }
+        var k = Math.min(1, 1600 / w); w = Math.round(w * k); h = Math.round(h * k);
+        if (/\.svg(\?|$)/i.test(src) && w < 800) { h = Math.round(h * 800 / w); w = 800; }
+        var c = document.createElement("canvas"); c.width = w; c.height = h;
+        var x = c.getContext("2d");
+        try {
+          x.drawImage(img, 0, 0, w, h);
+          var d = x.getImageData(0, 0, w, h), a = d.data, n = 0, light = 0, dark = 0;
+          for (var i = 0; i < a.length; i += 4) { if (a[i + 3] > 40) { n++; var Y = 0.2126 * a[i] + 0.7152 * a[i + 1] + 0.0722 * a[i + 2]; if (Y > 200) light++; else if (Y < 80 && Math.max(a[i], a[i + 1], a[i + 2]) - Math.min(a[i], a[i + 1], a[i + 2]) < 40) dark++; } }
+          if (!n || light / n > 0.85) { LV_WHITE[src] = ""; return; }
+          // logo feito para fundo escuro (fundo transparente e muito texto branco): mostra o original, sem filtro
+          var cn = [0, (w - 1) * 4, (h - 1) * w * 4, ((h - 1) * w + w - 1) * 4], clear = 0;
+          for (var q = 0; q < 4; q++) if (a[cn[q] + 3] < 20) clear++;
+          if (clear >= 3 && light / n > 0.3 && dark / n < 0.08) { LV_WHITE[src] = "keep"; img.dataset.lvsrc = src; img.style.setProperty("filter", rest, "important"); return; }
+          for (var j = 0; j < a.length; j += 4) {
+            var L = (0.2126 * a[j] + 0.7152 * a[j + 1] + 0.0722 * a[j + 2]) / 255;
+            var mx = Math.max(a[j], a[j + 1], a[j + 2]), mn = Math.min(a[j], a[j + 1], a[j + 2]);
+            var t = mx - mn > 60 ? 1 : Math.max(0, Math.min(1, (0.88 - L) / 0.3));
+            a[j] = a[j + 1] = a[j + 2] = 255; a[j + 3] = Math.round(a[j + 3] * t);
+          }
+          x.putImageData(d, 0, 0);
+          LV_WHITE[src] = c.toDataURL("image/png");
+          apply(LV_WHITE[src]);
+        } catch (e) { LV_WHITE[src] = ""; }
+      };
+      if (img.complete && img.naturalWidth) go(); else img.addEventListener("load", go, { once: true });
+    });
   }
 
   // Espaços entre blocos e órfãos (pedido de 05/12/2026, páginas de aplicação):
