@@ -5,7 +5,7 @@
    e sem página própria não aparece. */
 (function () {
   var MENU = [
-    { l: ["Home", "Home"], href: "/", ready: true, groups: [] },
+    { l: ["Início", "Home"], href: "/", ready: true, groups: [] },
     { l: ["Soluções", "Solutions"], href: "/solucoes/", ready: true, groups: [{ items: [
       ["Enchentes e inundações", "Floods", "/solucoes/enchentes/", true],
       ["Desmatamento", "Deforestation", "/solucoes/desmatamento/", true],
@@ -65,7 +65,7 @@
     ] }] },
     { l: ["Empresa", "Company"], href: "/empresa/", ready: true, groups: [{ items: [
       ["Sobre a LOVAC", "About LOVAC", "/empresa/", true],
-      ["Parceria ICEYE", "ICEYE partnership", "/empresa/parceria-iceye/", false],
+      ["Parceria com a ICEYE", "Partnership with ICEYE", "/empresa/parceria-iceye/", false],
       ["Programa de parceiros", "Partner programme", "/empresa/programa-de-parceiros/", false]
     ] }] }
   ];

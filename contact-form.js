@@ -146,7 +146,7 @@
       };
       if (!data.nome || !data.email || !data.mensagem) {
         msg.className = "cf-msg err";
-        msg.textContent = "Preencha nome, e-mail e mensagem.";
+        msg.textContent = "Preencha os campos de nome, e-mail e mensagem.";
         return;
       }
       sendBtn.disabled = true;
@@ -162,14 +162,14 @@
           });
         })
         .then(function (res) {
-          if (!res.ok) throw new Error(res.j.error || "Falha ao enviar.");
+          if (!res.ok) throw new Error(res.j.error || "Não foi possível enviar a mensagem.");
           msg.className = "cf-msg ok";
           msg.textContent = "Mensagem enviada. Retornaremos em breve.";
           form.reset();
         })
         .catch(function (err) {
           msg.className = "cf-msg err";
-          msg.textContent = err.message || "Falha ao enviar. Tente novamente.";
+          msg.textContent = err.message || "Não foi possível enviar a mensagem. Tente novamente.";
         })
         .finally(function () {
           sendBtn.disabled = false;
