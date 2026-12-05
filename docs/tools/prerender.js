@@ -37,6 +37,8 @@ server.listen(0, async () => {
       await ctx.route("**/" + page + "/", r => r.fulfill({ contentType: "text/html", body: clean }));
       const pg = await ctx.newPage();
       await pg.goto("http://localhost:" + port + "/" + page + "/", { waitUntil: "networkidle" });
+      // Logos brancos redesenhados no navegador (lvWhiteLogos) voltam ao arquivo original: o data: não entra no HTML.
+      await pg.evaluate(() => document.querySelectorAll("img[data-lvsrc]").forEach(i => { i.src = i.dataset.lvsrc; i.removeAttribute("data-lvsrc"); i.removeAttribute("data-lvw"); i.style.removeProperty("filter"); }));
       snaps[lang] = await pg.evaluate(() => ({
         // Só as regras usadas nesta página; o site.js recoloca o CSS completo ao carregar.
         css: (function prune(rules) {

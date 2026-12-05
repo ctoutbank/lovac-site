@@ -10,7 +10,7 @@
   try { es = localStorage.getItem("lovac.site.lang") === "es"; } catch (e) {}
   if (!es || window.LV_T_READY || window.LV_ES_LOADING) return;
   window.LV_ES_LOADING = true;
-  var src = "/lang-es.js?v=20261205-es8";
+  var src = "/lang-es.js?v=20261205-es9";
   var cs = document.currentScript;
   if (document.readyState === "loading" && cs && !cs.async && !cs.defer && cs.getAttribute("src")) document.write('<script src="' + src + '"><\/script>');
   else { var s = document.createElement("script"); s.src = src; s.async = false; (document.head || document.documentElement).appendChild(s); }
