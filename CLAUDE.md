@@ -227,6 +227,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 `api/contact.js`. Qualquer novo arquivo interno vai em `docs/` ou entra nessa lista.
 
 ## Decisões de conteúdo já tomadas
+- **Vídeos no corpo das páginas (regra fixa, dez/2026):** todo vídeo abaixo do topo ocupa a largura da página, quebrando a sequência dos blocos (`lvVideos` em `site.js`, roda depois de cada `render()`). Vídeo de conteúdo (com controles ou sem loop) vai na largura toda logo depois do texto; animação em loop ao lado de texto curto (até ~560 caracteres) vira faixa com o texto por cima, no estilo do topo; texto longo fica antes e o vídeo vem abaixo. Barra discreta no canto: play/pausa, progresso, tempo e ícone de som (o ícone some se o vídeo não tem áudio). Os vídeos tocam ao chegar na rolagem (metade visível) e pausam ao sair; os de conteúdo tentam começar com som. O navegador só libera som depois do primeiro clique ou toque na página: até lá o vídeo toca mudo e o ícone de som pisca; o primeiro clique liga o som. Ficam de fora: vídeos de topo, pares de vídeos lado a lado (`cu-two`) e vídeos do YouTube.
 
 - **Faixa de vídeo no meio da página (Soluções):** campo `band` em `SOL_HUBS` (`v`, `poster`, `k`, `t`, `p`, `u`, `b`, `n`, `nl`, `ic`) desenha um vídeo de largura total, no estilo do topo, entre Como funciona e as soluções. Só vídeo de cena (sem entrevista nem legenda gravada). Primeira: Queimadas (mapa de danos de Los Angeles).
 
