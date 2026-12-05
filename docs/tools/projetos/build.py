@@ -79,7 +79,7 @@ BASE_GOV=[('de','/projetos/alemanha/','defence-borders government'),('pl','/proj
  ('fi','/projetos/finlandia/','defence-borders government'),('se','/projetos/suecia/','defence-borders government'),
  ('nl','/projetos/paises-baixos/','defence-borders government'),('pt','/projetos/portugal/','defence-borders government'),
  ('gr','/projetos/grecia/','defence-borders maritime government'),('au','/projetos/australia/','floods wildfires civil-protection government'),
- ('no','/projetos/noruega/','floods civil-protection government environment'),('ae','/projetos/emirados-arabes/','defence-borders technology'),
+ ('no','/projetos/noruega/','floods civil-protection government environment'),('ae','/projetos/emirados-arabes/','defence-borders technology government'),
  ('ua','/projetos/ucrania/','defence-borders government'),('us','/clientes-parceiros/#eua','defence-borders floods hurricanes wildfires civil-protection government'),
  ('dk','/setores/defesa/exercicios-militares/#dinamarca','defence-borders')]
 BASE_ORG=[('/logos/nasa.png','NASA','/projetos/nasa/','environment climate-risk government technology'),
