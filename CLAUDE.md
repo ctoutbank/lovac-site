@@ -228,6 +228,8 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 
 ## Decisões de conteúdo já tomadas
 
+- **Faixa de vídeo no meio da página (Soluções):** campo `band` em `SOL_HUBS` (`v`, `poster`, `k`, `t`, `p`, `u`, `b`, `n`, `nl`, `ic`) desenha um vídeo de largura total, no estilo do topo, entre Como funciona e as soluções. Só vídeo de cena (sem entrevista nem legenda gravada). Primeira: Queimadas (mapa de danos de Los Angeles).
+
 - **Estrutura das páginas:** toda página de setor ou segmento abre com as principais soluções
   logo abaixo do topo (cards ou lista de aplicações); textos de contexto, números e demais seções
   vêm depois. Ex.: Bancos ("Como os principais bancos usam..."), Defesa ("Tudo o que o radar por
