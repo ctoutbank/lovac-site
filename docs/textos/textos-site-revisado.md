@@ -6654,9 +6654,9 @@
 
 [T2568] SEGUROS · ENCHENTES
 
-[T2569] Dados para avaliar inundações antes, durante e depois da cheia
+[T2569] Inteligência sobre enchentes em todas as fases do desastre.
 
-[T2628] Identifique a extensão observada das inundações, estime a profundidade da água e acompanhe a duração do evento, com análise por edificação. Use os dados para dimensionar perdas, ajustar reservas financeiras, agilizar a regulação de sinistros e orientar a resposta.
+[T2628] Monitoramento por radar satelital para identificar a extensão, estimar a profundidade e acompanhar a duração das inundações, com análise individualizada por edificação. Evidências reais para dimensionar perdas, ajustar reservas financeiras, acelerar a regulação de sinistros e orientar operações de resposta.
 
 [T2570] Seguradoras e resseguradoras que já usam os dados de enchente da ICEYE
 
