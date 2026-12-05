@@ -368,7 +368,7 @@
 
 [T0798] Agencia espacial de Estados Unidos.
 
-[T0800] Agencia Espacial Europea.
+[T0800] European Space Agency.
 
 [T0829] Seguridad y resseguro
 
@@ -2812,7 +2812,7 @@
 
 [T4959] Compara lo que los modelos previeron con el agua realmente observada para calibrar alertas y previsiones futuras.
 
-[T4960] La asociación de ICEYE con el Instituto Water en inteligencia predecitiva de llenas.
+[T4960] Alianza de ICEYE con The Water Institute en inteligencia predictiva de inundaciones.
 
 [T4961] Seguro paramétrico y pagos rápidos
 
@@ -3432,9 +3432,9 @@
 
 [T5003] Protección de hábitats y especies
 
-[T5004] Monitore corredores de conservación y hábitats de especies amenazadas, como hace el Instituto Jane Goodall para los grandes primatas en África.
+[T5004] Monitore corredores de conservación y hábitats de especies amenazadas, como hace el Jane Goodall Institute para los grandes primatas en África.
 
-[T5005] Asociación ICEYE y Instituto Jane Goodall.
+[T5005] Asociación ICEYE y Jane Goodall Institute.
 
 [T5006] Concesiones forestales y reflorestación
 
@@ -9097,7 +9097,7 @@
 
 [T1075] eje de radar de la miniaplicación
 
-[T1077] contrato con la Agencia Espacial Europea
+[T1077] contrato con la European Space Agency
 
 ### LOVAC — Inteligencia por radar satelital
 `https://lovac.space/projetos/nasa/`
@@ -12634,7 +12634,7 @@
 
 [T1054] Con cuatro satélites, la Fuerza Aérea programa y recoge datos más rápido, formando una constelación de alta frecuencia para el ámbito marítimo del Atlántico y la Zona Económica Exclusiva. La capacidad también responde a aplicaciones civiles, como el control ambiental.
 
-[T1066] ICEYE firmó con la Agencia Espacial Griega, el Ministerio de Gobernanza Digital y la Agencia Espacial Europea (ESA) el eje de radar del Proyecto Nacional de Satélites. Cubre el segmento espacial SAR griego, imágenes de radar y el desarrollo del Sistema Griego de Observación, con dos satélites SAR de ICEYE y sus lanzamientos.
+[T1066] ICEYE firmó con la Agencia Espacial Griega, el Ministerio de Gobernanza Digital y la European Space Agency (ESA) el eje de radar del Proyecto Nacional de Satélites. Cubre el segmento espacial SAR griego, imágenes de radar y el desarrollo del Sistema Griego de Observación, con dos satélites SAR de ICEYE y sus lanzamientos.
 
 [T1067] Imágenes desde el primer día
 
