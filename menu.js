@@ -10,7 +10,7 @@
   try { es = localStorage.getItem("lovac.site.lang") === "es"; } catch (e) {}
   if (!es || window.LV_T_READY || window.LV_ES_LOADING) return;
   window.LV_ES_LOADING = true;
-  var src = "/lang-es.js?v=20261205-es11";
+  var src = "/lang-es.js?v=20261205-es12";
   var cs = document.currentScript;
   if (document.readyState === "loading" && cs && !cs.async && !cs.defer && cs.getAttribute("src")) document.write('<script src="' + src + '"><\/script>');
   else { var s = document.createElement("script"); s.src = src; s.async = false; (document.head || document.documentElement).appendChild(s); }
@@ -65,7 +65,7 @@
       ["Plataforma LOVAC", "LOVAC platform", "/tecnologia/plataforma/", false],
       ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/sar/#imagens-dados", true],
       ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/sar/#inteligencia-geoespacial", true],
-      ["Integrações e APIs", "Integrations and APIs", "/tecnologia/sar/#integracoes-apis", true]
+      ["Pedidos de imagens", "Image orders", "/tecnologia/sar/#integracoes-apis", true]
     ] }] },
     { l: ["Estudos de caso", "Case studies"], href: "/cases/", ready: true, groups: [{ items: [
       ["Todos os estudos", "All case studies", "/cases/", true],
