@@ -59,13 +59,14 @@
       ["Projetos em monitoramento marítimo", "Maritime monitoring projects", "/projetos/?tema=maritime", true],
       ["Projetos em tecnologia espacial", "Space technology projects", "/projetos/?tema=technology", true]
     ] }] },
-    { l: ["Tecnologia", "Technology"], href: "/tecnologia/", ready: true, groups: [{ items: [
+    { l: ["Tecnologia", "Technology"], href: "/tecnologia/sar/", ready: true, groups: [{ items: [
+      // Sem submenu (05/12/2026): o clique abre a página inteira de Tecnologia, para ser lida do início, sem saltos.
       ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", true],
-      ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/sar/#constelacao-iceye", true],
+      ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/sar/#constelacao-iceye", false],
       ["Plataforma LOVAC", "LOVAC platform", "/tecnologia/plataforma/", false],
-      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/sar/#imagens-dados", true],
-      ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/sar/#inteligencia-geoespacial", true],
-      ["Pedidos de imagens", "Image orders", "/tecnologia/sar/#integracoes-apis", true]
+      ["Imagens e dados satelitais", "Satellite imagery and data", "/tecnologia/sar/#imagens-dados", false],
+      ["Inteligência geoespacial", "Geospatial intelligence", "/tecnologia/sar/#inteligencia-geoespacial", false],
+      ["Pedidos de imagens", "Image orders", "/tecnologia/sar/#integracoes-apis", false]
     ] }] },
     { l: ["Estudos de caso", "Case studies"], href: "/cases/", ready: true, groups: [{ items: [
       ["Todos os estudos", "All case studies", "/cases/", true],

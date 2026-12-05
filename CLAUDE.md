@@ -39,6 +39,7 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
   versão no `index.html` da página quando alterar o código dela.
 - **Menu:** o primeiro item é Home (`/`), sem submenu.
 - **Menu:** Clientes e parceiros tem submenu (desde 05/12/2026): Lista de clientes e parceiros, Todos os projetos (`/projetos/`) e atalhos por tema (`/projetos/?tema=<tema>`).
+- **Menu:** Tecnologia não tem submenu (desde 05/12/2026, pedido do responsável): o clique vai direto para `/tecnologia/sar/`, para a página ser lida do início, sem saltos para os capítulos.
 - **Menu:** Empresa não tem submenu enquanto Parceria ICEYE e Programa de parceiros não existirem: o clique vai direto para `/empresa/` (Sobre a LOVAC).
 - **Menu:** `menu.js` é a fonte única do menu (home, `tecnologia/` e páginas do `site.js`). Cada
   item tem `pronto` (true/false); o menu mostra só os prontos. Ao criar uma página do mapa:
