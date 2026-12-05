@@ -43,6 +43,7 @@ for d in pages:
     e={'corp':1} if corp else {}
     if d.get('coa'):e['coa']=d['coa']
     if lg:e['logo']=lg
+    if os.path.exists(R+'logos/branco/'+sl+'.png'):e['logoW']='/logos/branco/'+sl+'.png'  # versão branca p/ o topo escuro
     e.update({'country':lab,'date':d['date'],'pos':['50% 50%','50% 50%'],'img':d.get('img') or '/midia/government/topo.jpg','title':d['title'],'sub':d['sub'],'secs':d['secs'],'facts':d['facts'],'src':d['src']})
     G[sl]=e
     for nm in {d['name'][0],d['name'][1],d['table']['name']}:LINK[nm]='/projetos/'+sl+'/'

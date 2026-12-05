@@ -38,6 +38,7 @@ consultando o mapa abaixo para saber em que página e em que URL ela entra.
 - **Cache do `site.js`:** páginas que mudam carregam `/site.js?v=AAAAMMDD-descricao` (o domínio guarda o arquivo por 4 h no navegador); só a sessão coordenadora troca a
   versão no `index.html` da página quando alterar o código dela.
 - **Menu:** o primeiro item é Home (`/`), sem submenu.
+- **Menu:** Clientes e parceiros tem submenu (desde 05/12/2026): Lista de clientes e parceiros, Todos os projetos (`/projetos/`) e atalhos por tema (`/projetos/?tema=<tema>`).
 - **Menu:** Empresa não tem submenu enquanto Parceria ICEYE e Programa de parceiros não existirem: o clique vai direto para `/empresa/` (Sobre a LOVAC).
 - **Menu:** `menu.js` é a fonte única do menu (home, `tecnologia/` e páginas do `site.js`). Cada
   item tem `pronto` (true/false); o menu mostra só os prontos. Ao criar uma página do mapa:
@@ -207,6 +208,11 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   de projeto termina com **Projetos relacionados** (`projRelated`, três projetos que compartilham temas) e o botão "Todos os
   projetos". Na tabela de Clientes e parceiros, nome, logo e "Ver projeto" de cada linha levam à página da relação
   (`orgRowLink`: `ORG_LINK` pelo nome, `ORG_DLINK` pelo domínio, governos pela página do país).
+- **Logo no topo escuro das páginas de projeto:** o topo usa o logo em branco. Logo com fundo chapado (OTAN, G42, Spire, BAE...)
+  viraria um retângulo branco; para esses existe `logos/branco/<slug>.png` (branco com fundo transparente), que o `build.py`
+  grava como `logoW` e o topo usa sem filtro. Logo novo com fundo chapado precisa da versão em `logos/branco/`.
+- **NASA e Nokia** seguem o mesmo modelo das demais relações (`GOV_PROJECTS.nasa` e `GOV_PROJECTS.nokia`, logo após
+  `/*ORG:END*/`; o vídeo da Nokia entra pelo campo `after`). `nasaPage()`/`nokiaPage()` não são mais usadas nas rotas.
 - **Nomes de organizações não se traduzem (regra fixa):** empresas, órgãos e instituições aparecem com o nome oficial em PT e
   ES (ex.: International Charter, FEMA, IHI Corporation); só países são traduzidos, e OTAN/PNUD usam a sigla oficial.
   `docs/tools/projetos/nomes.py` corrige os textos e o `build-es.py` protege esses nomes no `lang-es.js`.
@@ -239,8 +245,7 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   (`SECTOR_APPS`) levam à âncora exata dessas páginas. Os artigos do blog da ICEYE estão em
   `/recursos/artigos/`. "Request a demo" vira "Fale com nossa equipe".
 - `/clientes-parceiros/` — lista (tabela) de clientes e parceiros da ICEYE, com busca e filtros;
-  cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes e parceiros** (link direto, sem
-  submenu), logo depois de Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
+  cada país tem âncora (`#alemanha`...). Item próprio no menu, **Clientes e parceiros** (com submenu de projetos), logo depois de Setores. Os logos ficam no próprio site (`logos/`, arquivos da raiz e `governos/`), mapeados em
   `localPartnerLogos` (`site.js`); quem não tem logo aparece com o nome escrito. Órgãos de governo sem logo próprio usam o brasão nacional. Os logos têm o mesmo peso visual
   porque cada um é dimensionado pela área do desenho (`LOGO_BOX` em `site.js`, medido com
   `docs/tools/logo-box.js`); logo novo sem medida aparece no tamanho padrão. A página é
