@@ -1,0 +1,783 @@
+{
+  "source": "index.html",
+  "sha": "603e3aee3f91b39c139761c5086c6f76df4b160f",
+  "scope": "Dicionário T da Home; demais blocos ainda pendentes",
+  "items": [
+    {
+      "key": "insuranceTrust",
+      "pt": "Nossa tecnologia por trás das decisões de grandes seguradoras globais.",
+      "en": "Our technology behind the decisions of major global insurers.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "commercialTitle",
+      "pt": "Consultas comerciais",
+      "en": "Commercial inquiries",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "commercialIntro",
+      "pt": "Conheça nossas soluções de inteligência territorial e sistemas de satélites para governos e empresas.",
+      "en": "Connect with our territorial intelligence and satellite system solutions.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "contact",
+      "pt": "Contato",
+      "en": "Contact",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "access",
+      "pt": "Acesso",
+      "en": "Access",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "orbit",
+      "pt": "ÓRBITA / 612 KM",
+      "en": "ORBIT / 612 KM",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "eyebrow",
+      "pt": "LOVAC / INTELIGÊNCIA TERRITORIAL",
+      "en": "LOVAC / TERRITORIAL INTELLIGENCE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "govsCap",
+      "pt": "Governos que já usam a tecnologia ICEYE em defesa e fronteiras",
+      "en": "Governments already using ICEYE technology for defence and borders",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "h1a",
+      "pt": "Antecipe riscos.",
+      "en": "Anticipate risks.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "h1b",
+      "pt": "Proteja seus ativos.",
+      "en": "Protect your assets.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "lede",
+      "pt": "A maior constelação de radar satelital do planeta, presente em 25 nações. A inteligência por trás de decisões estratégicas da NASA, da OTAN, dos governos dos EUA, Alemanha, Japão, Austrália e Emirados Árabes Unidos, das seguradoras globais Swiss Re, Tokio Marine e AXA, e da Iberdrola, referência mundial em energia.",
+      "en": "The world's largest radar satellite constellation, present in 25 nations. The intelligence behind strategic decisions by NASA, NATO, the governments of the US, Germany, Japan, Australia and the United Arab Emirates, global insurers Swiss Re, Tokio Marine and AXA, and Iberdrola, a global energy leader.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "cta",
+      "pt": "Contato",
+      "en": "Contact",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "explore",
+      "pt": "Ver a plataforma",
+      "en": "See the platform",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "scroll",
+      "pt": "DESLIZE PARA EXPLORAR",
+      "en": "SCROLL TO EXPLORE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "signal",
+      "pt": "SINAL / TERRITÓRIO",
+      "en": "SIGNAL / TERRITORY",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag1",
+      "pt": "VANTAGEM COMPETITIVA",
+      "en": "COMPETITIVE ADVANTAGE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "introA",
+      "pt": "Inteligência geoespacial",
+      "en": "Geospatial intelligence",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "introB",
+      "pt": "aplicada à gestão de riscos.",
+      "en": "for risk management.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "introP",
+      "pt": "A LOVAC integra dados de radar, informações geoespaciais e modelos de impacto para identificar mudanças no território, avaliar a exposição de ativos e orientar decisões, mesmo sob condições meteorológicas adversas.",
+      "en": "LOVAC integrates radar data, geospatial information and impact models to monitor changes in the territory, identify affected areas and support decisions, even under adverse weather conditions.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "introLink",
+      "pt": "Conheça a tecnologia SAR",
+      "en": "Explore SAR technology",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "o1",
+      "pt": "SINAL BRUTO",
+      "en": "RAW SIGNAL",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "o2",
+      "pt": "LEITURA",
+      "en": "READING",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "o3",
+      "pt": "DECISÃO",
+      "en": "DECISION",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag2",
+      "pt": "PLATAFORMA EM OPERAÇÃO",
+      "en": "PLATFORM IN OPERATION",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plNote",
+      "pt": "INTERFACE / MONITORAMENTO REGIONAL",
+      "en": "INTERFACE / REGIONAL MONITORING",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plA",
+      "pt": "Monitoramento integrado",
+      "en": "Integrated monitoring",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plB",
+      "pt": "de áreas e ativos.",
+      "en": "of areas and assets.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plP",
+      "pt": "Mapas, previsões, áreas inundadas, níveis de risco e infraestrutura exposta em uma única plataforma para acompanhar eventos, estimar perdas financeiras e orientar operações.",
+      "en": "Maps, forecasts, flood areas, risk levels and exposed infrastructure brought together in one platform to follow events, estimate the financial impact and guide operational decisions.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plLink",
+      "pt": "Ver estrutura técnica",
+      "en": "See technical structure",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plAlt",
+      "pt": "Plataforma LOVAC mostrando a mancha de inundação de Lajeado (RS) por SAR",
+      "en": "LOVAC platform showing the Lajeado (RS) flood footprint by SAR",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plCap1",
+      "pt": "LAJEADO · RS / OPERADOR",
+      "en": "LAJEADO · RS / OPERATOR",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plCap2",
+      "pt": "OBSERVAÇÃO POR SAR",
+      "en": "SAR OBSERVATION",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plGalTag",
+      "pt": "TELAS REAIS DA OPERAÇÃO",
+      "en": "REAL OPERATION SCREENS",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plGalA",
+      "pt": "Da extensão da inundação aos seus impactos.",
+      "en": "From flood extent to its impacts.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "plGalP",
+      "pt": "A LOVAC utiliza radar SAR para mapear áreas inundadas, estimar a profundidade da água e visualizar os cenários em 3D. A plataforma identifica edificações expostas e dimensiona os impactos por região, município, bairro e imóvel, incluindo estimativas de perdas financeiras e da população potencialmente atingida.",
+      "en": "LOVAC uses SAR radar to map flooded areas, estimate water depth and visualize scenarios in 3D. The platform identifies exposed buildings and sizes impacts by region, municipality, district and property, including estimates of financial losses and the potentially affected population.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "legTitle",
+      "pt": "Extensão e profundidade da inundação",
+      "en": "Flood extent and depth",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "legHalf",
+      "pt": "0,5 m",
+      "en": "0.5 m",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "legAtencao",
+      "pt": "Atenção",
+      "en": "Attention",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "legAlerta",
+      "pt": "Alerta",
+      "en": "Alert",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "legInundacao",
+      "pt": "Inundação",
+      "en": "Flood",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "legEmergencia",
+      "pt": "Emergência",
+      "en": "Emergency",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "platTag",
+      "pt": "RECURSOS DA PLATAFORMA",
+      "en": "PLATFORM CAPABILITIES",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "platSub",
+      "pt": "Recursos para acompanhar eventos e orientar decisões.",
+      "en": "Capabilities to follow events and guide decisions.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag3",
+      "pt": "TERRITÓRIO EM MUDANÇA",
+      "en": "TERRITORY IN CHANGE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "imNote",
+      "pt": "OBSERVAÇÃO POR RADAR / LEITURA TERRITORIAL",
+      "en": "RADAR OBSERVATION / TERRITORIAL READING",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "imA",
+      "pt": "Monitoramento de",
+      "en": "Monitoring",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "imB",
+      "pt": "mudanças territoriais.",
+      "en": "territorial change.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "imP",
+      "pt": "Inundações, queimadas e desmatamento modificam o território e ampliam riscos para pessoas, atividades econômicas e infraestrutura. A LOVAC identifica essas mudanças e organiza informações para prevenção, acompanhamento e resposta.",
+      "en": "Floods, wildfires and deforestation change the territory and increase risks to people, economic activities and infrastructure. LOVAC identifies these changes and organizes information for prevention, monitoring and response.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "impLink",
+      "pt": "Ver como agir",
+      "en": "See how to act",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag4",
+      "pt": "DO SINAL À DECISÃO",
+      "en": "FROM SIGNAL TO DECISION",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag5",
+      "pt": "SOLUÇÕES PARA SEGUROS",
+      "en": "INSURANCE SOLUTIONS",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "soNote",
+      "pt": "AVALIAÇÃO DE EXPOSIÇÃO E DANOS",
+      "en": "EXPOSURE AND DAMAGE ASSESSMENT",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "soA",
+      "pt": "Gestão de riscos",
+      "en": "Risk management",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "soB",
+      "pt": "e avaliação de sinistros.",
+      "en": "and claims assessment.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "soP",
+      "pt": "A LOVAC reúne evidências territoriais de eventos naturais para aprimorar a subscrição de riscos, dimensionar perdas, proteger reservas financeiras e acelerar a regulação de sinistros.",
+      "en": "LOVAC brings together territorial information and natural-event data to support insurers in exposure assessment, underwriting, portfolio management and claims adjusting.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "soLink",
+      "pt": "Conheça as aplicações",
+      "en": "Explore applications",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag6",
+      "pt": "ESTRUTURA TÉCNICA",
+      "en": "TECHNICAL STRUCTURE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teNote",
+      "pt": "DADO SAR / ARQUITETURA DE OBSERVAÇÃO",
+      "en": "SAR DATA / OBSERVATION ARCHITECTURE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teA",
+      "pt": "Radar satelital",
+      "en": "Satellite radar",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teB",
+      "pt": "e análise geoespacial.",
+      "en": "and geospatial analysis.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teP",
+      "pt": "A LOVAC combina dados de radar de abertura sintética e fontes geoespaciais para identificar alterações territoriais, avaliar impactos e fundamentar decisões de gestão de riscos.",
+      "en": "LOVAC uses synthetic aperture radar information and other geospatial sources to turn territorial observations into data applicable to risk management.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teAn",
+      "pt": "PROCESSAMENTO OPERACIONAL",
+      "en": "OPERATIONAL PROCESSING",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teAnP",
+      "pt": "A LOVAC recebe dados de radar e outras fontes geoespaciais, organiza as informações e disponibiliza análises em mapas, indicadores e relatórios.",
+      "en": "LOVAC receives radar and other geospatial data, organizes information and delivers analyses through maps, indicators and reports.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "r1",
+      "pt": "01 / CAPTAR",
+      "en": "01 / CAPTURE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "r2",
+      "pt": "02 / PROCESSAR",
+      "en": "02 / PROCESS",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "r3",
+      "pt": "03 / ANALISAR",
+      "en": "03 / ANALYZE",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "r4",
+      "pt": "04 / DISPONIBILIZAR",
+      "en": "04 / DELIVER",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "sarLabel",
+      "pt": "SAR / CAMPO DE INFORMAÇÃO",
+      "en": "SAR / INFORMATION FIELD",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "sm1",
+      "pt": "01 / SINAL",
+      "en": "01 / SIGNAL",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "sm2",
+      "pt": "02 / GEOMETRIA",
+      "en": "02 / GEOMETRY",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "sm3",
+      "pt": "03 / DECISÃO",
+      "en": "03 / DECISION",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teRef",
+      "pt": "REFERÊNCIA DE ARQUITETURA / DADOS SAR",
+      "en": "ARCHITECTURE REFERENCE / SAR DATA",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "teRefLink",
+      "pt": "Consultar material público de referência",
+      "en": "View public reference material",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag7",
+      "pt": "ESTUDOS DE CASO",
+      "en": "CASE STUDIES",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "caNote",
+      "pt": "INUNDAÇÃO / LEITURA OPERACIONAL",
+      "en": "FLOOD / OPERATIONAL READING",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "caA",
+      "pt": "Estudos de caso",
+      "en": "Case studies",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "caB",
+      "pt": "e aplicações documentadas.",
+      "en": "and documented applications.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "caP",
+      "pt": "Conheça aplicações reais de dados de radar no acompanhamento de inundações, na identificação de áreas atingidas e no apoio à resposta de governos, operadores de infraestrutura e seguradoras. Os estudos apresentam eventos documentados, resultados de observação e aplicações operacionais, acompanhados de suas fontes originais.",
+      "en": "See real applications of radar data in following floods, identifying affected areas and supporting the response of governments, infrastructure operators and insurers. The studies present documented events, observation results and operational applications, along with their original sources.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "m1",
+      "pt": "extensão observada",
+      "en": "observed extent",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "m2",
+      "pt": "nível médio",
+      "en": "average level",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "m3",
+      "pt": "janela do briefing",
+      "en": "briefing window",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "caLink",
+      "pt": "Acessar estudo de caso",
+      "en": "Open case study",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "coNote",
+      "pt": "CANAL ABERTO / UTC−03",
+      "en": "OPEN CHANNEL / UTC−03",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "tag8",
+      "pt": "PRÓXIMA DECISÃO",
+      "en": "NEXT DECISION",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "coA",
+      "pt": "Solicite uma demonstração",
+      "en": "Request a demonstration",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "coB",
+      "pt": "da plataforma LOVAC.",
+      "en": "of the LOVAC platform.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "coP",
+      "pt": "Apresente sua necessidade de monitoramento territorial, avaliação de riscos ou análise de impactos. Nossa equipe poderá demonstrar as informações disponíveis e suas aplicações à sua operação.",
+      "en": "Tell us your need for territorial monitoring, risk assessment or impact analysis. Our team can show the available information and its applications to your operation.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "coBtn",
+      "pt": "Falar com nossa equipe",
+      "en": "Talk to our team",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "coStatus",
+      "pt": "ATENDIMENTO COMERCIAL",
+      "en": "SALES INQUIRIES",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "foot",
+      "pt": "Inteligência SAR para decisões que protegem pessoas e patrimônios.",
+      "en": "SAR intelligence for decisions that protect people and assets.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "footContact",
+      "pt": "Fale com a LOVAC",
+      "en": "Contact LOVAC",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "copy",
+      "pt": "© 2026 LOVAC. TODOS OS DIREITOS RESERVADOS.",
+      "en": "© 2026 LOVAC. ALL RIGHTS RESERVED.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "featTag",
+      "pt": "ESTUDOS DE CASO EM DESTAQUE",
+      "en": "FEATURED CASE STUDIES",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "featA",
+      "pt": "Mais de 1.200 eventos monitorados em todo o mundo.",
+      "en": "More than 1,200 events monitored worldwide.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "featSub",
+      "pt": "Conheça aplicações reais da tecnologia ICEYE e descubra como a observação por radar satelital ajuda governos e empresas a antecipar riscos, dimensionar danos, proteger investimentos e acelerar decisões quando cada minuto importa.",
+      "en": "Explore real-world applications of ICEYE technology and discover how satellite radar observation helps governments and businesses anticipate risks, assess damage, protect investments and accelerate decisions when every minute counts.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "featSub2",
+      "pt": "Confira uma seleção de estudos de caso internacionais.",
+      "en": "Explore a selection of international case studies.",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    },
+    {
+      "key": "featLink",
+      "pt": "Ver todos os estudos de caso",
+      "en": "View all case studies",
+      "reviewedPt": null,
+      "es": null,
+      "status": "pending"
+    }
+  ]
+}
