@@ -49,7 +49,16 @@
         ["Defesa e segurança nacional", "Defence and national security", "/setores/defesa/", true]
       ] }
     ] },
-    { l: ["Clientes e parceiros", "Clients and partners"], href: "/clientes-parceiros/", ready: true, groups: [] },
+    { l: ["Clientes e parceiros", "Clients and partners"], href: "/clientes-parceiros/", ready: true, groups: [{ items: [
+      ["Lista de clientes e parceiros", "Client and partner list", "/clientes-parceiros/", true],
+      ["Todos os projetos", "All projects", "/projetos/", true],
+      ["Projetos em defesa e fronteiras", "Defence and border projects", "/projetos/?tema=defence-borders", true],
+      ["Projetos em enchentes", "Flood projects", "/projetos/?tema=floods", true],
+      ["Projetos em seguros", "Insurance projects", "/projetos/?tema=insurance", true],
+      ["Projetos em defesa civil", "Civil protection projects", "/projetos/?tema=civil-protection", true],
+      ["Projetos em monitoramento marítimo", "Maritime monitoring projects", "/projetos/?tema=maritime", true],
+      ["Projetos em tecnologia espacial", "Space technology projects", "/projetos/?tema=technology", true]
+    ] }] },
     { l: ["Tecnologia", "Technology"], href: "/tecnologia/", ready: true, groups: [{ items: [
       ["Tecnologia SAR", "SAR technology", "/tecnologia/sar/", true],
       ["Constelação ICEYE", "ICEYE constellation", "/tecnologia/constelacao-iceye/", true],
