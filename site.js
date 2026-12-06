@@ -2087,11 +2087,12 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
         if (img.dataset.lvw) return;
         img.dataset.lvw = "1";
         var src = img.currentSrc || img.src;
+        var hc = !!img.closest(".lv-hcli"), ck = src + (hc ? "|h" : "");
         try { if (new URL(src, location.href).origin !== location.origin) return; } catch (e) { return; }
         var rest = f.replace(/brightness\(0\)/, "").replace(/invert\(1\)/, "").trim() || "none";
         var apply = function (url) { if (!url) return; img.dataset.lvsrc = src; img.src = url; img.style.setProperty("filter", rest, "important"); };
-        if (LV_WHITE[src] === "keep") { img.style.setProperty("filter", rest, "important"); return; }
-        if (LV_WHITE[src] !== undefined) return apply(LV_WHITE[src]);
+        if (LV_WHITE[ck] === "keep") { img.style.setProperty("filter", rest, "important"); return; }
+        if (LV_WHITE[ck] !== undefined) return apply(LV_WHITE[ck]);
         var w = img.naturalWidth, h = img.naturalHeight;
         if (!w || !h) { var r = img.getBoundingClientRect(); w = 800; h = Math.round(800 * (r.height || 1) / (r.width || 1)); }
         var k = Math.min(1, 1600 / w); w = Math.round(w * k); h = Math.round(h * k);
@@ -2102,11 +2103,11 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
           x.drawImage(img, 0, 0, w, h);
           var d = x.getImageData(0, 0, w, h), a = d.data, n = 0, light = 0, dark = 0;
           for (var i = 0; i < a.length; i += 4) { if (a[i + 3] > 40) { n++; var Y = 0.2126 * a[i] + 0.7152 * a[i + 1] + 0.0722 * a[i + 2]; if (Y > 200) light++; else if (Y < 80 && Math.max(a[i], a[i + 1], a[i + 2]) - Math.min(a[i], a[i + 1], a[i + 2]) < 40) dark++; } }
-          if (!n || light / n > 0.85) { LV_WHITE[src] = ""; return; }
+          if (!n || light / n > 0.85) { LV_WHITE[ck] = ""; return; }
           // logo feito para fundo escuro (fundo transparente e muito texto branco): mostra o original, sem filtro
           var cn = [0, (w - 1) * 4, (h - 1) * w * 4, ((h - 1) * w + w - 1) * 4], clear = 0;
           for (var q = 0; q < 4; q++) if (a[cn[q] + 3] < 20) clear++;
-          if (clear >= 3 && light / n > 0.3 && dark / n < 0.08) { LV_WHITE[src] = "keep"; img.dataset.lvsrc = src; img.style.setProperty("filter", rest, "important"); return; }
+          if (!hc && clear >= 3 && light / n > 0.3 && dark / n < 0.08) { LV_WHITE[ck] = "keep"; img.dataset.lvsrc = src; img.style.setProperty("filter", rest, "important"); return; }
           for (var j = 0; j < a.length; j += 4) {
             var L = (0.2126 * a[j] + 0.7152 * a[j + 1] + 0.0722 * a[j + 2]) / 255;
             var mx = Math.max(a[j], a[j + 1], a[j + 2]), mn = Math.min(a[j], a[j + 1], a[j + 2]);
@@ -2114,9 +2115,9 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
             a[j] = a[j + 1] = a[j + 2] = 255; a[j + 3] = Math.round(a[j + 3] * t);
           }
           x.putImageData(d, 0, 0);
-          LV_WHITE[src] = c.toDataURL("image/png");
-          apply(LV_WHITE[src]);
-        } catch (e) { LV_WHITE[src] = ""; }
+          LV_WHITE[ck] = c.toDataURL("image/png");
+          apply(LV_WHITE[ck]);
+        } catch (e) { LV_WHITE[ck] = ""; }
       };
       if (img.complete && img.naturalWidth) go(); else img.addEventListener("load", go, { once: true });
     });
@@ -2232,6 +2233,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
         mv.push([e,el]);dv.appendChild(el)});
       if(hero.getBoundingClientRect().height>Math.max(h0,innerHeight)+2)mv.forEach(function(z){if(z[1]!==z[0])z[1].remove();row.appendChild(z[0])});
     }
+    if(row.children.length){var rs=row.closest(".uc-nat"),cp=rs&&!rs.querySelector(".uc-nat-row:not(.lv-nat-logos)")&&rs.querySelector(".uc-nat-cap");if(cp)cp.textContent=p(["Outras empresas e instituições","Other companies and institutions"])}
     if(!row.children.length){var sc=row.closest(".uc-nat");if(sc&&!sc.querySelector(".uc-nat-row:not(.lv-nat-logos)"))sc.remove();else row.remove()}
   }
   function lvLogoTables(app){
