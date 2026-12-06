@@ -2268,9 +2268,9 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     try{var ol=app.querySelector(".lv-logo-sec");if(ol&&!ol.dataset.mv&&!ol.querySelector(".uc-nat-row:not(.lv-nat-logos)")){ol.dataset.mv="1";
       // A faixa "Outras empresas e instituições" sai de baixo das nações e fecha o bloco principal da página (respiro entre as marcas):
       // Governos: depois da faixa Gestão pública; páginas com aplicações/soluções (#aplicacoes): logo depois delas;
-      // Seguros (depoimentos): depois dos depoimentos; demais: antes da faixa de contato.
+      // Seguros (página com depoimentos cu-testi): fica logo abaixo do topo; demais: antes da faixa de contato.
       var gp=app.querySelector('#lvg-desastres')&&app.querySelector('.lvg-bands a[href="/setores/gestao-publica/"]'),ap=app.querySelector("#aplicacoes"),ts=app.querySelector(".cu-testi"),fin=app.querySelector(".lvc-fin"),at=null;
-      if(gp)at=gp.closest(".lvg-bands");else if(ap&&ap.parentNode===ol.parentNode)at=ap;else if(ts&&ts.parentNode===ol.parentNode)at=ts;else if(fin&&fin.parentNode===ol.parentNode)at=fin.previousElementSibling;
+      if(gp)at=gp.closest(".lvg-bands");else if(ap&&ap.parentNode===ol.parentNode)at=ap;else if(ts)at=null;else if(fin&&fin.parentNode===ol.parentNode)at=fin.previousElementSibling;
       if(at&&at!==ol&&at.nextElementSibling!==ol){at.parentNode.insertBefore(ol,at.nextSibling);ol.classList.add("lv-logo-mid")}}}catch(e){}
     [].forEach.call(app.querySelectorAll(".lv-nat-logos,.cu-logos .wrap>div"),function(row){
       if(row.classList.contains("lv-tbl"))return;
