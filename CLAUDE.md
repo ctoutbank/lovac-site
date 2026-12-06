@@ -313,7 +313,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   não é criada; nomes sem logo e logos que ficam ruins em branco aparecem escritos em branco. Sem lugar (ex.: celular), ficam na faixa.
   Vale para toda página com faixa de logos, mesmo com uma só marca no topo. **O brasão dos EUA vem sempre primeiro** (faixas,
   índice `/projetos/` e Projetos relacionados via `projSortUS`, tabela de Clientes e parceiros).
-  Selos e logos que ficam ruins em branco não sobem para o topo (`HSKIP`); logos com fundo chapado usam `logos/branco/` (`WB`).
+  Selos e logos que ficam ruins em branco não sobem para o topo (`HSKIP`); logos com fundo chapado usam `logos/branco/` (`WB`); a NASA usa no topo a versão vazada `logos/branco/nasa.svg` (disco transparente com contorno).
   **Padrão (06/12/2026):** topo com as empresas em branco (todas brancas, inclusive selos como NASA, NOAA e Exército dos EUA:
   `lvWhiteLogos` força o branco dentro de `.lv-hcli`) → faixa branca das nações → faixa "Outras empresas e instituições" com as que
   não couberam no topo. Se forem poucas e couberem na linha, a faixa fica parada.

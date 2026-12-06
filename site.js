@@ -2229,7 +2229,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       box.appendChild(cli);
     }
     var dv=cli.querySelector(":scope>div");dv.innerHTML="";
-    var WB={"estados-unidos-exercito-smdtc.svg":"estados-unidos-exercito-smdtc.svg","otan.png":1,"spire.jpg":1,"st-engineering.png":1,"ursa-space.jpeg":1,"wwf.png":1,"pnud-gana.png":1,"nova-zelandia-fenz.svg":1,"bae-systems.svg":1,"g42.webp":1,"ssc.png":1,"if-p-c-insurance.svg":1};
+    var WB={"estados-unidos-exercito-smdtc.svg":"estados-unidos-exercito-smdtc.svg","nasa.png":"nasa.svg","otan.png":1,"spire.jpg":1,"st-engineering.png":1,"ursa-space.jpeg":1,"wwf.png":1,"pnud-gana.png":1,"nova-zelandia-fenz.svg":1,"bae-systems.svg":1,"g42.webp":1,"ssc.png":1,"if-p-c-insurance.svg":1};
     var sw=function(im){im.removeAttribute("loading");var f=(im.getAttribute("src")||"").split("/").pop();if(WB[f]){im.src="/logos/branco/"+(WB[f]===1?f.replace(/\.\w+$/,".png"):WB[f]);im.style.filter="none";im.dataset.lvw="1"}return im};
     top.forEach(function(im){dv.appendChild(sw(im))});
     // Se o topo tem lugar (até 2 linhas de 8 sem aumentar a altura do topo), todas as marcas sobem e a faixa de empresas não é criada.
@@ -2320,7 +2320,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
           var m = measureLogo(img), rc = m.ar * m.bw / m.bh;
           var h = base * Math.pow(rc, -0.3), w = rc * h;
           var q = Math.min(1, base * 6 / w); w *= q; h *= q;
-          var sc = { Aon: 0.72, AXA: 0.72 }[img.alt]; if (sc) { w *= sc; h *= sc; }
+          var sc = { Aon: 0.72, AXA: 0.72 }[img.alt]; if (sc) { w *= sc; h *= sc; } if (img.alt === "NASA" && /\/branco\/nasa\.svg/.test(img.src)) { w *= 1.45; h *= 1.45; }
           var cel = img.parentNode.classList && img.parentNode.classList.contains("lv-cell") ? img.parentNode : null;
           var cw = (cel ? cel.clientWidth : row.clientWidth / (innerWidth <= 600 ? 4 : 8)) - 24; if (cw > 30 && w > cw) { h *= cw / w; w = cw; }
           var lk = (typeof ORG_LINK !== "undefined" && ORG_LINK[img.alt]) || ((row.classList.contains("lv-nat-logos")||row.parentElement.classList.contains("lv-hcli")) ? lvOrgHref(img.alt) : "");
