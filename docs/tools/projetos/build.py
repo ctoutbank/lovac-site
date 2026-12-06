@@ -9,6 +9,7 @@ LOCAL_LOGO={'otan':'/logos/otan.png',
  'swiss-re':'/logos/swissre.svg','axa':'/logos/axa.svg','munich-re':'/logos/munichre.svg','guidewire':'/logos/guidewire.svg',
  'arianespace':'/logos/arianespace.svg','bae-systems':'/logos/bae-systems.svg','estados-unidos-diu':'/logos/estados-unidos-diu.svg','iberdrola':'/logos/iberdrola.svg','if-p-c-insurance':'/logos/if-p-c-insurance.svg','in-q-tel':'/logos/in-q-tel.svg','islandia-imo':'/logos/islandia-imo.png','liberty-mutual':'/logos/liberty-mutual.svg','mapfre-re':'/logos/mapfre-re.svg','nova-zelandia-fenz':'/logos/nova-zelandia-fenz.svg','saab':'/logos/saab.svg','safran':'/logos/safran.svg','uc-irvine':'/logos/uc-irvine.svg'}  # logos oficiais da Wikimedia Commons (dez/2026)
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':'))
+NOLINK={'Allianz'}
 def have(key):
     for e in ('.svg','.png','.webp','.jpg','.jpeg'):
         if os.path.exists(R+'logos/'+key+e):return '/logos/'+key+e
@@ -51,6 +52,7 @@ for d in pages:
         if t['domain'] not in exist_dom and t['name'] not in exist_name:
             exist_dom.add(t['domain']);exist_name.add(t['name'])
             TABLE.append([t['name'],t['domain'],t['desc'],t['explanation'],(d['src'][0][0] if d['src'] else ''),t['country'],t['sector'],t['relation'],(lg or ('/governos/'+d['coa']+'.webp' if d.get('coa') else '')) if t is d['table'] else ''])
+        if t['name'] in NOLINK:continue  # marca grande citada no projeto de outro: o logo leva à linha dela na tabela, não à página do projeto
         LINK.setdefault(t['name'],'/projetos/'+sl+'/');DLINK.setdefault(t['domain'],'/projetos/'+sl+'/')
     os.makedirs(R+'projetos/'+sl,exist_ok=True)
     open(R+'projetos/'+sl+'/index.html','w').write(re.sub(r'<title>[^<]*</title>','<title>'+(d['name'][0]+' · '+d['title'][0])[:90].replace('&','&amp;').replace('<','&lt;')+' | LOVAC Satelital</title>',tpl))
