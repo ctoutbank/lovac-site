@@ -307,7 +307,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Grade de logos (regra fixa, 05/12/2026):** logos de empresas e instituições (`.lv-nat-logos`, `.cu-logos`, `.cu-cli`) ficam em grade de **8 por linha, células do mesmo tamanho** (4 por linha no celular), cada logo centralizado na célula. Brasões de países continuam numa linha só, com rolagem para o lado. **Uma linha só (06/12/2026):** as empresas que não estão no topo ficam numa linha com rolagem lateral e setas ‹ › (`lv-h1`).
 - **Logos no topo e faixas (regra fixa, 06/12/2026, modelo da página Bancos):** as 8 marcas mais relevantes da página ficam fixas no topo,
   em branco (`lvHeroLogos` no `site.js`; na página que já tem `cu-cli` no topo, ele é completado e reordenado). A ordem segue `LV_RANK`
-  (agências e alianças: NASA, OTAN, ESA...; depois Allianz, Tokio Marine, AXA, Munich Re, Swiss Re...) e `LV_RANK_GOV` (EUA, Alemanha...).
+  (`LV_RANK_ALL`/`lvBrandRank`, 06/12/2026: NASA, Exército dos EUA, Governo dos EUA, OTAN, Allianz, Liberty Mutual, Tokio Marine e as demais grandes marcas; vale também para Clientes e parceiros e `/projetos/`) e `LV_RANK_GOV` para brasões (EUA, Alemanha...).
   A faixa branca fica com os brasões dos governos e, abaixo, as demais empresas numa linha só (`lv-h1`) que corre sozinha devagar, sem setas nem barra de rolagem (pausa com o mouse em cima; no fim volta ao início).
   Se o topo tem lugar (até 16 marcas, 2 linhas, sem o topo passar da altura da tela), todas as marcas sobem e a faixa de empresas
   não é criada; nomes sem logo e logos que ficam ruins em branco aparecem escritos em branco. Sem lugar (ex.: celular), ficam na faixa.
