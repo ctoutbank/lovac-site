@@ -317,6 +317,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   **Padrão (06/12/2026):** topo com as empresas em branco (todas brancas, inclusive selos como NASA, NOAA e Exército dos EUA:
   `lvWhiteLogos` força o branco dentro de `.lv-hcli`) → faixa branca das nações → faixa "Outras empresas e instituições" com as que
   não couberam no topo. Se forem poucas e couberem na linha, a faixa fica parada.
+- **Legenda dos brasões (regra fixa, 06/12/2026):** toda faixa de brasões de países tem a legenda "Nações que confiam sua defesa à nossa tecnologia" (aplicada pelo `lvLogoTables` do `site.js`; na home, `govsCap`). Os topos não têm botão "Explore as aplicações"/"Ver as N aplicações".
 - **Logos brancos sem deformar (regra fixa, 05/12/2026):** o filtro `brightness(0) invert(1)` apaga os detalhes internos (a estátua da
   Liberty Mutual virava mancha). O `lvWhiteLogos()` do `site.js` (roda depois de cada `render()`) redesenha no canvas todo logo com esse
   filtro: partes escuras ou coloridas viram branco, partes claras viram transparentes; logo já claro fica como está e logo feito para
