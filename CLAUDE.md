@@ -309,6 +309,8 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   em branco (`lvHeroLogos` no `site.js`; na página que já tem `cu-cli` no topo, ele é completado e reordenado). A ordem segue `LV_RANK`
   (agências e alianças: NASA, OTAN, ESA...; depois Allianz, Tokio Marine, AXA, Munich Re, Swiss Re...) e `LV_RANK_GOV` (EUA, Alemanha...).
   A faixa branca fica com os brasões dos governos e, abaixo, as demais empresas numa linha só (`lv-h1`) que corre sozinha devagar, sem setas nem barra de rolagem (pausa com o mouse em cima; no fim volta ao início).
+  Vale para toda página com faixa de logos, mesmo com uma só marca no topo. **O brasão dos EUA vem sempre primeiro** (faixas,
+  índice `/projetos/` e Projetos relacionados via `projSortUS`, tabela de Clientes e parceiros).
   Selos e logos que ficam ruins em branco não sobem para o topo (`HSKIP`); logos com fundo chapado usam `logos/branco/` (`WB`).
 - **Logos brancos sem deformar (regra fixa, 05/12/2026):** o filtro `brightness(0) invert(1)` apaga os detalhes internos (a estátua da
   Liberty Mutual virava mancha). O `lvWhiteLogos()` do `site.js` (roda depois de cada `render()`) redesenha no canvas todo logo com esse
