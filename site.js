@@ -2265,6 +2265,8 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       cp.textContent=p(["Nações que confiam sua defesa à nossa tecnologia","Nations that trust their defence to our technology"]);
     });
     try{lvHeroLogos(app)}catch(e){console.error(e)}
+    // Governos: a faixa "Outras empresas e instituições" fica logo abaixo de 01 · Resposta a desastres (pedido de 06/12/2026).
+    try{var gd=app.querySelector("#lvg-desastres"),ol=app.querySelector(".lv-logo-sec");if(gd&&ol&&!ol.querySelector(".uc-nat-row:not(.lv-nat-logos)")&&gd.nextElementSibling!==ol)gd.parentNode.insertBefore(ol,gd.nextSibling)}catch(e){}
     [].forEach.call(app.querySelectorAll(".lv-nat-logos,.cu-logos .wrap>div"),function(row){
       if(row.classList.contains("lv-tbl"))return;
       lvRankSort(row);

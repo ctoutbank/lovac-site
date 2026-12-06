@@ -342,7 +342,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   desastres (faixas Enchentes, Ventos, Incêndios florestais, Desmatamento e Planejamento e gestão
   pública) e 02 Defesa e inteligência (faixas Defesa e segurança nacional e Missões soberanas).
   Sem as seções de estudos de caso e de programas (removidas em 02/12; os governos ficam em
-  Clientes e parceiros). Os três benefícios ficam centralizados acima de 01. A faixa de brasões continua. Não citar o
+  Clientes e parceiros). Os três benefícios ficam centralizados acima de 01. A faixa de brasões continua; a faixa "Outras empresas e instituições" fica logo abaixo de 01 · Resposta a desastres. Não citar o
   mercado brasileiro nessa página.
 - **Marcas de governos:** sempre o brasão nacional, no mesmo formato (`governos/<pais>.webp`,
   licenças em `governos/LICENSES.md`). Nunca misturar brasão, bandeira e logotipo na mesma faixa.
