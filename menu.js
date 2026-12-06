@@ -174,3 +174,37 @@
   window.LovacMenu = { sections: sections, templateSections: templateSections, desktopHTML: desktopHTML, mobileHTML: mobileHTML, injectCSS: injectCSS };
   injectCSS();
 })();
+
+/* Texto corrido alinhado à esquerda: justificado e com espaço entre parágrafos (regra fixa, 06/12/2026) */
+(function () {
+  if (typeof document === "undefined") return;
+  var st = document.createElement("style");
+  st.textContent = ".lv-just{text-align:justify!important}.lv-pgap{margin-bottom:1em!important}";
+  (document.head || document.documentElement).appendChild(st);
+  var SKIP = "header,footer,nav,[class*=hero],[class*=Hero],.lvc,.lv-contact,button,a,figcaption,blockquote,.cu-testi,[class*=quote]";
+  function run() {
+    var ps = document.querySelectorAll("p:not([data-lvj])");
+    for (var i = 0; i < ps.length; i++) {
+      var p = ps[i];
+      if (!p.offsetParent) continue;
+      var t = (p.textContent || "").replace(/\s+/g, " ").trim();
+      var n = p.nextElementSibling, nl = n && n.tagName === "P" && (n.textContent || "").replace(/\s+/g, " ").trim().length >= 160;
+      if (t.length < 160 && !nl) continue;
+      p.setAttribute("data-lvj", "1");
+      if (p.closest(SKIP)) continue;
+      var cs = getComputedStyle(p);
+      if (!/^(start|left|justify)$/.test(cs.textAlign)) continue;
+      if (p.getBoundingClientRect().width < 300) continue;
+      if (t.length >= 160) p.classList.add("lv-just");
+      if (n && n.tagName === "P" && parseFloat(cs.marginBottom) + parseFloat(getComputedStyle(n).marginTop) < parseFloat(cs.fontSize) * 0.6) p.classList.add("lv-pgap");
+    }
+  }
+  var tm;
+  function later() { clearTimeout(tm); tm = setTimeout(run, 250); }
+  function start() {
+    run();
+    try { new MutationObserver(later).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["open", "hidden"] }); } catch (e) {}
+    window.addEventListener("resize", function () { [].forEach.call(document.querySelectorAll("p[data-lvj]"), function (p) { p.removeAttribute("data-lvj"); p.classList.remove("lv-just", "lv-pgap"); }); later(); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
