@@ -1944,8 +1944,8 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
   // Ordem das marcas (regra fixa, pedido do responsável em 06/12/2026): pela importância, fama e relevância.
   // Quem não está na lista vem depois, na ordem em que já estava.
   var LV_RANK_GOV=["us","de","jp","au","nl","pl","fi","se","no","dk","pt","gr","ae","ua"];
-  var LV_RANK=["NASA","OTAN","NATO","ESA","European Space Agency","U.S. Space Force","NRO","NOAA","FEMA","DIU","U.S. Army SMDTC","CDC","In-Q-Tel","Copernicus","EMSA","International Charter","PNUD","WWF",
-    "Nokia","BAE Systems","Rheinmetall","Saab","Safran","Airbus","IHI","MDA","Arianespace","Esri","Swiss Re","Munich Re","Allianz","AXA","Tokio Marine","Liberty Mutual","Aon","Guy Carpenter","MAPFRE","Sompo","QBE","Suncorp","Iberdrola","G42","Space42","Spire","KSAT","ST Engineering","CoreLogic","Cotality","Guidewire","Jane Goodall",
+  var LV_RANK=["NASA","OTAN","NATO","ESA","European Space Agency","U.S. Space Force","NRO","NOAA","FEMA","DIU","U.S. Army SMDTC","CDC","In-Q-Tel","Copernicus","EMSA","International Charter",
+    "Nokia","BAE Systems","Rheinmetall","Saab","Safran","Airbus","IHI","MDA","Arianespace","Esri","Allianz","Tokio Marine","AXA","Munich Re","Swiss Re","Liberty Mutual","Aon","Guy Carpenter","MAPFRE","Sompo","QBE","Suncorp","PNUD","WWF","Iberdrola","G42","Space42","Spire","KSAT","ST Engineering","CoreLogic","Cotality","Guidewire","Jane Goodall",
     "Swedish Space Corporation","Transport for NSW","Lee County","Cal OES","Fire and Emergency New Zealand","University of California","Seoul National University"];
   function lvRankName(el){var i=el.querySelector&&el.querySelector("img");var n=(el.tagName==="IMG"?el.alt:(i&&(i.alt||i.title))||el.title||el.textContent||"").trim();return n}
   function lvRankOf(el){
@@ -2185,6 +2185,35 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
   }
   /* Logos de empresas e instituições em seção própria, logo abaixo da faixa de brasões, em tabela de células iguais
      (8 por linha, 4 no celular). Pedido de 05/12/2026. */
+  /* Principais logos fixas no topo (pedido de 06/12/2026, modelo da página Bancos): as 7 marcas mais relevantes da página
+     (ordem de LV_RANK) vão para o topo, em branco; a faixa branca fica com os brasões dos governos e, abaixo, as demais
+     empresas numa linha com rolagem lateral. */
+  function lvHeroLogos(app){
+    var row=app.querySelector(".uc-nat .lv-nat-logos");if(!row||row.dataset.hero)return;row.dataset.hero="1";
+    var hero=app.querySelector("main>section:first-child")||app.querySelector("section");
+    if(!hero||hero.contains(row)||/uc-nat/.test(hero.className))return;
+    var secs=[].slice.call(hero.parentNode.children).filter(function(e){return e.tagName==="SECTION"});
+    if(secs.indexOf(row.closest("section"))>3)return;
+    var key=function(e){return (lvRankName(e)||"").trim().toLowerCase()};
+    var cli=hero.querySelector(".cu-cli"),have={};
+    if(cli){[].forEach.call(cli.querySelectorAll("img"),function(im){var k=key(im);if(have[k]){im.remove();return}have[k]=1;row.appendChild(im)})}
+    [].slice.call(row.children).forEach(function(e){var k=key(e);if(e.tagName!=="IMG"&&!have[k])return;if(e.tagName==="IMG"&&have[k]&&e.parentNode===row&&!cli)return});
+    var seen={};[].slice.call(row.children).forEach(function(e){var k=key(e);if(seen[k])e.remove();else seen[k]=1});
+    lvRankSort(row);
+    var HSKIP=/\/(copernicus|fema|estados-unidos-space-force|estados-unidos-nro|estados-unidos-exercito-smdtc|severn-trent|polonia-cbk-pan)\./;
+    var top=[].slice.call(row.children).filter(function(e){return e.tagName==="IMG"&&!HSKIP.test(e.getAttribute("src")||"")}).slice(0,8);
+    if(top.length<3&&!cli)return;
+    if(!cli){
+      var box=hero.querySelector(".wrap")||hero;
+      cli=document.createElement("div");cli.className="cu-cli lv-hcli";
+      cli.innerHTML='<small>'+esc(p(["Quem já usa a tecnologia ICEYE","Who already uses ICEYE technology"]))+'</small><div></div>';
+      box.appendChild(cli);
+    }
+    var dv=cli.querySelector(":scope>div");dv.innerHTML="";
+    var WB={"otan.png":1,"spire.jpg":1,"st-engineering.png":1,"ursa-space.jpeg":1,"wwf.png":1,"pnud-gana.png":1,"nova-zelandia-fenz.svg":1,"bae-systems.svg":1,"g42.webp":1,"ssc.png":1,"if-p-c-insurance.svg":1};
+    top.forEach(function(im){im.removeAttribute("loading");var f=(im.getAttribute("src")||"").split("/").pop();if(WB[f]){im.src="/logos/branco/"+f.replace(/\.\w+$/,".png");im.style.filter="none";im.dataset.lvw="1"}dv.appendChild(im)});
+    if(!row.children.length){var sc=row.closest(".uc-nat");if(sc&&!sc.querySelector(".uc-nat-row:not(.lv-nat-logos)"))sc.remove();else row.remove()}
+  }
   function lvLogoTables(app){
     [].forEach.call(app.querySelectorAll(".uc-nat .lv-nat-logos"),function(row){
       if(row.dataset.tbl)return;row.dataset.tbl="1";
@@ -2196,6 +2225,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       }else if(sec)sec.classList.add("lv-logo-sec");
     });
     [].forEach.call(app.querySelectorAll(".uc-nat-row:not(.lv-nat-logos)"),function(row){if(!row.dataset.rk){row.dataset.rk="1";lvRankSort(row)}});
+    try{lvHeroLogos(app)}catch(e){console.error(e)}
     [].forEach.call(app.querySelectorAll(".lv-nat-logos,.cu-logos .wrap>div"),function(row){
       if(row.classList.contains("lv-tbl"))return;
       lvRankSort(row);
@@ -2204,8 +2234,8 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       kids.forEach(function(k){var c=document.createElement("div");c.className="lv-cell";row.insertBefore(c,k);c.appendChild(k)});
       row.style.setProperty("--c",Math.min(kids.length,8));row.style.setProperty("--cm",Math.min(kids.length,4));
       // Até 4 linhas: com mais logos, a grade corre para o lado (rolagem lateral com setas), para a faixa branca não ficar alta demais.
-      if(row.classList.contains("lv-nat-logos")&&kids.length>16){
-        row.classList.add(kids.length>32?"lv-hscroll":"lv-hsm");
+      if(row.classList.contains("lv-nat-logos")&&kids.length>4){
+        row.classList.add("lv-h1");
         var cap=row.closest(".uc-nat");cap=cap&&cap.querySelector(".uc-nat-cap");
         var nav=document.createElement("div");nav.className="lv-hnav";
         nav.innerHTML='<button type="button" aria-label="'+esc(p(["Anteriores","Previous"]))+'">&#8249;</button><button type="button" aria-label="'+esc(p(["Próximos","Next"]))+'">&#8250;</button>';
@@ -2233,7 +2263,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
           var sc = { Aon: 0.72, AXA: 0.72 }[img.alt]; if (sc) { w *= sc; h *= sc; }
           var cel = img.parentNode.classList && img.parentNode.classList.contains("lv-cell") ? img.parentNode : null;
           var cw = (cel ? cel.clientWidth : row.clientWidth / (innerWidth <= 600 ? 4 : 8)) - 24; if (cw > 30 && w > cw) { h *= cw / w; w = cw; }
-          var lk = (typeof ORG_LINK !== "undefined" && ORG_LINK[img.alt]) || (row.classList.contains("lv-nat-logos") ? lvOrgHref(img.alt) : "");
+          var lk = (typeof ORG_LINK !== "undefined" && ORG_LINK[img.alt]) || ((row.classList.contains("lv-nat-logos")||row.parentElement.classList.contains("lv-hcli")) ? lvOrgHref(img.alt) : "");
           var box = document.createElement(lk ? "a" : "span");
           if (lk) box.href = lk;
           box.className = "lv-lg";
@@ -2288,7 +2318,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     /* Faixas de países e logos sempre numa linha só (pedido de 05/12/2026): o que não couber rola para o lado. */
     st.textContent += ".uc-nat-row{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;padding:4px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.uc-nat-row>*{flex:0 0 auto}.uc-nat-row>:first-child{margin-left:auto}.uc-nat-row>:last-child{margin-right:auto}@media(min-width:601px){.uc-nat-row:not(.lv-nat-logos){gap:14px 16px}}@media(max-width:600px){.uc-nat-row:not(.lv-nat-logos){gap:12px}.uc-nat-row:not(.lv-nat-logos) a{width:68px}}";
     /* Tabela de logos: células iguais com linhas finas; a tabela encolhe e centraliza quando há menos de 8 (ou 4) logos. */
-    st.textContent += ".uc-nat.lv-logo-sec{padding:26px 0 34px;border-top:1px solid #e6eaf1}.uc-nat+.uc-nat.lv-logo-sec{margin-top:0}.lv-tbl.lv-tbl{display:grid!important;grid-template-columns:repeat(var(--c,8),minmax(0,1fr))!important;grid-auto-rows:auto;width:calc(100% * var(--c,8) / 8);max-width:100%;margin:0 auto!important;padding:0!important;gap:0!important;border-top:1px solid #dfe4ec;border-left:1px solid #dfe4ec;justify-items:stretch;align-items:stretch}.uc-nat-row.lv-nat-logos+.lv-nat-logos{margin-top:0}.lv-tbl>.lv-cell{justify-self:stretch!important;align-self:stretch!important;width:auto!important;max-width:none!important;display:flex;align-items:center;justify-content:center;min-height:92px;padding:14px 12px;box-sizing:border-box;border-right:1px solid #dfe4ec;border-bottom:1px solid #dfe4ec;background:#fff;min-width:0;text-align:center}.lv-tbl>.lv-cell>*{margin:0!important;max-width:100%}.uc-nat-row.lv-nat-logos.lv-tbl.lv-hscroll{grid-template-columns:none!important;justify-content:start!important;grid-auto-flow:column;grid-template-rows:repeat(4,auto);grid-auto-columns:calc(100% / 8);width:100%;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#c4ccd8 transparent;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}.lv-tbl.lv-hscroll.lv-end{-webkit-mask-image:none;mask-image:none}.lv-tbl.lv-hscroll>.lv-cell{scroll-snap-align:start}.lv-hnav{display:flex;justify-content:flex-end;gap:8px;margin:-6px 0 12px}.lv-hnav button{width:34px;height:34px;border-radius:50%;border:1px solid #cfd6e1;background:#fff;color:#1b2536;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 2px}.lv-hnav button:hover:not(:disabled){border-color:#1b2536}.lv-hnav button:disabled{opacity:.3;cursor:default}.lv-tbl>.lv-cell>.sh-wn{white-space:normal!important;font-size:14px;line-height:1.25;text-align:center;width:auto!important}.cu-logos .lv-tbl,.cu-logos .lv-tbl>.lv-cell{border-color:rgba(160,190,255,.16)}.cu-logos .lv-tbl>.lv-cell{background:transparent}@media(max-width:600px){.lv-tbl.lv-tbl{grid-template-columns:repeat(var(--cm,4),minmax(0,1fr))!important;width:calc(100% * var(--cm,4) / 4)}.uc-nat-row.lv-nat-logos.lv-tbl.lv-hscroll,.uc-nat-row.lv-nat-logos.lv-tbl.lv-hsm{grid-template-columns:none!important;justify-content:start!important;grid-auto-flow:column;grid-template-rows:repeat(4,auto);grid-auto-columns:calc(100% / 3.5);width:100%;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}.lv-tbl.lv-hsm.lv-end{-webkit-mask-image:none;mask-image:none}.lv-tbl.lv-hsm>.lv-cell{scroll-snap-align:start}.lv-tbl>.lv-cell{min-height:72px;padding:10px 4px}.lv-tbl>.lv-cell>.sh-wn{font-size:11.5px!important;hyphens:manual!important;overflow-wrap:normal;word-break:normal}}";
+    st.textContent += ".lv-hcli{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);position:relative;z-index:2}.lv-hcli small{display:block;font-family:\"JetBrains Mono\",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#aab6cc;margin-bottom:14px}.lv-hcli img{position:static!important;width:auto!important;max-width:170px;object-fit:contain;filter:brightness(0) invert(1);opacity:.92}.lv-hcli a.lv-lg{display:flex;align-items:center;justify-content:center}"+".uc-nat.lv-logo-sec{padding:26px 0 34px;border-top:1px solid #e6eaf1}.uc-nat+.uc-nat.lv-logo-sec{margin-top:0}.lv-tbl.lv-tbl{display:grid!important;grid-template-columns:repeat(var(--c,8),minmax(0,1fr))!important;grid-auto-rows:auto;width:calc(100% * var(--c,8) / 8);max-width:100%;margin:0 auto!important;padding:0!important;gap:0!important;border-top:1px solid #dfe4ec;border-left:1px solid #dfe4ec;justify-items:stretch;align-items:stretch}.uc-nat-row.lv-nat-logos+.lv-nat-logos{margin-top:0}.lv-tbl>.lv-cell{justify-self:stretch!important;align-self:stretch!important;width:auto!important;max-width:none!important;display:flex;align-items:center;justify-content:center;min-height:92px;padding:14px 12px;box-sizing:border-box;border-right:1px solid #dfe4ec;border-bottom:1px solid #dfe4ec;background:#fff;min-width:0;text-align:center}.lv-tbl>.lv-cell>*{margin:0!important;max-width:100%}.uc-nat-row.lv-nat-logos.lv-tbl.lv-h1{grid-template-columns:none!important;justify-content:start!important;grid-auto-flow:column;grid-template-rows:auto;grid-auto-columns:calc(100% / var(--c,8));width:100%;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#c4ccd8 transparent;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}.lv-tbl.lv-h1.lv-end{-webkit-mask-image:none;mask-image:none}.lv-tbl.lv-h1>.lv-cell{scroll-snap-align:start}.lv-hnav{display:flex;justify-content:flex-end;gap:8px;margin:-6px 0 12px}.lv-hnav button{width:34px;height:34px;border-radius:50%;border:1px solid #cfd6e1;background:#fff;color:#1b2536;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 2px}.lv-hnav button:hover:not(:disabled){border-color:#1b2536}.lv-hnav button:disabled{opacity:.3;cursor:default}.lv-tbl>.lv-cell>.sh-wn{white-space:normal!important;font-size:14px;line-height:1.25;text-align:center;width:auto!important}.cu-logos .lv-tbl,.cu-logos .lv-tbl>.lv-cell{border-color:rgba(160,190,255,.16)}.cu-logos .lv-tbl>.lv-cell{background:transparent}@media(max-width:600px){.lv-tbl.lv-tbl{grid-template-columns:repeat(var(--cm,4),minmax(0,1fr))!important;width:calc(100% * var(--cm,4) / 4)}.uc-nat-row.lv-nat-logos.lv-tbl.lv-h1{grid-template-columns:none!important;justify-content:start!important;grid-auto-flow:column;grid-template-rows:auto;grid-auto-columns:calc(100% / 3.5);width:100%;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}.lv-tbl.lv-h1.lv-end{-webkit-mask-image:none;mask-image:none}.lv-tbl.lv-h1>.lv-cell{scroll-snap-align:start}.lv-tbl>.lv-cell{min-height:72px;padding:10px 4px}.lv-tbl>.lv-cell>.sh-wn{font-size:11.5px!important;hyphens:manual!important;overflow-wrap:normal;word-break:normal}}";
     /* Logos de empresas em grade: 8 por linha, células iguais (4 no celular); brasões seguem numa linha com rolagem (pedido de 05/12/2026). */
     st.textContent += ".uc-nat .uc-nat-row.lv-nat-logos img[src$=\"/qbe.png\"]{filter:brightness(0)!important}.uc-nat-row.lv-nat-logos,.cu-logos .wrap>div,.cu-cli>div{display:grid!important;grid-template-columns:repeat(auto-fit,calc(12.5% - .01px));grid-auto-rows:minmax(68px,auto);justify-content:center;align-items:center;justify-items:center;gap:0!important;overflow:visible!important;flex-wrap:initial}.uc-nat-row.lv-nat-logos>*,.cu-logos .wrap>div>*,.cu-cli>div>*{margin:0!important;max-width:calc(100% - 16px)}.uc-nat-row.lv-nat-logos>.sh-wn,.uc-nat-row.lv-nat-logos>a.sh-wn,.cu-cli>div>span:not(.lv-lg){white-space:normal!important;font-size:14px;line-height:1.25;text-align:center}@media(max-width:600px){.uc-nat-row.lv-nat-logos,.cu-logos .wrap>div,.cu-cli>div{grid-template-columns:repeat(auto-fit,calc(25% - .01px));grid-auto-rows:minmax(56px,auto)}.uc-nat-row.lv-nat-logos>.sh-wn,.uc-nat-row.lv-nat-logos>a.sh-wn,.cu-cli>div>span:not(.lv-lg){font-size:12px!important;hyphens:auto}}";
     st.textContent += ".sp .uc-nat-row a:hover{color:#192638}.sp .cu-briefs a:hover{color:inherit}.sp .lv-gov-reference-table a:hover{color:#23588d}.sp .lvm-orig a,.sp .lvm-orig a:hover{color:#23588d}.sp .lvg-coa a:hover{color:#1b2235}";
