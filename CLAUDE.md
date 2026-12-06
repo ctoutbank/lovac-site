@@ -98,6 +98,9 @@ antigos `/eventos/<slug>` redirecionam (301) via `_redirects`.
 Os setores se dividem em duas divisões, cada uma com página própria:
 
 - **Corporate** — `/setores/corporate/`: os 12 setores empresariais (Bancos até Indústria).
+  Desde 06/12/2026 a página segue o padrão de Governos (`corporateIndex`): topo com marcas → faixa "Outras empresas e
+  instituições" logo abaixo do topo → grupos 01–03 com frase de venda (`GH`), benefícios ao lado do 01 e faixas de largura total
+  por setor (`lvg-band`, número de destaque em `ST`, só dados publicados) → contato.
 - **Government** — `/setores/government/` ("Governos e defesa civil") e `/setores/defesa/`
   ("Defesa e segurança nacional"). A página Government reúne os segmentos Defesa Civil
   (`/setores/defesa-civil/`), Meio ambiente (`/setores/meio-ambiente/`) e Gestão pública
