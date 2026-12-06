@@ -612,6 +612,7 @@
 
   // Narrativa expandida por case (traduzida dos PDFs oficiais da ICEYE).
   function sec(hpt, hen, ppt, pen) { return { h: [hpt, hen], p: [ppt, pen] }; }
+  var CASE_QLOGO = {"tokio-marine":["/logo-tokio-marine_logo-1.png.webp",22],"arturo-suncorp":["/Suncorp_Bank_logo_PNG2%20(1)-1.png.webp",34],"transport-nsw":["/logos/nsw-government.svg",44]};
   function qt(tpt, ten, apt, aen) { return { t: [tpt, ten], a: [apt, aen] }; }
   var DETAILS = {
     "washington-2022": { body: [
@@ -1075,6 +1076,7 @@ function eventExtras(ev){var slug=location.pathname.split("/").filter(Boolean).p
       }).join("") +
       (DETAILS[c.slug] && DETAILS[c.slug].quote ?
         '<blockquote style="margin:36px 0 0;padding:28px 30px;border-left:2px solid #7fa6ff;background:rgba(127,166,255,.06);border-radius:0 14px 14px 0">' +
+        (CASE_QLOGO[c.slug] ? '<div class="q-logo" style="margin:0 0 18px"><img src="' + CASE_QLOGO[c.slug][0] + '" alt="" loading="lazy" style="height:' + CASE_QLOGO[c.slug][1] + 'px;width:auto;filter:brightness(0) invert(1)"></div>' : '') +
         '<p style="font-size:19px;line-height:1.5;color:#fff;margin:0 0 16px;font-weight:300">“' + esc(p(DETAILS[c.slug].quote.t)) + '”</p>' +
         '<cite class="mono" style="font-style:normal;font-size:11px;letter-spacing:.1em;color:#9fb4dc">' + esc(p(DETAILS[c.slug].quote.a)) + "</cite></blockquote>"
         : "") +
@@ -1334,8 +1336,10 @@ return '<section class="uc-hero" style="min-height:52vh"><i></i><div class="wrap
 +'<section class="uc-s uc-light"><div class="wrap"><div class="uc-grid uc-c3">'+L.map(d=>'<a class="uc-gi uc-gimg" href="/recursos/artigos/'+d.slug+'/"><img src="'+d.m+(d.hero||"topo.jpg")+'" alt="" loading="lazy"><div>'+(d.date?'<small>'+artDate(d.date)+'</small>':'')+'<h3>'+esc(p(d.h1))+'</h3>'+(d.lede?'<p>'+esc(p(d.lede))+'</p>':'')+'</div></a>').join("")+'</div></div></section>'
 +UC_CSS+'<style>.uc-grid{display:grid;gap:18px}.uc-c3{grid-template-columns:repeat(3,1fr)}.uc-gi{display:block;color:inherit!important;border:1px solid #d5dce6;border-radius:14px;overflow:hidden;background:#fff}.uc-gi>div{padding:18px 20px 20px}.uc-gi img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.uc-gi small{display:block;font-size:12px;color:#56677f;margin-bottom:6px}.uc-gi h3{margin:0 0 8px;font-size:18px;color:#0d1522}.uc-gi p{margin:0;font-size:15px;line-height:1.55;color:#2f3b4d}.uc-hero{background:#080c14}@media(max-width:1000px){.uc-c3{grid-template-columns:repeat(2,1fr)}}@media(max-width:760px){.uc-c3{grid-template-columns:1fr}}</style>'}
 const QLOGO_ICEYE="/no-border-iceye-logo-black.png.webp",QLOGO_PEOPLE={"Shay Strong":1,"Eric Jensen":1,"Pekka Laurila":1,"Rafal Modrzewski":1,"Darren Muff":1,"Udo Szabo":1,"John Cartwright":1,"Andy Read":1,"Penelope Kourkouli":1,"Joost Elstak":1,"Rui Costa":1,"ICEYE":1},QLOGO_COA={"Coronel Pedro Costa":"pt","Arjen":"nl","Andrii Yusov":"ua"};
-function qLogo(by,role,lg){if(lg)return lg;if(QLOGO_COA[by])return {src:"/governos/"+QLOGO_COA[by]+".webp",coa:1};if(QLOGO_PEOPLE[by]||/ICEYE/.test(JSON.stringify(role||"")))return {src:QLOGO_ICEYE};return null}
-function qLogoHtml(l){if(!l)return "";if(typeof l==="string")return '<div class="q-logo q-word">'+esc(l)+'</div>';return '<div class="q-logo'+(l.coa?' q-coa':'')+'"><img src="'+l.src+'" alt="" loading="lazy" style="height:'+(l.h||(l.coa?48:26))+'px"></div>'}
+var QLOGO_BY={"Benjamin Abes":{src:"/logos/estados-unidos-lee-county.png",h:34},"Jonathan Stone":{src:"/logos/samaritans-purse.png",h:30},"Adam Martin":{src:"/logos/team-rubicon.png",h:30},"Kirsty Ferris":{src:"/logos/mapaction.png",h:30},"Major General Jan Dam":{src:"/governos/dk.webp",coa:1}};
+var QLOGO_WORD={"Juniper Re":{src:"/logos/juniper-re.svg",h:30},"Samaritan’s Purse":QLOGO_BY["Jonathan Stone"],"MapAction":QLOGO_BY["Kirsty Ferris"],"Team Rubicon":QLOGO_BY["Adam Martin"],"Força Aérea e Espacial Real da Dinamarca":QLOGO_BY["Major General Jan Dam"]};
+function qLogo(by,role,lg){if(lg)return lg;if(QLOGO_BY[by])return QLOGO_BY[by];if(QLOGO_COA[by])return {src:"/governos/"+QLOGO_COA[by]+".webp",coa:1};if(QLOGO_PEOPLE[by]||/ICEYE/.test(JSON.stringify(role||"")))return {src:QLOGO_ICEYE};return null}
+function qLogoHtml(l){if(!l)return "";if(typeof l==="string"&&QLOGO_WORD[l])l=QLOGO_WORD[l];if(typeof l==="string")return '<div class="q-logo q-word">'+esc(l)+'</div>';return '<div class="q-logo'+(l.coa?' q-coa':'')+'"><img src="'+l.src+'" alt="" loading="lazy" style="height:'+(l.h||(l.coa?48:26))+'px"></div>'}
 const Q_CSS='<style>.q-logo{margin:0 0 18px;display:flex;align-items:center;min-height:30px}.q-logo img{width:auto;max-width:170px;object-fit:contain;display:block}.cu-s:not(.cu-light) .q-logo:not(.q-coa) img,.uc-s:not(.uc-light) .q-logo:not(.q-coa) img{filter:brightness(0) invert(1);opacity:.92}.cu-light .q-logo:not(.q-coa) img,.uc-light .q-logo:not(.q-coa) img{filter:none;opacity:1}.q-word{font-size:20px;font-weight:600;letter-spacing:.02em}.uc-qwrap .q-logo{margin-bottom:22px}</style>';
 function useBlkPage(d,M,P,tr,ext){
 const lk=l=>l?'<a class="uc-link" href="'+l.u+'"'+ext(l.u)+'>'+P(l.l)+' ↗</a>':'';
@@ -1937,6 +1941,26 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     if(/^(QBE|Samaritan.s Purse)$/.test(nm))return ""; // sem página própria nem linha em Clientes e parceiros (QBE: só na lista de clientes da ICEYE; Samaritan's Purse: só num artigo)
     return "/clientes-parceiros/?busca="+encodeURIComponent(nm.replace(/’/g,"'"));
   }
+  // Ordem das marcas (regra fixa, pedido do responsável em 06/12/2026): pela importância, fama e relevância.
+  // Quem não está na lista vem depois, na ordem em que já estava.
+  var LV_RANK_GOV=["us","de","jp","au","nl","pl","fi","se","no","dk","pt","gr","ae","ua"];
+  var LV_RANK=["NASA","OTAN","NATO","ESA","European Space Agency","U.S. Space Force","NRO","NOAA","FEMA","DIU","U.S. Army SMDTC","CDC","In-Q-Tel","Copernicus","EMSA","International Charter","PNUD","WWF",
+    "Nokia","BAE Systems","Rheinmetall","Saab","Safran","Airbus","IHI","MDA","Arianespace","Esri","Swiss Re","Munich Re","Allianz","AXA","Tokio Marine","Liberty Mutual","Aon","Guy Carpenter","MAPFRE","Sompo","QBE","Suncorp","Iberdrola","G42","Space42","Spire","KSAT","ST Engineering","CoreLogic","Cotality","Guidewire","Jane Goodall",
+    "Swedish Space Corporation","Transport for NSW","Lee County","Cal OES","Fire and Emergency New Zealand","University of California","Seoul National University"];
+  function lvRankName(el){var i=el.querySelector&&el.querySelector("img");var n=(el.tagName==="IMG"?el.alt:(i&&(i.alt||i.title))||el.title||el.textContent||"").trim();return n}
+  function lvRankOf(el){
+    var i=el.tagName==="IMG"?el:el.querySelector&&el.querySelector("img"),src=i?i.getAttribute("src")||"":"";
+    var g=src.match(/\/governos\/([a-z]{2})\.webp/);if(g){var k=LV_RANK_GOV.indexOf(g[1]);return k<0?999:k}
+    var n=lvRankName(el).toLowerCase();if(!n)return 999;
+    for(var j=0;j<LV_RANK.length;j++){var r=LV_RANK[j].toLowerCase();if(n===r||n.indexOf(r+" ")===0||n.indexOf(r+" (")===0||n.indexOf("("+r+")")>=0||n.indexOf(r)===0)return j}
+    return 999;
+  }
+  function lvRankSort(row){
+    var kids=[].slice.call(row.children).filter(function(k){return !k.classList.contains("lv-hnav")});if(kids.length<2)return;
+    var ord=kids.map(function(k,i){return {k:k,i:i,r:lvRankOf(k.classList.contains("lv-cell")?k.firstElementChild||k:k)}});
+    ord.sort(function(a,b){return a.r-b.r||a.i-b.i});
+    ord.forEach(function(o){row.appendChild(o.k)});
+  }
   function lvWho(app){
     if(typeof ORG_STRIPS==="undefined")return;
     var d=ORG_STRIPS[location.pathname.replace(/\/?$/,"/")];if(!d)return;
@@ -2171,8 +2195,10 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
         sec.parentNode.insertBefore(ns,sec.nextSibling);ns.firstChild.appendChild(row);
       }else if(sec)sec.classList.add("lv-logo-sec");
     });
+    [].forEach.call(app.querySelectorAll(".uc-nat-row:not(.lv-nat-logos)"),function(row){if(!row.dataset.rk){row.dataset.rk="1";lvRankSort(row)}});
     [].forEach.call(app.querySelectorAll(".lv-nat-logos,.cu-logos .wrap>div"),function(row){
       if(row.classList.contains("lv-tbl"))return;
+      lvRankSort(row);
       var kids=[].slice.call(row.children);if(!kids.length)return;
       row.classList.add("lv-tbl");
       kids.forEach(function(k){var c=document.createElement("div");c.className="lv-cell";row.insertBefore(c,k);c.appendChild(k)});
