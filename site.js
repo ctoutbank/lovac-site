@@ -2318,9 +2318,10 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
         var go = function () {
           if (!img.isConnected || img.dataset.fit) return;
           var m = measureLogo(img), rc = m.ar * m.bw / m.bh;
-          var h = base * Math.pow(rc, -0.3), w = rc * h;
-          var q = Math.min(1, base * 6 / w); w *= q; h *= q;
-          var sc = { Aon: 0.72, AXA: 0.72 }[img.alt]; if (sc) { w *= sc; h *= sc; } if (img.alt === "NASA" && /\/branco\/nasa\.svg/.test(img.src)) { w *= 1.45; h *= 1.45; }
+          // Tamanho padronizado (06/12/2026): como os brasões, cada logo cabe numa caixa fixa (largura x altura iguais para todos).
+          var BW = base * (rc > 8 ? 4.2 : rc > 5 ? 3.6 : 2.9), BH = base * (rc < 1.3 ? 1.1 : 0.85), h = BH, w = rc * h;
+          if (w > BW) { w = BW; h = w / rc; }
+          var sc = { Aon: 0.8, AXA: 0.8, IHI: 0.72, "IHI Corporation": 0.72, Space42: 0.85, MDA: 0.85, "MDA Space": 0.85, Saab: 0.85 }[img.alt]; if (sc) { w *= sc; h *= sc; } if (img.alt === "NASA" && /\/branco\/nasa\.svg/.test(img.src)) { w *= 1.45; h *= 1.45; }
           var cel = img.parentNode.classList && img.parentNode.classList.contains("lv-cell") ? img.parentNode : null;
           var cw = (cel ? cel.clientWidth : row.clientWidth / (innerWidth <= 600 ? 4 : 8)) - 24; if (cw > 30 && w > cw) { h *= cw / w; w = cw; }
           var lk = (typeof ORG_LINK !== "undefined" && ORG_LINK[img.alt]) || ((row.classList.contains("lv-nat-logos")||row.parentElement.classList.contains("lv-hcli")) ? lvOrgHref(img.alt) : "");
