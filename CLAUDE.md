@@ -255,6 +255,12 @@ Os PDFs dos estudos (`pdf-cases/`) são candidatos a Relatórios técnicos.
   `docs/tools/logo-box.js`); logo novo sem medida aparece no tamanho padrão. A página é
   **pré-renderizada**: depois de mudar o `site.js`, o `menu.js` ou o conteúdo dela, rode
   `node docs/tools/prerender.js clientes-parceiros`.
+- `/premios/` — **Prêmios e reconhecimentos (dez/2026):** `awardsPage()` no `site.js`, com dados em `AWARDS` (prêmios: marca/selo,
+  categoria, quem entrega, o que é, por que importa, página oficial, fotos) e `AW_RANKS` (rankings). Ordem: topo, faixa branca com as
+  marcas das premiações, números, por que importam, histórico ano a ano, cada prêmio em detalhe, rankings, contato. A home (`#premios`,
+  cópia estática em `index.html`) e Seguros (`lvAwards`, só os prêmios `seg`) levam a ela. **Regra fixa (pedido do responsável em
+  07/12/2026):** todo prêmio aparece com a marca ou o selo e com link para a página oficial; prêmio novo entra em `AWARDS`, na home, no
+  slide (`docs/Apresentação LOVAC ICEYE/07 Prêmios e reconhecimentos/`) e no `textos-extra-es.json`. Imagens em `midia/premios/`.
 - `/entrada/` — tela só com o logo (sem menu); definir se continua.
 
 ## Posicionamento
