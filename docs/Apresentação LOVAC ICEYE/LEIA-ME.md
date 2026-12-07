@@ -5,7 +5,7 @@ Esta pasta fica em `docs/`, que **não aparece no site** (o Cloudflare devolve 4
 
 | Pasta | Conteúdo |
 |---|---|
-| `01 Logos citadas no texto/Original` | As marcas citadas na carta, nos mesmos arquivos usados no site, com nome legível (NASA, Governo dos EUA, U.S. Space Force, NRO, NOAA, Exército dos EUA, OTAN, Alemanha, Rheinmetall, Polônia, Finlândia, Suécia, Países Baixos, Portugal, Grécia, Emirados, Space42, Japão, IHI, Austrália, Noruega, NVE, Swiss Re, AXA, Sompo Japan, ESA, ICEYE, LOVAC) |
+| `01 Logos citadas no texto/Original` | As marcas citadas na carta, nos mesmos arquivos usados no site, com nome legível (NASA, Governo dos EUA, U.S. Space Force, NRO, NOAA, Exército dos EUA, OTAN, Alemanha, Rheinmetall, Polônia, Finlândia, Suécia, Países Baixos, Portugal, Grécia, Emirados, Space42, Japão, IHI, Austrália, Noruega, NVE, Swiss Re, AXA, Sompo Japan, Tokio Marine, ESA, ICEYE, LOVAC) |
 | `01 Logos citadas no texto/Branco` | As mesmas marcas em branco, PNG com fundo transparente, para fundo escuro |
 | `02 Todas as logomarcas/Original` | Todas as logomarcas do site: empresas e instituições, brasões de países, ICEYE e LOVAC |
 | `02 Todas as logomarcas/Branco` | Versão branca de cada uma (PNG transparente) |
