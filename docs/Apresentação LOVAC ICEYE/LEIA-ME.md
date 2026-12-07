@@ -22,6 +22,6 @@ Esta pasta fica em `docs/`, que **não aparece no site** (o Cloudflare devolve 4
 
 ## O que não está aqui
 
-- Califórnia (Cal OES) e Carta Internacional Espaço e Grandes Desastres: o site não tem logo deles (aparecem escritos).
+- Carta Internacional Espaço e Grandes Desastres: o site não tem logo dela (aparece escrita).
 - `Iceye_Satcom_16-9.mp4` (site da ICEYE): passa de 25 MB, limite de arquivo do Cloudflare.
 - Vídeos originais de trabalho que ficam fora do Git (`.gitignore`).
