@@ -1987,7 +1987,14 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
     ord.sort(function(a,b){return a.r-b.r||a.i-b.i});
     ord.forEach(function(o){row.appendChild(o.k)});
   }
-  function lvWho(app){
+  const SEG_EXTRA={"/setores/defesa/": {"v": "/midia/defesa/missoes-soberanas/video-1.mp4", "po": "/midia/defesa/missoes-soberanas/video-1-capa.jpg", "h2": ["Como os satélites da ICEYE mudaram o ISR tático na Ucrânia", "How ICEYE satellites changed tactical ISR in Ukraine"], "items": ["ucrania", "otan", "alemanha", "polonia", "finlandia", "estados-unidos-nro"]}, "/setores/defesa-civil/": {"v": "/midia/defesa-civil/resposta-a-desastres/video-1.mp4", "po": "/midia/defesa-civil/resposta-a-desastres/video-1-capa.jpg", "h2": ["Melhore a resiliência das comunidades com a ICEYE", "Improve community resilience with ICEYE"], "items": ["carta-internacional-desastres", "estados-unidos-florida-flood-hub", "estados-unidos-california-cal-oes", "australia", "nova-zelandia-fenz", "team-rubicon"]}, "/setores/meio-ambiente/": {"v": "/midia/meio-ambiente/blue-horizons/filme.mp4", "po": "/midia/meio-ambiente/blue-horizons/filme-capa.jpg", "h2": ["Observação dos oceanos por satélite", "Observing the oceans from satellites"], "items": ["nasa", "estados-unidos-noaa", "wwf", "islandia-imo", "uc-irvine", "noruega"]}, "/setores/gestao-publica/": {"v": "/midia/meio-ambiente/blue-horizons/visao.mp4", "po": "/midia/meio-ambiente/blue-horizons/visao-capa.jpg", "h2": ["Observe mudanças que nunca foram possíveis antes", "Observe changes that have never been possible before"], "items": ["estados-unidos-lee-county", "estados-unidos-cdc", "pnud-gana", "polonia-cbk-pan", "emis", "bana-solutions"]}, "/setores/government/": {"v": "/midia/defesa-civil/enchentes/video-1.mp4", "po": "/midia/defesa-civil/enchentes/video-1-capa.jpg", "h2": ["Fortaleça a resiliência das comunidades a enchentes com a ICEYE", "Strengthen community flood resilience with ICEYE"], "items": ["australia", "carta-internacional-desastres", "estados-unidos-florida-flood-hub", "estados-unidos-noaa", "otan", "ucrania"]}};
+function lvExtra(app){var path=location.pathname.replace(/\/?$/,"/"),x=SEG_EXTRA[path];if(!x||app.querySelector(".lv-xfilm"))return;
+var E=function(a){return esc(p(a))};var hero=app.querySelector("section");if(!hero)return;
+var f='<section class="cu-s cu-film lv-xfilm"><div class="wrap"><div class="cu-k">'+E(["VÍDEO","VIDEO"])+'</div><h2>'+E(x.h2)+'</h2><figure class="cu-fig"><video controls preload="metadata" playsinline poster="'+x.po+'" src="'+x.v+'"></video></figure></div></section><style>.lv-xfilm{padding:110px 0 104px;background:#04050b;color:#fff}.lv-xfilm .cu-k{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;color:#a9c8ff}.lv-xfilm h2{font-size:clamp(28px,3.4vw,44px);font-weight:300;line-height:1.12;margin:14px 0 30px;max-width:22ch}.lv-xfilm video{width:100%;display:block;border-radius:14px}@media(max-width:760px){.lv-xfilm{padding:64px 0}}</style>';
+var at=hero;while(at.nextElementSibling&&at.nextElementSibling.classList.contains("uc-nat")&&!at.nextElementSibling.classList.contains("lv-logo-sec"))at=at.nextElementSibling;at.insertAdjacentHTML("afterend",f);
+var r=projSortUS(projAll().filter(function(y){return x.items.indexOf(y.k)>=0}));if(r.length){var h='<section class="lv-proj-rel lv-xproj"><div class="wrap"><div class="eyebrow">'+E(["EXEMPLOS DE APLICAÇÃO","APPLICATION EXAMPLES"])+'</div><h2>'+E(["Quem já usa a tecnologia ICEYE nesta área","Who already uses ICEYE technology in this area"])+'</h2><div class="lv-pj-grid">'+r.map(projCard).join("")+'</div>'+PJ_CSS+'<a class="btn-line" href="/projetos/">'+E(["Todos os projetos","All projects"])+' →</a></div><style>.lv-xproj{padding:96px 0 72px}.lv-xproj h2{font-size:clamp(26px,3vw,40px);font-weight:300;line-height:1.15;margin:14px 0 8px}</style></section>';
+var fin=app.querySelector(".lvc-fin")||app.querySelector(".lvs-back");if(fin)fin.insertAdjacentHTML("beforebegin",h);else app.insertAdjacentHTML("beforeend",h)}}
+function lvWho(app){
     if(typeof ORG_STRIPS==="undefined")return;
     var d=ORG_STRIPS[location.pathname.replace(/\/?$/,"/")];if(!d)return;
     var main=app.querySelector("main");if(!main)return;
@@ -2081,6 +2088,7 @@ function nasaPage(){return '<section class="sp-hero lv-nasa-page-hero" style="po
       try { localStorage.setItem("lovac.site.lang", ES() ? "pt" : "es"); } catch (e) {}
       location.reload();
     });
+    try{lvExtra(app)}catch(e){console.error(e)}
     try{lvWho(app)}catch(e){console.error(e)}
     try{lvLogoTables(app)}catch(e){console.error(e)}
     try{lvVideos(app)}catch(e){console.error(e)}
