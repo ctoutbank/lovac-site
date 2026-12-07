@@ -14,17 +14,17 @@ O conhecimento do território tornou-se, portanto, um instrumento estratégico p
 
 Entre 2023 e 2026, observamos uma intensificação dos investimentos internacionais em segurança territorial, defesa civil, inteligência espacial, prevenção de catástrofes e proteção patrimonial.
 
-**Estados Unidos.** O governo americano é um dos principais usuários dessa capacidade. A U.S. Space Force selecionou, em 2023, a PAR Government, em parceria com a ICEYE US, como uma das 16 contratadas principais do programa PLEO, com teto de US$ 900 milhões [1]. O National Reconnaissance Office (NRO) contratou a ICEYE US em 2022 para avaliar o radar satelital comercial [2]. A NOAA usa as imagens para acompanhar derramamentos de óleo, pesca ilegal e detritos marinhos; após o furacão Ida, mais de 12 derramamentos foram identificados [3]. O Exército americano firmou com a ICEYE um acordo de pesquisa e desenvolvimento para reduzir o tempo entre a detecção e a ação [4].
+**Estados Unidos.** A Força Espacial americana abriu um programa de serviços de satélites em órbita baixa com teto de US$ 900 milhões, dividido entre 16 contratadas [1]. O National Reconnaissance Office, agência responsável pelos satélites de reconhecimento do país, passou a avaliar o radar satelital comercial [2]. A NOAA, agência americana de oceanos e atmosfera, adotou imagens de radar para acompanhar derramamentos de óleo, pesca ilegal e detritos marinhos; só depois do furacão Ida, mais de 12 derramamentos foram identificados do espaço [3]. O Exército americano firmou acordos de pesquisa para reduzir o tempo entre a detecção de uma ameaça e a resposta [4].
 
-**NASA.** Em 2023, a NASA firmou com a ICEYE US um acordo de cinco anos para aquisição de dados de radar, com limite de US$ 7 milhões por ordem [5]. Em 2024, a ICEYE foi uma das oito empresas selecionadas para um contrato coletivo de até US$ 476 milhões do programa de dados comerciais da agência [6]. Quatorze pesquisadores principais da NASA avaliaram os dados em recursos hídricos, ecossistemas, gelo, dinâmica terrestre e riscos naturais [7], e em 2026 a agência ampliou os acordos de acesso a imagens de radar [8].
+**NASA.** A agência espacial americana firmou em 2023 um acordo de cinco anos para comprar dados de radar satelital comercial, com limite de US$ 7 milhões por pedido [5]. Em 2024, ampliou o programa com um contrato de até US$ 476 milhões para dados de satélites comerciais [6]. Quatorze equipes de pesquisa da NASA avaliaram esses dados em recursos hídricos, ecossistemas, gelo, dinâmica terrestre e riscos naturais [7], e em 2026 a agência ampliou mais uma vez os acordos de acesso a imagens de radar [8].
 
-**OTAN.** Em 2025, a OTAN passou a receber dados de radar satelital da ICEYE em duas frentes: o Centro de Situação do quartel-general da Aliança (SITCEN), em março [9], e o Comando Aliado de Operações (ACO), como elemento-chave da iniciativa de Vigilância Persistente a partir do Espaço (APSS), em junho [10].
+**OTAN.** Em 2025, a Aliança Atlântica passou a receber dados de radar por satélite em duas frentes: o Centro de Situação do seu quartel-general, em março [9], e o Comando Aliado de Operações, como parte da iniciativa de Vigilância Persistente a partir do Espaço, em junho [10].
 
-**Europa.** Em dezembro de 2025, a Alemanha firmou um contrato de cerca de € 1,7 bilhão, entre 2025 e 2030, para ampliar a capacidade de reconhecimento espacial de suas forças armadas, a Bundeswehr, por meio da empresa conjunta Rheinmetall ICEYE Space Solutions [11]. A Polônia contratou um sistema de cerca de € 200 milhões, entregue às Forças Armadas em menos de 12 meses [12]. A Finlândia, um contrato de cerca de € 158 milhões [13]. Países Baixos (quatro satélites, primeiro componente entregue em quatro meses) [14], Suécia [15], Portugal (quatro satélites para vigilância do Atlântico) [16] e Grécia (dois satélites soberanos, em contrato com a Agência Espacial Europeia) [17] também avançaram na construção de capacidades satelitais soberanas. São sete governos europeus com sistemas próprios [18].
+**Europa.** Em dezembro de 2025, a Alemanha firmou um contrato de cerca de € 1,7 bilhão, entre 2025 e 2030, para ampliar a capacidade de reconhecimento espacial de suas forças armadas, a Bundeswehr, com prioridade para a proteção do flanco leste da OTAN [11]. A Polônia investiu cerca de € 200 milhões em um sistema de satélites entregue às Forças Armadas em menos de 12 meses [12]. A Finlândia, cerca de € 158 milhões em uma capacidade soberana de vigilância a partir do espaço [13]. Os Países Baixos contrataram quatro satélites de radar, com o primeiro componente entregue em quatro meses [14]; a Suécia, satélites operados pelas próprias Forças Armadas [15]; Portugal, quatro satélites para vigiar o Atlântico e sua Zona Econômica Exclusiva [16]; e a Grécia, dois satélites soberanos, em contrato com a Agência Espacial Europeia [17]. Em pouco mais de um ano, sete governos europeus passaram a ter sistemas próprios de observação por radar [18].
 
-**Ásia e Oriente Médio.** Os Emirados Árabes Unidos, por meio da Space42, criaram em 2024 uma empresa conjunta para fabricar e operar satélites de radar em Abu Dhabi [19]. No Japão, a IHI Corporation contratou em 2025 uma constelação de até 24 satélites [20].
+**Ásia e Oriente Médio.** Os Emirados Árabes Unidos, por meio da Space42, criaram em 2024 uma empresa para fabricar e operar satélites de radar em Abu Dhabi [19]. No Japão, a IHI Corporation contratou em 2025 uma constelação de até 24 satélites [20].
 
-**Desastres naturais.** Desde 2023, o governo da Austrália usa informações de enchentes e incêndios florestais em escala nacional: mais de 60 órgãos públicos já utilizaram os dados, cobrindo 40 milhões de km² [21]. Em 2026, o estado americano da Califórnia, por meio do seu órgão de emergências (Cal OES), passou a compartilhar com todas as agências estaduais as soluções de enchentes e incêndios; a ICEYE já observou mais de 100 incêndios no estado [22]. A Noruega contratou o monitoramento nacional de enchentes, com atualizações a cada 6 horas [23].
+**Desastres naturais.** Desde 2023, o governo da Austrália acompanha enchentes e incêndios florestais em escala nacional: mais de 60 órgãos públicos já usaram as informações, que cobrem 40 milhões de km² [21]. Em 2026, a Califórnia passou a compartilhar com todas as agências estaduais o monitoramento de enchentes e incêndios por satélite, depois de mais de 100 incêndios observados do espaço no estado [22]. A Noruega contratou o monitoramento nacional de enchentes, com atualizações a cada 6 horas [23].
 
 Esses movimentos demonstram que o conhecimento territorial deixou de ser uma capacidade restrita à pesquisa científica e passou a integrar as estratégias de segurança, desenvolvimento e proteção econômica.
 
@@ -32,7 +32,7 @@ Esses movimentos demonstram que o conhecimento territorial deixou de ser uma cap
 
 Essa transformação também está acontecendo no setor empresarial.
 
-Grandes seguradoras e resseguradoras incorporam inteligência territorial às suas estratégias de avaliação de riscos, identificação de patrimônios atingidos e regulação de sinistros. A Swiss Re tem acesso aos dados de enchentes desde 2021, com estimativas de profundidade da água em até 24 horas após o evento [24]. A AXA fechou em 2026 um acordo para acompanhar enchentes, incêndios e furacões com imagens de até 25 cm de resolução [25]. A Sompo Japan contratou, em 2026, a solução de enchentes para acelerar o atendimento de sinistros [26].
+Grandes seguradoras e resseguradoras incorporam inteligência territorial às suas estratégias de avaliação de riscos, identificação de patrimônios atingidos e regulação de sinistros. A Swiss Re acompanha enchentes por satélite de radar desde 2021, com estimativas de profundidade da água em até 24 horas após o evento [24]. A AXA fechou em 2026 um acordo para acompanhar enchentes, incêndios e furacões com imagens de até 25 cm de resolução [25]. A Sompo Japan passou a usar, em 2026, o monitoramento de enchentes por satélite para acelerar o atendimento de sinistros [26].
 
 Para o setor bancário, conhecer a exposição territorial de imóveis, propriedades rurais e empreendimentos financiados representa uma oportunidade de aprimorar a proteção das carteiras de crédito e a avaliação de garantias.
 
@@ -46,6 +46,8 @@ Estamos diante de uma transformação na maneira como o mundo protege, administr
 
 ## O que essas organizações têm em comum?
 
+A NASA. O governo dos Estados Unidos, da Força Espacial ao Exército. A OTAN. A Alemanha, a Polônia, a Finlândia, a Suécia, os Países Baixos, Portugal e a Grécia. Os Emirados Árabes Unidos e o Japão. A Austrália e a Califórnia. Swiss Re, AXA e Sompo Japan.
+
 Governos de diferentes continentes. Grandes potências militares. Agências espaciais. Seguradoras internacionais. Organizações responsáveis pela proteção de territórios, patrimônios e populações.
 
 **O que tantas dessas organizações têm em comum?**
@@ -54,13 +56,13 @@ Governos de diferentes continentes. Grandes potências militares. Agências espa
 
 Somos a ICEYE.
 
-A maior constelação de radar satelital do planeta: 84 satélites lançados desde 2018 (outubro de 2026), com tecnologia utilizada por 25 nações [27].
+A maior constelação de radar satelital do planeta: 84 satélites lançados desde 2018, com tecnologia utilizada por 25 nações [27].
 
-Nossa tecnologia integra o programa de aquisição de dados comerciais da NASA, contribuindo para pesquisas científicas e para uma compreensão mais profunda das transformações do planeta [5][6].
+A NASA compra nossos dados de radar para a ciência [5][6]. Atendemos o governo dos Estados Unidos, da Força Espacial ao National Reconnaissance Office, da NOAA ao Exército [1–4], e fornecemos dados de radar à OTAN, no quartel-general da Aliança e no Comando Aliado de Operações [9][10].
 
-Atendemos o governo dos Estados Unidos, da Força Espacial ao National Reconnaissance Office, da NOAA ao Exército [1–4], e fornecemos dados de radar à OTAN, no quartel-general da Aliança e no Comando Aliado de Operações [9][10].
+O contrato de € 1,7 bilhão da Alemanha é executado pela Rheinmetall ICEYE Space Solutions [11]. Os satélites de Polônia, Finlândia, Suécia, Países Baixos, Portugal e Grécia são nossos [12–18]. Construímos com a Space42 a fábrica de satélites dos Emirados [19] e com a IHI a constelação do Japão [20].
 
-Estamos presentes na estratégia de reconhecimento espacial da Alemanha, no desenvolvimento de capacidades satelitais dos Emirados Árabes Unidos e do Japão e em projetos soberanos de diversas nações europeias [11–20].
+Na Austrália, na Califórnia e na Noruega, somos nós que acompanhamos as enchentes e os incêndios [21–23]. E somos nós que a Swiss Re, a AXA e a Sompo Japan usam para enxergar os patrimônios atingidos [24–26].
 
 Participamos de iniciativas da Agência Espacial Europeia, com quem cooperamos desde 2018, e lideramos o consórcio ARISE, selecionado pela ESA para projetar a arquitetura do futuro serviço europeu soberano de observação da Terra [28]. Também fornecemos imagens, sem custo, à Carta Internacional Espaço e Grandes Desastres [29].
 
@@ -155,3 +157,4 @@ Que possamos estabelecer uma aliança institucional capaz de ampliar horizontes,
 - **Ainda sem confirmação:** valores de investimento por setor entre 2023 e 2026, bancos e empresas de energia com vínculo comprovado, "mais de 1.200 eventos monitorados" e a natureza da relação com a ONU (há apenas o projeto com o PNUD em Gana, citado no comunicado da Swiss Re). Esses pontos continuam fora do texto.
 - A apresentação da ICEYE (maio/2026) cita o Brasil entre os países que receberam capacidade nacional de radar construída pela ICEYE. Não foi incluído por cautela (o site não cita projetos no Brasil); avaliar com o responsável antes de usar.
 - Não afirmar exclusividade da LOVAC com a ICEYE.
+- Antes de "Nós.", o texto não cita ICEYE nem LOVAC. Os links das fontes, porém, estão em grande parte no site da ICEYE; se as notas forem impressas junto, a revelação aparece antes da hora. Sugestão: imprimir as fontes só no fim do material.
