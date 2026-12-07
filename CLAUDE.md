@@ -322,7 +322,7 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   `lvWhiteLogos` força o branco dentro de `.lv-hcli`) → faixa branca das nações → faixa "Outras empresas e instituições" com as que
   não couberam no topo. Se forem poucas e couberem na linha, a faixa fica parada.
   **Posição da faixa "Outras empresas e instituições" (06/12/2026):** não fica colada às nações; fecha o bloco principal da página, com respiro
-  (classe `lv-logo-mid`): em Governos, depois da faixa Gestão pública; com aplicações/soluções (`#aplicacoes`), logo depois delas; em Seguros,
+  (classe `lv-logo-mid`): em Governos, depois da faixa Gestão pública; com aplicações/soluções (`#aplicacoes`), logo depois delas (exceção: em Defesa e fronteiras, logo antes da seção de soluções, pedido do responsável em 07/12/2026); em Seguros,
   logo abaixo do topo (pedido do responsável); nas demais, antes da faixa de contato (código no `lvLogoTables`).
 - **Legenda dos brasões (regra fixa, 06/12/2026):** toda faixa de brasões de países tem a legenda "Nações que confiam sua defesa à nossa tecnologia" (aplicada pelo `lvLogoTables` do `site.js`; na home, `govsCap`). Os topos não têm botão "Explore as aplicações"/"Ver as N aplicações".
 - **Logos brancos sem deformar (regra fixa, 05/12/2026):** o filtro `brightness(0) invert(1)` apaga os detalhes internos (a estátua da
