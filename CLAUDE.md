@@ -285,9 +285,10 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 - **Bancos segue a página da ICEYE, no padrão das páginas de setor (regra fixa, pedido do responsável em 14/12/2026):** `/setores/bancos/`
   usa **só a sequência e os textos de https://www.iceye.com/solutions/banking**, montados com os blocos comuns do `corpPage`, como Energia:
   topo com "Quem já usa a tecnologia ICEYE" (Cotality, AXA, Swiss Re, as organizações da página da ICEYE; logos alinhados à esquerda,
-  `clients.left`) → Como os principais bancos usam os dados (`uses`, logo abaixo do topo, pedido de 14/12/2026) → vídeo
+  `clients.left`) → Como os principais bancos usam os dados (`uses`, logo abaixo do topo, pedido de 14/12/2026) + cinco diferenciais (`feats`)
+  num só bloco de 10 cards em 5 colunas (`cols:5`), textos sintéticos de ~145 caracteres (pedido de 14/12/2026) → vídeo
   (`CORP_EXTRA.bancos.film`, posição por `filmAfter`) → Da projeção de riscos à comprovação dos impactos (`two`) → Observação sob nuvens e fumaça / Identifique garantias e tomadores (`pair`)
-  → cinco diferenciais (`feats`) e ilustração SAR → 450+ / 40+ / 40+ → relatórios de
+  → ilustração SAR → 450+ / 40+ / 40+ → relatórios de
   enchentes → projetos do setor (`CORP_EXTRA.bancos.projs`) → Fale com nossos especialistas. As notícias relacionadas da ICEYE ficam de fora
   (regra de não mostrar blog/notícias). A ordem fica em `bancosData(o)` (logo antes de `corpPage`). Os renderizadores e animações das
   versões anteriores (`auth`, `impact`, `ps`, `apps`, `tech`, `rel`, `mgsec`/`bkMgSvg`) continuam no `site.js`, sem uso.
