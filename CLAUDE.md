@@ -282,19 +282,14 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 `api/contact.js`. Qualquer novo arquivo interno vai em `docs/` ou entra nessa lista.
 
 ## Decisões de conteúdo já tomadas
-- **Página setorial como apresentação comercial (14/12/2026, modelo: Bancos):** dez seções numeradas, nesta ordem: 01 topo
-  (vídeo do setor, título com o resultado econômico, subtítulo, botão "Solicite uma proposta") → 02 Autoridade internacional (`auth`,
-  faixa branca com logos por grupo: dados/plataformas, mercado de capitais, seguradoras; fonte no rodapé; isenta do `lvHeroLogos` e da
-  realocação do `lvLogoTables` pela classe `bk-auth`) → 03 Problema e impacto econômico (`impact`: números do Banco Central com link
-  para a página exata do PDF, ressalva e "O que acontece sem informação observada") → 04 Nossa solução (`ps`: cada problema da 03 com a
-  resposta da ICEYE) → 05 Demonstração visual (antes/durante/depois, vídeo) → 06 Aplicações práticas (`apps`, cards inteiros clicáveis
-  com imagem real) → 07 Estudos de caso (`proof`) e projetos → 08 Resultados comprovados (`stats` com fonte) e relatórios de eventos →
-  09 Tecnologia e integração (`feats` + `tech`) → 10 Próximo passo (`rel` + faixa de contato "Proposta personalizada"). Nunca
-  "demonstração" como oferta: a seção 10 pede reunião ou proposta. Os dados ficam em `bancosData(o)` (logo antes de `corpPage`), que
-  reorganiza os blocos do `CORP_USE.bancos` sem apagar conteúdo; renderizadores novos no objeto `B` (`auth`, `impact`, `ps`, `apps`,
-  `tech`, `rel`) e estilos `.bk-*`. **Motion graphics (14/12/2026):** os textos-chave das seções 03 e 04 (R$ 53 bi em exposição, Da projeção à comprovação,
-  Observação sob nuvens e fumaça, Identifique garantias e tomadores) vêm ao lado de animações em SVG (`bkMgRow`/`bkMgSvg`, campos `mg`/`mgs`),
-  que animam ao entrar na tela (`bkMgObs`) e ficam paradas com "reduzir movimento"; só a de exposição traz números, todos do Banco Central. Os demais setores seguem o mesmo modelo com uma função `<setor>Data`.
+- **Bancos segue a página da ICEYE (regra fixa, pedido do responsável em 14/12/2026):** `/setores/bancos/` usa **só a sequência e os
+  textos de https://www.iceye.com/solutions/banking**: topo → Da projeção de riscos à comprovação dos impactos → Observação de garantias
+  mesmo sob nuvens e fumaça → Identifique garantias e tomadores atingidos → cinco diferenciais (`feats`) e ilustração SAR → Organizações com
+  as quais a ICEYE trabalha (Cotality, AXA, Swiss Re) → Como os principais bancos usam os dados (`uses`) → 450+ / 40+ / 40+ → relatórios de
+  enchentes → Fale com nossos especialistas. As notícias relacionadas da ICEYE ficam de fora (regra de não mostrar blog/notícias). A ordem
+  fica em `bancosData(o)` (logo antes de `corpPage`). Os três textos da ICEYE vêm ao lado de animações em SVG (`mgsec` → `bkMgRow`/`bkMgSvg`,
+  animam ao entrar na tela com `bkMgObs`, paradas com "reduzir movimento"). Os renderizadores da versão de dez seções (`auth`, `impact`,
+  `ps`, `apps`, `tech`, `rel`, animação `exp` com os números do Banco Central) continuam no `site.js`, sem uso nesta página.
 - **Formulário comercial por setor (14/12/2026):** a página define `window.LV_FORM = {setor, t, s, i:[...]}` (pares `[pt, en]`); o
   `contact-form.js` troca sobretítulo, título e subtítulo do modal e acrescenta a lista "Qual é o seu interesse?". O envio leva `setor`,
   `interesse` e `pagina`, que o `functions/api/contact.js` põe no assunto e no corpo do e-mail. Sem `LV_FORM`, o modal é o padrão.
