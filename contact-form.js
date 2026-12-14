@@ -12,8 +12,9 @@
     "#lovac-cf h3{margin:6px 0 6px;font-size:22px;line-height:1.15;font-weight:600;letter-spacing:-.01em;color:#fff}" +
     "#lovac-cf p.cf-sub{margin:0 0 18px;font-size:13px;line-height:1.55;color:#a3afc0}" +
     "#lovac-cf label{display:block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:#6f7c8d;margin:14px 0 6px}" +
-    "#lovac-cf input,#lovac-cf textarea{width:100%;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(150,170,200,.18);border-radius:6px;padding:10px 12px;color:#eef2f7;font-size:13px;font-family:inherit;outline:none;transition:border-color .15s}" +
+    "#lovac-cf input,#lovac-cf textarea,#lovac-cf select{width:100%;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(150,170,200,.18);border-radius:6px;padding:10px 12px;color:#eef2f7;font-size:13px;font-family:inherit;outline:none;transition:border-color .15s}" +
     "#lovac-cf input:focus,#lovac-cf textarea:focus{border-color:#d79a4e}" +
+    "#lovac-cf select.cf-int{margin-top:12px;appearance:none;-webkit-appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,#8a96a6 50%),linear-gradient(135deg,#8a96a6 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}#lovac-cf select.cf-int option{background:#0c1118;color:#eef2f7}" +
     "#lovac-cf textarea{min-height:84px;resize:vertical;margin-top:12px}" +
     "#lovac-cf .cf-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}" +
     "#lovac-cf .cf-row{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:22px}" +
@@ -76,7 +77,28 @@
     var msg = ov.querySelector(".cf-msg");
     var sendBtn = ov.querySelector(".cf-send");
 
+    // Formulário por setor: a página define window.LV_FORM = {setor, t, s, i:[...]} (pares [pt, en]).
+    var top0 = ov.querySelector("#lovac-cf-top h3").textContent, sub0 = ov.querySelector(".cf-sub").textContent, k0 = ov.querySelector(".cf-k").textContent;
+    function tx(a) {
+      var pt = Array.isArray(a) ? a[0] : String(a || "");
+      var es = false; try { es = localStorage.getItem("lovac.site.lang") === "es"; } catch (e) {}
+      return es && window.LV_ES_DICT && window.LV_ES_DICT[pt] ? window.LV_ES_DICT[pt] : pt;
+    }
+    function applySector() {
+      var F = window.LV_FORM, h = ov.querySelector("#lovac-cf-top h3"), sb = ov.querySelector(".cf-sub"), k = ov.querySelector(".cf-k");
+      var sel = form.querySelector('[name="interesse"]');
+      if (!F) { h.textContent = top0; sb.textContent = sub0; k.textContent = k0; if (sel) sel.parentNode.removeChild(sel); return; }
+      k.textContent = tx(F.setor); h.textContent = tx(F.t); sb.textContent = tx(F.s);
+      if (!sel && F.i && F.i.length) {
+        sel = document.createElement("select"); sel.name = "interesse"; sel.className = "cf-int"; sel.setAttribute("aria-label", tx(["Interesse", "Interest"]));
+        form.insertBefore(sel, form.querySelector("textarea"));
+      }
+      if (sel) sel.innerHTML = '<option value="">' + tx(["Qual é o seu interesse?", "What is your interest?"]) + "</option>" +
+        F.i.map(function (o) { var t = tx(o); return '<option value="' + t.replace(/"/g, "&quot;") + '">' + t + "</option>"; }).join("");
+    }
+
     function open() {
+      applySector();
       // Sempre abre como modal centralizado, mesmo onde o formulário está embutido (home).
       if (inline && !modal) {
         home = ov.parentNode;
@@ -144,6 +166,11 @@
         mensagem: form.mensagem.value.trim(),
         website: form.website.value,
       };
+      if (window.LV_FORM) {
+        data.setor = tx(window.LV_FORM.setor);
+        data.pagina = location.pathname;
+        if (form.interesse) data.interesse = form.interesse.value;
+      }
       if (!data.nome || !data.email || !data.mensagem) {
         msg.className = "cf-msg err";
         msg.textContent = "Preencha os campos de nome, e-mail e mensagem.";

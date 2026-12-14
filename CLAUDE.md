@@ -282,6 +282,20 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 `api/contact.js`. Qualquer novo arquivo interno vai em `docs/` ou entra nessa lista.
 
 ## Decisões de conteúdo já tomadas
+- **Página setorial como apresentação comercial (14/12/2026, modelo: Bancos):** dez seções numeradas, nesta ordem: 01 topo
+  (vídeo do setor, título com o resultado econômico, subtítulo, botão "Solicite uma proposta") → 02 Autoridade internacional (`auth`,
+  faixa branca com logos por grupo: dados/plataformas, mercado de capitais, seguradoras; fonte no rodapé; isenta do `lvHeroLogos` e da
+  realocação do `lvLogoTables` pela classe `bk-auth`) → 03 Problema e impacto econômico (`impact`: números do Banco Central com link
+  para a página exata do PDF, ressalva e "O que acontece sem informação observada") → 04 Nossa solução (`ps`: cada problema da 03 com a
+  resposta da ICEYE) → 05 Demonstração visual (antes/durante/depois, vídeo) → 06 Aplicações práticas (`apps`, cards inteiros clicáveis
+  com imagem real) → 07 Estudos de caso (`proof`) e projetos → 08 Resultados comprovados (`stats` com fonte) e relatórios de eventos →
+  09 Tecnologia e integração (`feats` + `tech`) → 10 Próximo passo (`rel` + faixa de contato "Proposta personalizada"). Nunca
+  "demonstração" como oferta: a seção 10 pede reunião ou proposta. Os dados ficam em `bancosData(o)` (logo antes de `corpPage`), que
+  reorganiza os blocos do `CORP_USE.bancos` sem apagar conteúdo; renderizadores novos no objeto `B` (`auth`, `impact`, `ps`, `apps`,
+  `tech`, `rel`) e estilos `.bk-*`. Os demais setores seguem o mesmo modelo com uma função `<setor>Data`.
+- **Formulário comercial por setor (14/12/2026):** a página define `window.LV_FORM = {setor, t, s, i:[...]}` (pares `[pt, en]`); o
+  `contact-form.js` troca sobretítulo, título e subtítulo do modal e acrescenta a lista "Qual é o seu interesse?". O envio leva `setor`,
+  `interesse` e `pagina`, que o `functions/api/contact.js` põe no assunto e no corpo do e-mail. Sem `LV_FORM`, o modal é o padrão.
 - **Uma página por assunto (regra fixa):** o mesmo tema não fica em duas páginas. Queimadas e Incêndios florestais viraram uma página só (`/solucoes/queimadas/`): os blocos de `DEF_USE.incendios` entram nela pelo campo `blk` de `SOL_HUBS` (`useCasePage(chave,{noHero:1,blocks})`), depois das soluções, sem o topo nem as chamadas de contato repetidas.
 - **Vídeos no corpo das páginas (regra fixa, dez/2026):** todo vídeo abaixo do topo ocupa a largura da página, quebrando a sequência dos blocos (`lvVideos` em `site.js`, roda depois de cada `render()`). Vídeo de conteúdo (com controles ou sem loop) vai na largura toda logo depois do texto; animação em loop ao lado de texto curto (até ~560 caracteres) vira faixa com o texto por cima, no estilo do topo; texto longo fica antes e o vídeo vem abaixo. Barra discreta no canto: play/pausa, progresso, tempo e ícone de som (o ícone some se o vídeo não tem áudio). Os vídeos tocam ao chegar na rolagem (metade visível) e pausam ao sair; os de conteúdo tentam começar com som. O navegador só libera som depois do primeiro clique ou toque na página: até lá o vídeo toca mudo e o ícone de som pisca; o primeiro clique liga o som. Ficam de fora: vídeos de topo, pares de vídeos lado a lado (`cu-two`), vídeos do YouTube e **vídeos com rótulos, mapas, números ou datas gravados na imagem**, que ficam no formato original, com o texto ao lado (lista de arquivos no `lvVideos`: aeródromo, naval, Golfo de Omã, Mar do Norte, Finlândia, bases, infraestrutura e tanques de Roterdã). Vídeo novo com marcações gravadas entra nessa lista.
 
