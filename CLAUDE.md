@@ -292,7 +292,9 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   09 Tecnologia e integração (`feats` + `tech`) → 10 Próximo passo (`rel` + faixa de contato "Proposta personalizada"). Nunca
   "demonstração" como oferta: a seção 10 pede reunião ou proposta. Os dados ficam em `bancosData(o)` (logo antes de `corpPage`), que
   reorganiza os blocos do `CORP_USE.bancos` sem apagar conteúdo; renderizadores novos no objeto `B` (`auth`, `impact`, `ps`, `apps`,
-  `tech`, `rel`) e estilos `.bk-*`. Os demais setores seguem o mesmo modelo com uma função `<setor>Data`.
+  `tech`, `rel`) e estilos `.bk-*`. **Motion graphics (14/12/2026):** os textos-chave das seções 03 e 04 (R$ 53 bi em exposição, Da projeção à comprovação,
+  Observação sob nuvens e fumaça, Identifique garantias e tomadores) vêm ao lado de animações em SVG (`bkMgRow`/`bkMgSvg`, campos `mg`/`mgs`),
+  que animam ao entrar na tela (`bkMgObs`) e ficam paradas com "reduzir movimento"; só a de exposição traz números, todos do Banco Central. Os demais setores seguem o mesmo modelo com uma função `<setor>Data`.
 - **Formulário comercial por setor (14/12/2026):** a página define `window.LV_FORM = {setor, t, s, i:[...]}` (pares `[pt, en]`); o
   `contact-form.js` troca sobretítulo, título e subtítulo do modal e acrescenta a lista "Qual é o seu interesse?". O envio leva `setor`,
   `interesse` e `pagina`, que o `functions/api/contact.js` põe no assunto e no corpo do e-mail. Sem `LV_FORM`, o modal é o padrão.
