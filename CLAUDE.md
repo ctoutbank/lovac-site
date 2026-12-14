@@ -282,14 +282,14 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 `api/contact.js`. Qualquer novo arquivo interno vai em `docs/` ou entra nessa lista.
 
 ## Decisões de conteúdo já tomadas
-- **Bancos segue a página da ICEYE (regra fixa, pedido do responsável em 14/12/2026):** `/setores/bancos/` usa **só a sequência e os
-  textos de https://www.iceye.com/solutions/banking**: topo → Da projeção de riscos à comprovação dos impactos → Observação de garantias
-  mesmo sob nuvens e fumaça → Identifique garantias e tomadores atingidos → cinco diferenciais (`feats`) e ilustração SAR → Organizações com
-  as quais a ICEYE trabalha (Cotality, AXA, Swiss Re) → Como os principais bancos usam os dados (`uses`) → 450+ / 40+ / 40+ → relatórios de
-  enchentes → Fale com nossos especialistas. As notícias relacionadas da ICEYE ficam de fora (regra de não mostrar blog/notícias). A ordem
-  fica em `bancosData(o)` (logo antes de `corpPage`). Os três textos da ICEYE vêm ao lado de animações em SVG (`mgsec` → `bkMgRow`/`bkMgSvg`,
-  animam ao entrar na tela com `bkMgObs`, paradas com "reduzir movimento"). Os renderizadores da versão de dez seções (`auth`, `impact`,
-  `ps`, `apps`, `tech`, `rel`, animação `exp` com os números do Banco Central) continuam no `site.js`, sem uso nesta página.
+- **Bancos segue a página da ICEYE, no padrão das páginas de setor (regra fixa, pedido do responsável em 14/12/2026):** `/setores/bancos/`
+  usa **só a sequência e os textos de https://www.iceye.com/solutions/banking**, montados com os blocos comuns do `corpPage`, como Energia:
+  topo com "Quem já usa a tecnologia ICEYE" (Cotality, AXA, Swiss Re, as organizações da página da ICEYE) → vídeo (`CORP_EXTRA.bancos.film`)
+  → Da projeção de riscos à comprovação dos impactos (`two`) → Observação sob nuvens e fumaça / Identifique garantias e tomadores (`pair`)
+  → cinco diferenciais (`feats`) e ilustração SAR → Como os principais bancos usam os dados (`uses`) → 450+ / 40+ / 40+ → relatórios de
+  enchentes → projetos do setor (`CORP_EXTRA.bancos.projs`) → Fale com nossos especialistas. As notícias relacionadas da ICEYE ficam de fora
+  (regra de não mostrar blog/notícias). A ordem fica em `bancosData(o)` (logo antes de `corpPage`). Os renderizadores e animações das
+  versões anteriores (`auth`, `impact`, `ps`, `apps`, `tech`, `rel`, `mgsec`/`bkMgSvg`) continuam no `site.js`, sem uso.
 - **Formulário comercial por setor (14/12/2026):** a página define `window.LV_FORM = {setor, t, s, i:[...]}` (pares `[pt, en]`); o
   `contact-form.js` troca sobretítulo, título e subtítulo do modal e acrescenta a lista "Qual é o seu interesse?". O envio leva `setor`,
   `interesse` e `pagina`, que o `functions/api/contact.js` põe no assunto e no corpo do e-mail. Sem `LV_FORM`, o modal é o padrão.
