@@ -292,6 +292,9 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
   enchentes → projetos do setor (`CORP_EXTRA.bancos.projs`) → Fale com nossos especialistas. As notícias relacionadas da ICEYE ficam de fora
   (regra de não mostrar blog/notícias). A ordem fica em `bancosData(o)` (logo antes de `corpPage`). Os renderizadores e animações das
   versões anteriores (`auth`, `impact`, `ps`, `apps`, `tech`, `rel`, `mgsec`/`bkMgSvg`) continuam no `site.js`, sem uso.
+- **Textos do mesmo tamanho na mesma seção (regra fixa, pedido do responsável em 14/12/2026):** em toda seção com vários cards,
+  itens ou colunas, os textos equivalentes (títulos com títulos, descrições com descrições) têm o mesmo número de caracteres
+  (diferença de até ~10%), escritos de forma sintética, em PT, EN e ES. Vale para textos novos e para os que forem alterados.
 - **Formulário comercial por setor (14/12/2026):** a página define `window.LV_FORM = {setor, t, s, i:[...]}` (pares `[pt, en]`); o
   `contact-form.js` troca sobretítulo, título e subtítulo do modal e acrescenta a lista "Qual é o seu interesse?". O envio leva `setor`,
   `interesse` e `pagina`, que o `functions/api/contact.js` põe no assunto e no corpo do e-mail. Sem `LV_FORM`, o modal é o padrão.
