@@ -6,3 +6,6 @@
 midia/**/*orig*
 midia/**/*.tmp.*
 midia/**/v[0-9].mp4
+
+# trilha do video institucional: o WAV editado sai do script (83 MB)
+docs/V*deo institucional/trilha/*.wav

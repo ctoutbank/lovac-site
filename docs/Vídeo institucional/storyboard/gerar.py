@@ -48,6 +48,12 @@ figcaption{{padding:8px 10px;font-size:13px}}.m{{color:#9aa4b2}}code{{font-size:
 <li><b>Prêmios (20-3):</b> cartela pronta em <code>cartelas/premios.png</code>, com os 10 selos, ano e nome, e os 4 rankings embaixo.</li>
 <li><b>Números a conferir antes de ir para a tela:</b> “84 satélites” (a apresentação FEDERASUL diz 87) e “25 nações”.</li>
 <li><b>Sem repetição:</b> nenhuma cena aparece duas vezes (vários filmes da ICEYE reaproveitam as mesmas tomadas; as repetidas foram trocadas).</li><li>Planos 01 e 29 abrem do preto (fade natural do filme). <b>Cartelas:</b> 15-1 só com o logo ICEYE, no tamanho do filme original (<code>cartelas/iceye.png</code>); 28-1 e 30-1 estão prontas em <code>cartelas/</code>, 1920×1080: LOVAC e ICEYE juntas no centro, separadas por um fio curto, como parceiras; a final leva www.lovac.space e entra com fade de 1 s depois do 29-1.</li></ul></div>
+<div class="box"><h2>Trilha: “The Final Stand”</h2><ul>
+<li>Arquivo pronto em <code>../trilha/</code> (gerado por <code>montar-trilha.py</code>), com 4:49,200 exatos. Guia de mixagem em <code>trilha/MIXAGEM.md</code>.</li>
+<li>Primeiro impacto da música em <b>0:04,80</b>, no corte para o bloco 02.</li>
+<li>Uma emenda só, inaudível, em <b>2:08,70</b> (bloco 11): a música repete 57 compassos e não recomeça.</li>
+<li>Suspense em 2:33,4 (música −6 dB na pergunta) e volta cheia em <b>2:37,7</b> com “ICEYE.”.</li>
+<li>Ataque em ~4:37, com “LOVAC. ICEYE.”; último impacto em <b>4:45,46</b>, com a cartela final; fade até o último quadro (<b>4:49,200</b>). O final da música toca uma vez só.</li></ul></div>
 {"".join(cards)}
 <div class="box"><h2>Fontes (siglas)</h2><ul>{leg}</ul></div>
 <p class="sub">Arquivo de edição: <code>planos.csv</code> (bloco, plano, tempo no vídeo final, arquivo, entrada e saída na fonte, tratamento).</p>
