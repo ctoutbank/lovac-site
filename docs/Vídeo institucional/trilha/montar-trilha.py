@@ -1,34 +1,42 @@
 #!/usr/bin/env python3
 """Monta a trilha do vídeo institucional a partir de The_Final_Stand-original.mp3.
 
-A música tem 3:08,8 e o vídeo 4:49,2. A montagem:
-  * começa a música em 4,664 s (corta o início mudo e parte da introdução), para o primeiro
-    impacto da música (9,464 s) cair em 0:04,80, no corte para o bloco 02;
-  * repete uma vez um trecho de 57 compassos (108,109 s), com uma emenda única no fim do
-    bloco 11 (vídeo 2:08,70): a música passa da sequência de ataques de 133,4 s para a
-    sequência igual de 25,3 s (mesma batida, harmonia e timbre); a emenda é um cruzamento
-    de 140 ms terminado logo antes do ataque, que já vem da repetição;
-  * o final da música toca uma vez só, no fim: o último impacto (182,011 s) cai em 4:45,46,
-    quando a cartela final (30-1) entra, e o fade termina no último quadro (4:49,200);
-  * nada de reinício nem de final repetido.
+Regra: a música começa igual à original (desde o primeiro sample) e termina igual à
+original (o final dela, com o fade dela, fecha o vídeo no último quadro). As edições
+ficam só no meio.
+
+A música tem 3:08,77 e o vídeo 4:49,20: faltam 100,43 s. O meio ganha três emendas, cada
+uma entre duas passagens com a mesma batida, harmonia e timbre (a música volta a um
+trecho anterior). Nenhum trecho toca mais de duas vezes. Cada emenda é um cruzamento
+de 140 ms que termina 10 ms antes de um ataque, que já vem da passagem nova.
+
+  emenda   música: sai de -> volta para   vídeo
+  1        66,083 -> 24,296               1:06,08 (bloco 07)
+  2        111,965 -> 74,937              2:33,7  (bloco 14, na pergunta)
+  3        148,131 -> 126,444             3:46,9  (bloco 23)
+
+As três voltas somam 100,502 s, 75 ms a mais que o necessário. A sobra é tirada de
+forma inaudível: o trecho entre 0:12 e 4:15 do vídeo é reamostrado em 0,03 % (meio
+centésimo de semitom). Início (0:00–0:12) e final (desde 4:15) ficam idênticos aos
+da original.
 
 Uso:  python3 montar-trilha.py            (grava trilha-editada.wav, 48 kHz, 24 bits)
-      python3 montar-trilha.py --mp3      (também grava trilha-editada.mp3, 320 kb/s, para ouvir)
-Precisa de ffmpeg, numpy e soundfile.
+      python3 montar-trilha.py --mp3      (também grava trilha-editada.mp3, 320 kb/s)
+Precisa de ffmpeg, numpy, scipy e soundfile.
 """
 import os, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
+from scipy.signal import resample
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ORIG = os.path.join(AQUI, "The_Final_Stand-original.mp3")
 SR = 48000
-VIDEO = 289.2          # duração do vídeo (s): blocos 01–30
-INICIO = 4.664         # ponto da música que entra em 0:00
-LOOP = 108.109         # trecho repetido (57 compassos a ~126,6 bpm)
-EMENDA = 133.359       # ponto da música (primeira passagem) onde entra a repetição: logo antes do ataque de 133,369
-XFADE = 0.140          # cruzamento na emenda (s), terminando em EMENDA
-FADE_IN = 0.8          # s
-FADE_OUT = (286.4, VIDEO)  # início e fim do fade final, no tempo do vídeo
+VIDEO = 289.2                      # duração do vídeo (s): blocos 01–30
+EMENDAS = [(66.083, 41.787),       # (ponto de saída na música, quanto volta)
+           (111.965, 37.028),
+           (148.131, 21.687)]
+XFADE = 0.140
+AJUSTE = (12.0, 255.0)             # trecho do vídeo reamostrado para fechar a conta
 
 
 def carregar():
@@ -41,33 +49,49 @@ def carregar():
     return x
 
 
+def s(t):
+    return int(round(t * SR))
+
+
 def montar(x):
-    s = lambda t: int(round(t * SR))
-    n = s(VIDEO)
-    # primeira passagem: música INICIO..EMENDA
-    a = x[s(INICIO):s(EMENDA)].copy()
-    # repetição: a partir de EMENDA-LOOP, com XFADE de sobreposição antes da emenda
-    b0 = s(EMENDA - LOOP - XFADE)
-    b = x[b0:b0 + (n - len(a)) + s(XFADE)].copy()
     k = s(XFADE)
-    t = np.linspace(0, np.pi / 2, k)[:, None]
-    y = np.concatenate([a[:-k], a[-k:] * np.cos(t) + b[:k] * np.sin(t), b[k:]])[:n]
-    assert len(y) == n, (len(y), n)
-    # fades
-    fi = s(FADE_IN)
-    y[:fi] *= np.sin(np.linspace(0, np.pi / 2, fi))[:, None] ** 2
-    f0, f1 = s(FADE_OUT[0]), s(FADE_OUT[1])
-    y[f0:f1] *= np.cos(np.linspace(0, np.pi / 2, f1 - f0))[:, None] ** 2
-    y[-1] = 0
-    return y
+    up = np.sin(np.linspace(0, np.pi / 2, k))[:, None]
+    dn = np.cos(np.linspace(0, np.pi / 2, k))[:, None]
+    partes, ini, mapa = [], 0, []
+    for saida, volta in EMENDAS:
+        partes.append(x[ini:s(saida)])
+        mapa.append(sum(len(p) for p in partes) / SR)
+        ini = s(saida - volta) - k          # a passagem nova começa k amostras antes, para o cruzamento
+    partes.append(x[ini:])
+    y = partes[0]
+    for p in partes[1:]:
+        y = np.concatenate([y[:-k], y[-k:] * dn + p[:k] * up, p[k:]])
+    a, b = s(AJUSTE[0]), s(AJUSTE[1])
+    sobra = len(y) - s(VIDEO)
+    j = s(0.02)                                   # bordas de 20 ms
+    n = (b - a) - sobra + j                       # tamanho do trecho reamostrado
+    ratio = n / (b - a)
+    P = s(0.5)                                    # folga para o filtro não deixar marca nas bordas
+    res = resample(y[a - P:b + P], int(round((b - a + 2 * P) * ratio)), axis=0)
+    o = int(round(P * ratio))
+    meio = res[o:o + n].copy()
+    r = np.linspace(0, 1, j)[:, None]
+    meio[:j] = y[a:a + j] * (1 - r) + meio[:j] * r
+    meio[-j:] = meio[-j:] * (1 - r) + y[b:b + j] * r
+    z = np.concatenate([y[:a], meio, y[b + j:]])
+    assert len(z) == s(VIDEO), (len(z), s(VIDEO))
+    return z, mapa, sobra / SR
 
 
 def main():
-    y = montar(carregar())
+    x = carregar()
+    z, mapa, sobra = montar(x)
     out = os.path.join(AQUI, "trilha-editada.wav")
-    sf.write(out, y, SR, subtype="PCM_24")
-    print(f"{out}: {len(y)/SR:.3f} s, pico {20*np.log10(np.abs(y).max()):.1f} dBFS")
-    print(f"emenda no vídeo: {EMENDA-INICIO:.3f} s; primeiro impacto: {9.464-INICIO:.3f} s; último impacto: {182.011+LOOP-INICIO:.3f} s")
+    sf.write(out, z, SR, subtype="PCM_24")
+    print(f"{out}: {len(z)/SR:.3f} s (original {len(x)/SR:.3f} s), pico {20*np.log10(np.abs(z).max()):.1f} dBFS")
+    print("emendas no vídeo:", ", ".join(f"{t:.2f} s" for t in mapa), f"| sobra ajustada: {sobra*1000:.0f} ms")
+    print(f"início idêntico: {np.allclose(z[:s(11.9)], x[:s(11.9)])}; final idêntico: "
+          f"{np.allclose(z[-s(30):], x[-s(30):], atol=1e-6)}")
     if "--mp3" in sys.argv:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-c:a", "libmp3lame", "-b:a", "320k",
                         os.path.join(AQUI, "trilha-editada.mp3")], check=True)
