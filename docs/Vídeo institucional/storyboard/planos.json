@@ -154,6 +154,16 @@
    "midia/defesa/federacao/video-1.mp4",
    "Filme ICEYE Federação 'We defend Europe' (texto em inglês)",
    0
+  ],
+  "C1": [
+   "docs/Vídeo institucional/storyboard/cartelas/lovac-iceye.png",
+   "Cartela LOVAC | ICEYE lado a lado (1920×1080, PNG)",
+   0
+  ],
+  "C2": [
+   "docs/Vídeo institucional/storyboard/cartelas/lovac-iceye-site.png",
+   "Cartela final LOVAC | ICEYE com www.lovac.space (1920×1080, PNG)",
+   0
   ]
  },
  "blocos": [
@@ -584,14 +594,14 @@
    "ICEYE.",
    [
     [
-     "MS",
-     88.3,
-     90.2,
-     "Logo ICEYE em fundo preto",
+     "C1",
+     0,
+     1.9,
+     "LOVAC e ICEYE lado a lado, no enquadramento do logo ICEYE (MS 88.3)",
      ""
     ]
    ],
-   "Ou o logo ICEYE em arquivo vetorial"
+   "Mesma escala e altura do logo ICEYE do filme original; LOVAC à esquerda, ICEYE à direita"
   ],
   [
    16,
@@ -939,10 +949,10 @@
    "LOVAC. ICEYE.",
    [
     [
-     "--",
+     "C1",
      0,
      3.0,
-     "Logos LOVAC e ICEYE em fundo escuro",
+     "LOVAC e ICEYE lado a lado (mesma cartela do 15-1)",
      ""
     ]
    ],
@@ -963,6 +973,22 @@
     ]
    ],
    "Na tela: Tecnologia ICEYE. Inteligência LOVAC."
+  ],
+  [
+   30,
+   285.2,
+   4.0,
+   "",
+   [
+    [
+     "C2",
+     0,
+     4.0,
+     "LOVAC e ICEYE lado a lado com www.lovac.space embaixo",
+     ""
+    ]
+   ],
+   "Encerramento sem narração: fade de 1 s a partir do 29-1 para a cartela (só trilha)"
   ]
  ]
 }

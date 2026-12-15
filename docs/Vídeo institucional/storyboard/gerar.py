@@ -22,8 +22,8 @@ for n, st, du, txt, shots, nota in d["blocos"]:
         sh.append(f'<figure>{img}<figcaption><b>{n:02d}-{i+1}</b> · {tc(t)}–{tc(t+L)} ({L:.1f} s)<br>{H(desc)}<br><span class="m">{meta}</span>'
                   + (f'<br><span class="w">{H("; ".join(trat))}</span>' if trat else "") + '</figcaption></figure>')
         t += L
-    cards.append(f'<section><header><span class="n">{n:02d}</span><span class="t">{tc(st)}–{tc(st+du)} · {du:.1f} s</span></header>'
-                 f'<p class="nar">“{H(txt)}”</p>' + (f'<p class="nota">{H(nota)}</p>' if nota else "")
+    cards.append(f'<section><header><span class="n">{n:02d}</span><span class="t">{tc(st)}–{tc(st+du)} · {du:.1f} s</span></header>' +
+                 (f'<p class="nar">“{H(txt)}”</p>' if txt else '<p class="nar m">(sem narração)</p>') + (f'<p class="nota">{H(nota)}</p>' if nota else "")
                  + f'<div class="g">{"".join(sh)}</div></section>')
 with open("planos.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["bloco","plano","inicio","fim","duracao_s","arquivo","entrada_s","saida_s","tratamento","cena"]); w.writerows(rows)
@@ -38,14 +38,14 @@ section{{border-top:1px solid #2a313c;padding:18px 0}}header{{display:flex;gap:1
 .g{{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}}figure{{margin:0;background:#161b22;border-radius:8px;overflow:hidden}}
 figure img,.ph{{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}}.ph{{display:grid;place-items:center;background:#202833;color:#9aa4b2}}
 figcaption{{padding:8px 10px;font-size:13px}}.m{{color:#9aa4b2}}code{{font-size:11.5px;word-break:break-all}}.w{{color:#f0c674}}</style></head><body><main>
-<h1>Storyboard · vídeo institucional LOVAC + ICEYE</h1><p class="sub">29 blocos do roteiro de tempo (4:45). Trechos tirados dos 92 vídeos da ICEYE em <code>midia/</code> do repositório lovac-site.</p>
+<h1>Storyboard · vídeo institucional LOVAC + ICEYE</h1><p class="sub">29 blocos do roteiro de tempo (4:45) e a cartela final de 4 s (total 4:49). Trechos tirados dos 92 vídeos da ICEYE em <code>midia/</code> do repositório lovac-site.</p>
 <div class="box"><h2>Pendências e cuidados</h2><ul>
 <li><b>Legendas gravadas:</b> os filmes marcados com “recortar 80%” têm legenda em inglês gravada na imagem. O recorte (80% da largura e da altura, encostado no alto) tira a legenda; a fonte é 720p, então a imagem fica um pouco mais macia em 1080p.</li>
 <li><b>Texto em inglês na tela:</b> 09-1, 09-3, 10-2, 11-1, 11-4, 13-1, 19-3 (G1), 21-3 e 22 têm rótulos em inglês (mapas, “We defend Europe”, “Flooding, Brazil”). Cobrir com o texto em português ou aceitar como imagem técnica.</li>
 <li><b>Topos do site</b> (TD, TN, TF, TQ, TR, TA) têm formato 2,17:1: ajustar para 16:9 (ampliar ou barras).</li>
 <li><b>Sem imagem nos vídeos da ICEYE:</b> Alemanha, Polônia, Suécia e Grécia (usados fronteira leste, Báltico e Mediterrâneo), cerimônias de prêmios (usar os selos de <code>midia/premios/</code>) e o discurso de Ursula von der Leyen (pedir a imagem oficial ao serviço audiovisual da Comissão Europeia).</li>
 <li><b>Números a conferir antes de ir para a tela:</b> “84 satélites” (a apresentação FEDERASUL diz 87) e “25 nações”.</li>
-<li><b>Sem repetição:</b> nenhuma cena aparece duas vezes (vários filmes da ICEYE reaproveitam as mesmas tomadas; as repetidas foram trocadas).</li><li>Planos 01 e 29 abrem do preto (fade natural do filme).</li></ul></div>
+<li><b>Sem repetição:</b> nenhuma cena aparece duas vezes (vários filmes da ICEYE reaproveitam as mesmas tomadas; as repetidas foram trocadas).</li><li>Planos 01 e 29 abrem do preto (fade natural do filme). <b>Cartelas</b> (15-1, 28-1 e 30-1) estão prontas em <code>cartelas/</code>, 1920×1080: LOVAC e ICEYE lado a lado, na escala do logo ICEYE do filme original; a final leva www.lovac.space e entra com fade de 1 s depois do 29-1.</li></ul></div>
 {"".join(cards)}
 <div class="box"><h2>Fontes (siglas)</h2><ul>{leg}</ul></div>
 <p class="sub">Arquivo de edição: <code>planos.csv</code> (bloco, plano, tempo no vídeo final, arquivo, entrada e saída na fonte, tratamento).</p>

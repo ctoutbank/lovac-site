@@ -41,7 +41,7 @@ bloco,plano,inicio,fim,duracao_s,arquivo,entrada_s,saida_s,tratamento,cena
 13,13-2,2:25.0,2:29.2,4.2,midia/seguros/incendios/video-1.mp4,39.30,43.50,recortar 80% (tira a legenda gravada),"Casas atingidas marcadas uma a uma (Mill Fire, Califórnia)"
 13,13-3,2:29.2,2:33.4,4.2,midia/seguros/enchentes/video-1.mp4,104.80,109.00,recortar 80% (tira a legenda gravada),Moradora reorganiza a casa depois da enchente
 14,14-1,2:33.4,2:37.7,4.3,midia/defesa-civil/monitoramento-persistente-tecnologia/video-1.mp4,26.60,30.90,,"Terra girando, lado noturno"
-15,15-1,2:37.7,2:39.6,1.9,midia/defesa/missoes-soberanas/video-2.mp4,88.30,90.20,,Logo ICEYE em fundo preto
+15,15-1,2:37.7,2:39.6,1.9,docs/Vídeo institucional/storyboard/cartelas/lovac-iceye.png,0.00,1.90,,"LOVAC e ICEYE lado a lado, no enquadramento do logo ICEYE (MS 88.3)"
 16,16-1,2:39.6,2:45.0,5.4,midia/solucoes/defesa-fronteiras/topo.mp4,6.80,11.64,"câmera lenta 0,9x; topo 2,17:1: ajustar para 16:9",Satélites ICEYE cruzando a órbita contra o sol
 17,17-1,2:45.0,2:47.6,2.6,midia/defesa-civil/monitoramento-persistente-visao/video-1.mp4,21.20,23.80,,Decolagem do foguete
 17,17-2,2:47.6,2:50.8,3.2,midia/defesa/missoes-soberanas/showroom.mp4,3.00,6.20,,"Satélite ICEYE no hangar, luz acendendo"
@@ -75,5 +75,6 @@ bloco,plano,inicio,fim,duracao_s,arquivo,entrada_s,saida_s,tratamento,cena
 25,25-2,4:26.3,4:27.9,1.6,midia/defesa-civil/monitoramento-persistente-tecnologia/video-1.mp4,12.20,13.50,"câmera lenta 0,8x",Montanha e floresta acima das nuvens
 26,26-1,4:27.9,4:32.0,4.1,midia/defesa/software-de-inteligencia/video-1.mp4,36.60,40.70,,Radar do porto de Roterdã com detecções marcadas
 27,27-1,4:32.0,4:36.7,4.7,midia/defesa/isr-cell/video-1.mp4,23.20,27.90,recortar 80% (tira a legenda gravada),Analista aponta navio na imagem de radar
-28,28-1,4:36.7,4:39.7,3.0,(criar: grafismo ou imagem externa),,,,Logos LOVAC e ICEYE em fundo escuro
+28,28-1,4:36.7,4:39.7,3.0,docs/Vídeo institucional/storyboard/cartelas/lovac-iceye.png,0.00,3.00,,LOVAC e ICEYE lado a lado (mesma cartela do 15-1)
 29,29-1,4:39.7,4:45.2,5.5,midia/defesa-civil/monitoramento-persistente-tecnologia/video-1.mp4,1.00,6.50,,Terra iluminada pelo sol
+30,30-1,4:45.2,4:49.2,4.0,docs/Vídeo institucional/storyboard/cartelas/lovac-iceye-site.png,0.00,4.00,,LOVAC e ICEYE lado a lado com www.lovac.space embaixo
