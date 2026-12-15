@@ -174,6 +174,11 @@
    "docs/Apresentação LOVAC ICEYE/06 Discurso no Parlamento Europeu (SOTEU 2026)/Vídeo do discurso - trecho ICEYE (16-09-2026).mp4",
    "Trecho do discurso sobre o Estado da União 2026 (Comissão Europeia), publicado pela ICEYE; 1080p, áudio original a silenciar",
    0
+  ],
+  "C4": [
+   "docs/Vídeo institucional/storyboard/cartelas/iceye.png",
+   "Cartela só com o logo ICEYE, no tamanho e na posição do filme original, sem o site (1920×1080, PNG)",
+   0
   ]
  },
  "blocos": [
@@ -604,14 +609,14 @@
    "ICEYE.",
    [
     [
-     "C1",
+     "C4",
      0,
      1.9,
-     "LOVAC e ICEYE juntas no centro, separadas por um fio curto",
+     "Logo ICEYE sozinho em fundo preto, no tamanho do filme original, sem iceye.com",
      ""
     ]
    ],
-   "Logos menores e próximos, como parceiros; LOVAC à esquerda, ICEYE à direita"
+   "Mesmo enquadramento do logo ICEYE do filme Missões soberanas (MS 88.3)"
   ],
   [
    16,
