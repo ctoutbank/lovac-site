@@ -164,6 +164,16 @@
    "docs/Vídeo institucional/storyboard/cartelas/lovac-iceye-site.png",
    "Cartela final LOVAC | ICEYE com www.lovac.space (1920×1080, PNG)",
    0
+  ],
+  "C3": [
+   "docs/Vídeo institucional/storyboard/cartelas/premios.png",
+   "Cartela dos prêmios: 10 selos com ano e nome, e os 4 rankings (1920×1080, PNG)",
+   0
+  ],
+  "EU": [
+   "docs/Apresentação LOVAC ICEYE/06 Discurso no Parlamento Europeu (SOTEU 2026)/Vídeo do discurso - trecho ICEYE (16-09-2026).mp4",
+   "Trecho do discurso sobre o Estado da União 2026 (Comissão Europeia), publicado pela ICEYE; 1080p, áudio original a silenciar",
+   0
   ]
  },
  "blocos": [
@@ -709,10 +719,10 @@
      "R"
     ],
     [
-     "--",
+     "C3",
      0,
      5.4,
-     "Grafismo: selos dos prêmios (imagens em midia/premios/)",
+     "Cartela dos prêmios: 10 selos com ano e nome, rankings embaixo",
      ""
     ],
     [
@@ -723,7 +733,7 @@
      "R"
     ]
    ],
-   "Não há vídeo de premiação: usar os selos do site"
+   "Selos tirados de docs/Apresentação LOVAC ICEYE/07; Australian Space Awards sem logo, nome escrito"
   ],
   [
    21,
@@ -732,10 +742,24 @@
    "Em setembro de 2026, no Parlamento Europeu, a presidente da Comissão Europeia, Ursula von der Leyen, apresentou a ICEYE como exemplo do futuro tecnológico europeu.",
    [
     [
-     "--",
-     0,
-     10.5,
-     "Imagem oficial do discurso (serviço audiovisual da Comissão Europeia), com crédito",
+     "EU",
+     6.0,
+     11.0,
+     "Ursula von der Leyen no púlpito do Parlamento Europeu, com a bandeira da UE",
+     ""
+    ],
+    [
+     "EU",
+     82.0,
+     85.5,
+     "Plenário do Parlamento Europeu em Estrasburgo, vista aberta",
+     ""
+    ],
+    [
+     "EU",
+     87.0,
+     89.0,
+     "Cofundador da ICEYE no plenário, sorrindo",
      ""
     ],
     [
@@ -746,7 +770,7 @@
      ""
     ]
    ],
-   "Não há imagem do discurso nos vídeos da ICEYE; a imagem oficial cobre a maior parte do trecho"
+   "Imagem oficial da Comissão Europeia (vídeo publicado pela ICEYE): dar crédito “Imagem: Comissão Europeia” e silenciar o áudio do discurso"
   ],
   [
    22,
