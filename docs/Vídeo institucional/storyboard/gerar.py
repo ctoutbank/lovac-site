@@ -45,7 +45,7 @@ figcaption{{padding:8px 10px;font-size:13px}}.m{{color:#9aa4b2}}code{{font-size:
 <li><b>Topos do site</b> (TD, TN, TF, TQ, TR, TA) têm formato 2,17:1: ajustar para 16:9 (ampliar ou barras).</li>
 <li><b>Sem imagem nos vídeos da ICEYE:</b> Alemanha, Polônia, Suécia e Grécia (usados fronteira leste, Báltico e Mediterrâneo), cerimônias de prêmios (usar os selos de <code>midia/premios/</code>) e o discurso de Ursula von der Leyen (pedir a imagem oficial ao serviço audiovisual da Comissão Europeia).</li>
 <li><b>Números a conferir antes de ir para a tela:</b> “84 satélites” (a apresentação FEDERASUL diz 87) e “25 nações”.</li>
-<li><b>Sem repetição:</b> nenhuma cena aparece duas vezes (vários filmes da ICEYE reaproveitam as mesmas tomadas; as repetidas foram trocadas).</li><li>Planos 01 e 29 abrem do preto (fade natural do filme). <b>Cartelas</b> (15-1, 28-1 e 30-1) estão prontas em <code>cartelas/</code>, 1920×1080: LOVAC e ICEYE lado a lado, na escala do logo ICEYE do filme original; a final leva www.lovac.space e entra com fade de 1 s depois do 29-1.</li></ul></div>
+<li><b>Sem repetição:</b> nenhuma cena aparece duas vezes (vários filmes da ICEYE reaproveitam as mesmas tomadas; as repetidas foram trocadas).</li><li>Planos 01 e 29 abrem do preto (fade natural do filme). <b>Cartelas</b> (15-1, 28-1 e 30-1) estão prontas em <code>cartelas/</code>, 1920×1080: LOVAC e ICEYE juntas no centro, separadas por um fio curto, como parceiras; a final leva www.lovac.space e entra com fade de 1 s depois do 29-1.</li></ul></div>
 {"".join(cards)}
 <div class="box"><h2>Fontes (siglas)</h2><ul>{leg}</ul></div>
 <p class="sub">Arquivo de edição: <code>planos.csv</code> (bloco, plano, tempo no vídeo final, arquivo, entrada e saída na fonte, tratamento).</p>
