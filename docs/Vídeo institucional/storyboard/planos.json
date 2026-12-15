@@ -1,0 +1,982 @@
+{
+ "fontes": {
+  "SI": [
+   "midia/defesa/software-de-inteligencia/video-1.mp4",
+   "Filme ICEYE 'inteligência' (cenas de cinema, sem legenda gravada). Cópias idênticas: government/australia/monitoramento.mp4 e tecnologia/integracoes-apis/video-1.mp4",
+   0
+  ],
+  "VI": [
+   "midia/defesa-civil/monitoramento-persistente-visao/video-1.mp4",
+   "Filme ICEYE 'visão' (sem legenda gravada)",
+   0
+  ],
+  "MP": [
+   "midia/defesa-civil/monitoramento-persistente/video-1.mp4",
+   "Filme ICEYE 'monitoramento persistente' (sem legenda gravada)",
+   0
+  ],
+  "TE": [
+   "midia/defesa-civil/monitoramento-persistente-tecnologia/video-1.mp4",
+   "Filme ICEYE 'tecnologia' (sem legenda gravada)",
+   0
+  ],
+  "MS": [
+   "midia/defesa/missoes-soberanas/video-2.mp4",
+   "Filme ICEYE Missões soberanas (legenda em inglês gravada)",
+   1
+  ],
+  "DW": [
+   "midia/defesa/modo-dwell/video-darren.mp4",
+   "Filme ICEYE Dwell (legenda em inglês gravada)",
+   1
+  ],
+  "IS": [
+   "midia/defesa/isr-cell/video-1.mp4",
+   "Filme ICEYE ISR Cell (legenda em inglês gravada)",
+   1
+  ],
+  "BH": [
+   "midia/meio-ambiente/blue-horizons/filme.mp4",
+   "Documentário ICEYE Blue Horizons (legenda em inglês gravada)",
+   1
+  ],
+  "SE": [
+   "midia/seguros/enchentes/video-1.mp4",
+   "Filme ICEYE Seguros enchentes (legenda em inglês gravada)",
+   1
+  ],
+  "SF": [
+   "midia/seguros/incendios/video-1.mp4",
+   "Filme ICEYE Seguros incêndios (legenda em inglês gravada)",
+   1
+  ],
+  "DI": [
+   "midia/defesa-civil/incendios/video-1.mp4",
+   "Filme ICEYE Wildfire (legenda em inglês gravada)",
+   1
+  ],
+  "DE": [
+   "midia/defesa-civil/enchentes/video-1.mp4",
+   "Filme ICEYE Flood (legenda em inglês gravada)",
+   1
+  ],
+  "OL": [
+   "midia/defesa/derramamento-de-oleo/entrevista.mp4",
+   "Entrevista Eric Jensen (cenas de mar sem legenda)",
+   0
+  ],
+  "TD": [
+   "midia/solucoes/defesa-fronteiras/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "TN": [
+   "midia/solucoes/enchentes/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "TF": [
+   "midia/solucoes/furacoes/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "TQ": [
+   "midia/solucoes/queimadas/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "TR": [
+   "midia/solucoes/riscos-climaticos/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "TA": [
+   "midia/solucoes/monitoramento-ativos/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "TB": [
+   "midia/corporate/bancos/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "TG": [
+   "midia/corporate/energia/topo.mp4",
+   "Corte limpo (topo do site)",
+   0
+  ],
+  "G5": [
+   "midia/defesa/gen5/topo.mp4",
+   "Render do satélite Gen5 (sem texto)",
+   0
+  ],
+  "G1": [
+   "midia/defesa/gen5/video-1.mp4",
+   "Animação Gen5 resolução (texto em inglês na tela)",
+   0
+  ],
+  "SH": [
+   "midia/defesa/missoes-soberanas/showroom.mp4",
+   "Satélite no hangar (sem texto)",
+   0
+  ],
+  "DV": [
+   "midia/artigos/dark-vessels-in-northern-europe-and-how-iceyes-satellites-find-them/video-1.mp4",
+   "Navios no norte da Europa (rótulos em inglês)",
+   0
+  ],
+  "PB": [
+   "midia/artigos/beyond-the-echo-how-smarter-satellites-help-reduce-latency/video-1.mp4",
+   "Fronteira Polônia–Belarus imageada (rótulos em inglês)",
+   0
+  ],
+  "FI": [
+   "midia/defesa/fronteiras/video-finlandia.mp4",
+   "Fronteira da Finlândia em 10 dias (números em inglês)",
+   0
+  ],
+  "RT": [
+   "midia/corporate/portos-logistica/rotterdam.mp4",
+   "Porto de Roterdã em radar (sem texto)",
+   0
+  ],
+  "NV": [
+   "midia/defesa/alvos-e-danos/video-naval.mp4",
+   "Faixa de 500 km no Mediterrâneo (texto em inglês)",
+   0
+  ],
+  "JM": [
+   "midia/artigos/government-and-ngos-using-near-real-time-data-to-expedite-hurricane-melissa-disaster-response/video-1.mp4",
+   "Danos do furacão Melissa, Jamaica (texto em inglês)",
+   0
+  ],
+  "FD": [
+   "midia/defesa/federacao/video-1.mp4",
+   "Filme ICEYE Federação 'We defend Europe' (texto em inglês)",
+   0
+  ]
+ },
+ "blocos": [
+  [
+   1,
+   0.0,
+   4.8,
+   "Um mundo que precisa proteger o que construiu.",
+   [
+    [
+     "SI",
+     0.0,
+     4.8,
+     "Terra vista do espaço, luzes das cidades no lado noturno",
+     ""
+    ]
+   ],
+   "Título de abertura opcional"
+  ],
+  [
+   2,
+   4.8,
+   12.4,
+   "O mundo levou gerações para construir cidades, desenvolver economias, estabelecer infraestruturas e transformar territórios.",
+   [
+    [
+     "MS",
+     0.4,
+     3.36,
+     "Ponte suspensa sobre o mar, vista aérea",
+     "R"
+    ],
+    [
+     "TD",
+     0.2,
+     3.24,
+     "Cidade cortada por rio ao amanhecer",
+     ""
+    ],
+    [
+     "MP",
+     64.2,
+     67.9,
+     "Porto de contêineres à noite, navio atracado",
+     ""
+    ],
+    [
+     "TE",
+     92.0,
+     94.7,
+     "Barragem com vertedouro aberto",
+     ""
+    ]
+   ],
+   ""
+  ],
+  [
+   3,
+   17.2,
+   7.7,
+   "Mas, em poucas horas, uma catástrofe pode comprometer décadas de desenvolvimento.",
+   [
+    [
+     "DI",
+     0.5,
+     3.7,
+     "Bairro inteiro destruído pelo fogo, vista aérea",
+     "R"
+    ],
+    [
+     "TN",
+     2.05,
+     3.55,
+     "Casas cobertas pela enchente até o telhado",
+     ""
+    ],
+    [
+     "VI",
+     92.8,
+     94.7,
+     "Cidade em escombros após terremoto, equipes de resgate",
+     ""
+    ],
+    [
+     "VI",
+     108.4,
+     109.5,
+     "Prédio arruinado e alagado",
+     ""
+    ]
+   ],
+   ""
+  ],
+  [
+   4,
+   24.9,
+   18.6,
+   "Enchentes, incêndios florestais, deslizamentos e eventos climáticos extremos desafiam governos e grandes organizações a proteger seus dois maiores ativos: a vida e o patrimônio.",
+   [
+    [
+     "MP",
+     105.8,
+     109.9,
+     "Rodovia e postes tomados pela enchente",
+     ""
+    ],
+    [
+     "TQ",
+     4.7,
+     7.9,
+     "Frente de fogo avançando no campo, fumaça",
+     ""
+    ],
+    [
+     "VI",
+     88.0,
+     90.3,
+     "Encosta de montanha desabando (avalanche)",
+     ""
+    ],
+    [
+     "TF",
+     0.4,
+     2.6,
+     "Furacão visto do espaço com satélite ICEYE passando",
+     ""
+    ],
+    [
+     "TF",
+     6.0,
+     8.2,
+     "Olho do furacão visto de cima",
+     ""
+    ],
+    [
+     "SE",
+     100.2,
+     104.8,
+     "Mãe abraça o filho (a vida)",
+     "R"
+    ]
+   ],
+   "Não há cena de deslizamento de terra; a avalanche é a mais próxima"
+  ],
+  [
+   5,
+   43.5,
+   13.8,
+   "Conhecer o território deixou de ser apenas uma capacidade tecnológica. Tornou-se um instrumento estratégico de segurança, soberania e proteção da economia.",
+   [
+    [
+     "SI",
+     29.2,
+     33.3,
+     "Imagem óptica com nuvens se transforma em imagem de radar",
+     ""
+    ],
+    [
+     "MP",
+     124.7,
+     129.5,
+     "Porto de Roterdã em radar, navios e tanques (economia)",
+     ""
+    ],
+    [
+     "MS",
+     5.9,
+     8.3,
+     "Porta-aviões atracado à noite (segurança)",
+     "R"
+    ],
+    [
+     "VI",
+     39.6,
+     42.1,
+     "Satélite ICEYE no hangar (soberania)",
+     ""
+    ]
+   ],
+   ""
+  ],
+  [
+   6,
+   57.3,
+   4.6,
+   "E as grandes nações do mundo compreenderam isso.",
+   [
+    [
+     "SI",
+     59.85,
+     63.45,
+     "Terra do espaço: Mediterrâneo e Oriente Médio",
+     "0,8x"
+    ]
+   ],
+   "Plano de 3,6 s em câmera lenta (0,8x) para 4,6 s"
+  ],
+  [
+   7,
+   61.9,
+   17.5,
+   "Nos Estados Unidos, a Força Espacial, o National Reconnaissance Office, a NOAA e o Exército americano passaram a incorporar o radar satelital comercial às suas estratégias.",
+   [
+    [
+     "VI",
+     18.5,
+     21.2,
+     "Foguete na plataforma de lançamento (Força Espacial)",
+     ""
+    ],
+    [
+     "DW",
+     20.6,
+     24.6,
+     "Satélites da constelação em órbita (NRO)",
+     "R"
+    ],
+    [
+     "OL",
+     22.7,
+     26.2,
+     "Navio-tanque em alto-mar (NOAA: óleo e mar)",
+     ""
+    ],
+    [
+     "IS",
+     0.6,
+     7.8,
+     "Unidade militar camuflada e operador diante da tela (Exército)",
+     "R"
+    ]
+   ],
+   "Nomes das quatro instituições na tela, em sequência"
+  ],
+  [
+   8,
+   79.4,
+   15.2,
+   "Em 2024, a NASA ampliou seu programa de aquisição de dados comerciais de observação da Terra, com contratos que podem alcançar 476 milhões de dólares.",
+   [
+    [
+     "MP",
+     17.3,
+     22.9,
+     "Nuvens e continente vistos da órbita",
+     ""
+    ],
+    [
+     "VI",
+     117.9,
+     119.7,
+     "Satélite ICEYE sobre as nuvens",
+     "0,85x"
+    ],
+    [
+     "TE",
+     49.2,
+     56.7,
+     "Imagem de radar de vulcão na Islândia, datas de abril",
+     ""
+    ]
+   ],
+   "Na tela: NASA · até US$ 476 milhões"
+  ],
+  [
+   9,
+   94.6,
+   11.7,
+   "Em 2025, a OTAN passou a receber dados de radar satelital em seu quartel-general e no Comando Aliado de Operações.",
+   [
+    [
+     "DV",
+     0.0,
+     5.0,
+     "Mapa do norte da Europa com detecções de navios",
+     ""
+    ],
+    [
+     "IS",
+     20.3,
+     23.2,
+     "Sala de operações com telas de satélite",
+     "R"
+    ],
+    [
+     "DV",
+     6.9,
+     10.7,
+     "Imagem de radar no Báltico, navio identificado",
+     ""
+    ]
+   ],
+   "Na tela: OTAN · 2025"
+  ],
+  [
+   10,
+   106.3,
+   13.2,
+   "A Alemanha estabeleceu um contrato de aproximadamente 1,7 bilhão de euros para ampliar a capacidade de reconhecimento espacial de suas Forças Armadas.",
+   [
+    [
+     "G5",
+     0.0,
+     5.0,
+     "Satélite Gen5 em órbita sobre a Terra",
+     ""
+    ],
+    [
+     "PB",
+     4.2,
+     12.4,
+     "Fronteira leste da OTAN (Polônia–Belarus) sendo imageada, faixa a faixa",
+     ""
+    ]
+   ],
+   "Na tela: Alemanha · ~€ 1,7 bilhão · até 2030. Não há cena da Alemanha; a fronteira leste mostra o flanco citado"
+  ],
+  [
+   11,
+   119.5,
+   12.6,
+   "Polônia, Finlândia, Suécia, Países Baixos, Portugal e Grécia avançaram na construção de suas capacidades soberanas de observação terrestre.",
+   [
+    [
+     "FI",
+     0.0,
+     3.0,
+     "Fronteira da Finlândia sendo coberta dia a dia",
+     ""
+    ],
+    [
+     "RT",
+     0.0,
+     2.6,
+     "Porto de Roterdã em radar (Países Baixos)",
+     ""
+    ],
+    [
+     "TD",
+     3.3,
+     6.2,
+     "Porto e a ponte Luís I (Portugal)",
+     ""
+    ],
+    [
+     "NV",
+     1.0,
+     5.1,
+     "Faixa de 500 km de radar no Mediterrâneo",
+     ""
+    ]
+   ],
+   "Brasões dos seis países na tela. Faltam cenas próprias de Polônia, Suécia e Grécia"
+  ],
+  [
+   12,
+   132.1,
+   4.7,
+   "As grandes seguradoras globais seguiram o mesmo caminho.",
+   [
+    [
+     "TB",
+     0.0,
+     1.8,
+     "Centro financeiro ao amanhecer",
+     "0,8x"
+    ],
+    [
+     "SE",
+     14.8,
+     17.3,
+     "Casa ilhada pela enchente, vista de cima",
+     "R"
+    ]
+   ],
+   ""
+  ],
+  [
+   13,
+   136.8,
+   16.6,
+   "Swiss Re, AXA e Sompo Japan incorporaram a inteligência satelital às suas operações para dimensionar catástrofes, identificar patrimônios atingidos e acelerar a recuperação de pessoas e empresas.",
+   [
+    [
+     "JM",
+     9.6,
+     17.8,
+     "Mapa de danos por vento na Jamaica (furacão Melissa)",
+     ""
+    ],
+    [
+     "SF",
+     39.3,
+     43.5,
+     "Casas atingidas marcadas uma a uma (Mill Fire, Califórnia)",
+     "R"
+    ],
+    [
+     "SE",
+     104.8,
+     109.0,
+     "Moradora reorganiza a casa depois da enchente",
+     "R"
+    ]
+   ],
+   "Logos Swiss Re, AXA, Sompo na tela"
+  ],
+  [
+   14,
+   153.4,
+   4.3,
+   "O que todas essas organizações têm em comum?",
+   [
+    [
+     "TE",
+     26.6,
+     30.9,
+     "Terra girando, lado noturno",
+     ""
+    ]
+   ],
+   ""
+  ],
+  [
+   15,
+   157.7,
+   1.9,
+   "ICEYE.",
+   [
+    [
+     "MS",
+     88.3,
+     90.2,
+     "Logo ICEYE em fundo preto",
+     ""
+    ]
+   ],
+   "Ou o logo ICEYE em arquivo vetorial"
+  ],
+  [
+   16,
+   159.6,
+   5.4,
+   "A maior constelação de radar satelital do planeta.",
+   [
+    [
+     "TD",
+     6.8,
+     11.64,
+     "Satélites ICEYE cruzando a órbita contra o sol",
+     "0,9x"
+    ]
+   ],
+   ""
+  ],
+  [
+   17,
+   165.0,
+   5.8,
+   "84 satélites lançados desde 2018.",
+   [
+    [
+     "VI",
+     21.2,
+     23.8,
+     "Decolagem do foguete",
+     ""
+    ],
+    [
+     "SH",
+     3.0,
+     6.2,
+     "Satélite ICEYE no hangar, luz acendendo",
+     ""
+    ]
+   ],
+   "Na tela: 84 satélites · desde 2018 (conferir 84 x 87)"
+  ],
+  [
+   18,
+   170.8,
+   5.3,
+   "Tecnologia utilizada por 25 nações.",
+   [
+    [
+     "VI",
+     2.0,
+     7.3,
+     "Terra inteira no espaço escuro, centralizada",
+     ""
+    ]
+   ],
+   "Grafismo: 25 brasões em volta da Terra (conferir as 25 nações)"
+  ],
+  [
+   19,
+   176.1,
+   11.7,
+   "Capacidade de observar a superfície terrestre independentemente do horário, através de nuvens e fumaça, com resolução de até 25 centímetros.",
+   [
+    [
+     "TE",
+     63.7,
+     67.7,
+     "Porto de Alexandria imageado à noite",
+     ""
+    ],
+    [
+     "SI",
+     54.0,
+     56.5,
+     "Satélite ICEYE passando sobre as nuvens",
+     ""
+    ],
+    [
+     "TQ",
+     9.8,
+     11.3,
+     "Fumaça negra cobrindo o incêndio",
+     "R"
+    ],
+    [
+     "G1",
+     3.0,
+     6.7,
+     "Avião nítido na imagem de alta resolução",
+     ""
+    ]
+   ],
+   "O plano G1 tem texto em inglês ('The sharpest commercial SAR satellite ever built'): cobrir com 'até 25 cm'"
+  ],
+  [
+   20,
+   187.8,
+   19.1,
+   "Uma trajetória reconhecida por 10 prêmios e quatro rankings internacionais, da indústria espacial aos mercados de seguros da Ásia, da Europa e dos Estados Unidos, incluindo o reconhecimento concedido pelo presidente da Finlândia.",
+   [
+    [
+     "BH",
+     208.0,
+     211.3,
+     "Sede da ICEYE: funcionário passa pelo letreiro",
+     "R"
+    ],
+    [
+     "BH",
+     233.9,
+     238.5,
+     "Equipe da ICEYE trabalhando",
+     "R"
+    ],
+    [
+     "--",
+     0,
+     5.4,
+     "Grafismo: selos dos prêmios (imagens em midia/premios/)",
+     ""
+    ],
+    [
+     "BH",
+     46.2,
+     52.0,
+     "Arquipélago de Helsinque visto do alto (Finlândia)",
+     "R"
+    ]
+   ],
+   "Não há vídeo de premiação: usar os selos do site"
+  ],
+  [
+   21,
+   206.9,
+   14.7,
+   "Em setembro de 2026, no Parlamento Europeu, a presidente da Comissão Europeia, Ursula von der Leyen, apresentou a ICEYE como exemplo do futuro tecnológico europeu.",
+   [
+    [
+     "MS",
+     78.6,
+     82.0,
+     "Cidade europeia ao amanhecer, vista aérea",
+     "R"
+    ],
+    [
+     "--",
+     0,
+     7.1,
+     "Imagem oficial do discurso (serviço audiovisual da Comissão Europeia), com crédito",
+     ""
+    ],
+    [
+     "FD",
+     1.4,
+     5.6,
+     "Cidade vista do alto: 'We defend Europe. From space.'",
+     ""
+    ]
+   ],
+   "Não há imagem do discurso nos vídeos da ICEYE"
+  ],
+  [
+   22,
+   221.6,
+   7.0,
+   "E agora, essa capacidade está ao alcance do Brasil por meio da LOVAC.",
+   [
+    [
+     "BH",
+     174.2,
+     176.9,
+     "Radar: 'Deforestation, Brazil'",
+     "R"
+    ],
+    [
+     "BH",
+     218.6,
+     222.9,
+     "Mapa: 'Flooding, Brazil'",
+     "R"
+    ]
+   ],
+   "Únicas imagens do Brasil nos vídeos (rótulos em inglês)"
+  ],
+  [
+   23,
+   228.6,
+   16.0,
+   "Assim como nossa tecnologia integra as estratégias de grandes nações e organizações internacionais, queremos contribuir para os projetos e as conquistas dos governos e das organizações brasileiras.",
+   [
+    [
+     "MP",
+     37.5,
+     41.6,
+     "Rio serpenteando pela floresta, vista aérea",
+     ""
+    ],
+    [
+     "MS",
+     33.2,
+     36.1,
+     "Porto com navio de contêineres",
+     "R"
+    ],
+    [
+     "TG",
+     3.6,
+     5.4,
+     "Equipe de energia trabalhando na rede",
+     ""
+    ],
+    [
+     "TE",
+     110.6,
+     113.2,
+     "Obra de infraestrutura à beira-mar",
+     ""
+    ],
+    [
+     "TA",
+     0.6,
+     3.4,
+     "Terminal de contêineres à noite",
+     ""
+    ],
+    [
+     "SI",
+     43.8,
+     45.6,
+     "Rio na floresta, vista aérea",
+     ""
+    ]
+   ],
+   ""
+  ],
+  [
+   24,
+   244.6,
+   19.2,
+   "Colocar a experiência de quem observa o mundo a partir do espaço a serviço do desenvolvimento do Brasil, construindo alianças institucionais capazes de preservar conquistas, ampliar horizontes e proteger o futuro das próximas gerações.",
+   [
+    [
+     "BH",
+     238.5,
+     241.6,
+     "Equipe reunida diante das telas",
+     "R"
+    ],
+    [
+     "MP",
+     113.0,
+     116.2,
+     "Satélite exposto diante do horizonte da cidade",
+     ""
+    ],
+    [
+     "SF",
+     91.0,
+     95.5,
+     "Família à mesa do jantar",
+     "R"
+    ],
+    [
+     "DE",
+     68.5,
+     69.8,
+     "Bebê brincando",
+     "R"
+    ],
+    [
+     "DE",
+     71.4,
+     72.5,
+     "Família na porta de casa",
+     "R"
+    ],
+    [
+     "DE",
+     72.5,
+     73.7,
+     "Menina com o braço para fora da janela do carro",
+     "R"
+    ],
+    [
+     "BH",
+     271.3,
+     274.7,
+     "Folhas ao sol",
+     "R"
+    ],
+    [
+     "VI",
+     115.9,
+     117.3,
+     "Terra vista da órbita",
+     ""
+    ]
+   ],
+   ""
+  ],
+  [
+   25,
+   263.8,
+   4.1,
+   "Do espaço à superfície terrestre.",
+   [
+    [
+     "SI",
+     51.5,
+     54.0,
+     "Satélite contra o sol",
+     ""
+    ],
+    [
+     "TE",
+     12.2,
+     13.5,
+     "Montanha e floresta acima das nuvens",
+     "0,8x"
+    ]
+   ],
+   ""
+  ],
+  [
+   26,
+   267.9,
+   4.1,
+   "Transformamos observações em conhecimento.",
+   [
+    [
+     "SI",
+     36.6,
+     40.7,
+     "Radar do porto de Roterdã com detecções marcadas",
+     ""
+    ]
+   ],
+   ""
+  ],
+  [
+   27,
+   272.0,
+   4.7,
+   "Conhecimento em capacidade de decisão.",
+   [
+    [
+     "IS",
+     23.2,
+     27.9,
+     "Analista aponta navio na imagem de radar",
+     "R"
+    ]
+   ],
+   ""
+  ],
+  [
+   28,
+   276.7,
+   3.0,
+   "LOVAC. ICEYE.",
+   [
+    [
+     "--",
+     0,
+     3.0,
+     "Logos LOVAC e ICEYE em fundo escuro",
+     ""
+    ]
+   ],
+   "Assinatura"
+  ],
+  [
+   29,
+   279.7,
+   5.5,
+   "Uma nova perspectiva para proteger o que construímos.",
+   [
+    [
+     "TE",
+     1.0,
+     6.5,
+     "Terra iluminada pelo sol",
+     ""
+    ]
+   ],
+   "Na tela: Tecnologia ICEYE. Inteligência LOVAC."
+  ]
+ ]
+}
