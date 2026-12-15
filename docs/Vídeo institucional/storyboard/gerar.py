@@ -43,9 +43,9 @@ figcaption{{padding:8px 10px;font-size:13px}}.m{{color:#9aa4b2}}code{{font-size:
 <li><b>Legendas gravadas:</b> os filmes marcados com “recortar 80%” têm legenda em inglês gravada na imagem. O recorte (80% da largura e da altura, encostado no alto) tira a legenda; a fonte é 720p, então a imagem fica um pouco mais macia em 1080p.</li>
 <li><b>Texto em inglês na tela:</b> 09-1, 09-3, 10-2, 11-1, 11-4, 13-1, 19-3 (G1), 21-3 e 22 têm rótulos em inglês (mapas, “We defend Europe”, “Flooding, Brazil”). Cobrir com o texto em português ou aceitar como imagem técnica.</li>
 <li><b>Topos do site</b> (TD, TN, TF, TQ, TR, TA) têm formato 2,17:1: ajustar para 16:9 (ampliar ou barras).</li>
-<li><b>Sem imagem nos vídeos da ICEYE:</b> deslizamento de terra (usada avalanche), Alemanha, Polônia, Suécia e Grécia (usados fronteira leste, Báltico e Mediterrâneo), cerimônias de prêmios (usar os selos de <code>midia/premios/</code>) e o discurso de Ursula von der Leyen (pedir a imagem oficial ao serviço audiovisual da Comissão Europeia).</li>
+<li><b>Sem imagem nos vídeos da ICEYE:</b> Alemanha, Polônia, Suécia e Grécia (usados fronteira leste, Báltico e Mediterrâneo), cerimônias de prêmios (usar os selos de <code>midia/premios/</code>) e o discurso de Ursula von der Leyen (pedir a imagem oficial ao serviço audiovisual da Comissão Europeia).</li>
 <li><b>Números a conferir antes de ir para a tela:</b> “84 satélites” (a apresentação FEDERASUL diz 87) e “25 nações”.</li>
-<li>Planos 01 e 29 abrem do preto (fade natural do filme).</li></ul></div>
+<li><b>Sem repetição:</b> nenhuma cena aparece duas vezes (vários filmes da ICEYE reaproveitam as mesmas tomadas; as repetidas foram trocadas).</li><li>Planos 01 e 29 abrem do preto (fade natural do filme).</li></ul></div>
 {"".join(cards)}
 <div class="box"><h2>Fontes (siglas)</h2><ul>{leg}</ul></div>
 <p class="sub">Arquivo de edição: <code>planos.csv</code> (bloco, plano, tempo no vídeo final, arquivo, entrada e saída na fonte, tratamento).</p>

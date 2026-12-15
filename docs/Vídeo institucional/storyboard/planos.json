@@ -265,13 +265,13 @@
      4.7,
      7.9,
      "Frente de fogo avançando no campo, fumaça",
-     ""
+     "R"
     ],
     [
      "VI",
-     88.0,
-     90.3,
-     "Encosta de montanha desabando (avalanche)",
+     32.5,
+     34.8,
+     "Encosta desabando: deslizamento de rocha e poeira, vista de cima",
      ""
     ],
     [
@@ -296,7 +296,7 @@
      "R"
     ]
    ],
-   "Não há cena de deslizamento de terra; a avalanche é a mais próxima"
+   ""
   ],
   [
    5,
@@ -365,10 +365,10 @@
      ""
     ],
     [
-     "DW",
-     20.6,
-     24.6,
-     "Satélites da constelação em órbita (NRO)",
+     "SE",
+     25.7,
+     28.0,
+     "Satélite ICEYE em órbita, sol no horizonte (NRO)",
      "R"
     ],
     [
@@ -381,7 +381,7 @@
     [
      "IS",
      0.6,
-     7.8,
+     9.5,
      "Unidade militar camuflada e operador diante da tela (Exército)",
      "R"
     ]
@@ -662,17 +662,10 @@
      ""
     ],
     [
-     "SI",
-     54.0,
-     56.5,
-     "Satélite ICEYE passando sobre as nuvens",
-     ""
-    ],
-    [
      "TQ",
      9.8,
-     11.3,
-     "Fumaça negra cobrindo o incêndio",
+     13.8,
+     "Fumaça negra cobrindo a frente de fogo",
      "R"
     ],
     [
@@ -729,16 +722,9 @@
    "Em setembro de 2026, no Parlamento Europeu, a presidente da Comissão Europeia, Ursula von der Leyen, apresentou a ICEYE como exemplo do futuro tecnológico europeu.",
    [
     [
-     "MS",
-     78.6,
-     82.0,
-     "Cidade europeia ao amanhecer, vista aérea",
-     "R"
-    ],
-    [
      "--",
      0,
-     7.1,
+     10.5,
      "Imagem oficial do discurso (serviço audiovisual da Comissão Europeia), com crédito",
      ""
     ],
@@ -750,7 +736,7 @@
      ""
     ]
    ],
-   "Não há imagem do discurso nos vídeos da ICEYE"
+   "Não há imagem do discurso nos vídeos da ICEYE; a imagem oficial cobre a maior parte do trecho"
   ],
   [
    22,
@@ -817,10 +803,10 @@
      ""
     ],
     [
-     "SI",
-     43.8,
-     45.6,
-     "Rio na floresta, vista aérea",
+     "TG",
+     0.0,
+     1.8,
+     "Dutos e instalações industriais vistos de cima",
      ""
     ]
    ],
