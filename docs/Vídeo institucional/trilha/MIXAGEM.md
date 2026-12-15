@@ -23,7 +23,7 @@ Trilha de fundo do vídeo institucional LOVAC + ICEYE (storyboard em `../storybo
 |---|---|---|---|
 | 1 | 1:06,08 | 07 | 66,08 s → 24,30 s |
 | 2 | 2:33,85 | 14 (durante a pergunta) | 111,97 s → 74,94 s |
-| 3 | 3:47,16 | 23 | 148,13 s → 126,44 s |
+| 3 | 3:47,16 | 22 | 148,13 s → 126,44 s |
 
 As três voltas somam 75 ms a mais que o necessário. Para fechar a conta, o trecho do vídeo entre 0:12 e 4:15 foi reamostrado em 0,03 %, o equivalente a meio centésimo de semitom, impossível de ouvir. Conferido no espectrograma e na curva de ataques: nas três emendas a batida segue regular e a textura não muda. **Não pôr corte seco de som nem efeito sonoro nesses pontos.**
 

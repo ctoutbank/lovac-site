@@ -1019,5 +1019,73 @@
    ],
    "Encerramento sem narração: fade de 1 s a partir do 29-1 para a cartela (só trilha)"
   ]
- ]
+ ],
+ "trilha": {
+  "arquivo": "docs/Vídeo institucional/trilha/trilha-editada.wav (gerado por montar-trilha.py; mp3 de conferência ao lado)",
+  "original": "docs/Vídeo institucional/trilha/The_Final_Stand-original.mp3",
+  "emendas": [
+   [
+    66.083,
+    41.787
+   ],
+   [
+    111.965,
+    37.028
+   ],
+   [
+    148.131,
+    21.687
+   ]
+  ],
+  "pontos": [
+   [
+    0.0,
+    "entrada da música (início da original)"
+   ],
+   [
+    9.46,
+    "primeiro impacto"
+   ],
+   [
+    66.08,
+    "emenda 1 (inaudível)"
+   ],
+   [
+    153.4,
+    "música −6 dB na pergunta"
+   ],
+   [
+    153.85,
+    "emenda 2 (inaudível)"
+   ],
+   [
+    157.7,
+    "música volta cheia com “ICEYE.”"
+   ],
+   [
+    221.6,
+    "+2 dB na virada para a LOVAC"
+   ],
+   [
+    227.16,
+    "emenda 3 (inaudível)"
+   ],
+   [
+    258.4,
+    "pausa da música"
+   ],
+   [
+    265.9,
+    "volta da música"
+   ],
+   [
+    282.44,
+    "último impacto"
+   ],
+   [
+    289.2,
+    "fim da música e do vídeo"
+   ]
+  ]
+ }
 }

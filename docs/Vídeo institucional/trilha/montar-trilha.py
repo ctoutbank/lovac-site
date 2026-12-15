@@ -13,7 +13,7 @@ de 140 ms que termina 10 ms antes de um ataque, que já vem da passagem nova.
   emenda   música: sai de -> volta para   vídeo
   1        66,083 -> 24,296               1:06,08 (bloco 07)
   2        111,965 -> 74,937              2:33,7  (bloco 14, na pergunta)
-  3        148,131 -> 126,444             3:46,9  (bloco 23)
+  3        148,131 -> 126,444             3:46,9  (bloco 22)
 
 As três voltas somam 100,502 s, 75 ms a mais que o necessário. A sobra é tirada de
 forma inaudível: o trecho entre 0:12 e 4:15 do vídeo é reamostrado em 0,03 % (meio
