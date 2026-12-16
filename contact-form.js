@@ -89,7 +89,6 @@
       var sel = form.querySelector('[name="interesse"]');
       // Título e texto do modal são sempre os padrões, em todas as páginas (pedido do responsável em 16/12/2026):
       // LV_FORM só acrescenta a lista de interesses e o setor enviado com a mensagem.
-      h.textContent = top0; sb.innerHTML = sub0; k.textContent = k0;
       if (!F) { if (sel) sel.parentNode.removeChild(sel); return; }
       if (!sel && F.i && F.i.length) {
         sel = document.createElement("select"); sel.name = "interesse"; sel.className = "cf-int"; sel.setAttribute("aria-label", tx(["Interesse", "Interest"]));
@@ -99,8 +98,25 @@
         F.i.map(function (o) { var t = tx(o); return '<option value="' + t.replace(/"/g, "&quot;") + '">' + t + "</option>"; }).join("");
     }
 
+    // Idioma: guarda os textos em português e, a cada abertura, aplica o espanhol (LV_ES_DICT) quando o site está em "es".
+    var i18n = [].slice.call(ov.querySelectorAll("#lovac-cf .cf-sub span, .cf-send")).map(function (el) { return [el, "t", el.textContent]; });
+    [].slice.call(ov.querySelectorAll("[placeholder]")).forEach(function (el) { i18n.push([el, "placeholder", el.getAttribute("placeholder")]); });
+    [].slice.call(ov.querySelectorAll("[aria-label]")).forEach(function (el) { i18n.push([el, "aria-label", el.getAttribute("aria-label")]); });
+    function applyLang() {
+      ov.querySelector(".cf-k").textContent = tx(k0);
+      ov.querySelector("#lovac-cf-top h3").textContent = tx(top0);
+      i18n.forEach(function (x) {
+        var el = x[0];
+        if (x[1] === "t") { if (!(el === sendBtn && sendBtn.disabled)) el.textContent = tx(x[2]); }
+        else if (el.isConnected) el.setAttribute(x[1], tx(x[2]));
+      });
+    }
+
+    applyLang();
+
     function open() {
       applySector();
+      applyLang();
       // Sempre abre como modal centralizado, mesmo onde o formulário está embutido (home).
       if (inline && !modal) {
         home = ov.parentNode;
@@ -175,11 +191,11 @@
       }
       if (!data.nome || !data.email || !data.mensagem) {
         msg.className = "cf-msg err";
-        msg.textContent = "Preencha os campos de nome, e-mail e mensagem.";
+        msg.textContent = tx("Preencha os campos de nome, e-mail e mensagem.");
         return;
       }
       sendBtn.disabled = true;
-      sendBtn.textContent = "Enviando…";
+      sendBtn.textContent = tx("Enviando…");
       fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -193,16 +209,16 @@
         .then(function (res) {
           if (!res.ok) throw new Error(res.j.error || "Não foi possível enviar a mensagem.");
           msg.className = "cf-msg ok";
-          msg.textContent = "Mensagem enviada. Retornaremos em breve.";
+          msg.textContent = tx("Mensagem enviada. Retornaremos em breve.");
           form.reset();
         })
         .catch(function (err) {
           msg.className = "cf-msg err";
-          msg.textContent = err.message || "Não foi possível enviar a mensagem. Tente novamente.";
+          msg.textContent = tx(err.message || "Não foi possível enviar a mensagem. Tente novamente.");
         })
         .finally(function () {
           sendBtn.disabled = false;
-          sendBtn.textContent = "Enviar";
+          sendBtn.textContent = tx("Enviar");
         });
     });
   }
