@@ -9,3 +9,7 @@ midia/**/v[0-9].mp4
 
 # trilha do video institucional: o WAV editado sai do script (83 MB)
 docs/V*deo institucional/trilha/*.wav
+docs/V*deo institucional/previa/seg/
+docs/V*deo institucional/previa/*.npy
+docs/V*deo institucional/previa/corpo.mp4
+docs/V*deo institucional/previa/video.mp4
