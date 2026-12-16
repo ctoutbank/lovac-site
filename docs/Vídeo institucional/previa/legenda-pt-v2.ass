@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 960
+PlayResY: 540
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter Medium,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.0,1.0,2,120,120,26,1
+Style: C,Inter,15,&H90FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.6,0,9,20,24,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.25,0:00:09.41,L,,0,0,0,,Um mundo que precisa proteger o que construiu.
+Dialogue: 0,0:00:09.69,0:00:14.09,L,,0,0,0,,O mundo levou gerações para construir cidades, desenvolver economias,
+Dialogue: 0,0:00:14.25,0:00:17.81,L,,0,0,0,,estabelecer infraestruturas e transformar territórios.
+Dialogue: 0,0:00:18.19,0:00:20.77,L,,0,0,0,,Mas, em poucas horas,
+Dialogue: 0,0:00:20.95,0:00:24.27,L,,0,0,0,,uma catástrofe pode comprometer décadas de desenvolvimento.
+Dialogue: 0,0:00:24.77,0:00:29.34,L,,0,0,0,,Enchentes, incêndios florestais, deslizamentos e eventos climáticos extremos
+Dialogue: 0,0:00:29.35,0:00:35.21,L,,0,0,0,,desafiam governos e grandes organizações a proteger seus dois maiores ativos:
+Dialogue: 0,0:00:35.38,0:00:37.59,L,,0,0,0,,a vida e o patrimônio.
+Dialogue: 0,0:00:37.87,0:00:42.83,L,,0,0,0,,Conhecer o território deixou de ser apenas uma capacidade tecnológica.
+Dialogue: 0,0:00:43.13,0:00:49.17,L,,0,0,0,,Tornou-se um instrumento estratégico de segurança, soberania e proteção da economia.
+Dialogue: 0,0:00:49.35,0:00:52.59,L,,0,0,0,,E as grandes nações do mundo compreenderam isso.
+Dialogue: 0,0:00:52.77,0:00:57.35,L,,0,0,0,,Nos Estados Unidos, a Força Espacial, o National Reconnaissance Office,
+Dialogue: 0,0:00:57.47,0:01:03.92,L,,0,0,0,,a NOAA e o Exército americano passaram a incorporar o radar satelital comercial às suas estratégias.
+Dialogue: 0,0:01:03.93,0:01:10.31,L,,0,0,0,,Em 2024, a NASA ampliou seu programa de aquisição de dados comerciais de observação da Terra,
+Dialogue: 0,0:01:10.37,0:01:14.49,L,,0,0,0,,com contratos que podem alcançar 476 milhões de dólares.
+Dialogue: 0,0:01:15.17,0:01:19.36,L,,0,0,0,,Em 2025, a OTAN passou a receber dados de radar satelital
+Dialogue: 0,0:01:19.37,0:01:22.43,L,,0,0,0,,em seu quartel-general e no Comando Aliado de Operações.
+Dialogue: 0,0:01:22.71,0:01:27.74,L,,0,0,0,,A Alemanha estabeleceu um contrato de aproximadamente 1,7 bilhão de euros
+Dialogue: 0,0:01:27.75,0:01:32.06,L,,0,0,0,,para ampliar a capacidade de reconhecimento espacial de suas Forças Armadas.
+Dialogue: 0,0:01:32.07,0:01:36.77,L,,0,0,0,,Polônia, Finlândia, Suécia, Países Baixos, Portugal
+Dialogue: 0,0:01:36.81,0:01:41.79,L,,0,0,0,,e Grécia avançaram na construção de suas capacidades soberanas de observação terrestre.
+Dialogue: 0,0:01:42.15,0:01:45.57,L,,0,0,0,,As grandes seguradoras globais seguiram o mesmo caminho.
+Dialogue: 0,0:01:45.75,0:01:51.90,L,,0,0,0,,Swiss Re, AXA e Sompo Japan incorporaram a inteligência satelital às suas operações
+Dialogue: 0,0:01:51.91,0:01:54.99,L,,0,0,0,,para dimensionar catástrofes,
+Dialogue: 0,0:01:55.17,0:02:00.18,L,,0,0,0,,identificar patrimônios atingidos e acelerar a recuperação de pessoas e empresas.
+Dialogue: 0,0:02:00.19,0:02:03.81,L,,0,0,0,,O que todas essas organizações têm em comum?
+Dialogue: 0,0:02:04.13,0:02:05.12,L,,0,0,0,,ICEYE.
+Dialogue: 0,0:02:05.13,0:02:08.43,L,,0,0,0,,A maior constelação de radar satelital do planeta.
+Dialogue: 0,0:02:08.79,0:02:11.89,L,,0,0,0,,84 satélites lançados desde 2018.
+Dialogue: 0,0:02:12.19,0:02:15.05,L,,0,0,0,,Tecnologia utilizada por 25 nações.
+Dialogue: 0,0:02:15.45,0:02:18.96,L,,0,0,0,,Capacidade de observar a superfície terrestre independentemente do horário,
+Dialogue: 0,0:02:18.97,0:02:23.95,L,,0,0,0,,através de nuvens e fumaça, com resolução de até 25 centímetros.
+Dialogue: 0,0:02:24.35,0:02:29.34,L,,0,0,0,,Uma trajetória reconhecida por 10 prêmios e quatro rankings internacionais,
+Dialogue: 0,0:02:29.35,0:02:35.62,L,,0,0,0,,da indústria espacial aos mercados de seguros da Ásia, da Europa e dos Estados Unidos,
+Dialogue: 0,0:02:35.63,0:02:39.11,L,,0,0,0,,incluindo o reconhecimento concedido pelo presidente da Finlândia.
+Dialogue: 0,0:02:39.41,0:02:43.39,L,,0,0,0,,Em setembro de 2026, no Parlamento Europeu,
+Dialogue: 0,0:02:43.57,0:02:46.22,L,,0,0,0,,a presidente da Comissão Europeia, Ursula von der Leyen,
+Dialogue: 0,0:02:46.23,0:02:50.71,L,,0,0,0,,apresentou a ICEYE como exemplo do futuro tecnológico europeu.
+Dialogue: 0,0:02:50.97,0:02:56.05,L,,0,0,0,,E agora, essa capacidade está ao alcance do Brasil por meio da LOVAC.
+Dialogue: 0,0:02:56.11,0:03:02.25,L,,0,0,0,,Assim como nossa tecnologia integra as estratégias de grandes nações e organizações internacionais,
+Dialogue: 0,0:03:02.39,0:03:08.31,L,,0,0,0,,queremos contribuir para os projetos e as conquistas dos governos e das organizações brasileiras.
+Dialogue: 0,0:03:08.77,0:03:15.77,L,,0,0,0,,Colocar a experiência de quem observa o mundo a partir do espaço a serviço do desenvolvimento do Brasil,
+Dialogue: 0,0:03:15.87,0:03:24.41,L,,0,0,0,,construindo alianças institucionais capazes de preservar conquistas, ampliar horizontes e proteger o futuro das próximas gerações.
+Dialogue: 0,0:03:24.55,0:03:27.07,L,,0,0,0,,Do espaço à superfície terrestre.
+Dialogue: 0,0:03:27.09,0:03:30.04,L,,0,0,0,,Transformamos observações em conhecimento.
+Dialogue: 0,0:03:30.05,0:03:34.35,L,,0,0,0,,Conhecimento em capacidade de decisão.
+Dialogue: 0,0:03:34.71,0:03:36.73,L,,0,0,0,,LOVAC. ICEYE.
+Dialogue: 0,0:03:36.77,0:03:40.13,L,,0,0,0,,Uma nova perspectiva para proteger o que construímos.
+Dialogue: 0,0:02:39.09,0:02:48.07,C,,0,0,0,,Imagem: Comissão Europeia
