@@ -21,7 +21,7 @@ export async function onRequestPost({ request, env }) {
   } catch {
     body = {};
   }
-  const { nome, email, mensagem, empresa, telefone, website } = body || {};
+  const { nome, email, mensagem, empresa, telefone, website, setor, interesse, pagina } = body || {};
 
   // Honeypot anti-spam: bots preenchem "website"; humanos não veem o campo.
   if (website) return json({ ok: true });
@@ -46,7 +46,7 @@ export async function onRequestPost({ request, env }) {
       from: env.CONTACT_FROM || "LOVAC Site <noreply@consolle.one>",
       to: [to],
       reply_to: email,
-      subject: `Novo contato pelo site LOVAC — ${nome}`,
+      subject: `Novo contato pelo site LOVAC${setor ? ` [${String(setor).slice(0, 80)}]` : ""} — ${nome}`,
       html: `
         <div style="font-family:Arial,sans-serif;font-size:14px;color:#111">
           <h2 style="margin:0 0 12px">Novo contato pelo site</h2>
@@ -54,6 +54,9 @@ export async function onRequestPost({ request, env }) {
           <p><b>E-mail:</b> ${esc(email)}</p>
           ${telefone ? `<p><b>Telefone:</b> ${esc(telefone)}</p>` : ""}
           ${empresa ? `<p><b>Empresa:</b> ${esc(empresa)}</p>` : ""}
+          ${setor ? `<p><b>Setor:</b> ${esc(setor)}</p>` : ""}
+          ${interesse ? `<p><b>Interesse:</b> ${esc(interesse)}</p>` : ""}
+          ${pagina ? `<p><b>Página:</b> ${esc(pagina)}</p>` : ""}
           <p><b>Mensagem:</b></p>
           <p style="white-space:pre-wrap;background:#f4f4f4;padding:12px;border-radius:6px">${esc(mensagem)}</p>
           <hr style="border:none;border-top:1px solid #ddd;margin:16px 0">

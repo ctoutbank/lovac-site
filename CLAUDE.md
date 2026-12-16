@@ -282,6 +282,22 @@ devolve 404 para `CLAUDE.md`, `README.md`, `docs/`, `package.json`, `vercel.json
 `api/contact.js`. Qualquer novo arquivo interno vai em `docs/` ou entra nessa lista.
 
 ## Decisões de conteúdo já tomadas
+- **Bancos segue a página da ICEYE, no padrão das páginas de setor (regra fixa, pedido do responsável em 14/12/2026):** `/setores/bancos/`
+  usa **só a sequência e os textos de https://www.iceye.com/solutions/banking**, montados com os blocos comuns do `corpPage`, como Energia:
+  topo com "Quem já usa a tecnologia ICEYE" (Cotality, AXA, Swiss Re, as organizações da página da ICEYE; logos alinhados à esquerda,
+  `clients.left`) → Como os principais bancos usam os dados (`uses`, logo abaixo do topo, pedido de 14/12/2026) + cinco diferenciais (`feats`)
+  num só bloco de 10 cards em 5 colunas (`cols:5`), textos sintéticos de ~145 caracteres (pedido de 14/12/2026) → vídeo
+  (`CORP_EXTRA.bancos.film`, posição por `filmAfter`) → Da projeção de riscos à comprovação dos impactos (`two`) → Observação sob nuvens e fumaça / Identifique garantias e tomadores (`pair`)
+  → ilustração SAR → 450+ / 40+ / 40+ → relatórios de
+  enchentes → projetos do setor (`CORP_EXTRA.bancos.projs`) → Fale com nossos especialistas. As notícias relacionadas da ICEYE ficam de fora
+  (regra de não mostrar blog/notícias). A ordem fica em `bancosData(o)` (logo antes de `corpPage`). Os renderizadores e animações das
+  versões anteriores (`auth`, `impact`, `ps`, `apps`, `tech`, `rel`, `mgsec`/`bkMgSvg`) continuam no `site.js`, sem uso.
+- **Textos do mesmo tamanho na mesma seção (regra fixa, pedido do responsável em 14/12/2026):** em toda seção com vários cards,
+  itens ou colunas, os textos equivalentes (títulos com títulos, descrições com descrições) têm o mesmo número de caracteres
+  (diferença de até ~10%), escritos de forma sintética, em PT, EN e ES. Vale para textos novos e para os que forem alterados.
+- **Formulário comercial por setor (14/12/2026):** a página define `window.LV_FORM = {setor, t, s, i:[...]}` (pares `[pt, en]`); o
+  `contact-form.js` troca sobretítulo, título e subtítulo do modal e acrescenta a lista "Qual é o seu interesse?". O envio leva `setor`,
+  `interesse` e `pagina`, que o `functions/api/contact.js` põe no assunto e no corpo do e-mail. Sem `LV_FORM`, o modal é o padrão.
 - **Uma página por assunto (regra fixa):** o mesmo tema não fica em duas páginas. Queimadas e Incêndios florestais viraram uma página só (`/solucoes/queimadas/`): os blocos de `DEF_USE.incendios` entram nela pelo campo `blk` de `SOL_HUBS` (`useCasePage(chave,{noHero:1,blocks})`), depois das soluções, sem o topo nem as chamadas de contato repetidas.
 - **Vídeos no corpo das páginas (regra fixa, dez/2026):** todo vídeo abaixo do topo ocupa a largura da página, quebrando a sequência dos blocos (`lvVideos` em `site.js`, roda depois de cada `render()`). Vídeo de conteúdo (com controles ou sem loop) vai na largura toda logo depois do texto; animação em loop ao lado de texto curto (até ~560 caracteres) vira faixa com o texto por cima, no estilo do topo; texto longo fica antes e o vídeo vem abaixo. Barra discreta no canto: play/pausa, progresso, tempo e ícone de som (o ícone some se o vídeo não tem áudio). Os vídeos tocam ao chegar na rolagem (metade visível) e pausam ao sair; os de conteúdo tentam começar com som. O navegador só libera som depois do primeiro clique ou toque na página: até lá o vídeo toca mudo e o ícone de som pisca; o primeiro clique liga o som. Ficam de fora: vídeos de topo, pares de vídeos lado a lado (`cu-two`), vídeos do YouTube e **vídeos com rótulos, mapas, números ou datas gravados na imagem**, que ficam no formato original, com o texto ao lado (lista de arquivos no `lvVideos`: aeródromo, naval, Golfo de Omã, Mar do Norte, Finlândia, bases, infraestrutura e tanques de Roterdã). Vídeo novo com marcações gravadas entra nessa lista.
 

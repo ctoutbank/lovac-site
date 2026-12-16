@@ -1,0 +1,65 @@
+/* Escopo exclusivo da página bancária. Sem alterações no header, menu e rodapé. */
+.lv-bank{padding:clamp(56px,7vw,100px) 0;background:#080c15;color:#e8edf5;scroll-margin-top:100px}
+.lv-bank-light{background:#eef1f5;color:#182433}
+.lv-bank .wrap{box-sizing:border-box}
+.lv-bank h2{max-width:850px;margin:0 0 20px;font-size:clamp(29px,3.4vw,46px);line-height:1.1;font-weight:400;color:inherit}
+.lv-bank h3{font-size:clamp(19px,1.7vw,23px);font-weight:500;line-height:1.3;margin:0 0 12px;color:inherit}
+.lv-bank p,.lv-bank li{font-size:16px;line-height:1.65;color:#c6d1e1;margin:0 0 10px}
+.lv-bank-light p,.lv-bank-light li{color:#435568}
+.lv-bank .lv-bank-lead{max-width:780px;margin-bottom:30px;font-size:18px}
+.lv-bank-image{margin:0;position:relative;min-width:0}
+.lv-bank-image img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#121c2b}
+.lv-bank-image figcaption{font-size:11px;line-height:1.3;color:#93a8c3;padding:7px 1px 0}
+.lv-bank-light .lv-bank-image figcaption{color:#586d83}
+.lv-bank-impact{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:center}
+.lv-bank-metrics{display:grid;gap:0}
+.lv-bank-metrics>div{padding:16px 0;border-bottom:1px solid #cad4df}
+.lv-bank-metrics>div:last-child{border:0}
+.lv-bank-metrics strong{display:block;font-size:clamp(32px,4vw,54px);font-weight:400;line-height:1.1;color:#1b5683;margin-bottom:8px}
+.lv-bank-metrics p{margin:0;max-width:420px}
+.lv-bank .lv-bank-note{max-width:960px;margin:24px 0 0;font-size:13px;line-height:1.65}
+.lv-bank-note a,.lv-bank-link-row a{color:#a9c9f5!important;text-decoration:underline;text-underline-offset:3px}
+.lv-bank-light .lv-bank-note a,.lv-bank-light .lv-bank-link-row a{color:#23588d!important}
+.lv-bank-challenges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.lv-bank-challenges article{display:flex;flex-direction:column;border:1px solid #29374a;border-radius:14px;overflow:hidden;background:#0c1421}
+.lv-bank-challenges .lv-bank-image img{border-radius:0}
+.lv-bank-challenges .lv-bank-image figcaption{padding:8px 20px 0}
+.lv-bank-challenges article>div{padding:24px;flex:1;display:flex;flex-direction:column}
+.lv-bank-challenges article>div>p b,.lv-bank-solution p b,.lv-bank-product article>div p b{display:block;font-weight:600;color:#e0e8f4;font-size:13px;margin-bottom:3px}
+.lv-bank-solution{margin-top:auto;padding-top:16px;border-top:1px solid #385269}
+.lv-bank-solution p{margin-bottom:0}
+.lv-bank-solution p b,.lv-bank-product article>div p b{color:#7ed7d0}
+.lv-bank-three,.lv-bank-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.lv-bank-three article,.lv-bank-flow article{background:#fff;border:1px solid #d2dbe4;border-radius:14px;overflow:hidden}
+.lv-bank-three article>div,.lv-bank-flow article>div{padding:22px}
+.lv-bank-three img,.lv-bank-flow img{border-radius:0}
+.lv-bank-three strong{display:block;color:#1b5683;margin-bottom:12px}
+.lv-bank-three ul{margin:0;padding-left:19px}
+.lv-bank-three li{margin-bottom:5px;font-size:15px}
+.lv-bank-product,.lv-bank-audiences{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.lv-bank-product article,.lv-bank-audiences article{padding:22px;border:1px solid #29374a;border-radius:12px;background:#0c1421}
+.lv-bank-product article{display:flex;flex-direction:column}
+.lv-bank-product article>div{margin-top:auto;border-top:1px solid #304257;padding-top:12px}
+.lv-bank-product article>div p{margin-bottom:0;font-size:14px}
+.lv-bank-product article h3,.lv-bank-audiences article h3{font-size:19px}
+.lv-bank-flow{grid-template-columns:repeat(4,minmax(0,1fr))}
+.lv-bank-flow article .lv-bank-image figcaption{padding:7px 14px 0}
+.lv-bank-step{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;background:#e2ebf5;color:#1c517b;border-radius:50%;font-weight:600;margin-bottom:12px}
+.lv-bank-flow article h3{font-size:19px}
+@media(min-width:701px){#funcionamento .lv-bank-flow article h3{min-height:2.6em}}
+.lv-bank-audiences p{font-size:15px;margin:0}
+.lv-bank-compare{border:1px solid #c9d4df;border-radius:12px;overflow:hidden}
+.lv-bank-compare table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:16px;color:#27374a}
+.lv-bank-compare th,.lv-bank-compare td{width:50%;padding:16px 20px;border-bottom:1px solid #c9d4df;text-align:left;vertical-align:top;overflow-wrap:anywhere;line-height:1.5}
+.lv-bank-compare th{background:#dce5ef;font-weight:600}
+.lv-bank-compare th+th,.lv-bank-compare td+td{border-left:1px solid #c9d4df;color:#154b73;background:#f8fbfe}
+.lv-bank-compare tr:last-child td{border-bottom:0}
+.lv-bank .lv-bank-benefit{margin:20px 0 0;padding:18px 22px;border-left:3px solid #28668b;background:#e1eaf4;color:#1d3b52}
+.lv-bank-action{display:inline-flex;align-items:center;gap:12px;margin:24px 0 0;background:#c9ddfa;color:#0d2038!important;border-radius:5px;padding:14px 22px;text-decoration:none;font-weight:600}
+.lv-bank-action:hover,.lv-bank-action:focus-visible{background:#fff}
+.lv-bank-link-row{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px}
+.lv-bank-paired .lv-bank-image{margin:0 0 20px}
+.lv-bank-paired .lv-bank-image figcaption{color:#9daec6}
+@media(max-width:1050px){.lv-bank-product,.lv-bank-audiences,.lv-bank-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.lv-bank-impact,.lv-bank-challenges,.lv-bank-three,.lv-bank-flow{grid-template-columns:1fr;gap:16px}.lv-bank-product,.lv-bank-audiences{grid-template-columns:1fr}.lv-bank-challenges article>div{padding:20px}.lv-bank-compare th,.lv-bank-compare td{padding:12px 10px;font-size:14px}.lv-bank h2{font-size:30px}.lv-bank-three article>div,.lv-bank-flow article>div{padding:20px}}
+@media(min-width:701px){.lv-bank-impact{align-items:stretch}.lv-bank-impact{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.lv-bank-impact .lv-bank-image{min-height:340px;overflow:hidden;border-radius:12px}.lv-bank-impact .lv-bank-image img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 50%}.lv-bank-impact .lv-bank-metrics>div:first-child{padding-top:0}.lv-bank-impact .lv-bank-metrics>div:last-child{padding-bottom:0}}
