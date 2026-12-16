@@ -39,6 +39,6 @@ pk=np.abs(mix).max()
 if pk>0.89: mix*=0.89/pk
 print("voz -16 LUFS; mix integrado %.1f LUFS; pico %.1f dBFS"%(meter.integrated_loudness(mix),20*np.log10(np.abs(mix).max())))
 w=out_f+".wav"; sf.write(w,mix,SR,subtype="PCM_16")
-subprocess.run(["ffmpeg","-v","error","-y","-i",video_f,"-i",w,"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","128k","-shortest","-movflags","+faststart",out_f],check=True)
+subprocess.run(["ffmpeg","-v","error","-y","-i",video_f,"-i",w,"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","320k","-shortest","-movflags","+faststart",out_f],check=True)
 os.remove(w)
 np.save(out_f+".ganho.npy",g)
