@@ -35,7 +35,7 @@ P = [
  (Wd(119.06), "TD", 6.8, ""),
  (Wd(122.54), "SH", 3.0, ""), (Wd(123.68), "VI", 21.28, ""),
  (Wd(125.94), "VI", 2.0, ""),
- (Wd(129.2), "TE", 63.84, ""), (Wd(132.72), "TQ", 9.92, "R"), (Wd(134.62), "G1", 3.0, ""),
+ (Wd(129.2), "TE", 63.84, "R6"), (Wd(132.72), "TQ", 9.92, "R"), (Wd(134.62), "G1", 3.0, ""),
  (Wd(138.1), "BH", 208.12, "R"), (Wd(140.36), "C3", 0, "Z"), (Wd(149.38), "BH", 46.32, "R"),
  (Wd(153.16), "EU", 81.55, ""), (Wd(157.32), "EU", 6.0, ""), (Wd(160.52), "EU", 87.05, ""), (Wd(162.04), "FD", 2.9, ""),
  (Wd(164.72), "BH", 170.66, "R"), (Wd(168.1), "BH", 174.28, "R"),
@@ -95,7 +95,7 @@ lst = open(S + "seg/lista.txt", "w")
 def render(i, p, start_t, end_t, name):
     k = p["k"]; f = R + F[k][0]
     nf = round(end_t * FPS) - round(start_t * FPS)
-    crop = {"R": "crop=iw*0.8:ih*0.8:iw*0.1:0,", "R7": "crop=iw*0.72:ih*0.72:iw*0.14:0,"}.get(p["fl"], "")
+    crop = {"R": "crop=iw*0.8:ih*0.8:iw*0.1:0,", "R7": "crop=iw*0.72:ih*0.72:iw*0.14:0,", "R6": "crop=iw*0.66:ih*0.66:iw*0.30:0,"}.get(p["fl"], "")
     base = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS},format=yuv420p"
     out = S + f"seg/{name}.mp4"
     if f.endswith(".png"):
