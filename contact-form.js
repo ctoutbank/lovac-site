@@ -10,7 +10,7 @@
     "#lovac-cf{width:100%;max-width:460px;background:#0c1118;border:1px solid rgba(150,170,200,.18);border-radius:12px;padding:26px 26px 22px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,Arial,sans-serif}" +
     "#lovac-cf .cf-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8a96a6}" +
     "#lovac-cf h3{margin:6px 0 6px;font-size:22px;line-height:1.15;font-weight:600;letter-spacing:-.01em;color:#fff}" +
-    "#lovac-cf p.cf-sub{margin:0 0 18px;font-size:13px;line-height:1.55;color:#a3afc0}" +
+    "#lovac-cf p.cf-sub{margin:0 0 18px;font-size:13px;line-height:1.55;color:#a3afc0}#lovac-cf p.cf-sub span{display:block}" +
     "#lovac-cf label{display:block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:#6f7c8d;margin:14px 0 6px}" +
     "#lovac-cf input,#lovac-cf textarea,#lovac-cf select{width:100%;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(150,170,200,.18);border-radius:6px;padding:10px 12px;color:#eef2f7;font-size:13px;font-family:inherit;outline:none;transition:border-color .15s}" +
     "#lovac-cf input:focus,#lovac-cf textarea:focus{border-color:#d79a4e}" +
@@ -33,7 +33,7 @@
     '<div id="lovac-cf-top"><div class="cf-brand"><img class="cf-icon" src="/icon.png" alt="" width="56" height="56"><div>' +
     '<div class="cf-k">Canal aberto</div><h3>Fale com a LOVAC</h3></div></div>' +
     '<button type="button" class="cf-x" aria-label="Fechar">&times;</button></div>' +
-    '<p class="cf-sub">Conte qual risco você precisa enxergar. Retornamos pelo seu e-mail.</p>' +
+    '<p class="cf-sub"><span>Conte qual risco você precisa enxergar.</span><span>Retornamos pelo seu e-mail.</span></p>' +
     '<form id="lovac-cf-form" novalidate>' +
     '<input class="cf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
     '<div class="cf-fields"><div><input name="nome" type="text" required autocomplete="name" aria-label="Nome" placeholder="Nome completo"></div>' +
@@ -77,8 +77,8 @@
     var msg = ov.querySelector(".cf-msg");
     var sendBtn = ov.querySelector(".cf-send");
 
-    // Formulário por setor: a página define window.LV_FORM = {setor, t, s, i:[...]} (pares [pt, en]).
-    var top0 = ov.querySelector("#lovac-cf-top h3").textContent, sub0 = ov.querySelector(".cf-sub").textContent, k0 = ov.querySelector(".cf-k").textContent;
+    // Formulário por setor: a página define window.LV_FORM = {setor, i:[...]} (pares [pt, en]); t e s não são mais usados.
+    var top0 = ov.querySelector("#lovac-cf-top h3").textContent, sub0 = ov.querySelector(".cf-sub").innerHTML, k0 = ov.querySelector(".cf-k").textContent;
     function tx(a) {
       var pt = Array.isArray(a) ? a[0] : String(a || "");
       var es = false; try { es = localStorage.getItem("lovac.site.lang") === "es"; } catch (e) {}
@@ -87,8 +87,9 @@
     function applySector() {
       var F = window.LV_FORM, h = ov.querySelector("#lovac-cf-top h3"), sb = ov.querySelector(".cf-sub"), k = ov.querySelector(".cf-k");
       var sel = form.querySelector('[name="interesse"]');
-      if (!F) { h.textContent = top0; sb.textContent = sub0; k.textContent = k0; if (sel) sel.parentNode.removeChild(sel); return; }
-      k.textContent = tx(F.setor); h.textContent = tx(F.t); sb.textContent = tx(F.s);
+      // Título e texto do modal são sempre os padrões, em todas as páginas (pedido do responsável em 16/12/2026):
+      // LV_FORM só acrescenta a lista de interesses e o setor enviado com a mensagem.
+      if (!F) { if (sel) sel.parentNode.removeChild(sel); return; }
       if (!sel && F.i && F.i.length) {
         sel = document.createElement("select"); sel.name = "interesse"; sel.className = "cf-int"; sel.setAttribute("aria-label", tx(["Interesse", "Interest"]));
         form.insertBefore(sel, form.querySelector("textarea"));
@@ -97,8 +98,25 @@
         F.i.map(function (o) { var t = tx(o); return '<option value="' + t.replace(/"/g, "&quot;") + '">' + t + "</option>"; }).join("");
     }
 
+    // Idioma: guarda os textos em português e, a cada abertura, aplica o espanhol (LV_ES_DICT) quando o site está em "es".
+    var i18n = [].slice.call(ov.querySelectorAll("#lovac-cf .cf-sub span, .cf-send")).map(function (el) { return [el, "t", el.textContent]; });
+    [].slice.call(ov.querySelectorAll("[placeholder]")).forEach(function (el) { i18n.push([el, "placeholder", el.getAttribute("placeholder")]); });
+    [].slice.call(ov.querySelectorAll("[aria-label]")).forEach(function (el) { i18n.push([el, "aria-label", el.getAttribute("aria-label")]); });
+    function applyLang() {
+      ov.querySelector(".cf-k").textContent = tx(k0);
+      ov.querySelector("#lovac-cf-top h3").textContent = tx(top0);
+      i18n.forEach(function (x) {
+        var el = x[0];
+        if (x[1] === "t") { if (!(el === sendBtn && sendBtn.disabled)) el.textContent = tx(x[2]); }
+        else if (el.isConnected) el.setAttribute(x[1], tx(x[2]));
+      });
+    }
+
+    applyLang();
+
     function open() {
       applySector();
+      applyLang();
       // Sempre abre como modal centralizado, mesmo onde o formulário está embutido (home).
       if (inline && !modal) {
         home = ov.parentNode;
@@ -173,11 +191,11 @@
       }
       if (!data.nome || !data.email || !data.mensagem) {
         msg.className = "cf-msg err";
-        msg.textContent = "Preencha os campos de nome, e-mail e mensagem.";
+        msg.textContent = tx("Preencha os campos de nome, e-mail e mensagem.");
         return;
       }
       sendBtn.disabled = true;
-      sendBtn.textContent = "Enviando…";
+      sendBtn.textContent = tx("Enviando…");
       fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -191,16 +209,16 @@
         .then(function (res) {
           if (!res.ok) throw new Error(res.j.error || "Não foi possível enviar a mensagem.");
           msg.className = "cf-msg ok";
-          msg.textContent = "Mensagem enviada. Retornaremos em breve.";
+          msg.textContent = tx("Mensagem enviada. Retornaremos em breve.");
           form.reset();
         })
         .catch(function (err) {
           msg.className = "cf-msg err";
-          msg.textContent = err.message || "Não foi possível enviar a mensagem. Tente novamente.";
+          msg.textContent = tx(err.message || "Não foi possível enviar a mensagem. Tente novamente.");
         })
         .finally(function () {
           sendBtn.disabled = false;
-          sendBtn.textContent = "Enviar";
+          sendBtn.textContent = tx("Enviar");
         });
     });
   }
