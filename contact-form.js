@@ -77,7 +77,7 @@
     var msg = ov.querySelector(".cf-msg");
     var sendBtn = ov.querySelector(".cf-send");
 
-    // Formulário por setor: a página define window.LV_FORM = {setor, t, s, i:[...]} (pares [pt, en]).
+    // Formulário por setor: a página define window.LV_FORM = {setor, i:[...]} (pares [pt, en]); t e s não são mais usados.
     var top0 = ov.querySelector("#lovac-cf-top h3").textContent, sub0 = ov.querySelector(".cf-sub").textContent, k0 = ov.querySelector(".cf-k").textContent;
     function tx(a) {
       var pt = Array.isArray(a) ? a[0] : String(a || "");
@@ -87,8 +87,10 @@
     function applySector() {
       var F = window.LV_FORM, h = ov.querySelector("#lovac-cf-top h3"), sb = ov.querySelector(".cf-sub"), k = ov.querySelector(".cf-k");
       var sel = form.querySelector('[name="interesse"]');
-      if (!F) { h.textContent = top0; sb.textContent = sub0; k.textContent = k0; if (sel) sel.parentNode.removeChild(sel); return; }
-      k.textContent = tx(F.setor); h.textContent = tx(F.t); sb.textContent = tx(F.s);
+      // Título e texto do modal são sempre os padrões, em todas as páginas (pedido do responsável em 16/12/2026):
+      // LV_FORM só acrescenta a lista de interesses e o setor enviado com a mensagem.
+      h.textContent = top0; sb.textContent = sub0; k.textContent = k0;
+      if (!F) { if (sel) sel.parentNode.removeChild(sel); return; }
       if (!sel && F.i && F.i.length) {
         sel = document.createElement("select"); sel.name = "interesse"; sel.className = "cf-int"; sel.setAttribute("aria-label", tx(["Interesse", "Interest"]));
         form.insertBefore(sel, form.querySelector("textarea"));
