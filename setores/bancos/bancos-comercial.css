@@ -61,3 +61,4 @@
 .lv-bank-paired .lv-bank-image figcaption{color:#9daec6}
 @media(max-width:1050px){.lv-bank-product,.lv-bank-audiences,.lv-bank-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.lv-bank-impact,.lv-bank-challenges,.lv-bank-three,.lv-bank-flow{grid-template-columns:1fr;gap:16px}.lv-bank-product,.lv-bank-audiences{grid-template-columns:1fr}.lv-bank-challenges article>div{padding:20px}.lv-bank-compare th,.lv-bank-compare td{padding:12px 10px;font-size:14px}.lv-bank h2{font-size:30px}.lv-bank-three article>div,.lv-bank-flow article>div{padding:20px}}
+@media(min-width:701px){.lv-bank-impact{align-items:stretch}.lv-bank-impact .lv-bank-image{display:flex}.lv-bank-impact .lv-bank-image img{height:100%;aspect-ratio:auto;min-height:320px}.lv-bank-impact .lv-bank-metrics>div:first-child{padding-top:0}.lv-bank-impact .lv-bank-metrics>div:last-child{padding-bottom:0}}
