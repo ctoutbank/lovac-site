@@ -46,6 +46,7 @@
 .lv-bank-flow article .lv-bank-image figcaption{padding:7px 14px 0}
 .lv-bank-step{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;background:#e2ebf5;color:#1c517b;border-radius:50%;font-weight:600;margin-bottom:12px}
 .lv-bank-flow article h3{font-size:19px}
+@media(min-width:701px){#funcionamento .lv-bank-flow article h3{min-height:2.6em}}
 .lv-bank-audiences p{font-size:15px;margin:0}
 .lv-bank-compare{border:1px solid #c9d4df;border-radius:12px;overflow:hidden}
 .lv-bank-compare table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:16px;color:#27374a}

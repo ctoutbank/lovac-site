@@ -3,6 +3,8 @@
   'use strict';
   const base = '/midia/corporate/bancos/';
   const images = {
+    'mapa-ativos': base + 'mapa-ativos.webp',
+    'mapa-monitoramento': base + 'mapa-monitoramento.webp',
     'mapa-garantias': base + 'mapa-garantias.webp',
     'mapa-inadimplencia': base + 'mapa-inadimplencia.webp',
     'mapa-carteira': base + 'mapa-carteira.webp',
@@ -53,10 +55,10 @@
         ['Integração por API','Incorpore a inteligência territorial aos sistemas existentes.','Dados estruturados e integração definida no projeto.']
       ],'Frequência, resolução, prazo de entrega, extensão territorial e formatos dependem do produto, região, evento e contrato. A reavaliação patrimonial, provisões e decisões de crédito permanecem sob responsabilidade da instituição.'],
       flow: ['Como funciona na prática','Da carteira da instituição à informação que apoia a decisão.',[
-        ['A instituição informa os ativos','Imóveis, estabelecimentos, propriedades ou garantias, com coordenadas ou endereços para cruzamento.','antes'],
-        ['Observamos o território','Combinamos dados históricos e radar satelital, conforme cobertura, para observar eventos e condições territoriais.','satelite'],
-        ['Identificamos a exposição','Cruzamos os dados de inundação com os ativos e identificamos exposição e impactos potenciais por localização.','garantias'],
-        ['Entregamos informações para decisão','Mapas, dados e relatórios disponíveis, ou integração por API, para apoiar as equipes responsáveis.','risco']
+        ['O cliente informa ativos','A instituição envia endereços ou coordenadas dos imóveis, empresas e garantias que pretende acompanhar.','mapa-ativos'],
+        ['Monitoramos o território','Combinamos dados históricos e radar satelital para monitorar a região, conforme a cobertura disponível.','mapa-monitoramento'],
+        ['Mapeamos ativos afetados','Cruzamos as áreas inundadas com os ativos da carteira para identificar os imóveis e empresas atingidos.','mapa-garantias'],
+        ['Entregamos dados e mapas','Entregamos mapas, dados e relatórios de impactos para apoiar decisões, com opção de integração por API.','mapa-carteira']
       ]],
       audiences: ['Soluções para diferentes instituições financeiras','O mesmo conhecimento territorial pode apoiar decisões distintas em cada segmento.',[
         ['Bancos','Carteira de crédito, imóveis em garantia e capacidade de pagamento.'],['Cooperativas de crédito','Operações financeiras, produtores e associados nas regiões atendidas.'],['Fundos de investimento','Exposição territorial dos ativos e empresas investidas.'],['FIDCs','Exposição geográfica de devedores e recebíveis quando vinculados a ativos identificáveis.'],['Fundos imobiliários','Imóveis, continuidade de operações e potencial impacto nas receitas.'],['Financeiras','Ativos vinculados aos financiamentos e risco de crédito.'],['Gestoras de patrimônio','Análise territorial das exposições patrimoniais identificáveis.'],['Securitizadoras','Exposição territorial dos ativos que compõem o lastro das operações.']
@@ -96,10 +98,10 @@
         ['Integración por API','Incorpore inteligencia territorial a los sistemas existentes.','Datos estructurados e integración definida en el proyecto.']
       ],'Frecuencia, resolución, plazos, cobertura y formatos dependen del producto, región, evento y contrato. Las decisiones crediticias, provisiones y revaluación corresponden a la institución.'],
       flow: ['Cómo funciona en la práctica','De la cartera de la institución a la información para decidir.',[
-        ['La institución informa sus activos','Inmuebles, empresas o garantías con coordenadas o direcciones para cruzar datos.','antes'],
-        ['Observamos el territorio','Combinamos datos históricos y radar satelital según cobertura.','satelite'],
-        ['Identificamos la exposición','Cruzamos inundaciones observadas con los activos por ubicación.','garantias'],
-        ['Entregamos información para decidir','Mapas, datos e informes disponibles o integración por API.','risco']
+        ['El cliente aporta activos','La institución envía direcciones o coordenadas de los inmuebles, empresas y garantías que desea seguir.','mapa-ativos'],
+        ['Observamos toda la región','Combinamos datos históricos y radar satelital para monitorear la región, según la cobertura disponible.','mapa-monitoramento'],
+        ['Mapeamos bienes afectados','Cruzamos zonas inundadas con los activos de la cartera para identificar inmuebles y empresas afectados.','mapa-garantias'],
+        ['Entregamos los resultados','Entregamos mapas, datos e informes de impacto para apoyar decisiones, con integración opcional por API.','mapa-carteira']
       ]],
       audiences: ['Soluciones para diferentes instituciones financieras','La inteligencia territorial apoya decisiones diferentes en cada segmento.',[
         ['Bancos','Carteras de crédito, garantías y capacidad de pago.'],['Cooperativas de crédito','Operaciones financieras, productores y asociados.'],['Fondos de inversión','Exposición territorial de activos y empresas.'],['FIDCs','Exposición geográfica de deudores y cuentas por cobrar vinculados a activos identificables.'],['Fondos inmobiliarios','Inmuebles, continuidad e ingresos.'],['Financieras','Activos financiados y riesgo crediticio.'],['Gestoras de patrimonio','Exposición territorial de activos identificables.'],['Titulizadoras','Exposición de activos subyacentes a las operaciones.']
