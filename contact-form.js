@@ -10,7 +10,7 @@
     "#lovac-cf{width:100%;max-width:460px;background:#0c1118;border:1px solid rgba(150,170,200,.18);border-radius:12px;padding:26px 26px 22px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,Arial,sans-serif}" +
     "#lovac-cf .cf-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8a96a6}" +
     "#lovac-cf h3{margin:6px 0 6px;font-size:22px;line-height:1.15;font-weight:600;letter-spacing:-.01em;color:#fff}" +
-    "#lovac-cf p.cf-sub{margin:0 0 18px;font-size:13px;line-height:1.55;color:#a3afc0}" +
+    "#lovac-cf p.cf-sub{margin:0 0 18px;font-size:13px;line-height:1.55;color:#a3afc0}#lovac-cf p.cf-sub span{display:block}" +
     "#lovac-cf label{display:block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:#6f7c8d;margin:14px 0 6px}" +
     "#lovac-cf input,#lovac-cf textarea,#lovac-cf select{width:100%;box-sizing:border-box;background:rgba(255,255,255,.03);border:1px solid rgba(150,170,200,.18);border-radius:6px;padding:10px 12px;color:#eef2f7;font-size:13px;font-family:inherit;outline:none;transition:border-color .15s}" +
     "#lovac-cf input:focus,#lovac-cf textarea:focus{border-color:#d79a4e}" +
@@ -33,7 +33,7 @@
     '<div id="lovac-cf-top"><div class="cf-brand"><img class="cf-icon" src="/icon.png" alt="" width="56" height="56"><div>' +
     '<div class="cf-k">Canal aberto</div><h3>Fale com a LOVAC</h3></div></div>' +
     '<button type="button" class="cf-x" aria-label="Fechar">&times;</button></div>' +
-    '<p class="cf-sub">Conte qual risco você precisa enxergar. Retornamos pelo seu e-mail.</p>' +
+    '<p class="cf-sub"><span>Conte qual risco você precisa enxergar.</span><span>Retornamos pelo seu e-mail.</span></p>' +
     '<form id="lovac-cf-form" novalidate>' +
     '<input class="cf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
     '<div class="cf-fields"><div><input name="nome" type="text" required autocomplete="name" aria-label="Nome" placeholder="Nome completo"></div>' +
@@ -78,7 +78,7 @@
     var sendBtn = ov.querySelector(".cf-send");
 
     // Formulário por setor: a página define window.LV_FORM = {setor, i:[...]} (pares [pt, en]); t e s não são mais usados.
-    var top0 = ov.querySelector("#lovac-cf-top h3").textContent, sub0 = ov.querySelector(".cf-sub").textContent, k0 = ov.querySelector(".cf-k").textContent;
+    var top0 = ov.querySelector("#lovac-cf-top h3").textContent, sub0 = ov.querySelector(".cf-sub").innerHTML, k0 = ov.querySelector(".cf-k").textContent;
     function tx(a) {
       var pt = Array.isArray(a) ? a[0] : String(a || "");
       var es = false; try { es = localStorage.getItem("lovac.site.lang") === "es"; } catch (e) {}
@@ -89,7 +89,7 @@
       var sel = form.querySelector('[name="interesse"]');
       // Título e texto do modal são sempre os padrões, em todas as páginas (pedido do responsável em 16/12/2026):
       // LV_FORM só acrescenta a lista de interesses e o setor enviado com a mensagem.
-      h.textContent = top0; sb.textContent = sub0; k.textContent = k0;
+      h.textContent = top0; sb.innerHTML = sub0; k.textContent = k0;
       if (!F) { if (sel) sel.parentNode.removeChild(sel); return; }
       if (!sel && F.i && F.i.length) {
         sel = document.createElement("select"); sel.name = "interesse"; sel.className = "cf-int"; sel.setAttribute("aria-label", tx(["Interesse", "Interest"]));
