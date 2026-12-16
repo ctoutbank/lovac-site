@@ -107,7 +107,7 @@ SUB = [
  (198.3, 200.42, "Do espaço à superfície terrestre."),
  (200.84, 203.8, "Transformamos observações\\Nem conhecimento."),
  (203.8, 207.7, "Conhecimento em capacidade\\Nde decisão."),
- (210.52, 213.48, "Uma nova perspectiva para proteger\\No que construímos."),
+ (210.67, 213.48, "Uma nova perspectiva para proteger\\No que construímos."),
 ]
 def ts(t):
     t = max(0, t); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60

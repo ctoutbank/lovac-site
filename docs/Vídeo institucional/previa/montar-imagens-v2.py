@@ -15,7 +15,7 @@ def Wd(t): return t + T0 - 0.12   # corte um pouco antes da palavra
 # (início alvo no vídeo, fonte, entrada, bandeira)   bandeira R = recorte do topo (tira legenda gravada)
 P = [
  (0.0, "SI", 0.0, ""),
- (9.51, "TD", 0.2, ""), (Wd(6.6), "MP", 64.32, ""), (Wd(8.0), "MS", 0.4, "R"), (Wd(9.84), "TE", 92.0, ""),
+ (9.51, "TD", 0.2, ""), (Wd(6.6), "MP", 64.32, ""), (Wd(8.0), "MS", 1.56, "R"), (Wd(9.84), "TE", 92.0, ""),
  (Wd(11.94), "DI", 1.7, "R"), (Wd(14.7), "TN", 2.16, ""), (Wd(15.68), "VI", 92.88, ""), (Wd(16.82), "VI", 108.52, ""),
  (Wd(18.52), "MP", 105.88, ""), (Wd(19.5), "TQ", 4.8, "R"), (Wd(20.58), "VI", 32.6, ""), (Wd(21.6), "TF", 0.5, ""),
  (Wd(23.1), "TF", 6.1, ""), (Wd(25.72), "SE", 100.32, "R"), (Wd(29.96), "SE", 3.88, "R"),

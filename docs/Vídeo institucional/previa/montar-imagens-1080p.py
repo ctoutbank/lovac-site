@@ -21,7 +21,7 @@ def Wd(t): return t + T0 - 0.12   # corte um pouco antes da palavra
 # (início alvo no vídeo, fonte, entrada, bandeira)   bandeira R = recorte do topo (tira legenda gravada)
 P = [
  (0.0, "SI", 0.0, ""),
- (9.51, "MS", 78.9, "T"), (Wd(6.6), "MP", 64.32, ""), (Wd(8.0), "MS", 0.4, "R"), (Wd(9.84), "TE", 92.0, ""),
+ (9.51, "MS", 78.9, "T"), (Wd(6.6), "MP", 64.32, ""), (Wd(8.0), "MS", 1.56, "R"), (Wd(9.84), "TE", 92.0, ""),
  (Wd(11.94), "DI", 1.7, "R"), (Wd(14.7), "DE", 2.5, "T"), (Wd(15.68), "VI", 92.88, ""), (Wd(16.82), "VI", 108.52, ""),
  (Wd(18.52), "MP", 105.88, ""), (Wd(19.5), "SF", 6.42, "T+R"), (Wd(20.58), "VI", 32.6, ""), (Wd(21.6), "SE", 23.46, "T"),
  (Wd(23.1), "CIN", 11.02, "T"), (Wd(25.72), "SE", 100.32, "R"), (Wd(29.96), "SE", 3.88, "R"),
@@ -53,8 +53,8 @@ P = [
  (Wd(198.3), "SI", 51.6, ""), (Wd(199.44), "TE", 12.32, ""),
  (Wd(200.84), "SI", 36.72, ""),
  (Wd(203.8), "IS", 23.32, "R7"),
- (Wd(208.46), "C1", 0, ""),
- (Wd(210.52), "TE", 1.0, ""),
+ (Wd(208.46), "C1", 0, "LI"),        # LOVAC entra com a palavra, ICEYE com a dela
+ (216.97, "TE", 1.5, "", {"nosnap": 1}),  # batida logo antes de "Uma nova perspectiva" (216,9)
 ]
 END_MAIN = 220.0            # impacto final da música: entra a cartela
 XF = 0.476                  # dissolve de um tempo, termina no impacto
@@ -106,6 +106,15 @@ def render(i, p, start_t, end_t, name):
     base = f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps={FPS},format=yuv420p"
     out = S + f"seg/{name}.mp4"
     if f.endswith(".png"):
+        if p["fl"] == "LI":
+            LOV, ICE = 208.47 + T0, 209.62 + T0     # início das palavras LOVAC e ICEYE na narração
+            a1 = LOV - start_t; b0 = ICE - 0.2 - start_t
+            fc = (f"[0]{base},fade=t=in:st=0:d={a1:.3f}[l];[1]{base},format=yuva420p,fade=t=in:st={b0:.3f}:d=0.25:alpha=1[i];"
+                  f"[l][i]overlay=format=auto,format=yuv420p")
+            cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", os.path.join(R, "docs/Vídeo institucional/storyboard/cartelas/lovac.png"),
+                   "-loop", "1", "-i", f, "-filter_complex", fc]
+            cmd += ["-frames:v", str(nf), "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "12", "-r", str(FPS), out]
+            subprocess.run(cmd, check=True); return out
         if p["fl"] == "Z":
             vf = f"scale=3840:-2,zoompan=z='1+0.0005*on':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={nf}:s={W}x{H}:fps={FPS},format=yuv420p"
         else:
