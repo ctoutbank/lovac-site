@@ -88,14 +88,17 @@ SUB = [
  (157.32, 159.98, "a presidente da Comissão Europeia, Ursula von der Leyen,"),
  (159.98, 164.06, "apresentou a ICEYE como exemplo do futuro tecnológico europeu."),
  (164.72, 169.4, "E agora, essa capacidade está ao alcance do Brasil por meio da LOVAC."),
- (169.86, 175.6, "Assim como nossa tecnologia integra as estratégias de grandes nações e organizações internacionais,"),
- (176.14, 181.66, "queremos contribuir para os projetos e as conquistas dos governos e das organizações brasileiras."),
- (182.52, 189.12, "Colocar a experiência de quem observa o mundo a partir do espaço a serviço do desenvolvimento do Brasil,"),
- (189.62, 197.76, "construindo alianças institucionais capazes de preservar conquistas, ampliar horizontes e proteger o futuro das próximas gerações."),
+ (169.86, 172.5, "Assim como nossa tecnologia integra as estratégias"),
+ (172.5, 175.6, "de grandes nações e organizações internacionais,"),
+ (176.14, 179.14, "queremos contribuir para os projetos e as conquistas"),
+ (179.14, 181.66, "dos governos e das organizações brasileiras."),
+ (182.52, 185.94, "Colocar a experiência de quem observa o mundo a partir do espaço"),
+ (185.94, 189.12, "a serviço do desenvolvimento do Brasil,"),
+ (189.62, 192.82, "construindo alianças institucionais capazes de preservar conquistas,"),
+ (193.44, 197.76, "ampliar horizontes e proteger o futuro das próximas gerações."),
  (198.3, 200.42, "Do espaço à superfície terrestre."),
  (200.84, 203.8, "Transformamos observações em conhecimento."),
  (203.8, 207.7, "Conhecimento em capacidade de decisão."),
- (208.46, 210.08, "LOVAC. ICEYE."),
  (210.52, 213.48, "Uma nova perspectiva para proteger o que construímos."),
 ]
 def ts(t):
@@ -110,7 +113,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Inter Medium,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.0,1.0,2,120,120,26,1
+Style: L,Inter Medium,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.0,1.0,2,70,70,26,1
 Style: C,Inter,15,&H90FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.6,0,9,20,24,18,1
 
 [Events]
@@ -118,7 +121,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"
 for i, (a, b, txt) in enumerate(SUB):
     nxt = SUB[i + 1][0] + T0 if i + 1 < len(SUB) else 1e9
     s, e = a + T0 - 0.05, min(b + T0 + 0.35, nxt - 0.06)
-    ass.append(f"Dialogue: 0,{ts(s)},{ts(e)},L,,0,0,0,,{txt}")
+    fx = ""
+    if i + 1 == len(SUB):          # última fala: sai junto com o planeta, no dissolve para a cartela
+        e = END_MAIN; fx = "{\\fad(0,%d)}" % round(XF * 1000)
+    ass.append(f"Dialogue: 0,{ts(s)},{ts(e)},L,,0,0,0,,{fx}{txt}")
 plan = json.load(open(S + "plano-v2.json"))
 eu = [p for p in plan if p["k"] == "EU"]
 ass.append(f"Dialogue: 0,{ts(eu[0]['st'])},{ts(eu[-1]['en'])},C,,0,0,0,,Imagem: Comissão Europeia")

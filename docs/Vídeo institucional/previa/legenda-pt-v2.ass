@@ -7,7 +7,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Inter Medium,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.0,1.0,2,120,120,26,1
+Style: L,Inter Medium,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.0,1.0,2,70,70,26,1
 Style: C,Inter,15,&H90FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.6,0,9,20,24,18,1
 
 [Events]
@@ -51,13 +51,16 @@ Dialogue: 0,0:02:39.41,0:02:43.39,L,,0,0,0,,Em setembro de 2026, no Parlamento E
 Dialogue: 0,0:02:43.57,0:02:46.22,L,,0,0,0,,a presidente da Comissão Europeia, Ursula von der Leyen,
 Dialogue: 0,0:02:46.23,0:02:50.71,L,,0,0,0,,apresentou a ICEYE como exemplo do futuro tecnológico europeu.
 Dialogue: 0,0:02:50.97,0:02:56.05,L,,0,0,0,,E agora, essa capacidade está ao alcance do Brasil por meio da LOVAC.
-Dialogue: 0,0:02:56.11,0:03:02.25,L,,0,0,0,,Assim como nossa tecnologia integra as estratégias de grandes nações e organizações internacionais,
-Dialogue: 0,0:03:02.39,0:03:08.31,L,,0,0,0,,queremos contribuir para os projetos e as conquistas dos governos e das organizações brasileiras.
-Dialogue: 0,0:03:08.77,0:03:15.77,L,,0,0,0,,Colocar a experiência de quem observa o mundo a partir do espaço a serviço do desenvolvimento do Brasil,
-Dialogue: 0,0:03:15.87,0:03:24.41,L,,0,0,0,,construindo alianças institucionais capazes de preservar conquistas, ampliar horizontes e proteger o futuro das próximas gerações.
+Dialogue: 0,0:02:56.11,0:02:58.74,L,,0,0,0,,Assim como nossa tecnologia integra as estratégias
+Dialogue: 0,0:02:58.75,0:03:02.25,L,,0,0,0,,de grandes nações e organizações internacionais,
+Dialogue: 0,0:03:02.39,0:03:05.38,L,,0,0,0,,queremos contribuir para os projetos e as conquistas
+Dialogue: 0,0:03:05.39,0:03:08.31,L,,0,0,0,,dos governos e das organizações brasileiras.
+Dialogue: 0,0:03:08.77,0:03:12.18,L,,0,0,0,,Colocar a experiência de quem observa o mundo a partir do espaço
+Dialogue: 0,0:03:12.19,0:03:15.77,L,,0,0,0,,a serviço do desenvolvimento do Brasil,
+Dialogue: 0,0:03:15.87,0:03:19.47,L,,0,0,0,,construindo alianças institucionais capazes de preservar conquistas,
+Dialogue: 0,0:03:19.69,0:03:24.41,L,,0,0,0,,ampliar horizontes e proteger o futuro das próximas gerações.
 Dialogue: 0,0:03:24.55,0:03:27.07,L,,0,0,0,,Do espaço à superfície terrestre.
 Dialogue: 0,0:03:27.09,0:03:30.04,L,,0,0,0,,Transformamos observações em conhecimento.
 Dialogue: 0,0:03:30.05,0:03:34.35,L,,0,0,0,,Conhecimento em capacidade de decisão.
-Dialogue: 0,0:03:34.71,0:03:36.73,L,,0,0,0,,LOVAC. ICEYE.
-Dialogue: 0,0:03:36.77,0:03:40.13,L,,0,0,0,,Uma nova perspectiva para proteger o que construímos.
+Dialogue: 0,0:03:36.77,0:03:40.00,L,,0,0,0,,{\fad(0,476)}Uma nova perspectiva para proteger o que construímos.
 Dialogue: 0,0:02:39.09,0:02:48.07,C,,0,0,0,,Imagem: Comissão Europeia
