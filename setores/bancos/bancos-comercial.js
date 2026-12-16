@@ -4,6 +4,7 @@
   const base = '/midia/corporate/bancos/';
   const images = {
     exposicao: base + 'apoio-exposicao.webp',
+    impacto: base + 'impacto-porto-alegre.webp',
     risco: base + 'apoio-risco.webp',
     sar: base + 'apoio-sar.webp',
     garantias: base + 'apoio-garantias.webp',
@@ -112,7 +113,7 @@
   const cta = d=>'<a href="/#contact" class="lv-bank-action">'+text(d.labels[5])+' <span aria-hidden="true">↗</span></a>';
   function markup(d) {
     const i=d.impact, c=d.challenges, p=d.phases, pr=d.products, f=d.flow, a=d.audiences, x=d.diff;
-    return section('impacto-financeiro',i[0],'','<div class="lv-bank-impact">'+im('exposicao',i[0],d.labels[4])+'<div class="lv-bank-metrics">'+[1,3,5].map(k=>'<div><strong>'+text(i[k])+'</strong><p>'+text(i[k+1])+'</p></div>').join('')+'</div></div><p class="lv-bank-note">'+text(i[7])+' <a href="'+source+'" target="_blank" rel="noopener noreferrer">'+text(i[8])+' ↗</a></p>',true)
+    return section('impacto-financeiro',i[0],'','<div class="lv-bank-impact">'+im('impacto',i[0],d.labels[4])+'<div class="lv-bank-metrics">'+[1,3,5].map(k=>'<div><strong>'+text(i[k])+'</strong><p>'+text(i[k+1])+'</p></div>').join('')+'</div></div><p class="lv-bank-note">'+text(i[7])+' <a href="'+source+'" target="_blank" rel="noopener noreferrer">'+text(i[8])+' ↗</a></p>',true)
       +section('desafios',c[0],c[1],'<div class="lv-bank-challenges">'+c[2].map((v,j)=>'<article>'+im(v[4],v[0],d.labels[4])+'<div>'+title(v[0])+line(d.labels[0],v[1])+line(d.labels[1],v[2])+'<div class="lv-bank-solution">'+line(d.labels[2],v[3])+'</div></div></article>').join('')+'</div>')
       +section('fases',p[0],p[1],'<div class="lv-bank-three">'+p[2].map(v=>'<article>'+im(v[3],v[0],d.labels[4])+'<div>'+title(v[0])+'<strong>'+text(v[1])+'</strong><ul>'+v[2].map(z=>'<li>'+text(z)+'</li>').join('')+'</ul></div></article>').join('')+'</div>',true)
       +section('produtos',pr[0],pr[1],'<div class="lv-bank-product">'+pr[2].map(v=>'<article>'+title(v[0])+'<p>'+text(v[1])+'</p><div>'+line(d.labels[3],v[2])+'</div></article>').join('')+'</div><p class="lv-bank-note">'+text(pr[3])+'</p>'+cta(d))
