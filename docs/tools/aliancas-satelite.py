@@ -1,30 +1,48 @@
 """Recorta as imagens reais de satélite (acervo ICEYE do site) usadas nas animações das Alianças.
-Saída: midia/aliancas/<slug>/satelite-<n>.webp, 16:9. Uso: python3 docs/tools/aliancas-satelite.py"""
+Saída: midia/aliancas/<slug>/satelite-<n>.webp, 16:9, de 1400 a 1920 px (a seção ocupa a largura toda da tela).
+Usa os originais da ICEYE em resolução cheia (ORIG) quando a cópia do site é menor.
+Uso: pip install pymupdf; python3 docs/tools/aliancas-satelite.py"""
 from PIL import Image, ImageEnhance
-import os
+import io, os, urllib.request
 M = os.path.join(os.path.dirname(__file__), "..", "..", "midia") + "/"
 D = "defesa/modo-dwell/"
+H = "https://www.iceye.com/hubfs/"
+ORIG = {D + "roterda.jpg": H + "ICEYE_RotterdamPR_webpage.png", D + "ex-navios.jpg": H + "ICEYE_Rotterdam_zoom-in_2PR_webpage-1.png",
+        D + "roterda-zoom.jpg": H + "ICEYE_Rotterdam_zoom-in_1PR_webpage-1.png", D + "ex-torre.jpg": H + "ICEYE_Rotterdam-electricityPR_webpage.png",
+        "defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg": H + "PA-Darren-DataImg-bnw-2.webp",
+        "defesa/copernicus-seguranca/foto-fronteiras.jpg": H + "Dwell_Fine_MX-US_border%20copy.webp",
+        "meio-ambiente/dados-abertos/foto-yokohama.jpg": H + "_DATA_AND_MISSIONS/Open%20Data/ICEYE_XN73DX_20250601T164302Z_4803906_X38_SLEDP_CSI.png"}
+_c = {}
+def abre(f):
+    if f not in _c:
+        if f in ORIG: b = io.BytesIO(urllib.request.urlopen(urllib.request.Request(ORIG[f], headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read())
+        elif f == "fema-pdf":  # mapa de Asheville na página 5 do estudo
+            import pymupdf
+            d = pymupdf.open(M + "../pdf-cases/fema-2024.pdf"); b = io.BytesIO(d.extract_image(54)["image"])
+        else: b = M + "../cases-assets/TC-Narelle-flood-brief-A4-web_img_3.png" if f == "cases-assets" else M + f
+        _c[f] = Image.open(b).convert("RGB")
+    return _c[f]
 # slug: [(arquivo, centro x, centro y, largura do recorte (fração), brilho)]
 R = {
-    "inteligencia-esg": [(D + "roterda.jpg", .5, .5, 1, 1.5), (D + "roterda.jpg", .62, .52, .62, 1.6), (D + "ex-navios.jpg", .5, .5, 1, 1.25)],
-    "certificacao-esg": [("corporate/agro/defor-antes.jpg", .5, .5, 1, 1), ("corporate/agro/defor-depois.jpg", .5, .5, 1, 1), ("corporate/agro/defor-depois.jpg", .23, .5, .42, 1)],
+    "inteligencia-esg": [(D + "roterda.jpg", .5, .5, 1, 1.5), (D + "roterda.jpg", .62, .52, .8, 1.6), (D + "ex-navios.jpg", .5, .5, 1, 1.25)],
+    "certificacao-esg": [("corporate/agro/defor-antes.jpg", .5, .5, 1, 1), ("corporate/agro/defor-depois.jpg", .5, .5, 1, 1), ("corporate/agro/defor-depois.jpg", .5, .5, 1, 1)],
     "mercados-internacionais": [("meio-ambiente/desmatamento/video-1-capa.jpg", .5, .5, 1, 1.15), ("corporate/agro/kalimantan.jpg", .5, .5, 1, 1), (D + "roterda-zoom.jpg", .5, .5, 1, 1.3)],
-    "investimentos": [("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .5, .5, 1, 1), ("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .53, .42, .7, 1), ("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .47, .38, .46, 1)],
-    "credito-seguros": [("cases/fema-2024/fig-8.webp", .5, .6, 1, 1), ("cases/fema-2024/fig-8.webp", .5, .72, .76, 1), ("cases/fema-2024/fig-8.webp", .69, .72, .46, 1)],
-    "resiliencia-climatica": [("seguros/enchentes/antes.jpg", .5, .511, 1, 1), ("seguros/enchentes/durante.jpg", .5, .4125, 1, 1), ("seguros/enchentes/depois.jpg", .5, .4104, 1, 1)],
-    "inteligencia-setorial": [(D + "ex-torre.jpg", .5, .5, 1, 1.6), ("corporate/portos-logistica/rotterdam.jpg", .5, .28, 1, 1.4), ("defesa/copernicus-seguranca/foto-fronteiras.jpg", .5, .5, 1, 1.5)],
-    "observatorio-esg": [("cases/tc-narelle/fig-1.webp", .5, .5, 1, 1), ("cases-assets", .32, .52, .5, 1), ("artigos/ss525-bridging-the-gap-between-flood-models-and-actual-flood-events/foto-2.png", .63, .4, .72, 1)],
-    "associativismo": [("defesa/dados-sar/topo.jpg", .5, .5, 1, 1.35), ("defesa/dados-sar/topo.jpg", .42, .5, .75, 1.4), ("defesa/dados-sar/topo.jpg", .38, .52, .5, 1.5)],
+    "investimentos": [("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .5, .5, 1, 1), ("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .53, .42, .85, 1), ("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .53, .42, .85, 1)],
+    "credito-seguros": [("fema-pdf", .5, .6, 1, 1), ("fema-pdf", .5, .72, .76, 1), ("fema-pdf", .69, .72, .66, 1)],
+    "resiliencia-climatica": [("seguros/enchentes/antes.jpg", .5, .6281, 1, 1), ("seguros/enchentes/durante.jpg", .5, .5239, 1, 1), ("seguros/enchentes/depois.jpg", .5, .524, 1, 1)],
+    "inteligencia-setorial": [(D + "ex-torre.jpg", .5, .5, 1, 1.6), ("hamburgo", 0, 0, 0, 0), ("defesa/copernicus-seguranca/foto-fronteiras.jpg", .5, .5, 1, 1.5)],
+    "observatorio-esg": [("cases/tc-narelle/fig-1.webp", .5, .5, 1, 1), ("cases-assets", .32, .52, .62, 1), ("artigos/ss525-bridging-the-gap-between-flood-models-and-actual-flood-events/foto-2.png", .63, .4, .76, 1)],
+    "associativismo": [("defesa/dados-sar/topo.jpg", .5, .5, 1, 1.35), ("defesa/dados-sar/topo.jpg", .42, .5, .88, 1.4), ("defesa/dados-sar/topo.jpg", .38, .52, .76, 1.5)],
     "internacionalizacao": [("corporate/portos-logistica/cidade-sar.jpg", .5, .42, 1, 1.8), ("meio-ambiente/dados-abertos/foto-yokohama.jpg", .5, .36, 1, 1.4), ("corporate/portos-logistica/fujairah.jpg", .5, .5, 1, 1)],
 }
 for slug, steps in R.items():
     for n, (f, cx, cy, w, b) in enumerate(steps, 1):
-        p = M + "../cases-assets/TC-Narelle-flood-brief-A4-web_img_3.png" if f == "cases-assets" else M + f
-        i = Image.open(p).convert("RGB"); W, H = i.size
-        cw = min(W * w, H * 16 / 9); ch = cw * 9 / 16
-        x = min(max(cx * W - cw / 2, 0), W - cw); y = min(max(cy * H - ch / 2, 0), H - ch)
+        if f == "hamburgo": continue  # inteligencia-setorial/satelite-2: python3 docs/tools/aliancas-pares.py (cena aberta do porto de Hamburgo)
+        i = abre(f); W, H_ = i.size
+        cw = min(W * w, H_ * 16 / 9); ch = cw * 9 / 16
+        x = min(max(cx * W - cw / 2, 0), W - cw); y = min(max(cy * H_ - ch / 2, 0), H_ - ch)
         i = i.crop((round(x), round(y), round(x + cw), round(y + ch)))
-        t = 1400; i = i.resize((t, round(t * 9 / 16)), Image.LANCZOS)
+        t = max(1400, min(1920, i.width)); i = i.resize((t, round(t * 9 / 16)), Image.LANCZOS)
         if b != 1: i = ImageEnhance.Brightness(i).enhance(b)
         i.save(f"{M}aliancas/{slug}/satelite-{n}.webp", quality=80, method=6)
 

@@ -1,10 +1,12 @@
-"""Imagens de "Satélite óptico e satélite de radar (SAR): qual a diferença?" (Alianças), um lugar por página.
+"""Pares óptico x radar (SAR) no mesmo quadro. A comparação saiu das páginas de Alianças em 22/12/2026; o script fica
+para uma futura página sobre a diferença e para gerar midia/aliancas/inteligencia-setorial/satelite-2.webp
+(cópia de inteligencia-esg/par-3.webp, porto de Hamburgo). Grava em SAIDA (padrão: ./pares/<slug>/).
 Para cada página, no mesmo quadro e com o norte para cima:
   par-1.webp  óptico com nuvens  (Copernicus Sentinel-2, bucket público sentinel-cogs)
   par-2.webp  radar do mesmo lugar (ICEYE Open Data, CC BY 4.0)
   par-3.webp  detalhe do radar em alta resolução
 Uso: pip install rasterio scipy; python3 docs/tools/aliancas-pares.py [slug ...]
-Imprime também a caixa do detalhe (em % da par-2), usada em aliancas/guia.js (PAR)."""
+Imprime também a caixa do detalhe (em % da par-2)."""
 import json, os, sys, urllib.request, concurrent.futures as cf
 import numpy as np, rasterio
 from rasterio.enums import Resampling
@@ -13,7 +15,7 @@ from rasterio.warp import reproject, transform
 from rasterio.windows import Window, from_bounds as win
 from scipy.ndimage import map_coordinates
 from PIL import Image
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "midia", "aliancas")
+OUT = os.environ.get("SAIDA", "pares")
 ICE = "https://iceye-open-data-catalog.s3.us-west-2.amazonaws.com/"
 S2 = "/vsicurl/https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/"
 CA = os.environ.get("SSL_CERT_FILE")
@@ -67,6 +69,7 @@ def radar(it, q, px, hi):
 def faz(a):
     slug, n = a; cena, q, z, s = F[slug]; it = item(cena)
     im = optico(it, q, s) if n == 1 else radar(it, q, 1400, 99.3) if n == 2 else radar(it, z, 1800, 99.5)
+    os.makedirs(f"{OUT}/{slug}", exist_ok=True)
     im.convert("RGB").save(f"{OUT}/{slug}/par-{n}.webp", quality=80 if n < 3 else 76, method=6)
 if __name__ == "__main__":
     S = sys.argv[1:] or list(F)
