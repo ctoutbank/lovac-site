@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 540
+PlayResY: 960
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter Medium,22,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,1.6,0.8,2,24,24,210,1
+Style: C,Inter,11,&H90FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.5,0,2,20,20,186,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.25,0:00:09.41,L,,0,0,0,,Um mundo que precisa proteger\No que construiu.
+Dialogue: 0,0:00:09.69,0:00:14.09,L,,0,0,0,,O mundo levou gerações para construir\Ncidades, desenvolver economias,
+Dialogue: 0,0:00:14.25,0:00:17.81,L,,0,0,0,,estabelecer infraestruturas\Ne transformar territórios.
+Dialogue: 0,0:00:18.19,0:00:20.77,L,,0,0,0,,Mas, em poucas horas,
+Dialogue: 0,0:00:20.95,0:00:24.27,L,,0,0,0,,uma catástrofe pode comprometer\Ndécadas de desenvolvimento.
+Dialogue: 0,0:00:24.77,0:00:26.82,L,,0,0,0,,Enchentes, incêndios florestais,
+Dialogue: 0,0:00:26.83,0:00:29.34,L,,0,0,0,,deslizamentos e eventos\Nclimáticos extremos
+Dialogue: 0,0:00:29.35,0:00:35.21,L,,0,0,0,,desafiam governos e grandes organizações\Na proteger seus dois maiores ativos:
+Dialogue: 0,0:00:35.38,0:00:37.59,L,,0,0,0,,a vida e o patrimônio.
+Dialogue: 0,0:00:37.87,0:00:42.83,L,,0,0,0,,Conhecer o território deixou de ser\Napenas uma capacidade tecnológica.
+Dialogue: 0,0:00:43.13,0:00:45.64,L,,0,0,0,,Tornou-se um instrumento estratégico
+Dialogue: 0,0:00:45.65,0:00:49.17,L,,0,0,0,,de segurança, soberania\Ne proteção da economia.
+Dialogue: 0,0:00:49.35,0:00:52.59,L,,0,0,0,,E as grandes nações do mundo\Ncompreenderam isso.
+Dialogue: 0,0:00:52.77,0:00:57.35,L,,0,0,0,,Nos Estados Unidos, a Força Espacial,\No National Reconnaissance Office,
+Dialogue: 0,0:00:57.47,0:00:59.26,L,,0,0,0,,a NOAA e o Exército americano
+Dialogue: 0,0:00:59.27,0:01:03.92,L,,0,0,0,,passaram a incorporar o radar satelital\Ncomercial às suas estratégias.
+Dialogue: 0,0:01:03.93,0:01:07.04,L,,0,0,0,,Em 2024, a NASA ampliou\Nseu programa de aquisição
+Dialogue: 0,0:01:07.05,0:01:10.31,L,,0,0,0,,de dados comerciais\Nde observação da Terra,
+Dialogue: 0,0:01:10.37,0:01:14.49,L,,0,0,0,,com contratos que podem alcançar\N476 milhões de dólares.
+Dialogue: 0,0:01:15.17,0:01:19.36,L,,0,0,0,,Em 2025, a OTAN passou a receber\Ndados de radar satelital
+Dialogue: 0,0:01:19.37,0:01:22.43,L,,0,0,0,,em seu quartel-general e no\NComando Aliado de Operações.
+Dialogue: 0,0:01:22.71,0:01:27.74,L,,0,0,0,,A Alemanha estabeleceu um contrato de\Naproximadamente 1,7 bilhão de euros
+Dialogue: 0,0:01:27.75,0:01:30.24,L,,0,0,0,,para ampliar a capacidade de\Nreconhecimento espacial
+Dialogue: 0,0:01:30.25,0:01:32.06,L,,0,0,0,,de suas Forças Armadas.
+Dialogue: 0,0:01:32.07,0:01:36.77,L,,0,0,0,,Polônia, Finlândia, Suécia,\NPaíses Baixos, Portugal
+Dialogue: 0,0:01:36.81,0:01:39.00,L,,0,0,0,,e Grécia avançaram na construção
+Dialogue: 0,0:01:39.01,0:01:41.79,L,,0,0,0,,de suas capacidades soberanas\Nde observação terrestre.
+Dialogue: 0,0:01:42.15,0:01:45.57,L,,0,0,0,,As grandes seguradoras globais\Nseguiram o mesmo caminho.
+Dialogue: 0,0:01:45.75,0:01:49.52,L,,0,0,0,,Swiss Re, AXA e Sompo Japan incorporaram
+Dialogue: 0,0:01:49.53,0:01:51.90,L,,0,0,0,,a inteligência satelital\Nàs suas operações
+Dialogue: 0,0:01:51.91,0:01:54.99,L,,0,0,0,,para dimensionar catástrofes,
+Dialogue: 0,0:01:55.17,0:01:57.04,L,,0,0,0,,identificar patrimônios atingidos
+Dialogue: 0,0:01:57.05,0:02:00.18,L,,0,0,0,,e acelerar a recuperação\Nde pessoas e empresas.
+Dialogue: 0,0:02:00.19,0:02:03.81,L,,0,0,0,,O que todas essas organizações\Ntêm em comum?
+Dialogue: 0,0:02:04.13,0:02:05.12,L,,0,0,0,,ICEYE.
+Dialogue: 0,0:02:05.13,0:02:08.43,L,,0,0,0,,A maior constelação de radar\Nsatelital do planeta.
+Dialogue: 0,0:02:08.79,0:02:11.89,L,,0,0,0,,84 satélites lançados desde 2018.
+Dialogue: 0,0:02:12.19,0:02:15.05,L,,0,0,0,,Tecnologia utilizada por 25 nações.
+Dialogue: 0,0:02:15.45,0:02:18.96,L,,0,0,0,,Capacidade de observar a superfície\Nterrestre de dia ou de noite,
+Dialogue: 0,0:02:18.97,0:02:23.95,L,,0,0,0,,através de nuvens e fumaça, com\Nresolução de até 25 centímetros.
+Dialogue: 0,0:02:24.35,0:02:29.34,L,,0,0,0,,Uma trajetória reconhecida por 10 prêmios\Ne quatro rankings internacionais,
+Dialogue: 0,0:02:29.35,0:02:32.36,L,,0,0,0,,da indústria espacial\Naos mercados de seguros
+Dialogue: 0,0:02:32.37,0:02:35.62,L,,0,0,0,,da Ásia, da Europa\Ne dos Estados Unidos,
+Dialogue: 0,0:02:35.63,0:02:39.11,L,,0,0,0,,incluindo uma honraria concedida\Npelo presidente da Finlândia.
+Dialogue: 0,0:02:39.41,0:02:43.39,L,,0,0,0,,Em setembro de 2026,\Nno Parlamento Europeu,
+Dialogue: 0,0:02:43.57,0:02:46.22,L,,0,0,0,,a presidente da Comissão Europeia,\NUrsula von der Leyen,
+Dialogue: 0,0:02:46.23,0:02:50.71,L,,0,0,0,,apresentou a ICEYE como exemplo\Ndo futuro tecnológico europeu.
+Dialogue: 0,0:02:50.97,0:02:56.05,L,,0,0,0,,E agora, essa capacidade está ao alcance\Ndo Brasil por meio da LOVAC.
+Dialogue: 0,0:02:56.11,0:02:58.74,L,,0,0,0,,Assim como nossa tecnologia\Napoia as estratégias
+Dialogue: 0,0:02:58.75,0:03:02.25,L,,0,0,0,,de grandes nações e\Norganizações internacionais,
+Dialogue: 0,0:03:02.39,0:03:05.38,L,,0,0,0,,queremos contribuir para\Nos projetos e as conquistas
+Dialogue: 0,0:03:05.39,0:03:08.31,L,,0,0,0,,dos governos e das\Norganizações brasileiras.
+Dialogue: 0,0:03:08.77,0:03:12.18,L,,0,0,0,,Nosso propósito é levar a experiência\Nde quem observa o mundo do espaço
+Dialogue: 0,0:03:12.19,0:03:15.77,L,,0,0,0,,para apoiar o desenvolvimento do Brasil,
+Dialogue: 0,0:03:15.87,0:03:19.47,L,,0,0,0,,construindo alianças institucionais\Nque preservem conquistas,
+Dialogue: 0,0:03:19.69,0:03:24.41,L,,0,0,0,,ampliem horizontes e protejam\No futuro das próximas gerações.
+Dialogue: 0,0:03:24.55,0:03:27.07,L,,0,0,0,,Do espaço à superfície terrestre.
+Dialogue: 0,0:03:27.09,0:03:30.04,L,,0,0,0,,Transformamos observações\Nem conhecimento.
+Dialogue: 0,0:03:30.05,0:03:34.35,L,,0,0,0,,Conhecimento em capacidade\Nde decisão.
+Dialogue: 0,0:03:36.92,0:03:40.00,L,,0,0,0,,{\fad(0,476)}Uma nova perspectiva para proteger\No que construímos.
+Dialogue: 0,0:02:39.09,0:02:48.07,C,,0,0,0,,Imagem: Comissão Europeia
