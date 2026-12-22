@@ -233,7 +233,7 @@
     "@keyframes gx-zoom{to{transform:scale(1.05)}}@media(prefers-reduced-motion:reduce){.gx-in{animation:none}}@media(max-width:900px){.gx-sum,.gx-dif{grid-template-columns:1fr 1fr}.gx-sum>div:nth-child(3){border-left:0}.gx-sum>div:nth-child(n+3){border-top:1px solid #1e3852}.gx-ex{grid-template-columns:1fr}}@media(max-width:560px){.gx-sum,.gx-dif,.gx-pair,.gx-two{grid-template-columns:1fr}.gx-sum>div{border-left:0;padding:20px}.gx-sum>div+div{border-top:1px solid #1e3852}.gx-dif{gap:24px}.gx-mk span{font-size:11px;padding:4px 6px}}";
 
   var pic = function (src, alt, mk, cap) {
-    return '<figure><div class="gx-img"><div class="gx-in"><img src="/midia/aliancas/' + src + '.webp" width="1200" height="675" alt="' + esc(alt) + '" loading="lazy" decoding="async">' +
+    return '<figure><div class="gx-img"><div class="gx-in"><img src="/midia/aliancas/' + src + '.webp?v=2" width="1200" height="675" alt="' + esc(alt) + '" loading="lazy" decoding="async">' +
       mk.map(function (m) { return '<div class="gx-mk ' + m[5] + '" style="left:' + m[0] + "%;top:" + m[1] + "%;width:" + m[2] + "%;height:" + m[3] + '%"><span>' + esc(L(m[4])) + "</span></div>"; }).join("") + '</div></div><figcaption class="gx-cap">' + esc(cap) + "</figcaption></figure>";
   };
   /* resumo do produto + diferenciais: vêm logo abaixo do topo */

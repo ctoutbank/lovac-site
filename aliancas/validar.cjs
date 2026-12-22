@@ -59,10 +59,10 @@ for (const lang of ["pt","es"]) {
     same(slug+" resumo "+lang,summary);
     const samples = allImages(page).filter(x => x.includes("/exemplo-"));
     assert.equal(new Set(samples).size,5,"Três exemplos e o par do diferencial: "+slug);
-    for (const x of samples) assert(fs.existsSync(path.join(root,x.slice(1))),"Imagem ausente: "+x);
+    for (const x of samples) assert(fs.existsSync(path.join(root,x.slice(1).split("?")[0])),"Imagem ausente: "+x);
     const real = allImages(page).filter(x => x.includes("/satelite-"));
     assert.equal(real.length,3,"A animação usa três imagens reais de satélite: "+slug);
-    for (const x of real) assert(fs.existsSync(path.join(root,x.slice(1))),"Imagem ausente: "+x);
+    for (const x of real) assert(fs.existsSync(path.join(root,x.slice(1).split("?")[0])),"Imagem ausente: "+x);
     const assets = imagePaths(page);
     assert.equal(assets.length,1,"Fora das imagens reais, cada projeto tem só a abertura");
     assert.notEqual(assets[0],m[2],"Abertura e cartão precisam de imagens próprias");
