@@ -27,3 +27,28 @@ for slug, steps in R.items():
         t = min(1400, max(1000, i.width)); i = i.resize((t, round(t * 9 / 16)), Image.LANCZOS)
         if b != 1: i = ImageEnhance.Brightness(i).enhance(b)
         i.save(f"{M}aliancas/{slug}/satelite-{n}.webp", quality=80, method=6)
+
+# Exemplos de "Imagine esta situação" e o par do diferencial (nuvem x radar): exemplo-<n>.webp
+A = "artigos/characterising-illegal-deforestation-activity-in-the-amazon-with-high-resolution-sar/"
+E = {
+    "inteligencia-esg": [("cases/hurricane-helene-2024.webp", .5, .5, .9, 1), ("cases/transport-nsw/fig-4.webp", .42, .6, .72, 1), ("cases/storm-boris-2024.webp", .5, .55, 1, 1)],
+    "certificacao-esg": [("meio-ambiente/desmatamento/foto-2.jpg", .45, .4, .8, 1.1), (A + "foto-6.jpg", .5, .6, 1, 1.5), ("artigos/how-the-jane-goodall-institute-uses-iceye-sar-to-protect-ecosystems/foto-2.jpg", .56, .42, .8, 1.5)],
+    "mercados-internacionais": [(A + "foto-2.jpg", .5, .5, 1, 1.5), (D + "ex-objetos-estreitos.jpg", .5, .5, 1, 1.7), (D + "floresta-dwell.jpg", .5, .5, 1, .9)],
+    "investimentos": [("cases/dana-storm-2024.webp", .5, .5, 1, 1), ("cases/tokio-marine/fig-3.webp", .5, .6, .9, 1), ("cases/poza-rica-mexico-2025.webp", .5, .5, 1, 1)],
+    "credito-seguros": [("artigos/4-strong-super-el-nino-flood-events-that-defined-october-2026/foto-7.jpg", .5, .62, .84, 1), ("cases/storm-dennis-2021.webp", .45, .75, .9, 1), ("cases/south-florida-2024/fig-2.webp", .5, .5, .84, 1)],
+    "resiliencia-climatica": [("cases/hurricane-milton-2024.webp", .5, .55, 1, 1), ("cases/transport-nsw.webp", .4, .45, .78, 1), ("artigos/ss525-bridging-the-gap-between-flood-models-and-actual-flood-events/foto-1.png", .5, .62, .8, 1)],
+    "inteligencia-setorial": [("corporate/energia/enchente.jpg", .5, .5, 1, 1), ("meio-ambiente/esa-tpm/foto-1.jpg", .5, .4, .84, 1.15), ("corporate/portos-logistica/conteineres.jpg", .4, .5, 1, 1.4)],
+    "observatorio-esg": [("artigos/government-and-ngos-using-near-real-time-data-to-expedite-hurricane-melissa-disaster-response/foto-1.png", .5, .55, .8, 1), ("corporate/imobiliario/briefing-los-angeles.jpg", .5, .6, 1, 1.2), (A + "foto-1.jpg", .5, .45, .9, 1.1)],
+    "associativismo": [("cases/michigan-2021.webp", .5, .45, 1, 1), (D + "ex-torre.jpg", .3, .25, .6, 1.8), ("cases/south-florida-2024/fig-1.webp", .5, .35, 1, 1)],
+    "internacionalizacao": [("defesa/gelo-marinho/botnia-1.jpg", .5, .5, 1, 1.2), (D + "ex-navios.jpg", .35, .4, .6, 1.4), ("defesa/gelo-marinho/antartida-1.jpg", .5, .5, 1, 1)],
+    "diferencial": [(A + "foto-3.jpg", .5, .4, .96, 1), (A + "foto-4.jpg", .5, .4, .96, 1.5)],
+}
+for slug, steps in E.items():
+    os.makedirs(f"{M}aliancas/{slug}", exist_ok=True)
+    for n, (f, cx, cy, w, b) in enumerate(steps, 1):
+        i = Image.open(M + f).convert("RGB"); W, H = i.size
+        cw = min(W * w, H * 16 / 9); ch = cw * 9 / 16
+        x = min(max(cx * W - cw / 2, 0), W - cw); y = min(max(cy * H - ch / 2, 0), H - ch)
+        i = i.crop((round(x), round(y), round(x + cw), round(y + ch))).resize((1200, 675), Image.LANCZOS)
+        if b != 1: i = ImageEnhance.Brightness(i).enhance(b)
+        i.save(f"{M}aliancas/{slug}/exemplo-{n}.webp", quality=78, method=6)

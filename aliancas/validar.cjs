@@ -7,12 +7,14 @@ const crypto = require("node:crypto");
 
 const root = path.resolve(__dirname, "..");
 const code = fs.readFileSync(path.join(__dirname, "aliancas.js"), "utf8");
+const guideCode = fs.readFileSync(path.join(__dirname, "guia.js"), "utf8");
 const motionCode = fs.readFileSync(path.join(__dirname, "animacoes.js"), "utf8");
 const titles = 28, descriptions = 60;
 const plain = value => value.replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'");
 const chars = value => Array.from(plain(value).normalize("NFC")).length;
 const allImages = html => [...html.matchAll(/<img src="([^"]+)"/g)].map(m => plain(m[1]));
-const imagePaths = html => allImages(html).filter(x => !x.includes("/satelite-")); // as três imagens reais da animação são conferidas à parte
+const imagePaths = html => allImages(html).filter(x => !/\/(satelite|exemplo)-/.test(x)); // imagens reais (animação, exemplos e diferencial) são conferidas à parte
+const same = (what, list) => { const n=list.map(chars); assert(Math.min(...n)>=Math.max(...n)*.9,"Textos com tamanhos diferentes: "+what+" "+n); };
 const cardRows = html => [...html.matchAll(/<a class="al-card" href="([^"]+)"><img src="([^"]+)"[^>]*><div class="al-body"><h3>([^<]+)<\/h3><p>([^<]+)<\/p>/g)];
 const validateCards = html => {
   const cards = cardRows(html);
@@ -29,6 +31,7 @@ for (const lang of ["pt","es"]) {
   const context = {window:{},localStorage:{getItem:()=>lang}};
   vm.createContext(context);
   vm.runInContext(motionCode,context);
+  vm.runInContext(guideCode,context);
   vm.runInContext(code,context);
   const api = context.window.LovacAlliances;
   const directory = api.page("");
@@ -47,30 +50,28 @@ for (const lang of ["pt","es"]) {
     const steps = [...page.matchAll(/<em>([^<]+)<\/em>/g)].map(x=>chars(x[1]));
     assert.equal(steps.length,3,"A animação explica três passos: "+slug);
     assert(Math.min(...steps)>=Math.max(...steps)*.9,"Explicações com tamanhos diferentes: "+slug+" "+lang+" "+steps);
-    const situations=page.match(/class="al-highlight al-scenarios">([\s\S]*?)<\/div>/);
-    assert(situations && (situations[1].match(/<article>/g)||[]).length===3,"São necessárias três situações por projeto: "+slug);
-    {
-      const comparisons = [...page.matchAll(/<figure class="al-compare-card (al-before|al-after)"><div class="al-compare-image"><img src="([^"]+)"[^>]*><\/div><figcaption><h4>([^<]+)<\/h4><p>([^<]+)<\/p>/g)];
-      assert.equal(comparisons.length,2,"Antes e depois devem formar dois cartões");
-      assert.equal(comparisons[0][1],"al-before","O antes deve estar identificado pela cor verde");
-      assert.equal(comparisons[1][1],"al-after","O depois deve estar identificado pela cor vermelha");
-      assert.equal(chars(comparisons[0][3]),chars(comparisons[1][3]),"Títulos da comparação com comprimentos diferentes");
-      assert.equal(chars(comparisons[0][4]),chars(comparisons[1][4]),"Textos da comparação com comprimentos diferentes");
-      assert.notEqual(comparisons[0][2],comparisons[1][2],"Imagens de antes e depois precisam ser distintas");
-    }
+    const situations = [...page.matchAll(/<article class="gx-ex">([\s\S]*?)<\/article>/g)].map(x=>x[1]);
+    assert.equal(situations.length,3,"São necessárias três situações por projeto: "+slug);
+    same(slug+" títulos "+lang,situations.map(x=>x.match(/<h4>([^<]+)/)[1]));
+    for (const n of [0,1,2]) same(slug+" exemplo, campo "+(n+1)+" "+lang,situations.map(x=>[...x.matchAll(/<dd[^>]*>([^<]+)/g)][n][1]));
+    const summary = [...page.match(/<section class="gx-sum"[\s\S]*?<\/section>/)[0].matchAll(/<p>([^<]+)/g)].map(x=>x[1]);
+    assert.equal(summary.length,4,"O resumo responde quatro perguntas: "+slug);
+    same(slug+" resumo "+lang,summary);
+    const samples = allImages(page).filter(x => x.includes("/exemplo-"));
+    assert.equal(new Set(samples).size,5,"Três exemplos e o par do diferencial: "+slug);
+    for (const x of samples) assert(fs.existsSync(path.join(root,x.slice(1))),"Imagem ausente: "+x);
     const real = allImages(page).filter(x => x.includes("/satelite-"));
     assert.equal(real.length,3,"A animação usa três imagens reais de satélite: "+slug);
     for (const x of real) assert(fs.existsSync(path.join(root,x.slice(1))),"Imagem ausente: "+x);
     const assets = imagePaths(page);
-    assert.equal(assets.length,4,"Cada projeto deve ter uma abertura e três imagens de aplicação");
-    assert.equal(new Set(assets).size,4,"Repetição dentro do projeto "+slug);
+    assert.equal(assets.length,1,"Fora das imagens reais, cada projeto tem só a abertura");
     assert.notEqual(assets[0],m[2],"Abertura e cartão precisam de imagens próprias");
     for(const asset of assets){
       assert(!seen.has(asset),"Imagem repetida em temas diferentes: "+asset);
       seen.set(asset,slug);
     }
   }
-  assert.equal(seen.size,51,"51 imagens distintas, incluindo abertura geral");
+  assert.equal(seen.size,21,"21 imagens distintas: abertura geral, dez cartões e dez aberturas");
   for (const asset of seen.keys()) {
     assert(asset.startsWith("/midia/aliancas/"),"Imagem fora da coleção de alianças");
     const f=path.join(root,asset.slice(1));
@@ -83,4 +84,4 @@ for (const lang of ["pt","es"]) {
     hashes.set(hash,asset);
   }
 }
-console.log("Alianças: 10 cartões por idioma, títulos de 28 e textos de 60 caracteres, 51 imagens únicas e válidas.");
+console.log("Alianças: 10 cartões por idioma, títulos de 28 e textos de 60 caracteres, 21 imagens de abertura e 62 imagens reais conferidas.");
