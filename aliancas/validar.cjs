@@ -32,7 +32,7 @@ for (const lang of ["pt","es"]) {
   const sectorCards = validateCards(api.section());
   assert.deepEqual(cards.map(m=>m[2]),sectorCards.map(m=>m[2]),"O mesmo projeto conserva a imagem na listagem dos setores");
   const general = imagePaths(directory)[0];
-  const seen = new Map([[general,"Alianças"]]);
+  const seen = new Map([[general,"Alianças"],...cards.map(m=>[m[2],"Cartão "+m[1]])]);
   const variants = new Set();
   for (const m of cards) {
     const slug = m[1].split("/").filter(Boolean).pop();
@@ -54,13 +54,13 @@ for (const lang of ["pt","es"]) {
     const assets = imagePaths(page);
     assert.equal(assets.length,4,"Cada projeto deve ter uma abertura e três imagens de aplicação");
     assert.equal(new Set(assets).size,4,"Repetição dentro do projeto "+slug);
-    assert.equal(assets[0],m[2],"Cartão e abertura apresentam exatamente o mesmo projeto");
+    assert.notEqual(assets[0],m[2],"Abertura e cartão precisam de imagens próprias");
     for(const asset of assets){
       assert(!seen.has(asset),"Imagem repetida em temas diferentes: "+asset);
       seen.set(asset,slug);
     }
   }
-  assert.equal(seen.size,41,"41 imagens distintas, incluindo abertura geral");
+  assert.equal(seen.size,51,"51 imagens distintas, incluindo abertura geral");
   for (const asset of seen.keys()) {
     assert(asset.startsWith("/midia/aliancas/"),"Imagem fora da coleção de alianças");
     const f=path.join(root,asset.slice(1));
@@ -73,4 +73,4 @@ for (const lang of ["pt","es"]) {
     hashes.set(hash,asset);
   }
 }
-console.log("Alianças: 10 cartões por idioma, títulos de 28 e textos de 60 caracteres, 41 imagens únicas e válidas.");
+console.log("Alianças: 10 cartões por idioma, títulos de 28 e textos de 60 caracteres, 51 imagens únicas e válidas.");
