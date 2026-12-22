@@ -36,6 +36,15 @@ for (const lang of ["pt","es"]) {
   for (const m of cards) {
     const slug = m[1].split("/").filter(Boolean).pop();
     const page = api.page(slug);
+    if (slug === "certificacao-esg") {
+      const comparisons = [...page.matchAll(/<figure class="al-compare-card (al-before|al-after)"><div class="al-compare-image"><img src="([^"]+)"[^>]*><\/div><figcaption><h4>([^<]+)<\/h4><p>([^<]+)<\/p>/g)];
+      assert.equal(comparisons.length,2,"Antes e depois devem formar dois cartões");
+      assert.equal(comparisons[0][1],"al-before","O antes deve estar identificado pela cor verde");
+      assert.equal(comparisons[1][1],"al-after","O depois deve estar identificado pela cor vermelha");
+      assert.equal(chars(comparisons[0][3]),chars(comparisons[1][3]),"Títulos da comparação com comprimentos diferentes");
+      assert.equal(chars(comparisons[0][4]),chars(comparisons[1][4]),"Textos da comparação com comprimentos diferentes");
+      assert.notEqual(comparisons[0][2],comparisons[1][2],"Imagens de antes e depois precisam ser distintas");
+    }
     const assets = imagePaths(page);
     assert.equal(assets.length,4,"Cada projeto deve ter uma abertura e três imagens de aplicação");
     assert.equal(new Set(assets).size,4,"Repetição dentro do projeto "+slug);
