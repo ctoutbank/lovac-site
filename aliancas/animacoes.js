@@ -87,7 +87,7 @@
         return '<div class="alm-lay l' + (i + 1) + '"><div class="alm-zoom"><img src="/midia/aliancas/' + slug + "/satelite-" + (i + 1) + '.webp" width="1400" height="788" alt="' + esc(L(x[2]) + ": " + L(x[3])) + '" loading="lazy" decoding="async">' + x[4].map(mark).join("") + "</div>" + (scan ? '<div class="alm-mk alm-scan"></div>' : "") + (chip ? '<div class="alm-mk alm-chip" style="--i:0">' + esc(L(chip[1])) + "</div>" : "") + "</div>";
       }) + '</div><div class="alm-cap">' + of(0, function (x, i) { return '<span class="c' + (i + 1) + '">' + esc(L(x[2]) + " · " + L(x[3]) + " · ICEYE") + "</span>"; }) + '</div></div><ol class="alm-steps">' +
       of(0, function (x, i) { return '<li><button type="button" class="alm-step" data-go="' + (i + 1) + '"' + (i ? "" : ' aria-current="step"') + "><b>" + (i + 1) + "</b><span><strong>" + esc(titles[i]) + "</strong><em>" + esc(L(x)) + "</em></span><i></i></button></li>"; }) +
-      '</ol></div><div class="alm-foot"><span>' + L(["Imagens e mapas reais da ICEYE. As marcações sobre as imagens são ilustrativas.", "Imágenes y mapas reales de ICEYE. Las marcas sobre las imágenes son ilustrativas."]) + '</span><button type="button" class="alm-play" data-on="Pausar" data-off="' + L(["Reproduzir", "Reproducir"]) + '">' + L(["Reproduzir", "Reproducir"]) + "</button></div></div>";
+      '</ol></div><div class="alm-foot"><span>' + L(["Imagens: ICEYE. Marcações ilustrativas.", "Imágenes: ICEYE. Marcas ilustrativas."]) + '</span><button type="button" class="alm-play" data-on="Pausar" data-off="' + L(["Reproduzir", "Reproducir"]) + '">' + L(["Reproduzir", "Reproducir"]) + "</button></div></div>";
   }
   window.LovacMotion = { html: html, stories: ST };
 

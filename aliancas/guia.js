@@ -1,5 +1,5 @@
 /* Alianças: "O produto em resumo", diferenciais do radar e "Imagine esta situação" (PT e ES).
-   Situações criadas para explicar o uso; imagens reais da ICEYE em /midia/aliancas/<slug>/exemplo-<1..3>.webp
+   Situações do dia a dia e casos reais publicados (7º item: logo, nome e página do caso); imagens reais da ICEYE em /midia/aliancas/<slug>/exemplo-<1..3>.webp
    (docs/tools/aliancas-satelite.py). Textos equivalentes têm o mesmo tamanho (±10%): confira com node aliancas/validar.cjs. */
 (function () {
   "use strict";
@@ -45,11 +45,12 @@
           ["Onde o solo foi mexido por mineração e quais trechos em volta ainda têm árvores em pé.", "Dónde la minería removió el suelo y qué tramos de alrededor aún tienen árboles en pie."],
           ["Define onde plantar primeiro e compara novas imagens com a de hoje a cada período.", "Define dónde plantar primero y compara las nuevas imágenes con la de hoy cada período."],
           ["Amazônia · Mining: mineração", "Amazonia · Mining: minería"], [[54, 60, 30, 24, ["Solo mexido", "Suelo removido"], "y"]]],
-        [["Obra perto de área protegida", "Obra cerca de área protegida"],
-          ["Uma concessionária tem obras perto de um parque e deve respeitar o limite da licença.", "Una concesionaria tiene obras cerca de un parque y debe respetar el límite del permiso."],
-          ["A encosta com vegetação e, em pontos claros e coloridos, as construções ao lado dela.", "La ladera con vegetación y, en puntos claros y de color, las construcciones junto a ella."],
-          ["Confere se a ocupação passou do limite e registra a prova para o órgão ambiental.", "Comprueba si la ocupación pasó el límite y registra la prueba para el órgano ambiental."],
-          ["Parque Nacional de Gombe, Tanzânia", "Parque Nacional de Gombe, Tanzania"], [[68, 48, 22, 32, ["Construções", "Construcciones"], "y"], [18, 38, 34, 34, ["Encosta", "Ladera"], "g"]]]] },
+        [["Floresta dos chimpanzés, Gombe", "Bosque de chimpancés en Gombe"],
+          ["Sob as árvores há uma antiga estação de pesquisa que o satélite óptico mal distingue.", "Bajo los árboles hay una antigua estación de estudio que el satélite óptico casi no ve."],
+          ["A encosta com floresta e as construções. O radar também captou a estação sob as copas.", "La ladera con bosque y las construcciones. El radar captó la estación bajo las copas."],
+          ["Confirma o que o radar enxerga e leva o método às florestas da Bacia do Congo.", "Confirma lo que el radar detecta y lleva el método a los bosques de la cuenca del Congo."],
+          ["Parque Nacional de Gombe, Tanzânia", "Parque Nacional de Gombe, Tanzania"], [[68, 48, 22, 32, ["Construções", "Construcciones"], "y"], [18, 38, 34, 34, ["Encosta", "Ladera"], "g"]],
+          { logo: "/2021_JGI_LOGO_SIGNATURE_GREEN_420.png", nome: "Jane Goodall Institute", href: "/solucoes/desmatamento/" }]] },
     "mercados-internacionais": {
       r: [["Um passaporte de origem: documentos do fornecedor ligados a imagens de satélite da propriedade.", "Un pasaporte de origen: documentos del proveedor unidos a imágenes satelitales de su predio."],
         ["Responder ao comprador estrangeiro de onde vem o produto e se houve desmatamento na área.", "Responder al comprador extranjero de dónde viene el producto y si hubo deforestación."],
@@ -105,11 +106,12 @@
           ["Cada prédio com uma cor: do amarelo, menos atingido, ao vermelho, mais atingido.", "Cada edificio con un color: del amarillo, menos afectado, al rojo, el más afectado."],
           ["Procura os clientes dos prédios em vermelho e oferece apoio antes de haver atraso.", "Busca a los clientes de los edificios en rojo y ofrece apoyo antes de que haya atraso."],
           ["Shrewsbury, Reino Unido, 2021", "Shrewsbury, Reino Unido, 2021"], [[60, 58, 33, 36, ["Centro atingido", "Centro afectado"], "r"]]],
-        [["Seguradora de estoques", "Aseguradora de galpones"],
-          ["Uma área de galpões alagou e a seguradora recebe dezenas de avisos no mesmo dia.", "Un área de galpones se inundó y la aseguradora recibe decenas de avisos el mismo día."],
-          ["Os galpões com água em volta, em laranja e vermelho, sem ninguém entrar no local.", "Los galpones rodeados de agua, en naranja y rojo, sin que nadie entre en el lugar."],
-          ["Ordena as vistorias pelo nível de água e envia peritos primeiro aos casos graves.", "Ordena las visitas por nivel de agua y envía peritos primero a los casos más graves."],
-          ["Aeroporto de Fort Lauderdale, EUA, 2024", "Aeropuerto de Fort Lauderdale, EE. UU., 2024"], []]] },
+        [["Tokio Marine, no Japão", "Tokio Marine, en Japón"],
+          ["Após enchentes severas no Japão, a seguradora precisava avaliar danos com rapidez.", "Tras graves inundaciones en Japón, la aseguradora debía evaluar daños con rapidez."],
+          ["A água em azul e cada prédio atingido com uma cor, mesmo sob nuvens ou à noite.", "El agua en azul y cada edificio afectado con un color, incluso con nubes o de noche."],
+          ["Avalia danos a distância, com menos custo de vistoria e pagamento mais rápido.", "Evalúa daños a distancia, con menor costo de inspección y con pagos más rápidos."],
+          ["Miyazaki, Japão, setembro de 2022", "Miyazaki, Japón, septiembre de 2022"], [],
+          { logo: "/logo-tokio-marine_logo-1.png.webp", nome: "Tokio Marine", href: "/cases/tokio-marine/" }]] },
     "resiliencia-climatica": {
       r: [["Um serviço de mapas e alertas que acompanha a enchente antes, durante e depois do evento.", "Un servicio de mapas y alertas que sigue la inundación antes, durante y después del evento."],
         ["Proteger pessoas e estoques, manter o que puder funcionar e voltar a operar mais cedo.", "Proteger personas e inventarios, mantener lo que pueda operar y volver a abrir antes."],
@@ -120,11 +122,12 @@
           ["Onde a água do mar entrou e, em cores quentes, as construções mais atingidas.", "Dónde entró el agua del mar y, en colores cálidos, los edificios que más sufrieron."],
           ["Abre primeiro as lojas em área seca e manda água e comida para os outros bairros.", "Abre primero las tiendas en áreas secas y envía agua y comida a los demás barrios."],
           ["Furacão Milton, Flórida, EUA, 2024", "Huracán Milton, Florida, EE. UU., 2024"], [[46, 66, 26, 32, ["Mais atingidas", "Más afectadas"], "r"], [37, 14, 19, 38, ["Lojas a verificar", "Por verificar"], "y"]]],
-        [["Transportadora de cargas", "Transportista de cargas"],
-          ["Os caminhões já saíram e o rio subiu. O motorista não vê o que há dez km à frente.", "Los camiones ya salieron y el río subió. El conductor no ve qué hay diez km adelante."],
+        [["Transportes na Austrália", "Carreteras en Australia"],
+          ["O ciclone Alfred alagou rodovias e ferrovias, e o governo precisava medir o impacto.", "El ciclón Alfred inundó carreteras y vías férreas, y había que medir el impacto."],
           ["Os rios cheios em azul e as rodovias em linhas coloridas, no mesmo mapa da região.", "Los ríos crecidos en azul y las carreteras en líneas de color, en el mismo mapa."],
-          ["Desvia a carga por um caminho seco e confirma o trecho com as autoridades locais.", "Desvía la carga por un camino seco y confirma el tramo con las autoridades locales."],
-          ["Lismore, Austrália, 2025", "Lismore, Australia, 2025"], [[51, 40, 32, 34, ["Trecho a evitar", "Tramo por evitar"], "r"]]],
+          ["Usa os dados nos painéis de resposta e compara com os próprios mapas de enchente.", "Usa los datos en sus paneles de respuesta y los compara con sus propios mapas."],
+          ["Lismore, Austrália, março de 2025", "Lismore, Australia, marzo de 2025"], [[64, 32, 24, 30, ["Estrada alagada", "Vía inundada"], "r"]],
+          { logo: "/logos/nsw-government.svg", nome: "Transport for NSW", href: "/cases/transport-nsw/" }],
         [["Prefeitura de uma cidade", "Gobierno de una ciudad"],
           ["A cidade precisa saber quais escolas e postos de saúde ficaram isolados pela água.", "La ciudad necesita saber qué escuelas y centros de salud quedaron aislados por agua."],
           ["A largura que o rio tomou e os bairros nas duas margens, mesmo com céu fechado.", "El ancho que tomó el río y los barrios en ambas orillas, incluso con cielo cubierto."],
@@ -213,7 +216,9 @@
   };
 
   var Q = [["Que produto é esse?", "¿Qué producto es?"], ["Para que serve?", "¿Para qué sirve?"], ["Onde posso usar?", "¿Dónde puedo usarlo?"], ["Como usar?", "¿Cómo se usa?"]];
-  var DIF = [[["Enxerga através das nuvens", "Ve a través de las nubes"], ["Mostra o solo durante a chuva, quando a câmera comum só fotografa nuvens.", "Muestra el suelo durante la lluvia, cuando la cámara común solo ve nubes."]],
+  var OPT = [[["Satélite óptico", "Satélite óptico"], ["Funciona como uma câmera fotográfica no espaço. Depende da luz do sol e de céu limpo: à noite ou com nuvens, não mostra o solo.", "Funciona como una cámara fotográfica en el espacio. Depende de la luz del sol y del cielo despejado: de noche o con nubes, no muestra el suelo."]],
+    [["Satélite SAR (radar de abertura sintética)", "Satélite SAR (radar de apertura sintética)"], ["Não fotografa: envia ondas de radar e forma a imagem com o sinal que volta do solo. Funciona de dia, à noite e através das nuvens.", "No fotografía: envía ondas de radar y forma la imagen con la señal que vuelve del suelo. Funciona de día, de noche y a través de las nubes."]]];
+  var DIF = [[["Enxerga através das nuvens", "Ve a través de las nubes"], ["Mostra o solo durante a chuva, quando o satélite óptico só registra nuvens.", "Muestra el suelo durante la lluvia, cuando el satélite óptico solo ve nubes."]],
     [["Funciona de dia e de noite", "Funciona de día y de noche"], ["O radar emite o próprio sinal. Não precisa de sol para formar a imagem.", "El radar emite su propia señal. No necesita del sol para formar la imagen."]],
     [["Compara datas diferentes", "Compara fechas diferentes"], ["Volta à mesma área e aponta o que mudou desde a última imagem que foi feita.", "Vuelve a la misma área y señala lo que cambió desde la última imagen hecha."]],
     [["Cobre áreas muito grandes", "Cubre áreas muy extensas"], ["Observa uma região inteira de uma vez, sem depender de acesso por estrada.", "Observa una región entera de una sola vez, sin depender de accesos por tierra."]]];
@@ -224,7 +229,8 @@
     ".gx-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}.gx-pair figure{margin:0}.gx-img{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#050d17}.gx-in{position:absolute;inset:0;animation:gx-zoom 16s ease-in-out infinite alternate}.gx-in img{display:block;width:100%;height:100%;object-fit:cover}.lv-alliance figcaption.gx-cap{font-size:13px;line-height:1.5;color:#bbc8dc;margin-top:10px}" +
     ".gx-mk{position:absolute;--c:#8edcff;border:1.5px solid var(--c);border-radius:3px;box-shadow:0 0 0 1px rgba(4,12,22,.6),inset 0 0 0 1px rgba(4,12,22,.35)}.gx-mk.y{--c:#ffcf6b}.gx-mk.g{--c:#6fe3a8}.gx-mk.r{--c:#ff8f74}.gx-mk span{position:absolute;left:-1.5px;top:-1.5px;font-size:12.5px;line-height:1;font-weight:500;color:#07121e;background:var(--c);padding:5px 8px;border-radius:3px 0 3px 0;white-space:nowrap}" +
     ".gx-sit{margin-top:56px}.al-detail .gx-sit>h3{font-size:clamp(23px,2.8vw,31px);font-weight:400;margin:0 0 10px}.gx-ex{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,3.6vw,48px);align-items:center;padding:34px 0;border-bottom:1px solid #24354c}.gx-ex:last-child{border:0;padding-bottom:0}.gx-ex figure{margin:0;min-width:0}.al-detail .gx-ex h4{font-size:21px;font-weight:500;line-height:1.3;margin:0 0 16px;color:#fff}.gx-ex dl{margin:0}.gx-ex dt{font-size:14px;color:#8edcff;margin:0 0 3px}.gx-ex dd{margin:0 0 15px;font-size:16px;line-height:1.55;color:#d2daea}.gx-ex dd:last-child{margin:0}.gx-ex dt.d{color:#6fdca0}.gx-ex dd.d{color:#c9ecd7}" +
-    "@keyframes gx-zoom{to{transform:scale(1.05)}}@media(prefers-reduced-motion:reduce){.gx-in{animation:none}}@media(max-width:900px){.gx-sum,.gx-dif{grid-template-columns:1fr 1fr}.gx-sum>div:nth-child(3){border-left:0}.gx-sum>div:nth-child(n+3){border-top:1px solid #1e3852}.gx-ex{grid-template-columns:1fr}}@media(max-width:560px){.gx-sum,.gx-dif,.gx-pair{grid-template-columns:1fr}.gx-sum>div{border-left:0;padding:20px}.gx-sum>div+div{border-top:1px solid #1e3852}.gx-dif{gap:24px}.gx-mk span{font-size:11px;padding:4px 6px}}";
+    ".gx-two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 22px}.al-detail .gx-two h3{font-size:19px;color:#8edcff;margin:0 0 8px}.al-detail .gx-two p{font-size:16px;line-height:1.6}.gx-real{display:flex;align-items:center;gap:16px;margin:0 0 16px}.gx-real img{display:block;width:auto;height:auto;max-width:150px;max-height:44px;object-fit:contain;filter:brightness(0) invert(1)}.gx-real span{font-size:13px;color:#07121e;background:#8edcff;border-radius:3px;padding:4px 9px;white-space:nowrap}.lv-alliance a.gx-more{display:inline-block;margin-top:18px;font-size:15px;color:#8edcff}" +
+    "@keyframes gx-zoom{to{transform:scale(1.05)}}@media(prefers-reduced-motion:reduce){.gx-in{animation:none}}@media(max-width:900px){.gx-sum,.gx-dif{grid-template-columns:1fr 1fr}.gx-sum>div:nth-child(3){border-left:0}.gx-sum>div:nth-child(n+3){border-top:1px solid #1e3852}.gx-ex{grid-template-columns:1fr}}@media(max-width:560px){.gx-sum,.gx-dif,.gx-pair,.gx-two{grid-template-columns:1fr}.gx-sum>div{border-left:0;padding:20px}.gx-sum>div+div{border-top:1px solid #1e3852}.gx-dif{gap:24px}.gx-mk span{font-size:11px;padding:4px 6px}}";
 
   var pic = function (src, alt, mk, cap) {
     return '<figure><div class="gx-img"><div class="gx-in"><img src="/midia/aliancas/' + src + '.webp" width="1200" height="675" alt="' + esc(alt) + '" loading="lazy" decoding="async">' +
@@ -233,16 +239,17 @@
   /* resumo do produto + diferenciais: vêm logo abaixo do topo */
   function summary(slug, spanish) {
     es = !!spanish; var g = G[slug]; if (!g) return "";
-    return "<style>" + CSS + '</style><section class="gx-sum" aria-label="' + esc(L(["O produto em resumo", "El producto en resumen"])) + '">' + g.r.map(function (x, i) { return "<div><h3>" + L(Q[i]) + "</h3><p>" + esc(L(x)) + "</p></div>"; }).join("") + '</section><section class="al-block"><h2>' + L(["O que o radar vê e a câmera não", "Lo que ve el radar y la cámara no"]) + '</h2><div class="gx-pair">' +
-      pic("diferencial/exemplo-1", L(["Imagem óptica da Amazônia coberta por nuvens", "Imagen óptica de la Amazonia cubierta por nubes"]), [], L(["Câmera comum: as nuvens escondem a floresta. Amazônia.", "Cámara común: las nubes ocultan el bosque. Amazonia."])) +
-      pic("diferencial/exemplo-2", L(["Imagem de radar da Amazônia com uma pista de pouso", "Imagen de radar de la Amazonia con una pista de aterrizaje"]), [[35, 26, 17, 42, ["Pista de pouso", "Pista aérea"], "y"]], L(["Radar: a mata e até uma pista de pouso aparecem. ICEYE.", "Radar: se ven el bosque y hasta una pista aérea. ICEYE."])) +
+    return "<style>" + CSS + '</style><section class="gx-sum" aria-label="' + esc(L(["O produto em resumo", "El producto en resumen"])) + '">' + g.r.map(function (x, i) { return "<div><h3>" + L(Q[i]) + "</h3><p>" + esc(L(x)) + "</p></div>"; }).join("") + '</section><section class="al-block"><h2>' + L(["Satélite óptico e satélite de radar (SAR): qual a diferença?", "Satélite óptico y satélite de radar (SAR): ¿cuál es la diferencia?"]) + '</h2><div class="gx-two">' +
+      OPT.map(function (x) { return "<div><h3>" + L(x[0]) + "</h3><p>" + L(x[1]) + "</p></div>"; }).join("") + '</div><div class="gx-pair">' +
+      pic("diferencial/exemplo-1", L(["Imagem óptica da Amazônia coberta por nuvens", "Imagen óptica de la Amazonia cubierta por nubes"]), [], L(["Satélite óptico: as nuvens escondem a floresta. Amazônia.", "Satélite óptico: las nubes ocultan el bosque. Amazonia."])) +
+      pic("diferencial/exemplo-2", L(["Imagem de radar da Amazônia com uma pista de pouso", "Imagen de radar de la Amazonia con una pista de aterrizaje"]), [[35, 26, 17, 42, ["Pista de pouso", "Pista aérea"], "y"]], L(["Satélite SAR: aparecem a mata e até uma pista de pouso.", "Satélite SAR: se ven el bosque y hasta una pista aérea."])) +
       '</div><div class="gx-dif">' + DIF.map(function (x, i) { return '<div><svg viewBox="0 0 24 24" aria-hidden="true">' + ICO[i] + "</svg><h3>" + L(x[0]) + "</h3><p>" + L(x[1]) + "</p></div>"; }).join("") + "</div></section>";
   }
   function situations(slug, spanish) {
     es = !!spanish; var g = G[slug]; if (!g) return "";
-    return '<div class="gx-sit"><h3>' + L(["Imagine esta situação", "Imagine esta situación"]) + "</h3><p>" + L(["Três exemplos criados para mostrar o uso no dia a dia. As imagens são reais, da ICEYE, e servem de ilustração: não retratam as empresas dos exemplos.", "Tres ejemplos creados para mostrar el uso en el día a día. Las imágenes son reales, de ICEYE, y sirven de ilustración: no retratan a las empresas de los ejemplos."]) + "</p>" +
+    return '<div class="gx-sit"><h3>' + L(["Imagine esta situação", "Imagine esta situación"]) + "</h3>" +
       g.s.map(function (x, i) {
-        return '<article class="gx-ex">' + pic(slug + "/exemplo-" + (i + 1), L(x[4]), x[5], L(["Na imagem: ", "En la imagen: "]) + L(x[4])) + "<div><h4>" + esc(L(x[0])) + "</h4><dl><dt>" + L(["A situação", "La situación"]) + "</dt><dd>" + esc(L(x[1])) + "</dd><dt>" + L(["O que o satélite mostra", "Lo que muestra el satélite"]) + "</dt><dd>" + esc(L(x[2])) + '</dd><dt class="d">' + L(["O que a equipe faz", "Lo que hace el equipo"]) + '</dt><dd class="d">' + esc(L(x[3])) + "</dd></dl></div></article>";
+        return '<article class="gx-ex">' + pic(slug + "/exemplo-" + (i + 1), L(x[4]), x[5], L(["Na imagem: ", "En la imagen: "]) + L(x[4])) + "<div>" + (x[6] ? '<div class="gx-real"><img class="gx-logo" src="' + x[6].logo + '" alt="' + esc(x[6].nome) + '"><span>' + L(["Caso real", "Caso real"]) + "</span></div>" : "") + "<h4>" + esc(L(x[0])) + "</h4><dl><dt>" + L(["A situação", "La situación"]) + "</dt><dd>" + esc(L(x[1])) + "</dd><dt>" + L(["O que o satélite mostra", "Lo que muestra el satélite"]) + "</dt><dd>" + esc(L(x[2])) + '</dd><dt class="d">' + L(["O que a equipe faz", "Lo que hace el equipo"]) + '</dt><dd class="d">' + esc(L(x[3])) + "</dd></dl>" + (x[6] ? '<a class="gx-more" href="' + x[6].href + '">' + L(["Saiba mais sobre este caso", "Conozca más sobre este caso"]) + " ↗</a>" : "") + "</div></article>";
       }).join("") + "</div>";
   }
   window.LovacGuide = { summary: summary, situations: situations, data: G, dif: DIF };
