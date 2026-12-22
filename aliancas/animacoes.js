@@ -17,10 +17,10 @@
      Marcação fica entre 28f+3 e 23f+52 (% da altura); à esquerda de 46%, abaixo de 28f+17 (ali fica o título). Conferir com docs/tools/aliancas-marcas.js
      passo: [explicação PT, ES, tipo da imagem, lugar, marcações] · wipe: 1 revela a imagem da esquerda para a direita */
   var ST = {
-    "inteligencia-esg": { f: [0.42, 0.48, 0.2], q: ["Como enxergar todos os ativos da empresa de uma vez?", "¿Cómo ver todos los activos de la empresa a la vez?"], s: [
-      ["O primeiro passo é marcar na imagem os ativos que importam: tanques, píeres e navios.", "El primer paso es marcar en la imagen los activos que importan: tanques, muelles y barcos.", R, ROT, [["box", 58.5, 33.5, 28, 28, ["Tanques", "Tanques"]], ["box", 70, 14, 21, 18, ["Píeres", "Muelles"]]]],
-      ["O radar passa de novo, de dia ou de noite, e registra a situação atual de cada ativo.", "El radar pasa de nuevo, de día o de noche, y registra la situación actual de cada activo.", R, ROT, [["scan"], ["box", 53.3, 16.7, 7.8, 8.5], ["box", 62.6, 17.5, 7.8, 8.5], ["box", 21.5, 54.4, 7, 7.5]]],
-      ["De perto, a equipe vê cada detalhe e decide qual local deve receber atenção primeiro.", "De cerca, el equipo ve cada detalle y decide qué lugar debe recibir atención primero.", R, ROT, [["box", 59, 29, 27, 23, ["Navio atracado", "Barco atracado"], "y"]]]] },
+    "inteligencia-esg": { f: [0.42, 0.48, 0.2], q: ["Como monitorar a atividade de um porto por satélite?", "¿Cómo monitorear la actividad del puerto por radar?"], s: [
+      ["No porto de Roterdã, o mapa destaca os tanques e píeres que fazem parte do terminal.", "En el puerto de Róterdam, el equipo localiza los tanques y los muelles del terminal.", R, ROT, [["box", 58.5, 33.5, 28, 28, ["Tanques", "Tanques"]], ["box", 70, 14, 21, 18, ["Píeres", "Muelles"]]]],
+      ["A cada passagem, o radar registra a mesma área de dia ou à noite, com ou sem nuvens.", "En cada pasada, el radar registra el mismo sitio de día o de noche, con o sin nubes.", R, ROT, [["scan"], ["box", 53.3, 16.7, 7.8, 8.5], ["box", 62.6, 17.5, 7.8, 8.5], ["box", 21.5, 54.4, 7, 7.5]]],
+      ["A imagem ampliada mostra um navio atracado e ajuda a equipe a verificar o que mudou.", "La vista ampliada revela un barco atracado y ayuda al equipo a comprobar qué cambió.", R, ROT, [["box", 59, 29, 27, 23, ["Navio atracado", "Barco atracado"], "y"]]]] },
     "certificacao-esg": { f: [0.9, 0.9, 0.9], q: ["Como provar que uma área continua preservada?", "¿Cómo probar que un área sigue conservada?"], wipe: 1, s: [
       ["A primeira imagem registra como a área estava. Ela é a linha de base do projeto.", "La primera imagen registra cómo estaba el área. Es la línea de base del proyecto.", R, FLO, [["chip", ["Antes", "Antes"]]]],
       ["A nova passagem é comparada com a primeira. Os contornos mostram o que mudou.", "La nueva pasada se compara con la primera. Los contornos muestran lo que cambió.", R, FLO, [["scan"], ["chip", ["Depois", "Después"]]]],
