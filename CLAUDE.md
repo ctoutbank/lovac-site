@@ -133,6 +133,10 @@ Corporate, do índice de Setores e dos links das Soluções, porque a ICEYE não
 As páginas continuam no ar pelo endereço direto. A lista fica em `HIDDEN_SECTORS` (`site.js`) e os itens
 estão com `false` no `menu.js`. Regra: página de setor só com conteúdo da ICEYE que trate do setor.
 
+### Alianças — `/aliancas/`
+
+Seção no índice de Setores, após Corporate e Government. A página principal e os dez projetos usam `aliancas/aliancas.js`, carregado nos HTMLs dessas rotas e de `/setores/`. O módulo tem conteúdo em PT e ES, propostas claramente diferenciadas de casos realizados e links para fontes públicas. Não inclui nomes de entidades como alianças já formalizadas.
+
 ### Tecnologia — `/tecnologia/` (página única desde 05/12/2026)
 
 `/tecnologia/sar/` reúne todo o conteúdo de Tecnologia numa página só (`techSarPage` em `site.js`): topo em vídeo,
