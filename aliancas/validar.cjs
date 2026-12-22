@@ -7,6 +7,7 @@ const crypto = require("node:crypto");
 
 const root = path.resolve(__dirname, "..");
 const code = fs.readFileSync(path.join(__dirname, "aliancas.js"), "utf8");
+const motionCode = fs.readFileSync(path.join(__dirname, "animacoes.js"), "utf8");
 const titles = 28, descriptions = 60;
 const plain = value => value.replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'");
 const chars = value => Array.from(plain(value).normalize("NFC")).length;
@@ -25,7 +26,9 @@ const validateCards = html => {
 const hashes = new Map();
 for (const lang of ["pt","es"]) {
   const context = {window:{},localStorage:{getItem:()=>lang}};
-  vm.runInNewContext(code,context);
+  vm.createContext(context);
+  vm.runInContext(motionCode,context);
+  vm.runInContext(code,context);
   const api = context.window.LovacAlliances;
   const directory = api.page("");
   const cards = validateCards(directory);
@@ -37,9 +40,12 @@ for (const lang of ["pt","es"]) {
   for (const m of cards) {
     const slug = m[1].split("/").filter(Boolean).pop();
     const page = api.page(slug);
-    const variant = page.match(/class="al-motion-scene al-scene-([^"]+)"/);
+    const variant = page.match(/data-motion="([^"]+)"/);
     assert(variant && !variants.has(variant[1]),"Animação deve ser exclusiva: "+slug);
     variants.add(variant[1]);
+    const steps = [...page.matchAll(/<em>([^<]+)<\/em>/g)].map(x=>chars(x[1]));
+    assert.equal(steps.length,3,"A animação explica três passos: "+slug);
+    assert(Math.min(...steps)>=Math.max(...steps)*.9,"Explicações com tamanhos diferentes: "+slug+" "+lang+" "+steps);
     const situations=page.match(/class="al-highlight al-scenarios">([\s\S]*?)<\/div>/);
     assert(situations && (situations[1].match(/<article>/g)||[]).length===3,"São necessárias três situações por projeto: "+slug);
     {

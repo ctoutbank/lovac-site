@@ -136,6 +136,7 @@ estão com `false` no `menu.js`. Regra: página de setor só com conteúdo da IC
 ### Alianças — `/aliancas/`
 
 Seção no índice de Setores, após Corporate e Government. No menu, Setores tem o terceiro grupo **Alianças** (`/aliancas/`), com os dez projetos (desde 22/12/2026, pedido do responsável); com três grupos o painel do menu abre em três colunas. A página principal e os dez projetos usam `aliancas/aliancas.js`, carregado nos HTMLs dessas rotas e de `/setores/`. O módulo tem conteúdo em PT e ES, propostas claramente diferenciadas de casos realizados e links para fontes públicas. Não inclui nomes de entidades como alianças já formalizadas.
+**Animações didáticas (22/12/2026):** `aliancas/animacoes.js` (carregado antes do `aliancas.js` nas dez páginas de projeto) conta uma história em três passos por projeto, em SVG: pergunta no título, cena com rótulos, explicação de cada passo (~85 caracteres, PT e ES do mesmo tamanho), legenda de cores e botão Pausar. Cores fixas: azul = água, vermelho = em risco, amarelo = a verificar, verde = seguro. Depois de alterar, rode `node aliancas/validar.cjs`.
 
 ### Tecnologia — `/tecnologia/` (página única desde 05/12/2026)
 
