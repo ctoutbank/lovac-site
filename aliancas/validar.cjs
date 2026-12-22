@@ -33,10 +33,16 @@ for (const lang of ["pt","es"]) {
   assert.deepEqual(cards.map(m=>m[2]),sectorCards.map(m=>m[2]),"O mesmo projeto conserva a imagem na listagem dos setores");
   const general = imagePaths(directory)[0];
   const seen = new Map([[general,"Alianças"]]);
+  const variants = new Set();
   for (const m of cards) {
     const slug = m[1].split("/").filter(Boolean).pop();
     const page = api.page(slug);
-    if (slug === "certificacao-esg") {
+    const variant = page.match(/class="al-motion-scene al-scene-([^"]+)"/);
+    assert(variant && !variants.has(variant[1]),"Animação deve ser exclusiva: "+slug);
+    variants.add(variant[1]);
+    const situations=page.match(/class="al-highlight al-scenarios">([\s\S]*?)<\/div>/);
+    assert(situations && (situations[1].match(/<article>/g)||[]).length===3,"São necessárias três situações por projeto: "+slug);
+    {
       const comparisons = [...page.matchAll(/<figure class="al-compare-card (al-before|al-after)"><div class="al-compare-image"><img src="([^"]+)"[^>]*><\/div><figcaption><h4>([^<]+)<\/h4><p>([^<]+)<\/p>/g)];
       assert.equal(comparisons.length,2,"Antes e depois devem formar dois cartões");
       assert.equal(comparisons[0][1],"al-before","O antes deve estar identificado pela cor verde");
