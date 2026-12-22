@@ -13,7 +13,7 @@ const titles = 28, descriptions = 60;
 const plain = value => value.replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'");
 const chars = value => Array.from(plain(value).normalize("NFC")).length;
 const allImages = html => [...html.matchAll(/<img src="([^"]+)"/g)].map(m => plain(m[1]));
-const imagePaths = html => allImages(html).filter(x => !/\/(satelite|exemplo)-/.test(x)); // imagens reais (animação, exemplos e diferencial) são conferidas à parte
+const imagePaths = html => allImages(html).filter(x => !/\/(satelite|exemplo|par)-/.test(x)); // imagens reais (animação, exemplos e diferencial) são conferidas à parte
 const same = (what, list) => { const n=list.map(chars); assert(Math.min(...n)>=Math.max(...n)*.9,"Textos com tamanhos diferentes: "+what+" "+n); };
 const cardRows = html => [...html.matchAll(/<a class="al-card" href="([^"]+)"><img src="([^"]+)"[^>]*><div class="al-body"><h3>([^<]+)<\/h3><p>([^<]+)<\/p>/g)];
 const validateCards = html => {
@@ -58,7 +58,17 @@ for (const lang of ["pt","es"]) {
     assert.equal(summary.length,4,"O resumo responde quatro perguntas: "+slug);
     same(slug+" resumo "+lang,summary);
     const samples = allImages(page).filter(x => x.includes("/exemplo-"));
-    assert.equal(new Set(samples).size,5,"Três exemplos e o par do diferencial: "+slug);
+    assert.equal(new Set(samples).size,3,"Três exemplos: "+slug);
+    const pair = allImages(page).filter(x => x.includes("/par-"));
+    assert.equal(pair.length,3,"Óptico, radar e detalhe: "+slug);
+    for (const x of pair) {
+      const h = crypto.createHash("sha256").update(fs.readFileSync(path.join(root,x.slice(1).split("?")[0]))).digest("hex");
+      assert(!hashes.has(h)||hashes.get(h)===x,"Par óptico/radar repetido entre páginas: "+x);
+      hashes.set(h,x);
+    }
+    const P = context.window.LovacGuide.pairs[slug];
+    for (const k of [3,4,5]) assert(Math.abs(chars(P[k][0])-chars(P[k][1]))<=5,"Legenda PT/ES desigual: "+slug+" "+k);
+    same(slug+" legendas do par "+lang,[3,4].map(k=>"Satélite óptico: "+P[k][lang==="es"?1:0]));
     for (const x of samples) assert(fs.existsSync(path.join(root,x.slice(1).split("?")[0])),"Imagem ausente: "+x);
     const real = allImages(page).filter(x => x.includes("/satelite-"));
     assert.equal(real.length,3,"A animação usa três imagens reais de satélite: "+slug);
@@ -84,4 +94,4 @@ for (const lang of ["pt","es"]) {
     hashes.set(hash,asset);
   }
 }
-console.log("Alianças: 10 cartões por idioma, títulos de 28 e textos de 60 caracteres, 21 imagens de abertura e 62 imagens reais conferidas.");
+console.log("Alianças: 10 cartões por idioma, títulos de 28 e textos de 60 caracteres, 21 imagens de abertura e 90 imagens reais conferidas.");

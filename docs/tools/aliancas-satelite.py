@@ -11,7 +11,7 @@ R = {
     "mercados-internacionais": [("meio-ambiente/desmatamento/video-1-capa.jpg", .5, .5, 1, 1.15), ("corporate/agro/kalimantan.jpg", .5, .5, 1, 1), (D + "roterda-zoom.jpg", .5, .5, 1, 1.3)],
     "investimentos": [("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .5, .5, 1, 1), ("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .53, .42, .7, 1), ("defesa-civil/monitoramento-persistente-tecnologia/foto-oroville.jpg", .47, .38, .46, 1)],
     "credito-seguros": [("cases/fema-2024/fig-8.webp", .5, .6, 1, 1), ("cases/fema-2024/fig-8.webp", .5, .72, .76, 1), ("cases/fema-2024/fig-8.webp", .69, .72, .46, 1)],
-    "resiliencia-climatica": [("seguros/enchentes/antes.jpg", .5, .45, 1, 1), ("seguros/enchentes/durante.jpg", .5, .45, 1, 1), ("seguros/enchentes/depois.jpg", .5, .45, 1, 1)],
+    "resiliencia-climatica": [("seguros/enchentes/antes.jpg", .5, .511, 1, 1), ("seguros/enchentes/durante.jpg", .5, .4125, 1, 1), ("seguros/enchentes/depois.jpg", .5, .4104, 1, 1)],
     "inteligencia-setorial": [(D + "ex-torre.jpg", .5, .5, 1, 1.6), ("corporate/portos-logistica/rotterdam.jpg", .5, .28, 1, 1.4), ("defesa/copernicus-seguranca/foto-fronteiras.jpg", .5, .5, 1, 1.5)],
     "observatorio-esg": [("cases/tc-narelle/fig-1.webp", .5, .5, 1, 1), ("cases-assets", .32, .52, .5, 1), ("artigos/ss525-bridging-the-gap-between-flood-models-and-actual-flood-events/foto-2.png", .63, .4, .72, 1)],
     "associativismo": [("defesa/dados-sar/topo.jpg", .5, .5, 1, 1.35), ("defesa/dados-sar/topo.jpg", .42, .5, .75, 1.4), ("defesa/dados-sar/topo.jpg", .38, .52, .5, 1.5)],
@@ -24,11 +24,11 @@ for slug, steps in R.items():
         cw = min(W * w, H * 16 / 9); ch = cw * 9 / 16
         x = min(max(cx * W - cw / 2, 0), W - cw); y = min(max(cy * H - ch / 2, 0), H - ch)
         i = i.crop((round(x), round(y), round(x + cw), round(y + ch)))
-        t = min(1400, max(1000, i.width)); i = i.resize((t, round(t * 9 / 16)), Image.LANCZOS)
+        t = 1400; i = i.resize((t, round(t * 9 / 16)), Image.LANCZOS)
         if b != 1: i = ImageEnhance.Brightness(i).enhance(b)
         i.save(f"{M}aliancas/{slug}/satelite-{n}.webp", quality=80, method=6)
 
-# Exemplos de "Imagine esta situação" e o par do diferencial (nuvem x radar): exemplo-<n>.webp
+# Exemplos de "Imagine esta situação": exemplo-<n>.webp
 A = "artigos/characterising-illegal-deforestation-activity-in-the-amazon-with-high-resolution-sar/"
 E = {
     "inteligencia-esg": [("cases/hurricane-helene-2024.webp", .5, .5, .9, 1), ("cases/transport-nsw/fig-4.webp", .42, .6, .72, 1), ("cases/storm-boris-2024.webp", .5, .55, 1, 1)],
@@ -41,7 +41,6 @@ E = {
     "observatorio-esg": [("artigos/government-and-ngos-using-near-real-time-data-to-expedite-hurricane-melissa-disaster-response/foto-1.png", .5, .55, .8, 1), ("corporate/imobiliario/briefing-los-angeles.jpg", .5, .6, 1, 1.2), (A + "foto-1.jpg", .5, .45, .9, 1.1)],
     "associativismo": [("cases/michigan-2021.webp", .5, .45, 1, 1), (D + "ex-torre.jpg", .3, .25, .6, 1.8), ("cases/south-florida-2024/fig-1.webp", .5, .35, 1, 1)],
     "internacionalizacao": [("defesa/gelo-marinho/botnia-1.jpg", .5, .5, 1, 1.2), (D + "ex-navios.jpg", .35, .4, .6, 1.4), ("defesa/gelo-marinho/antartida-1.jpg", .5, .5, 1, 1)],
-    "diferencial": [(A + "foto-3.jpg", .5, .4, .96, 1), (A + "foto-4.jpg", .5, .4, .96, 1.5)],
 }
 for slug, steps in E.items():
     os.makedirs(f"{M}aliancas/{slug}", exist_ok=True)
