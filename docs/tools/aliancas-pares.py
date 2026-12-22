@@ -1,5 +1,5 @@
 """Pares óptico x radar (SAR) no mesmo quadro. A comparação saiu das páginas de Alianças em 22/12/2026; hoje ela
-fica só em /tecnologia/sar/#optico-e-sar (cena internacionalizacao, par-1 e par-2 em 1920 px). O script também gera midia/aliancas/inteligencia-setorial/satelite-2.webp
+fica só em /tecnologia/sar/#optico-e-sar (par de Buenos Aires, em optico-sar-par.py, que usa as funções daqui). O script também gera midia/aliancas/inteligencia-setorial/satelite-2.webp
 (cópia de inteligencia-esg/par-3.webp, porto de Hamburgo). Grava em SAIDA (padrão: ./pares/<slug>/).
 Para cada página, no mesmo quadro e com o norte para cima:
   par-1.webp  óptico com nuvens  (Copernicus Sentinel-2, bucket público sentinel-cogs)
