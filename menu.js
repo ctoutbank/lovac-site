@@ -10,7 +10,7 @@
   try { es = localStorage.getItem("lovac.site.lang") === "es"; } catch (e) {}
   if (!es || window.LV_T_READY || window.LV_ES_LOADING) return;
   window.LV_ES_LOADING = true;
-  var src = "/lang-es.js?v=20261216-modal-es";
+  var src = "/lang-es.js?v=20261222-menu-aliancas";
   var cs = document.currentScript;
   if (document.readyState === "loading" && cs && !cs.async && !cs.defer && cs.getAttribute("src")) document.write('<script src="' + src + '"><\/script>');
   else { var s = document.createElement("script"); s.src = src; s.async = false; (document.head || document.documentElement).appendChild(s); }
@@ -47,6 +47,18 @@
       { l: ["Government", "Government"], href: "/setores/government/", items: [
         ["Governos e defesa civil", "Government and civil protection", "/setores/government/", true],
         ["Defesa e segurança nacional", "Defence and national security", "/setores/defesa/", true]
+      ] },
+      { l: ["Alianças", "Alliances"], href: "/aliancas/", items: [
+        ["Inteligência ESG", "ESG intelligence", "/aliancas/inteligencia-esg/", true],
+        ["Certificação ESG", "ESG certification", "/aliancas/certificacao-esg/", true],
+        ["Mercados internacionais", "International markets", "/aliancas/mercados-internacionais/", true],
+        ["Investimentos sustentáveis", "Sustainable investment", "/aliancas/investimentos/", true],
+        ["Crédito e seguros climáticos", "Climate credit and insurance", "/aliancas/credito-seguros/", true],
+        ["Resiliência climática", "Climate resilience", "/aliancas/resiliencia-climatica/", true],
+        ["Inteligência setorial", "Industry intelligence", "/aliancas/inteligencia-setorial/", true],
+        ["Observatório ESG", "ESG observatory", "/aliancas/observatorio-esg/", true],
+        ["Fortalecimento do associativismo", "Business associations", "/aliancas/associativismo/", true],
+        ["Internacionalização", "International cooperation", "/aliancas/internacionalizacao/", true]
       ] }
     ] },
     { l: ["Clientes e parceiros", "Clients and partners"], href: "/clientes-parceiros/", ready: true, groups: [{ items: [
@@ -137,7 +149,7 @@
     }).join("");
   }
 
-  var CSS = ".lvm.lvm{display:flex;gap:4px;align-items:center;font-size:13px}.lvm-item{position:relative}.lvm .lvm-top{display:block;padding:8px 10px;border-radius:999px;color:#b9c4dc;white-space:nowrap}.lvm .lvm-top:hover,.lvm .lvm-top.on,.lvm .lvm-on>.lvm-top,.lvm-item:focus-within .lvm-top{color:#fff}.lvm-has>.lvm-top:after{content:'';display:inline-block;width:5px;height:5px;margin-left:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.7}.lvm-panel{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:240px;padding:12px;margin-top:10px;border-radius:18px;background:#080c18;border:1px solid rgba(160,190,255,.16);box-shadow:0 30px 70px rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s;z-index:60}.lvm-panel:before{content:'';position:absolute;left:0;right:0;top:-12px;height:12px}.lvm-item:hover .lvm-panel,.lvm-item:focus-within .lvm-panel{opacity:1;visibility:visible}.lvm-wide{display:grid;grid-template-columns:repeat(2,minmax(220px,1fr));gap:8px;min-width:520px}.lvm .lvm-panel a{display:block;padding:8px 12px;border-radius:10px;color:#cfe1ff;font-size:13.5px;line-height:1.3;white-space:nowrap}.lvm .lvm-panel a:hover{background:rgba(127,166,255,.1);color:#fff}.lvm .lvm-panel a.lvm-group-title{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#7fa6ff;padding-top:6px}"
+  var CSS = ".lvm.lvm{display:flex;gap:4px;align-items:center;font-size:13px}.lvm-item{position:relative}.lvm .lvm-top{display:block;padding:8px 10px;border-radius:999px;color:#b9c4dc;white-space:nowrap}.lvm .lvm-top:hover,.lvm .lvm-top.on,.lvm .lvm-on>.lvm-top,.lvm-item:focus-within .lvm-top{color:#fff}.lvm-has>.lvm-top:after{content:'';display:inline-block;width:5px;height:5px;margin-left:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.7}.lvm-panel{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:240px;padding:12px;margin-top:10px;border-radius:18px;background:#080c18;border:1px solid rgba(160,190,255,.16);box-shadow:0 30px 70px rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s;z-index:60}.lvm-panel:before{content:'';position:absolute;left:0;right:0;top:-12px;height:12px}.lvm-item:hover .lvm-panel,.lvm-item:focus-within .lvm-panel{opacity:1;visibility:visible}.lvm-wide{display:grid;grid-template-columns:repeat(2,minmax(220px,1fr));gap:8px;min-width:520px}.lvm-wide:has(>.lvm-group:nth-child(3)){grid-template-columns:repeat(3,minmax(210px,1fr));min-width:740px}.lvm .lvm-panel a{display:block;padding:8px 12px;border-radius:10px;color:#cfe1ff;font-size:13.5px;line-height:1.3;white-space:nowrap}.lvm .lvm-panel a:hover{background:rgba(127,166,255,.1);color:#fff}.lvm .lvm-panel a.lvm-group-title{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#7fa6ff;padding-top:6px}"
     + ".lv-mnav.is-open,.sp-h .sp-mnav.is-open{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}.lvm-mobile .lvm-msec{padding:6px 0;border-bottom:1px solid rgba(160,190,255,.1)}.lvm-mobile .lvm-msec a{display:block}.lvm-mobile .lvm-msec a.lvm-mtop{padding:10px 16px;font-size:15px;color:#fff}.lvm-mobile .lvm-msec a.lvm-mgroup{padding:8px 16px 4px;font:400 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#7fa6ff}.lvm-mobile .lvm-msec a.lvm-mlink{padding:7px 16px 7px 28px;font-size:14px;color:#b9c4dc}";
 
   function injectCSS() {

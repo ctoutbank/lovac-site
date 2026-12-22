@@ -135,7 +135,7 @@ estão com `false` no `menu.js`. Regra: página de setor só com conteúdo da IC
 
 ### Alianças — `/aliancas/`
 
-Seção no índice de Setores, após Corporate e Government. A página principal e os dez projetos usam `aliancas/aliancas.js`, carregado nos HTMLs dessas rotas e de `/setores/`. O módulo tem conteúdo em PT e ES, propostas claramente diferenciadas de casos realizados e links para fontes públicas. Não inclui nomes de entidades como alianças já formalizadas.
+Seção no índice de Setores, após Corporate e Government. No menu, Setores tem o terceiro grupo **Alianças** (`/aliancas/`), com os dez projetos (desde 22/12/2026, pedido do responsável); com três grupos o painel do menu abre em três colunas. A página principal e os dez projetos usam `aliancas/aliancas.js`, carregado nos HTMLs dessas rotas e de `/setores/`. O módulo tem conteúdo em PT e ES, propostas claramente diferenciadas de casos realizados e links para fontes públicas. Não inclui nomes de entidades como alianças já formalizadas.
 
 ### Tecnologia — `/tecnologia/` (página única desde 05/12/2026)
 
