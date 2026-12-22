@@ -11,7 +11,8 @@ const motionCode = fs.readFileSync(path.join(__dirname, "animacoes.js"), "utf8")
 const titles = 28, descriptions = 60;
 const plain = value => value.replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'");
 const chars = value => Array.from(plain(value).normalize("NFC")).length;
-const imagePaths = html => [...html.matchAll(/<img src="([^"]+)"/g)].map(m => plain(m[1]));
+const allImages = html => [...html.matchAll(/<img src="([^"]+)"/g)].map(m => plain(m[1]));
+const imagePaths = html => allImages(html).filter(x => !x.includes("/satelite-")); // as três imagens reais da animação são conferidas à parte
 const cardRows = html => [...html.matchAll(/<a class="al-card" href="([^"]+)"><img src="([^"]+)"[^>]*><div class="al-body"><h3>([^<]+)<\/h3><p>([^<]+)<\/p>/g)];
 const validateCards = html => {
   const cards = cardRows(html);
@@ -57,6 +58,9 @@ for (const lang of ["pt","es"]) {
       assert.equal(chars(comparisons[0][4]),chars(comparisons[1][4]),"Textos da comparação com comprimentos diferentes");
       assert.notEqual(comparisons[0][2],comparisons[1][2],"Imagens de antes e depois precisam ser distintas");
     }
+    const real = allImages(page).filter(x => x.includes("/satelite-"));
+    assert.equal(real.length,3,"A animação usa três imagens reais de satélite: "+slug);
+    for (const x of real) assert(fs.existsSync(path.join(root,x.slice(1))),"Imagem ausente: "+x);
     const assets = imagePaths(page);
     assert.equal(assets.length,4,"Cada projeto deve ter uma abertura e três imagens de aplicação");
     assert.equal(new Set(assets).size,4,"Repetição dentro do projeto "+slug);
