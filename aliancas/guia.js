@@ -8,28 +8,31 @@
   var esc = function (x) { return String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); };
 
   /* r: [que produto é, para que serve, onde usar, como usar] em [PT, ES]
+     choices: seletor opcional de cenários. labels: três perguntas de cada cenário.
      s: [título, situação, o que o satélite mostra, o que a equipe faz, legenda, marcações [x, y, larg, alt, rótulo, cor]] */
   var G = {
     "inteligencia-esg": {
-      r: [["Um painel com mapas de satélite que mostra fábricas, depósitos e fornecedores em áreas de risco.", "Un panel con mapas satelitales que muestra fábricas, almacenes y proveedores en áreas de riesgo."],
-        ["Saber quais unidades podem parar em uma enchente e agir antes que o prejuízo se espalhe mais.", "Saber qué unidades pueden detenerse en una inundación y actuar antes de que crezca el daño."],
-        ["Em redes de fábricas, lojas, centros logísticos e fornecedores, em uma cidade ou em vários estados.", "En redes de fábricas, tiendas, centros logísticos y proveedores, en una ciudad o en varias regiones."],
-        ["Você envia a lista de endereços. A LOVAC devolve os mapas, os alertas e a ordem de prioridade.", "Usted envía la lista de direcciones. LOVAC devuelve mapas, alertas y un orden de prioridad."]],
-      s: [[["Fábrica e seus fornecedores", "Fábrica y sus proveedores"],
-          ["Um rio transborda perto da fábrica. A empresa precisa saber quais fornecedores vão parar.", "Un río se desborda cerca de la fábrica. La empresa debe saber qué proveedores van a parar."],
-          ["A água em azul, bairro por bairro, e as construções que ficaram dentro da área alagada.", "El agua en azul, barrio por barrio, y los edificios que quedaron dentro del área inundada."],
-          ["Aciona o plano de contingência e compra de outro fornecedor antes de a produção parar.", "Activa el plan de contingencia y compra a otro proveedor antes de detener la producción."],
-          ["Enchente do furacão Helene, EUA", "Inundación del huracán Helene, EE. UU."], [[14, 40, 26, 24, ["Área alagada", "Área inundada"], ""], [62, 52, 32, 34, ["Fora da água", "Fuera del agua"], "g"]]],
-        [["Distribuidora de alimentos", "Distribuidora de alimentos"],
-          ["A chuva fecha estradas. A distribuidora não sabe por onde os caminhões ainda passam.", "La lluvia cierra carreteras. La distribuidora no sabe por dónde pasan aún los camiones."],
-          ["As estradas desenhadas sobre a água. Dá para ver quais trechos cruzam a área alagada.", "Las carreteras dibujadas sobre el agua. Se ve qué tramos cruzan el área que se inundó."],
-          ["Refaz as rotas, muda o centro de entrega e avisa os clientes sobre os novos prazos.", "Rehace las rutas, cambia el centro de entrega y avisa a los clientes los nuevos plazos."],
-          ["Tweed Heads, Austrália", "Tweed Heads, Australia"], [[44, 36, 24, 26, ["Estrada na água", "Vía bajo el agua"], "y"]]],
-        [["Compras em uma mesma região", "Compras en una misma región"],
-          ["Metade dos fornecedores fica no mesmo vale. Ninguém tinha olhado isso em um mapa.", "La mitad de los proveedores está en un mismo valle. Nadie lo había visto en un mapa."],
-          ["Até onde o rio avançou em uma enchente passada e o que existe dentro dessa faixa.", "Hasta dónde avanzó el río en una inundación pasada y qué existe dentro de esa zona."],
-          ["Distribui as compras por outras regiões e combina estoques de segurança com cada um.", "Reparte las compras en otras regiones y acuerda inventarios de seguridad con cada uno."],
-          ["Tempestade Boris, Europa Central", "Tormenta Boris, Europa Central"], [[37, 26, 46, 44, ["Faixa atingida", "Zona afectada"], ""]]]] },
+      r: [["Um painel que mostra no mapa fábricas, depósitos e fornecedores em áreas sujeitas a enchentes.", "Un panel que ubica en un mapa fábricas, almacenes y proveedores en zonas que pueden inundarse."],
+        ["Para identificar quais empresas, atividades e empregos podem ser afetados pela mesma enchente.", "Para saber qué empresas, actividades y empleos pueden verse afectados por la misma inundación."],
+        ["Na análise de uma cadeia de fornecedores, de um polo industrial ou das empresas de uma região.", "En el análisis de una red de proveedores, un distrito industrial o las empresas de una región."],
+        ["Você informa os endereços. A LOVAC cruza os dados com imagens de radar e gera mapas e alertas.", "Usted envía las direcciones. LOVAC cruza la lista con datos de radar y genera mapas y alertas."]],
+      choices: [["Produção", "Fábricas"], ["Entregas", "Entregas"], ["Estoques", "Reservas"]],
+      labels: [["O que está em jogo", "Lo que está en juego"], ["O que o mapa mostra", "Lo que muestra el mapa"], ["O que a equipe pode avaliar", "Qué puede evaluar el equipo"]],
+      s: [[["E se as peças não chegarem?", "¿Y si no llegan las piezas?"],
+          ["A fábrica tem peças para dois dias. O rio transbordou perto do depósito do fornecedor.", "La fábrica tiene piezas para dos días. Hay una crecida junto al almacén del proveedor."],
+          ["A mancha azul indica se o depósito do fornecedor fica dentro ou fora da área inundada.", "La zona azul indica si el almacén del proveedor está dentro o fuera del área inundada."],
+          ["Se o estoque cobre o atraso e em que momento o plano de contingência poderia ser útil.", "Si las reservas cubren el retraso y en qué momento el plan de contingencia sería útil."],
+          ["Enchente nos EUA após o furacão Helene", "Tras el huracán Helene, Estados Unidos"], [[14, 40, 26, 24, ["Área alagada", "Zona inundada"], ""], [62, 52, 32, 34, ["Fora da área", "Fuera del área"], "g"]]],
+        [["A carga vai chegar a tempo?", "¿Llegará la carga a tiempo?"],
+          ["Um caminhão sai para entregar alimentos a três mercados. A chuva inunda parte da rota.", "Un camión con alimentos abastece a tres mercados. La lluvia inunda parte del trayecto."],
+          ["No mapa, a rodovia cruza a mancha azul nos trechos onde a água pode afetar o trânsito.", "El trazado de la carretera cruza la zona azul donde el agua podría afectar al tráfico."],
+          ["Quais trechos vale verificar com a equipe local e como um desvio afetaria as entregas.", "Qué tramos cabe verificar con el equipo local y cómo un desvío afectaría las entregas."],
+          ["Área alagada em Tweed Heads, Austrália", "Área anegada en Tweed Heads, Australia"], [[44, 36, 24, 26, ["Trecho exposto", "Tramo expuesto"], "y"]]],
+        [["E se o vale alagar de novo?", "¿Y si se inunda este valle?"],
+          ["Metade dos fornecedores fica no mesmo vale. A última enchente atingiu parte da região.", "La mitad de los proveedores está en el mismo valle. La última crecida alcanzó la zona."],
+          ["A mancha da inundação revela quais fornecedores poderiam ser atingidos ao mesmo tempo.", "La zona azul en el mapa indica qué proveedores pueden verse afectados al mismo tiempo."],
+          ["Quais produtos poderiam faltar primeiro se as entregas do vale parassem por sete dias.", "Qué productos podrían faltar primero si los envíos del valle se detuvieran una semana."],
+          ["Europa Central após a tempestade Boris", "La tormenta Boris sobre Europa Central"], [[37, 26, 46, 44, ["Área atingida", "Zona afectada"], ""]]]] },
     "certificacao-esg": {
       r: [["Um dossiê com imagens de satélite datadas que mostra como cada área ambiental evolui no tempo.", "Un dossier con imágenes satelitales fechadas que muestra cómo evoluciona cada área ambiental."],
         ["Provar a auditores, clientes e financiadores que o compromisso ambiental está sendo cumprido.", "Probar a auditores, clientes y financiadores que el compromiso ambiental se está cumpliendo."],
@@ -236,12 +239,71 @@
     var P1 = ["Satélite óptico", "Satélite óptico"], P2 = ["Satélite SAR", "Satélite SAR"], P3 = ["SAR de perto", "SAR de cerca"];
     return "<style>" + CSS + '</style><section class="gx-sum" aria-label="' + esc(L(["O produto em resumo", "El producto en resumen"])) + '">' + g.r.map(function (x, i) { return "<div><h3>" + L(Q[i]) + "</h3><p>" + esc(L(x)) + "</p></div>"; }).join("") + "</section>";
   }
+  /* A seleção é manual. Os rádios também permitem navegar com as setas do teclado. */
+  var scenariosCSS = `
+    .gx-stories{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+    .gx-stories>input{position:absolute;width:1px;height:1px;clip-path:inset(50%);margin:0}
+    .gx-stories>label{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:12px 4px;color:#b7c8df;cursor:pointer;border-bottom:2px solid #2b415b;font-size:17px;font-weight:500}
+    .gx-stories svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .gx-stories>label:hover{color:#fff;background:#0c1829}
+    .gx-stories>input:focus-visible+label{outline:2px solid #fff;outline-offset:-3px}
+    .gx-stories>input:checked+label{border-color:#8edcff;color:#8edcff;background:linear-gradient(transparent,#102639)}
+    .gx-story{grid-area:2/1/3/-1;visibility:hidden;min-width:0}
+    .gx-stories>input:checked+label+.gx-story{visibility:visible}
+    .gx-story .gx-in{animation:none}
+    .gx-story .gx-ex{height:100%;align-content:start}
+    .al-detail .gx-story h4{font-size:clamp(22px,2.1vw,29px);margin-bottom:20px;text-wrap:balance}
+    .gx-story dd{text-wrap:pretty}
+    .gx-story dt.d,.gx-story dd.d{border-left:2px solid #6fdca0;padding-left:15px}
+    .gx-story dt.d{margin-bottom:0;padding-bottom:3px}
+    @media(prefers-reduced-motion:no-preference){
+      .gx-stories>input:checked+label+.gx-story{animation:gx-enter .25s ease-out}
+      .gx-stories>input:checked+label+.gx-story .gx-mk{animation:gx-enter .32s .12s ease-out backwards}
+      @keyframes gx-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+    }
+    @media(max-width:900px){
+      .gx-story .gx-ex{padding-top:22px;gap:18px}
+      .al-detail .gx-story h4{margin-bottom:15px}
+    }
+    @media(max-width:560px){
+      .gx-stories>label{flex-direction:column;gap:6px;font-size:14px}
+      .gx-stories svg{width:20px;height:20px}
+    }
+    @media print{
+      .gx-stories{display:block}
+      .gx-stories>label,.gx-stories>input{display:none}
+      .gx-story{visibility:visible;break-inside:avoid}
+    }`;
+  var scenarioIcons = [
+    "M3 21V4h4v9l7-5v5l7-5v13H3Zm4-4h1m4 0h1m4 0h1",
+    "M2 17V5h13v12H9M2 17h2m11-8h4l3 4v4h-2m-5 0h1M9 17.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Zm11.5 0a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Z",
+    "m3 7 9-5 9 5v10l-9 5-9-5V7Zm0 0 9 5 9-5m-9 5v10M7.5 4.5l9 5V14"
+  ];
+  function choice(name, i, content) {
+    var id = "gx-choice-" + (i + 1);
+    return '<input type="radio" name="gx-choice" id="' + id + '" aria-controls="' + id + '-panel"' + (i ? "" : " checked") + '>' +
+      '<label for="' + id + '"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="' + scenarioIcons[i] + '"/></svg>' + esc(L(name)) + '</label>' +
+      '<div class="gx-story" id="' + id + '-panel">' + content + '</div>';
+  }
   function situations(slug, spanish) {
     es = !!spanish; var g = G[slug]; if (!g) return "";
-    return '<div class="gx-sit"><h2>' + L(["Imagine esta situação", "Imagine esta situación"]) + "</h2>" +
-      g.s.map(function (x, i) {
-        return '<article class="gx-ex">' + pic(slug + "/exemplo-" + (i + 1), L(x[4]), x[5], L(["Na imagem: ", "En la imagen: "]) + L(x[4])) + "<div>" + (x[6] ? '<div class="gx-real"><img class="gx-logo" src="' + x[6].logo + '" alt="' + esc(x[6].nome) + '"><span>' + L(["Caso real", "Caso real"]) + "</span></div>" : "") + "<h4>" + esc(L(x[0])) + "</h4><dl><dt>" + L(["A situação", "La situación"]) + "</dt><dd>" + esc(L(x[1])) + "</dd><dt>" + L(["O que o satélite mostra", "Lo que muestra el satélite"]) + "</dt><dd>" + esc(L(x[2])) + '</dd><dt class="d">' + L(["O que a equipe faz", "Lo que hace el equipo"]) + '</dt><dd class="d">' + esc(L(x[3])) + "</dd></dl>" + (x[6] ? '<a class="gx-more" href="' + x[6].href + '">' + L(["Saiba mais sobre este caso", "Conozca más sobre este caso"]) + " ↗</a>" : "") + "</div></article>";
-      }).join("") + "</div>";
+    var labels = g.labels || [["A situação", "La situación"], ["O que o satélite mostra", "Lo que muestra el satélite"], ["O que a equipe faz", "Lo que hace el equipo"]];
+    var items = g.s.map(function (x, i) {
+      var fields = labels.map(function (label, j) {
+        var cls = j === 2 ? ' class="d"' : "";
+        return "<dt" + cls + ">" + esc(L(label)) + "</dt><dd" + cls + ">" + esc(L(x[j + 1])) + "</dd>";
+      }).join("");
+      var real = x[6] ? '<div class="gx-real"><img class="gx-logo" src="' + x[6].logo + '" alt="' + esc(x[6].nome) + '"><span>' + L(["Caso real", "Caso real"]) + "</span></div>" : "";
+      var more = x[6] ? '<a class="gx-more" href="' + x[6].href + '">' + L(["Saiba mais sobre este caso", "Conozca más sobre este caso"]) + " ↗</a>" : "";
+      var photo = pic(slug + "/exemplo-" + (i + 1), L(x[4]), x[5], L(["Na imagem: ", "En la imagen: "]) + L(x[4]));
+      var article = '<article class="gx-ex">' + photo + "<div>" + real + "<h4>" + esc(L(x[0])) + "</h4><dl>" + fields + "</dl>" + more + "</div></article>";
+      return g.choices ? choice(g.choices[i], i, article) : article;
+    }).join("");
+    if (g.choices) {
+      items = "<style>" + scenariosCSS + '</style><div class="gx-stories" role="group" aria-label="' +
+        L(["Escolha um cenário", "Elija un escenario"]) + '">' + items + "</div>";
+    }
+    return '<div class="gx-sit"><h2>' + L(["Imagine esta situação", "Imagine esta situación"]) + "</h2>" + items + "</div>";
   }
   window.LovacGuide = { summary: summary, situations: situations, data: G };
 })();

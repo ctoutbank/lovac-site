@@ -57,6 +57,27 @@ for (const lang of ["pt","es"]) {
     const summary = [...page.match(/<section class="gx-sum"[\s\S]*?<\/section>/)[0].matchAll(/<p>([^<]+)/g)].map(x=>x[1]);
     assert.equal(summary.length,4,"O resumo responde quatro perguntas: "+slug);
     same(slug+" resumo "+lang,summary);
+    if (slug === "inteligencia-esg") {
+      const checkSizes = (name, texts, size) => {
+        for (const text of texts) assert.equal(chars(text.trim()), size, slug+" "+lang+" "+name+": "+text);
+      };
+      const options = [...page.matchAll(/<input type="radio" name="gx-choice" id="([^"]+)" aria-controls="([^"]+)"( checked)?>/g)];
+      assert.equal(options.length, situations.length);
+      assert.equal(options.filter(x=>x[3]).length, 1, "Um cenário inicial");
+      assert.equal(new Set(options.map(x=>x[2])).size, situations.length);
+      for (const [,id,panel] of options) {
+        assert(page.includes('<label for="'+id+'">') && page.includes('id="'+panel+'"'), "Cenário sem rótulo ou painel");
+      }
+      checkSizes("resumo", summary, 94);
+      assert.deepEqual(steps, [84,84,84], "Explicações dos passos em "+lang);
+      for (const example of situations) {
+        checkSizes("título", [example.match(/<h4>([^<]+)/)[1]], 27);
+        const fields = [...example.matchAll(/<dd[^>]*>([^<]+)/g)].map(m=>m[1]);
+        assert.equal(fields.length, 3);
+        checkSizes("descrição", fields, 86);
+        checkSizes("legenda", [example.match(/<img [^>]*alt="([^"]+)"/)[1]], 38);
+      }
+    }
     const samples = allImages(page).filter(x => x.includes("/exemplo-"));
     assert.equal(new Set(samples).size,3,"Três exemplos: "+slug);
     assert(!/\/par-|satélite óptico/i.test(page.replace(/<dl>[\s\S]*/,"")),"A comparação óptico x radar não fica nas alianças: "+slug);
