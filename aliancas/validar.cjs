@@ -83,6 +83,12 @@ for (const lang of ["pt","es"]) {
     assert(!/\/par-|satélite óptico/i.test(page.replace(/<dl>[\s\S]*/,"")),"A comparação óptico x radar não fica nas alianças: "+slug);
     assert(page.indexOf("alm-view")<page.indexOf("<article class=\"al-challenge"),"Como funciona vem antes dos problemas: "+slug);
     for (const x of samples) assert(fs.existsSync(path.join(root,x.slice(1).split("?")[0])),"Imagem ausente: "+x);
+    const boards = [...page.matchAll(/<ul class="al-wt[\s\S]*?<\/ul>/g)].map(x=>[...x[0].matchAll(/<span>([^<]+)/g)].map(y=>chars(y[1])));
+    assert.equal(boards.length,2,"Quadros de clientes e parceiros: "+slug);
+    for (const b of boards) assert(b.length>4 && Math.max(...b)<=Math.min(...b)*1.15,"Textos desiguais no quadro: "+slug+" "+lang+" "+b);
+    const orgs=[...page.matchAll(/<div class="al-org">[\s\S]*?<\/article>/g)];
+    assert(orgs.length>0 && orgs.every(o=>(o[0].match(/<strong>/g)||[]).length===3 && (o[0].match(/<a /g)||[]).length===2),"Cada caso diz quem é a organização, com três dados e duas fontes: "+slug);
+    assert(!/undefined/.test(page),"Texto ou ícone ausente: "+slug);
     const real = allImages(page).filter(x => x.includes("/satelite-"));
     assert.equal(real.length,3,"A animação usa três imagens reais de satélite: "+slug);
     for (const x of real) assert(fs.existsSync(path.join(root,x.slice(1).split("?")[0])),"Imagem ausente: "+x);
