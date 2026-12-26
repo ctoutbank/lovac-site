@@ -4,7 +4,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 const root = path.resolve(__dirname, "..");
-const code = ["material.js", "aliancas.js"].map(f => fs.readFileSync(path.join(__dirname, f), "utf8"));
+const code = ["animacoes.js", "material.js", "aliancas.js"].map(f => fs.readFileSync(path.join(__dirname, f), "utf8"));
 const plain = v => v.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const chars = v => Array.from(plain(v).normalize("NFC")).length;
 const images = h => [...h.matchAll(/<img src="([^"]+)"/g)].map(m => m[1].split("?")[0]);
@@ -28,6 +28,9 @@ for (const lang of ["pt", "es"]) {
     assert.equal(new Set(mat).size, mat.length, "Imagem repetida na página: " + slug);
     for (const x of imgs) assert(fs.existsSync(path.join(root, x.slice(1))), "Imagem ausente: " + x);
     for (const x of mat) { assert(!seen.has(x), "Imagem em duas páginas: " + x); seen.add(x); }
+    assert.equal(imgs.filter(x => x.includes("/satelite-")).length, 3, "Como funciona na prática, com três imagens: " + slug);
+    const steps = [...page.matchAll(/<em>([^<]+)<\/em>/g)].map(x => chars(x[1]));
+    assert(steps.length === 3 && Math.min(...steps) >= Math.max(...steps) * .9, "Passos: " + slug + " " + steps);
     const maps = (page.match(/class="mt-ex"/g) || []).length;
     sectors += maps;
     assert.equal((page.match(/class="mt-mom"/g) || []).length, maps);
