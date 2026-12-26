@@ -31,6 +31,10 @@ for (const lang of ["pt", "es"]) {
     assert.equal(imgs.filter(x => x.includes("/satelite-")).length, 3, "Como funciona na prática, com três imagens: " + slug);
     const steps = [...page.matchAll(/<em>([^<]+)<\/em>/g)].map(x => chars(x[1]));
     assert(steps.length === 3 && Math.min(...steps) >= Math.max(...steps) * .9, "Passos: " + slug + " " + steps);
+    const rec = page.match(/<div class="mr">[\s\S]*?<\/section>/)[0];
+    for (const c of [[...rec.matchAll(/<li><strong>[^<]+<\/strong><span>([^<]+)/g)].slice(0, 3), [...rec.matchAll(/<\/svg><strong>[^<]+<\/strong><span>([^<]+)/g)]]) { const n = c.map(x => chars(x[1])); assert(n.length >= 3 && Math.min(...n) >= Math.max(...n) * .9, "O que você recebe: " + slug + " " + lang + " " + n); }
+    const pos = ["al-pres", 'class="alm', 'class="mr"', "al-wt", "al-org"].map(x => page.lastIndexOf("</style>") < 0 ? 0 : page.indexOf(x, page.indexOf("<article")));
+    assert(pos.every((x, i) => x > 0), "Seção ausente: " + slug + " " + pos);
     const maps = (page.match(/class="mt-ex"/g) || []).length;
     sectors += maps;
     assert.equal((page.match(/class="mt-mom"/g) || []).length, maps);
