@@ -586,7 +586,7 @@
     return sec(h2(["O que você recebe", "Qué recibe usted"], r[0]) + '<div class="mr">' +
       col(1, ["Você informa", "Usted informa"], r[1].concat([[["Contatos", "Contactos"], ["Quem recebe os alertas", "Quién recibe el aviso"]]])) +
       '<div class="mr-m"><h3><b>2</b>' + L(["A LOVAC entrega", "LOVAC entrega"]) + '</h3><div class="mr-g">' + r[2].map(function (x) { return '<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + RI[x[0]] + "</svg><strong>" + esc(L(x[1])) + "</strong><span>" + esc(L(x[2])) + "</span></div>"; }).join("") + "</div></div>" +
-      col(3, ["Como chega", "Cómo llega"], [[["No painel", "En el panel"], ["Mapa e lista para consulta", "Mapa y lista para consulta"]], [["Por mensagem", "Por mensaje"], ["E-mail, SMS ou aplicativo", "Correo, SMS o aplicación"]], [["No seu sistema", "En su sistema"], ["Dados integrados por API", "Datos integrados por API"]]]) +
+      col(3, ["Como chega", "Cómo llega"], [[["No painel", "En el panel"], ["Mapa e lista para consulta", "Mapa y lista para consulta"]], [["Por e-mail", "Por correo"], ["Alerta para cada contato", "Aviso para cada contacto"]], [["No seu sistema", "En su sistema"], ["Dados integrados por API", "Datos integrados por API"]]]) +
       '</div><p class="mt-src">' + L(["As entregas, os canais e os prazos dependem do contrato, do evento e da cobertura.", "Las entregas, los canales y los plazos dependen del contrato, del evento y de la cobertura."]) + "</p>");
   };
 
