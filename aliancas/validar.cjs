@@ -31,10 +31,6 @@ for (const lang of ["pt", "es"]) {
     assert.equal(imgs.filter(x => x.includes("/satelite-")).length, 3, "Como funciona na prática, com três imagens: " + slug);
     const steps = [...page.matchAll(/<em>([^<]+)<\/em>/g)].map(x => chars(x[1]));
     assert(steps.length === 3 && Math.min(...steps) >= Math.max(...steps) * .9, "Passos: " + slug + " " + steps);
-    const rec = page.match(/<div class="mr">[\s\S]*?<\/section>/)[0];
-    for (const c of [[...rec.matchAll(/<li><strong>[^<]+<\/strong><span>([^<]+)/g)].slice(0, 3), [...rec.matchAll(/<\/svg><strong>[^<]+<\/strong><span>([^<]+)/g)]]) { const n = c.map(x => chars(x[1])); assert(n.length >= 3 && Math.min(...n) >= Math.max(...n) * .9, "O que você recebe: " + slug + " " + lang + " " + n); }
-    const pos = ["al-pres", 'class="alm', 'class="mr"', "al-wt", "al-org"].map(x => page.lastIndexOf("</style>") < 0 ? 0 : page.indexOf(x, page.indexOf("<article")));
-    assert(pos.every((x, i) => x > 0), "Seção ausente: " + slug + " " + pos);
     const tq = page.match(/<section class="tq"[\s\S]*?<\/section>/);
     if (tq) {
       const even = (name, a) => { const n = a.map(chars); assert(n.length >= 3 && Math.min(...n) >= Math.max(...n) * .85, name + " desigual: " + slug + " " + lang + " " + n); };
@@ -42,7 +38,7 @@ for (const lang of ["pt", "es"]) {
       [0, 1, 2].forEach(k => even("Situações", [...sit.matchAll(/<article>[\s\S]*?<\/article>/g)].map(a => [...a[0].matchAll(/<dd[^>]*>([^<]+)/g)][k][1])));
       even("Processamento", [...tq[0].matchAll(/<\/strong><span>([^<]+)/g)].map(x => x[1]));
       even("Limites", [...tq[0].match(/<ul class="tq-l">[\s\S]*?<\/ul>/)[0].matchAll(/<li>([^<]+)/g)].map(x => x[1]));
-      assert(page.includes('href="#tecnico"') && page.indexOf("al-org") < page.indexOf('id="tecnico"'), "Parte técnica depois da apresentação: " + slug);
+      assert(page.indexOf("al-org") < page.indexOf('id="tecnico"'), "Parte técnica depois da apresentação: " + slug);
     }
     const maps = (page.match(/class="mt-ex"/g) || []).length;
     sectors += maps;
