@@ -32,7 +32,8 @@ for (const lang of ["pt", "es"]) {
     const steps = [...page.matchAll(/<em>([^<]+)<\/em>/g)].map(x => chars(x[1]));
     assert(steps.length === 3 && Math.min(...steps) >= Math.max(...steps) * .9, "Passos: " + slug + " " + steps);
     const tq = page.match(/<section class="tq"[\s\S]*?<\/section>/);
-    if (tq) {
+    assert(tq, "Parte técnica ausente: " + slug);
+    {
       const even = (name, a) => { const n = a.map(chars); assert(n.length >= 3 && Math.min(...n) >= Math.max(...n) * .85, name + " desigual: " + slug + " " + lang + " " + n); };
       const sit = page.match(/<section class="al-block tq-sit">[\s\S]*?<\/section>/)[0];
       [0, 1, 2].forEach(k => even("Situações", [...sit.matchAll(/<article>[\s\S]*?<\/article>/g)].map(a => [...a[0].matchAll(/<dd[^>]*>([^<]+)/g)][k][1])));
